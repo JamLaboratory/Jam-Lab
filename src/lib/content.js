@@ -893,6 +893,18 @@ export const reviews = [{
   ]
 }];
 export const articles = [{
+  "slug": "a-note-on-80s-snares",
+  "title": "A Note on 80’s Snares",
+  "published": "2026-11-28",
+  "description": "A reflection on the iconic, stadium-sized snare sound of the 80’s.",
+  "hero": "https://artwork.jamlaboratory.com/uploads/e97eee4a-fb28-476c-9ef3-3a021f10d1d9.png",
+  "body": [
+    "“Last Christmas” by Wham! came on the radio today. Naturally, as Thanksgiving has just passed and Christmas is only a few weeks away. It’s a great song, but it reminded me why some music from the 80’s can irritate me.",
+    "Artists of the 80’s, particularly in new wave and pop, would commonly utilize a stadium-sized snare sound on their drum tracks. Typically, it’s a loud, uniform sound that leaves little room for dynamics or feel. I don’t really care for it, to be frank! In fairness, it’s part of what gave a lot of these 80’s songs their iconic feel.",
+    "It places them nicely in a time period. It’s an 80’s drum sound. But once you notice it, it starts getting old quickly. I can’t deny that I still love a lot of these songs—even some legendary artists weren’t spared (Eric Clapton’s “It’s in the Way That You Use It,” for instance).",
+    "I’m glad we’ve mostly done away with this limiting production tool, but yes, it had its time."
+  ]
+},{
   "slug": "in-defense-of-a-delayed-chorus",
   "title": "In Defense Of: A Delayed Chorus",
   "published": "2026-11-19",
