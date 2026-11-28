@@ -3,6 +3,30 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "the-marshall-tucker-band-where-we-all-belong",
+  "artist": "The Marshall Tucker Band",
+  "album": "Where We All Belong",
+  "year": 1974,
+  "genre": "Southern Rock / Country Rock / Jazz Rock / Blues Rock",
+  "published": "2026-11-28",
+  "cover": "https://artwork.jamlaboratory.com/uploads/703afeef-52d4-447b-88a5-ee971641def2.jpg",
+  "scores": {
+    "composition": 10,
+    "writing": 9.7,
+    "performance": 10,
+    "production": 9.6,
+    "intangibles": 10
+  },
+  "body": [
+    "*Where We All Belong* is not exactly considered a classic rock gem. It contained a few notable songs, including “This Ol’ Cowboy” and “Low Down Ways,” but as a record, it doesn't have a particularly notable legacy.",
+    "But it should.",
+    "This is one of the more underrated albums of the classic rock golden age. Anchored by a Southern twang, The Marshall Tucker Band masterfully weaves in and out of mountain music, jazz, and traditional rock movements. The album boasts countless beautiful improvisations across five or six different instruments (flute, pedal steel, piano, strings, guitar, among others), all within the framework of traditional classic rock songwriting.",
+    "*Where We All Belong* is like if Lynyrd Skynyrd went to college. “Try One More Time” is a heart-wrenching yet lovely ballad. The piano will give you goosebumps. “Low Down Ways” is a more straightforward, fun Southern rock tune that serves up some comfort food for classic rockheads.",
+    "The live songs on the album's latter half offer a cool glimpse into the band's concert experience, but the real treat here is the studio component.",
+    "The Marshall Tucker Band is probably the best Southern rock improv group out there, and to me, this represents the best of what they do. I couldn't recommend this more highly to fans of fusion, Southern rock, classic rock, and even jazz."
+  ]
+},{
+
   "slug": "the-warning-everythings-falling",
   "artist": "The Warning",
   "album": "Everything's Falling",
