@@ -1,7 +1,15 @@
 ---
 import Engagement from '../../components/Engagement.astro';
 import Base from '../../layouts/Base.astro';import {reviews,scoreFor,dateLabel} from '../../lib/content.js';
+import {reviewGenres} from '../../lib/genres.js';
 export function getStaticPaths(){return reviews.map(r=>({params:{slug:r.slug},props:{review:r}}))}
-const {review}=Astro.props;const categories=['composition','writing','performance','production','intangibles'];
+const {review}=Astro.props;const {primary,subgenres}=reviewGenres(review);const categories=['composition','writing','performance','production','intangibles'];
 ---
-<Base title={`${review.artist} — ${review.album}`}><div class="kicker">ALBUM REVIEW · BY NICK WALSH · {dateLabel(review.published)}</div><div class="reviewhero"><div class="cover">{review.cover?<img src={review.cover} alt={`${review.album} cover`}/>: 'ALBUM ART'}</div><div><h1>{review.album}</h1><p class="lead">{review.artist}</p><p class="muted">{review.year} · {review.genre}</p><div class="kicker">JAM LAB SCORE</div><div class="overall">{scoreFor(review.scores).toFixed(1)} <span class="small">/ 10</span></div>{categories.map(c=><div class="score-row"><span>{c[0].toUpperCase()+c.slice(1)}</span><div class="score-track"><div class="score-fill" style={`width:${review.scores[c]*10}%`}></div></div><strong>{review.scores[c].toFixed(1)}</strong></div>)}</div></div><hr class="rule"/><div class="prose">{review.body.map(p=><p>{p}</p>)}</div><Engagement type="review" slug={review.slug}/></Base>
+<Base title={`${review.artist} — ${review.album}`}><div class="kicker">ALBUM REVIEW · BY NICK WALSH · {dateLabel(review.published)}</div><div class="reviewhero"><div class="cover">{review.cover?<img src={review.cover} alt={`${review.album} cover`}/>: 'ALBUM ART'}</div><div><h1>{review.album}</h1><p class="lead">{review.artist}</p><p class="muted">{review.year} · {review.genre}</p><div class="genre-links" aria-label="Browse reviews by genre">{primary.map(tag=><a class="genre-primary" href={`/reviews/?genre=${encodeURIComponent(tag)}`}>{tag}</a>)}{subgenres.map(tag=><a href={`/reviews/?subgenre=${encodeURIComponent(tag)}`}>{tag}</a>)}</div><div class="kicker">JAM LAB SCORE</div><div class="overall">{scoreFor(review.scores).toFixed(1)} <span class="small">/ 10</span></div>{categories.map(c=><div class="score-row"><span>{c[0].toUpperCase()+c.slice(1)}</span><div class="score-track"><div class="score-fill" style={`width:${review.scores[c]*10}%`}></div></div><strong>{review.scores[c].toFixed(1)}</strong></div>)}</div></div><hr class="rule"/><div class="prose">{review.body.map(p=><p>{p}</p>)}</div><Engagement type="review" slug={review.slug}/></Base>
+
+<style>
+.genre-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
+.genre-links a { border: 1px solid #bcb5a4; padding: 4px 9px; font-size: .82rem; text-decoration: none; }
+.genre-links a.genre-primary { border-color: #214b3b; color: #214b3b; font-weight: 700; }
+.genre-links a:hover, .genre-links a:focus-visible { background: #214b3b; color: #f5f0e3; }
+</style>
