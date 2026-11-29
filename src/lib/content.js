@@ -3,6 +3,29 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "terror-still-suffer",
+  "artist": "Terror",
+  "album": "Still Suffer",
+  "year": 2026,
+  "genre": "Hardcore Punk / Metallic Hardcore / Thrash Metal",
+  "published": "2026-11-29",
+  "cover": "https://artwork.jamlaboratory.com/uploads/184f5aaf-eb82-4171-8450-ba810d8724b3.jpg",
+  "scores": {
+    "composition": 6.5,
+    "writing": 8,
+    "performance": 7,
+    "production": 9,
+    "intangibles": 6
+  },
+  "body": [
+    "Terror has been around for nearly 25 years now. Hardcore itself is now well ingrained in the rock and metal scene. It's intriguing to see veteran hardcore groups release records deep into their third decade of life.",
+    "Terror keeps it classic on this one, through and through. The riffs are heavy, and the energy is intense from start to finish. The record is unique in two ways, as I see it. For one, I can hear thrash and metal influences creep in, at least more prominently than in typical hardcore bands. Guitarists Martin Stewart and Jordan Posner aren't afraid to dance around the neck and create a little more texture and melody in the music.",
+    "Secondly, the writing is more mature and uplifting than one might expect. The group doesn't dwell on hardship but seeks to overcome it. It's refreshing to hear musicians in this corner of the genre contrast the intensity of the music with the ultimately uplifting nature of the lyricism.",
+    "It's almost more reminiscent thematically of post-grunge than typical hardcore or metal. Great examples include the songs “Fear the Panic” and “Beauty in the Losses,” the former of which also has a pretty fun choral groove!",
+    "I wouldn't argue that this record is groundbreaking or a contender for my favorite record of the year, but it's a quick, easy listen and produces an experience we don't get a lot in the hardcore world."
+  ]
+},{
+
   "slug": "blessthefall-gallows",
   "artist": "blessthefall",
   "album": "Gallows",
