@@ -58,6 +58,7 @@ const decades = [
       <option value="score">Highest score</option>
       <option value="year">Newest releases</option>
     </select>
+    <button type="button" id="clear-filters">Clear filters</button>
   </div>
 
   {sorted.length > 0 ? (
@@ -111,6 +112,8 @@ const decades = [
   <style>
     #reviewgrid [hidden], #no-reviews[hidden] { display: none !important; }
     .review-count { margin: -12px 0 20px; }
+    #clear-filters { background: transparent; border: 1px solid #bcb5a4; color: #214b3b; padding: 11px 12px; font: inherit; cursor: pointer; }
+    #clear-filters:hover, #clear-filters:focus-visible { background: #214b3b; color: #f5f0e3; }
   </style>
 
   <script>
@@ -217,6 +220,15 @@ const decades = [
         control.addEventListener('change', refresh);
       }
       search.addEventListener('input', refresh);
+      document.getElementById('clear-filters')?.addEventListener('click', () => {
+        search.value = '';
+        genre.value = '';
+        subgenre.value = '';
+        decade.value = '';
+        sort.value = 'newest';
+        syncSubgenres();
+        refresh();
+      });
       refresh();
     }
   </script>
