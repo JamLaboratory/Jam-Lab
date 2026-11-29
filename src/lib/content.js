@@ -3,6 +3,28 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "blessthefall-gallows",
+  "artist": "blessthefall",
+  "album": "Gallows",
+  "year": 2025,
+  "genre": "Metalcore / Melodic Metalcore / Post-Hardcore",
+  "published": "2026-11-29",
+  "cover": "https://artwork.jamlaboratory.com/uploads/bed5f9f6-d248-4ab2-9f40-644c033b6774.jpg",
+  "scores": {
+    "composition": 4.5,
+    "writing": 4,
+    "performance": 7.5,
+    "production": 6,
+    "intangibles": 2
+  },
+  "body": [
+    "blessthefall falls under sort of a second tier of metalcore bands. Never really occupying too much of the spotlight but remaining consistent throughout the years, the group from Arizona released their 2025 record after a seven-year hiatus between albums.",
+    "To put it simply, this is essentially a very good middle-of-the-road metalcore album. There's nothing particularly offensive or weak from a musical perspective. However, it's lacking in any kind of X factor, catchiness, or other attribute that takes it to the next level. The songwriting and composition are safe but reliable.",
+    "The breakdowns are enjoyable and heavy, while the choruses remain melodic and radio-friendly.",
+    "I'm sure metalcore lovers will appreciate this record, and it may be worth a listen for them, but beyond that, you're not getting much out of this record besides a fairly decent one-time listen. And I don't think this kind of record could convert first-time metal listeners over to the heavy side."
+  ]
+},{
+
   "slug": "the-marshall-tucker-band-where-we-all-belong",
   "artist": "The Marshall Tucker Band",
   "album": "Where We All Belong",
