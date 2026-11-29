@@ -1,5 +1,5 @@
 // Add published content here. Empty arrays deliberately show no fabricated posts.
-// Review: {slug, artist, album, year, genre, published, cover, scores:{composition,writing,performance,production,intangibles}, body:[paragraphs]}
+// Review: {slug, artist, album, year, genre, genres:[canonical tags], published, cover, scores:{composition,writing,performance,production,intangibles}, body:[paragraphs]}
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
@@ -8,6 +8,7 @@ export const reviews = [{
   "album": "Still Suffer",
   "year": 2026,
   "genre": "Hardcore Punk / Metallic Hardcore / Thrash Metal",
+  "genres": ["Hardcore","Metal","Thrash Metal"],
   "published": "2026-11-29",
   "cover": "https://artwork.jamlaboratory.com/uploads/184f5aaf-eb82-4171-8450-ba810d8724b3.jpg",
   "scores": {
@@ -31,6 +32,7 @@ export const reviews = [{
   "album": "Gallows",
   "year": 2025,
   "genre": "Metalcore / Melodic Metalcore / Post-Hardcore",
+  "genres": ["Metalcore","Post-Hardcore"],
   "published": "2026-11-29",
   "cover": "https://artwork.jamlaboratory.com/uploads/bed5f9f6-d248-4ab2-9f40-644c033b6774.jpg",
   "scores": {
@@ -53,6 +55,7 @@ export const reviews = [{
   "album": "Where We All Belong",
   "year": 1974,
   "genre": "Southern Rock / Country Rock / Jazz Rock / Blues Rock",
+  "genres": ["Southern Rock","Country Rock","Fusion","Blues Rock"],
   "published": "2026-11-28",
   "cover": "https://artwork.jamlaboratory.com/uploads/703afeef-52d4-447b-88a5-ee971641def2.jpg",
   "scores": {
@@ -77,6 +80,7 @@ export const reviews = [{
   "album": "Everything's Falling",
   "year": 2026,
   "genre": "Hard Rock / Alternative Rock / Alternative Metal / Post-Grunge",
+  "genres": ["Hard Rock","Alternative Rock","Alternative Metal","Post-Grunge"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/9fdf7ec5-25b6-4cfe-aac6-5d1445b2d689.jpg",
   "scores": {
@@ -101,6 +105,7 @@ export const reviews = [{
   "album": "Cursum Perficio",
   "year": 2026,
   "genre": "Thrash Metal / Heavy Metal",
+  "genres": ["Thrash Metal","Heavy Metal"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/9f2b4488-3e71-43b1-8973-2ffa8471391c.jpg",
   "scores": {
@@ -124,6 +129,7 @@ export const reviews = [{
   "album": "Friends That I Don't Like",
   "year": 2026,
   "genre": "Alternative Rock / Post-Grunge / Country Rock / Western Space Grunge",
+  "genres": ["Alternative Rock","Post-Grunge","Country Rock","Grunge"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/03c2983f-7f56-4bcf-b867-4883f7c655be.jpg",
   "scores": {
@@ -146,6 +152,7 @@ export const reviews = [{
   "album": "Jar of Flies",
   "year": 1994,
   "genre": "Grunge / Acoustic Rock / Alternative Rock",
+  "genres": ["Grunge","Acoustic Rock","Alternative Rock"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/cc04f45e-73a5-4d8d-8ba6-dcb4cc54399f.jpg",
   "scores": {
@@ -168,6 +175,7 @@ export const reviews = [{
   "album": "I Don't Wanna Say Goodbye",
   "year": 2026,
   "genre": "Hardcore Punk / Boston Hardcore / Beatdown Hardcore",
+  "genres": ["Hardcore"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/47270fd4-8854-41ff-9e74-a790cc8d3fec.jpg",
   "scores": {
@@ -191,6 +199,7 @@ export const reviews = [{
   "album": "Mið",
   "year": 2026,
   "genre": "Progressive Metal / Black Metal / Viking Metal",
+  "genres": ["Progressive Metal","Black Metal","Metal"],
   "published": "2026-11-24",
   "cover": "https://artwork.jamlaboratory.com/uploads/14d0fa1f-74d4-4429-9091-c1819da46798.jpg",
   "scores": {
@@ -214,6 +223,7 @@ export const reviews = [{
   "album": "Heritage",
   "year": 2011,
   "genre": "Progressive Rock / Progressive Metal / Death Metal / Jazz Fusion",
+  "genres": ["Progressive Rock","Progressive Metal","Death Metal","Fusion"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/1fc9cf06-729d-4bea-a2ec-0a2b4019f8a2.jpg",
   "scores": {
@@ -235,6 +245,7 @@ export const reviews = [{
   "album": "In Between Dreams",
   "year": 2005,
   "genre": "Acoustic Rock / Folk Pop",
+  "genres": ["Acoustic Rock","Folk Pop"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/4818a590-1e34-45f6-b356-6649b368349d.jpg",
   "scores": {
@@ -257,6 +268,7 @@ export const reviews = [{
   "album": "We Are Not Alone",
   "year": 2004,
   "genre": "Alternative Metal / Post-Grunge",
+  "genres": ["Alternative Metal","Post-Grunge"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/75afa313-35be-4f18-8522-9eba83cb32e6.jpg",
   "scores": {
@@ -281,6 +293,7 @@ export const reviews = [{
   "album": "The Jester Race",
   "year": 1996,
   "genre": "Melodic Death Metal / Gothenburg Metal",
+  "genres": ["Melodic Death Metal"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/6f9a9bff-515e-469d-8cd4-17965051c983.jpg",
   "scores": {
@@ -305,6 +318,7 @@ export const reviews = [{
   "album": "Seventeen Days",
   "year": 2005,
   "genre": "Post-Grunge / Alternative Rock / Hard Rock",
+  "genres": ["Post-Grunge","Alternative Rock","Hard Rock"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/c124ee8a-f394-4d02-89f6-a1ebe2df2cc9.jpg",
   "scores": {
@@ -328,6 +342,7 @@ export const reviews = [{
   "album": "Boston",
   "year": 1976,
   "genre": "Classic Rock / Hard Rock / Arena Rock",
+  "genres": ["Classic Rock","Hard Rock"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/8ce08783-b284-4dc7-b9be-ea31a02c22fb.jpg",
   "scores": {
@@ -350,6 +365,7 @@ export const reviews = [{
   "album": "Bambi",
   "year": 2025,
   "genre": "Emo / Alternative Rock / Pop-Punk",
+  "genres": ["Emo","Alternative Rock","Pop Punk"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/93ca6729-3d03-4770-98d6-44d61e6da4bf.jpg",
   "scores": {
@@ -375,6 +391,7 @@ export const reviews = [{
   "album": "NIRATIAS",
   "year": 2021,
   "genre": "Alternative Metal / Hard Rock",
+  "genres": ["Alternative Metal","Hard Rock"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/8526d199-e58e-4587-8f1b-6da66248960d.jpg",
   "scores": {
@@ -396,6 +413,7 @@ export const reviews = [{
   "album": "Work of Heart",
   "year": 2026,
   "genre": "Country / Americana / Red Dirt",
+  "genres": ["Country","Americana","Alternative Country"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/212934c1-2d57-446b-8c09-c6f9aba2c5ae.jpg",
   "scores": {
@@ -417,6 +435,7 @@ export const reviews = [{
   "album": "In Cauda Venenum",
   "year": 2019,
   "genre": "Progressive Rock / Progressive Metal",
+  "genres": ["Progressive Rock","Progressive Metal"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/fd46b563-c8f0-48e1-a874-b6afd8f7335e.jpg",
   "scores": {
@@ -439,6 +458,7 @@ export const reviews = [{
   "album": "Blue Screen Life",
   "year": 2001,
   "genre": "Indie Rock / Math Rock / Alternative Rock",
+  "genres": ["Indie Rock","Math Rock","Alternative Rock"],
   "published": "2026-11-23",
   "cover": "https://artwork.jamlaboratory.com/uploads/a744ce7e-b366-4eac-8b5a-fddcff3e4890.jpg",
   "scores": {
@@ -460,6 +480,7 @@ export const reviews = [{
   "album": "You'd Prefer an Astronaut",
   "year": 1995,
   "genre": "Alternative Rock / Space Rock / Shoegaze",
+  "genres": ["Alternative Rock","Space Rock","Shoegaze"],
   "published": "2026-11-22",
   "cover": "https://artwork.jamlaboratory.com/uploads/a5dd4547-9f9f-4855-a75a-337e7176588d.png",
   "scores": {
@@ -483,6 +504,7 @@ export const reviews = [{
   "album": "Fortress",
   "year": 2013,
   "genre": "Hard Rock / Alternative Metal / Progressive Metal",
+  "genres": ["Hard Rock","Alternative Metal","Progressive Metal"],
   "published": "2026-11-22",
   "cover": "https://artwork.jamlaboratory.com/uploads/42031995-6f4b-4c0c-a90d-bb3cd23a9bb1.jpg",
   "scores": {
@@ -505,6 +527,7 @@ export const reviews = [{
   "album": "Live on Red Barn Radio I & II",
   "year": 2018,
   "genre": "Country / Americana / Appalachian Folk",
+  "genres": ["Country","Americana","Appalachian Folk"],
   "published": "2026-11-22",
   "cover": "https://artwork.jamlaboratory.com/uploads/34a8f364-3bdb-4a01-8508-81dd4ec3f24d.jpg",
   "scores": {
@@ -526,6 +549,7 @@ export const reviews = [{
   "album": "Crown in the Grave",
   "year": 2026,
   "genre": "Heavy Metal / Metalcore",
+  "genres": ["Heavy Metal","Metalcore"],
   "published": "2026-11-22",
   "cover": "https://artwork.jamlaboratory.com/uploads/1f4fc3a8-d059-4720-97ac-83c885317c10.webp",
   "scores": {
@@ -548,6 +572,7 @@ export const reviews = [{
   "album": "Dizzy Up the Girl",
   "year": 1998,
   "genre": "Alternative Rock / Post-Grunge",
+  "genres": ["Alternative Rock","Post-Grunge"],
   "published": "2026-11-22",
   "cover": "https://artwork.jamlaboratory.com/uploads/556c1309-9717-4772-ba4b-178637bf5d94.jpg",
   "scores": {
@@ -570,6 +595,7 @@ export const reviews = [{
   "album": "The Sick, the Dying... and the Dead!",
   "year": 2022,
   "genre": "Thrash Metal / Heavy Metal",
+  "genres": ["Thrash Metal","Heavy Metal"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/cc1ae125-a0dc-4b2a-b5a4-dfac3ddb365f.jpg",
   "scores": {
@@ -590,6 +616,7 @@ export const reviews = [{
   "album": "Copacetic",
   "year": 2015,
   "genre": "Pop Punk / Emo",
+  "genres": ["Pop Punk","Emo"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/ff5b53b3-0528-418a-949e-ad5ccb7fbf7f.jpg",
   "scores": {
@@ -610,6 +637,7 @@ export const reviews = [{
   "album": "American Football",
   "year": 1999,
   "genre": "Midwest Emo / Math Rock",
+  "genres": ["Midwest Emo","Math Rock","Emo","Indie Rock"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/362ab79a-c17b-4dea-9916-9829d490bafb.jpg",
   "scores": {
@@ -631,6 +659,7 @@ export const reviews = [{
   "album": "Pure Ecstasy",
   "year": null,
   "genre": "Metalcore / Hard Rock",
+  "genres": ["Metalcore","Hard Rock"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/f555b688-efef-4d2e-b17c-ee797eecb8d8.jpg",
   "scores": {
@@ -652,6 +681,7 @@ export const reviews = [{
   "album": "Asymmetry",
   "year": 2013,
   "genre": "Progressive Metal / Alternative Metal",
+  "genres": ["Progressive Metal","Alternative Metal"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/37d88354-5226-421d-a926-97dc1eb3d56e.jpg",
   "scores": {
@@ -671,6 +701,7 @@ export const reviews = [{
   "album": "Revelations",
   "year": 2006,
   "genre": "Hard Rock / Alternative Rock",
+  "genres": ["Hard Rock","Alternative Rock"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/b406e333-ba16-4de7-8aca-2fcdfe7ba222.jpg",
   "scores": {
@@ -691,6 +722,7 @@ export const reviews = [{
   "album": "Walk the Sky",
   "year": 2019,
   "genre": "Hard Rock / Alternative Metal",
+  "genres": ["Hard Rock","Alternative Metal"],
   "published": "2026-11-20",
   "cover": "https://artwork.jamlaboratory.com/uploads/2945e8c8-6075-4b4d-bcf3-568e9e6d8a38.jpg",
   "scores": {
@@ -712,6 +744,7 @@ export const reviews = [{
   "album": "The Smiths",
   "year": 1984,
   "genre": "Alternative Rock / Indie Rock / Post-Punk",
+  "genres": ["Alternative Rock","Indie Rock","Post-Punk"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/ffd14734-1a4d-4be5-b42f-1a2075b1edc5.jpg",
   "scores": {
@@ -732,6 +765,7 @@ export const reviews = [{
   "album": "Firin' Up",
   "year": 1980,
   "genre": "Country Rock / Southern Rock",
+  "genres": ["Country Rock","Southern Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/9fb3da68-c606-4357-bc29-debecc3395d6.jpg",
   "scores": {
@@ -751,6 +785,7 @@ export const reviews = [{
   "album": "obZen",
   "year": 2008,
   "genre": "Progressive / Extreme Metal",
+  "genres": ["Progressive Metal","Extreme Metal","Djent"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/cf67113d-bf1a-4f84-b187-d982c8669313.jpg",
   "scores": {
@@ -771,6 +806,7 @@ export const reviews = [{
   "album": "I Built You A Tower",
   "year": 2026,
   "genre": "Indie Rock",
+  "genres": ["Indie Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/5fbce2b2-099c-412d-93d0-8a1f22ca9358.jpg",
   "scores": {
@@ -791,6 +827,7 @@ export const reviews = [{
   "album": "BIG MODERN!",
   "year": 2026,
   "genre": "Jam Rock",
+  "genres": ["Jam Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/9bcb7630-7263-4e60-a343-f1a7ccc50953.png",
   "scores": {
@@ -812,6 +849,7 @@ export const reviews = [{
   "album": "Reverie",
   "year": 2025,
   "genre": "Irish Folk",
+  "genres": ["Irish Folk"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/385e0d86-381c-4f25-b6c3-19214dde8c9d.jpg",
   "scores": {
@@ -832,6 +870,7 @@ export const reviews = [{
   "album": "Marrow Deep",
   "year": 2026,
   "genre": "Progressive Metal",
+  "genres": ["Progressive Metal"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/46b9b35e-fb01-407a-9411-0c592e9c1f1d.webp",
   "scores": {
@@ -852,6 +891,7 @@ export const reviews = [{
   "album": "Airbourne",
   "year": 2026,
   "genre": "Hard Rock",
+  "genres": ["Hard Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/3aa183b2-8305-4314-a2f3-077b8a1fcc1a.jpg",
   "scores": {
@@ -870,6 +910,7 @@ export const reviews = [{
   "album": "On Every Street",
   "year": 1991,
   "genre": "Rock / Roots Rock",
+  "genres": ["Rock","Roots Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/1292e517-b30c-42a4-8f88-e6c14dfc244d.jpg",
   "scores": {
@@ -888,6 +929,7 @@ export const reviews = [{
   "album": "The Overview",
   "year": 2025,
   "genre": "Progressive Rock / Art Rock",
+  "genres": ["Progressive Rock","Art Rock"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/5433c706-fdc6-497f-a641-93a2371f9376.png",
   "scores": {
@@ -906,6 +948,7 @@ export const reviews = [{
   "album": "Neck Deep",
   "year": 2024,
   "genre": "Pop Punk",
+  "genres": ["Pop Punk"],
   "published": "2026-11-19",
   "cover": "https://artwork.jamlaboratory.com/uploads/b38c59c0-b45f-443a-8501-2b4366f99568.jpg",
   "scores": {
@@ -924,6 +967,7 @@ export const reviews = [{
   "album": "I Want to Disappear",
   "year": 2024,
   "genre": "Pop Punk",
+  "genres": ["Pop Punk"],
   "published": "2026-11-19",
   "cover": "https://www.visions.de/wp-content/uploads/TSSF-I-Want-To-Disappear.jpeg",
   "scores": {

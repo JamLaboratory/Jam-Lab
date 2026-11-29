@@ -2,10 +2,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { reviews, scoreFor } from '../../lib/content.js';
+import { genreTaxonomy, reviewGenres } from '../../lib/genres.js';
 
 const sorted = [...reviews].sort((a, b) => b.published.localeCompare(a.published));
 
-const genres = [...new Set(reviews.map((review) => review.genre))].sort();
+const classified = sorted.map(review => ({review, ...reviewGenres(review)}));
+const genres = Object.keys(genreTaxonomy).filter(genre => classified.some(item => item.primary.includes(genre))).sort();
+const subgenres = [...new Set(classified.flatMap(item => item.subgenres))].sort();
 
 const decades = [
   ...new Set(reviews.map((review) => Math.floor(review.year / 10) * 10))
@@ -36,6 +39,13 @@ const decades = [
       ))}
     </select>
 
+    <select id="subgenre" aria-label="Filter by subgenre">
+      <option value="">All subgenres</option>
+      {subgenres.map((subgenre) => (
+        <option value={subgenre}>{subgenre}</option>
+      ))}
+    </select>
+
     <select id="decade" aria-label="Filter by decade">
       <option value="">All decades</option>
       {decades.map((decade) => (
@@ -48,14 +58,19 @@ const decades = [
       <option value="score">Highest score</option>
       <option value="year">Newest releases</option>
     </select>
+    <button type="button" id="clear-filters">Clear filters</button>
   </div>
 
   {sorted.length > 0 ? (
+    <p id="review-count" class="muted review-count" role="status" aria-live="polite">{sorted.length} reviews</p>
+  ) : null}
+  {sorted.length > 0 ? (
     <div class="reviewgrid" id="reviewgrid">
-      {sorted.map((review) => (
+      {classified.map(({review, primary, subgenres}) => (
         <article
           data-search={`${review.artist} ${review.album}`.toLowerCase()}
-          data-genre={review.genre}
+          data-genres={JSON.stringify(primary)}
+          data-subgenres={JSON.stringify(subgenres)}
           data-decade={Math.floor(review.year / 10) * 10}
           data-date={review.published}
           data-score={scoreFor(review.scores)}
@@ -93,17 +108,29 @@ const decades = [
     </div>
   )}
 
+  <p id="no-reviews" class="empty" hidden>No reviews match these filters. Try another genre or clear your search.</p>
+  <style>
+    #reviewgrid [hidden], #no-reviews[hidden] { display: none !important; }
+    .review-count { margin: -12px 0 20px; }
+    #clear-filters { background: transparent; border: 1px solid #bcb5a4; color: #214b3b; padding: 11px 12px; font: inherit; cursor: pointer; }
+    #clear-filters:hover, #clear-filters:focus-visible { background: #214b3b; color: #f5f0e3; }
+  </style>
+
   <script>
     const grid = document.getElementById('reviewgrid');
     const search = document.getElementById('search');
     const genre = document.getElementById('genre');
+    const subgenre = document.getElementById('subgenre');
     const decade = document.getElementById('decade');
+    const count = document.getElementById('review-count');
+    const empty = document.getElementById('no-reviews');
     const sort = document.getElementById('sort');
 
     if (
       grid &&
       search instanceof HTMLInputElement &&
       genre instanceof HTMLSelectElement &&
+      subgenre instanceof HTMLSelectElement &&
       decade instanceof HTMLSelectElement &&
       sort instanceof HTMLSelectElement
     ) {
@@ -111,9 +138,26 @@ const decades = [
         (card) => card instanceof HTMLElement
       );
 
+      const tagsFor = (card: HTMLElement, kind: 'genres' | 'subgenres'): string[] =>
+        JSON.parse(card.dataset[kind] || '[]');
+
+      // A broad genre limits the subgenre menu to tags actually present on its albums.
+      const subgenreOptions = Array.from(subgenre.options).slice(1);
+      const syncSubgenres = () => {
+        const selected = subgenre.value;
+        const available = new Set(cards
+          .filter(card => !genre.value || tagsFor(card, 'genres').includes(genre.value))
+          .flatMap(card => tagsFor(card, 'subgenres')));
+        subgenre.replaceChildren(new Option('All subgenres', ''), ...subgenreOptions
+          .filter(option => available.has(option.value))
+          .map(option => new Option(option.text, option.value)));
+        subgenre.value = available.has(selected) ? selected : '';
+      };
+
       const refresh = () => {
         const query = search.value.trim().toLowerCase();
-        const selectedGenre = genre.value.toLowerCase();
+        const selectedGenre = genre.value;
+        const selectedSubgenre = subgenre.value;
         const selectedDecade = decade.value;
 
         cards.sort((a, b) => {
@@ -139,7 +183,11 @@ const decades = [
             (card.dataset.search || '').includes(query) &&
             (
               !selectedGenre ||
-              (card.dataset.genre || '').toLowerCase() === selectedGenre
+              tagsFor(card, 'genres').includes(selectedGenre)
+            ) &&
+            (
+              !selectedSubgenre ||
+              tagsFor(card, 'subgenres').includes(selectedSubgenre)
             ) &&
             (
               !selectedDecade ||
@@ -149,11 +197,39 @@ const decades = [
 
           grid.append(card);
         }
+        const visible = cards.filter(card => !card.hidden).length;
+        if (count) count.textContent = `${visible} ${visible === 1 ? 'review' : 'reviews'}`;
+        if (empty) empty.hidden = visible !== 0;
       };
 
-      for (const control of [search, genre, decade, sort]) {
-        control.addEventListener('input', refresh);
+      const params = new URLSearchParams(window.location.search);
+      const requestedGenre = params.get('genre');
+      const requestedSubgenre = params.get('subgenre');
+      if (requestedGenre && Array.from(genre.options).some(option => option.value === requestedGenre)) {
+        genre.value = requestedGenre;
       }
+      syncSubgenres();
+      if (requestedSubgenre && Array.from(subgenre.options).some(option => option.value === requestedSubgenre)) {
+        subgenre.value = requestedSubgenre;
+      }
+      genre.addEventListener('change', () => {
+        syncSubgenres();
+        refresh();
+      });
+      for (const control of [subgenre, decade, sort]) {
+        control.addEventListener('change', refresh);
+      }
+      search.addEventListener('input', refresh);
+      document.getElementById('clear-filters')?.addEventListener('click', () => {
+        search.value = '';
+        genre.value = '';
+        subgenre.value = '';
+        decade.value = '';
+        sort.value = 'newest';
+        syncSubgenres();
+        refresh();
+      });
+      refresh();
     }
   </script>
 </Base>
