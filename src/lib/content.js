@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "superheaven-superheaven",
+  "artist": "Superheaven",
+  "album": "Superheaven",
+  "year": 2025,
+  "genre": "Grunge / Alternative Rock / Shoegaze / Post-Grunge",
+  "genres": [
+    "Grunge",
+    "Alternative Rock",
+    "Shoegaze",
+    "Post-Grunge"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/b9745ab2-9090-4028-94ce-1bfb8b1e055d.jpg",
+  "scores": {
+    "composition": 3.5,
+    "writing": 4,
+    "performance": 6,
+    "production": 1.5,
+    "intangibles": 5
+  },
+  "body": [
+    "Superheaven have had an intriguing career progression. Two albums released in the 2010s gained mild success, but the single “Youngest Daughter” became enormously successful, with a little help from some online trends.",
+    "The band had a decade between 2015’s *Ours Is Chrome* and their 2025 eponymous release. The great parts of Superheaven rest on an immensely impressive combination of shoegaze and grunge, with thick, fuzzy guitars layered reliably over the mix. Coupled with great songwriting and spectacular mixing, their first two albums were staples for me shortly after college. You can imagine how excited I was for the third release after so long.",
+    "And ultimately, this album was…ehh?",
+    "The mixing is the major issue. Guitar tones take more of a backseat. Still fuzzy, they now sit more in the nosebleeds, which leaves the album feeling emptier than it deserves. Vocal work is alright, but it is phased unnecessarily. Songs aren’t composed as strongly and feel forced and unfinished.",
+    "“Long Gone” and “Stare at the Void” are the strong pieces, but a grunge-y band needs more grunge! It’s like the band members put gel in their hair and started wearing ties.",
+    "Unfortunately, this one isn’t for me."
+  ]
+},{
+
   "slug": "sevendust-animosity",
   "artist": "Sevendust",
   "album": "Animosity",
