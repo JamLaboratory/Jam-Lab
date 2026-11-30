@@ -3,6 +3,32 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "at-the-gates-the-ghost-of-a-future-dead",
+  "artist": "At the Gates",
+  "album": "The Ghost of a Future Dead",
+  "year": 2026,
+  "genre": "Melodic Death Metal / Death Metal / Gothenburg Metal",
+  "genres": [
+    "Melodic Death Metal",
+    "Death Metal"
+  ],
+  "published": "2026-11-29",
+  "cover": "https://artwork.jamlaboratory.com/uploads/de6658bd-3256-48db-bcf8-c147a82b91a1.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 8,
+    "performance": 9,
+    "production": 6.5,
+    "intangibles": 7
+  },
+  "body": [
+    "In the wake of the death of lead singer Tomas Lindberg, At the Gates released their latest record, *The Ghost of a Future Dead*, to the metal universe. Pioneers of melodic death metal, At the Gates have been releasing music since the early ’90s, albeit with a lengthy hiatus. *Slaughter of the Soul* was an album that helped solidify the Gothenburg sound, which has since dug its talons into music across many metal subgenres, namely metalcore and melodeath.",
+    "This album carries on that sound with modern mixing and cleaner production while still keeping the heaviness and unique riffing at the forefront. “Parasitical Hive” has one of the coolest bridges in metal this year, and that movement might be the highlight of the record. The opening track, “The Fever Mask,” feels like the nephew of songs off *Slaughter of the Soul*.",
+    "Vocally, Lindberg does have a bit of a strained scream rather than a deep growl, but it's tolerable throughout and doesn't take away from the experience. The solos are tasty and properly restrained, which balances nicely against the death metal backdrop.",
+    "I was really pleasantly surprised here, and this listen from a veteran band of decades past was a nice refresher after this year's Anthrax release."
+  ]
+},{
+
   "slug": "terror-still-suffer",
   "artist": "Terror",
   "album": "Still Suffer",
