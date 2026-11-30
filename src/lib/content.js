@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "morgan-wallen-im-the-problem",
+  "artist": "Morgan Wallen",
+  "album": "I'm the Problem",
+  "year": 2025,
+  "genre": "Contemporary Country / Country Pop / Country Rock",
+  "genres": [
+    "Country",
+    "Pop",
+    "Country Rock"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/61ef1f41-7358-466c-ac6b-e74778ba6b06.jpg",
+  "scores": {
+    "composition": 4.5,
+    "writing": 7,
+    "performance": 8.5,
+    "production": 2,
+    "intangibles": 5
+  },
+  "body": [
+    "After exploding onto the scene following the release of his first two records, Morgan Wallen finally put out an album while on top of the hill.",
+    "*I'm the Problem* follows his successful and, in my opinion, strong release of *One Thing at a Time*. The album takes a bit of a turn thematically in a more heartbreaking, depressing, and self-deprecating direction. Whether it’s his personal relationships or romantic ones, he lays it all out on the table, and after about two hours, frankly, this gets a little bit old.",
+    "Even the more upbeat tracks are ruined by trap-influenced percussion, which, in my opinion, has always been a mistake for him. Previous releases have sounded much better with a more rustic timbre and a traditional country sound. “What I Want” with Tate McRae achieved massive success but has to be one of the poorest songs in his catalog. “Miami” is terrible as well.",
+    "Although I’m a fan of his, generally speaking, I think it might be time to set aside the double-album efforts and focus on putting out an album with somewhere between 10 and 15 high-quality songs with strong mixing and a country/Appalachian approach to the sound.",
+    "There are moments of success on this record, including “I Ain’t Comin’ Back” with Post Malone (the writing of which I actually thought was quite clever) and “Come Back as a Redneck.”",
+    "I would say this is his weakest effort so far, but he’s got a long way to go before his popularity ever starts to decline."
+  ]
+},{
+
   "slug": "dire-straits-dire-straits",
   "artist": "Dire Straits",
   "album": "Dire Straits",
