@@ -31,6 +31,7 @@ const tax = {
     "Black Metal",
     "Doom Metal",
     "Alternative Metal",
+    "Nu Metal",
     "Metalcore",
     "Djent",
     "Extreme Metal"
