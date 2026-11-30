@@ -3,6 +3,33 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "dire-straits-dire-straits",
+  "artist": "Dire Straits",
+  "album": "Dire Straits",
+  "year": 1978,
+  "genre": "Roots Rock / Blues Rock / Classic Rock",
+  "genres": [
+    "Roots Rock",
+    "Blues Rock",
+    "Classic Rock"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/85f98b56-4a20-4845-a410-6656a9e11a31.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 7.5,
+    "performance": 10,
+    "production": 9,
+    "intangibles": 9.5
+  },
+  "body": [
+    "At a time when British punk and classic rock were at the peak of popularity, Mark Knopfler and his fellow bandmates released a roots rock-based, laid-back record… and succeeded.",
+    "The Dire Straits debut album rejected the current soundscape and pursued a more traditional yet fresh sound. Led by Mark Knopfler’s tasty guitar playing and lackadaisical vocal work, alongside a tight rhythm section, Dire Straits soon became a sensation. The highlight on this record is obviously the hit “Sultans of Swing,” which has become a legendary song in the classic rock world. It’s an almost unstoppable song with a guitar solo that’s influenced thousands of guitarists since its release.",
+    "Let’s not forget the rest of the album! This is still filled with amazing music. Mark Knopfler’s careful fingerpicking, laudable pacing, and relaxation mix for an incredible experience. Other great tracks include “Lions” and “Down to the Waterline.” One of the beautiful aspects of this album is the tasteful use of guitar solos rather than their being an overwhelming and expected experience on every song. He’s both restrained and flashy when needed.",
+    "Although this album had a good deal of success, I still see it as underrated in the classic rock world. It’s a great reprieve from the typical heavy, distorted classic rock that we hear on the radio and definitely needs more airtime."
+  ]
+},{
+
   "slug": "superheaven-superheaven",
   "artist": "Superheaven",
   "album": "Superheaven",
