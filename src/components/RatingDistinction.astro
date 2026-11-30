@@ -2,8 +2,7 @@
 import { ratingFor } from '../lib/ratings.js';
 const rating = ratingFor(Astro.props.score);
 ---
-{rating && <div class:list={['rating-distinction', {masterpiece:rating.min === 10}]}>{rating.label}</div>}
+{rating && <div class="rating-distinction" style={`color:${rating.color}`}>{rating.label}</div>}
 <style>
-.rating-distinction { font-size:.82rem; font-weight:700; color:#214B3B; margin:3px 0 12px; }
-.masterpiece { color:#917538; }
+.rating-distinction { font-size:.82rem; font-weight:700; margin:3px 0 12px; }
 </style>
