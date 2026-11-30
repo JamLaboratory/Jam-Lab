@@ -1,6 +1,9 @@
 
 ---
+import RatedCover from '../../components/RatedCover.astro';
+import RatingDistinction from '../../components/RatingDistinction.astro';
 import Base from '../../layouts/Base.astro';
+import { ratingFor, ratingScale } from '../../lib/ratings.js';
 import { reviews, scoreFor } from '../../lib/content.js';
 import { genreTaxonomy, reviewGenres } from '../../lib/genres.js';
 
@@ -46,6 +49,10 @@ const decades = [
       ))}
     </select>
 
+    <select id="distinction" aria-label="Filter by editorial distinction">
+      <option value="">All distinctions</option>
+      {[...new Set(ratingScale.map(t => t.label))].map(label => <option value={label}>{label}</option>)}
+    </select>
     <select id="decade" aria-label="Filter by decade">
       <option value="">All decades</option>
       {decades.map((decade) => (
@@ -74,20 +81,11 @@ const decades = [
           data-decade={Math.floor(review.year / 10) * 10}
           data-date={review.published}
           data-score={scoreFor(review.scores)}
+          data-distinction={ratingFor(scoreFor(review.scores))?.label}
           data-year={review.year}
         >
           <a href={`/reviews/${review.slug}/`}>
-            <div class="cover">
-              {review.cover ? (
-                <img
-                  src={review.cover}
-                  alt={`${review.album} cover`}
-                  loading="lazy"
-                />
-              ) : (
-                <span>ALBUM ART</span>
-              )}
-            </div>
+            <RatedCover review={review} score={scoreFor(review.scores)} />
 
             <div class="small">
               {review.artist} · {review.year}
@@ -98,6 +96,7 @@ const decades = [
             <div class="score">
               {scoreFor(review.scores).toFixed(1)}
             </div>
+            <RatingDistinction score={scoreFor(review.scores)} />
           </a>
         </article>
       ))}
@@ -121,6 +120,7 @@ const decades = [
     const search = document.getElementById('search');
     const genre = document.getElementById('genre');
     const subgenre = document.getElementById('subgenre');
+    const distinction = document.getElementById('distinction');
     const decade = document.getElementById('decade');
     const count = document.getElementById('review-count');
     const empty = document.getElementById('no-reviews');
@@ -132,6 +132,7 @@ const decades = [
       genre instanceof HTMLSelectElement &&
       subgenre instanceof HTMLSelectElement &&
       decade instanceof HTMLSelectElement &&
+      distinction instanceof HTMLSelectElement &&
       sort instanceof HTMLSelectElement
     ) {
       const cards = Array.from(grid.children).filter(
@@ -181,6 +182,7 @@ const decades = [
 
           card.hidden = !(
             (card.dataset.search || '').includes(query) &&
+            (!distinction.value || card.dataset.distinction === distinction.value) &&
             (
               !selectedGenre ||
               tagsFor(card, 'genres').includes(selectedGenre)
@@ -216,7 +218,7 @@ const decades = [
         syncSubgenres();
         refresh();
       });
-      for (const control of [subgenre, decade, sort]) {
+      for (const control of [subgenre, decade, sort, distinction]) {
         control.addEventListener('change', refresh);
       }
       search.addEventListener('input', refresh);
@@ -225,6 +227,7 @@ const decades = [
         genre.value = '';
         subgenre.value = '';
         decade.value = '';
+        distinction.value = '';
         sort.value = 'newest';
         syncSubgenres();
         refresh();

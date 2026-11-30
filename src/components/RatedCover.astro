@@ -1,0 +1,14 @@
+---
+import { ratingFor } from '../lib/ratings.js';
+const { review, score } = Astro.props;
+const rating = ratingFor(score);
+---
+<div class="rated-frame" style={rating ? `--rating-color:${rating.color}` : undefined}>
+  <div class="cover">{review.cover ? <img src={review.cover} alt={`${review.album} cover`} loading="lazy" /> : <span>ALBUM ART</span>}</div>
+  {rating?.min === 10 && <svg class="masterpiece-star" viewBox="0 0 40 40" role="img" aria-label="Masterpiece"><path d="M20 2 26 13 38 15 29 24 31 37 20 31 9 37 11 24 2 15 14 13Z" fill="#B69A55" stroke="#F5F0E3" stroke-width="2.5" stroke-linejoin="round"/></svg>}
+</div>
+<style>
+.rated-frame { position:relative; border:2px solid var(--rating-color,transparent); padding:3px; box-sizing:border-box; min-width:0; }
+.rated-frame .cover { margin:0; }
+.masterpiece-star { position:absolute; top:-9px; right:-9px; width:clamp(24px,4vw,36px); height:auto; z-index:1; filter:drop-shadow(0 1px 2px #0003); }
+</style>
