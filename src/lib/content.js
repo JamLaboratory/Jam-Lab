@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "mammoth-wvh-mammoth-wvh",
+  "artist": "Mammoth WVH",
+  "album": "Mammoth WVH",
+  "year": 2021,
+  "genre": "Hard Rock / Post-Grunge / Alternative Rock / Classic Rock",
+  "genres": [
+    "Hard Rock",
+    "Post-Grunge",
+    "Alternative Rock",
+    "Classic Rock"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/dab5007a-568f-46ba-ab65-37dff65f8b1b.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": 8.5,
+    "performance": 9.5,
+    "production": 10,
+    "intangibles": 7.5
+  },
+  "body": [
+    "Mammoth’s debut, *Mammoth WVH*, is definitely one thing: mammoth.",
+    "Wolfgang Van Halen pulls a Jeff Lynne/Dave Grohl and performs the entire record on his own: drums, bass, guitars, and vocals. This is his debut release under the group Mammoth, with songs influenced by hard rock, post-grunge, alternative rock, and classic rock, among others. It’s energetic, optimistic, clever, and extremely tight.",
+    "“Distance” is a lovely tribute to his late father and swells beautifully and cathartically. The tracks are strong throughout—nearly no filler, according to my ears. Other standout tracks include “Epiphany,” “Resolve,” and “Feel.”",
+    "The music and lyrics are on the sarcastic, uplifting, and optimistic side. I have long called this type of rock “redemptive rock” due to the themes, tone, modal choices, and typically cleaner aesthetic. Other bands that fall under this umbrella for me include Submersed, Foo Fighters, Edgewater, Alter Bridge, and 3 Doors Down, among others.",
+    "Mammoth has some heavier tendencies as well, which can make for a fun listen. Lots of dynamism and texture. The production is phenomenal throughout, which is standard for Elvis Baskette.",
+    "I first heard this record when it came out, and now we’re several records in, with a frankly underrated but successful career nonetheless."
+  ]
+},{
+
   "slug": "dire-straits-love-over-gold",
   "artist": "Dire Straits",
   "album": "Love Over Gold",
