@@ -93,7 +93,7 @@ const decades = [
 
             <h3>{review.album}</h3>
 
-            <div class="score">
+            <div class="score" style={`color:${ratingFor(scoreFor(review.scores))?.color ?? 'inherit'}`}>
               {scoreFor(review.scores).toFixed(1)}
             </div>
             <RatingDistinction score={scoreFor(review.scores)} />
