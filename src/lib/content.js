@@ -3,6 +3,34 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "dire-straits-love-over-gold",
+  "artist": "Dire Straits",
+  "album": "Love Over Gold",
+  "year": 1982,
+  "genre": "Progressive Rock / Art Rock / Classic Rock",
+  "genres": [
+    "Progressive Rock",
+    "Art Rock",
+    "Classic Rock"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/9efc3382-6f2e-4bf2-b584-07b270dd96bf.jpg",
+  "scores": {
+    "composition": 8,
+    "writing": 8,
+    "performance": 7,
+    "production": 6.5,
+    "intangibles": 5.5
+  },
+  "body": [
+    "After ensorcelling the public with their first few releases and gaining massive popularity with the song “Sultans of Swing,” Dire Straits released *Love Over Gold* with a fairly notable shift in their sound.",
+    "Taking a more experimental direction, Mark Knopfler and the boys released a five-track, 41-minute record with seemingly improvisational bits, more piano, and a direct turn away from their roots rock influences.",
+    "The first song, “Telegraph Road,” sits comfortably at 14 minutes long and features long, atmospheric movements with delicate passages balanced against driving keys. “Industrial Disease” is another track with ballpark organs, which harkens back a little bit to their original sound.",
+    "Despite the shift in tone, this album is actually quite an enjoyable listen, especially after hearing it through a few times. Knopfler continues to demonstrate his fun and dry songwriting, and overall, the vocals seem like a consistent component throughout the band's entire discography.",
+    "The key to enjoying this one is to emotionally remove yourself from the first two albums and see this as an atmospheric progressive rock album rather than a classic rock album with typical song structures."
+  ]
+},{
+
   "slug": "at-the-gates-the-ghost-of-a-future-dead",
   "artist": "At the Gates",
   "album": "The Ghost of a Future Dead",
