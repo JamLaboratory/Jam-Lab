@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "sevendust-animosity",
+  "artist": "Sevendust",
+  "album": "Animosity",
+  "year": 2001,
+  "genre": "Nu Metal / Alternative Metal / Hard Rock / Post-Grunge",
+  "genres": [
+    "Nu Metal",
+    "Alternative Metal",
+    "Hard Rock",
+    "Post-Grunge"
+  ],
+  "published": "2026-11-30",
+  "cover": "https://artwork.jamlaboratory.com/uploads/6e151870-5022-4c28-b5f8-525a3dc4c733.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 8,
+    "performance": 9,
+    "production": 9,
+    "intangibles": 8
+  },
+  "body": [
+    "Sevendust are a groovy metal group who carry on nu metal traditions with a tasty blend of soulful and heavy vocal work.",
+    "Their third release, *Animosity*, demonstrates them in a mature state. Though the tracks are more accessible (the politically correct way of saying radio-friendly), the heavy roots are there. The screams, deep and tunnel-y guitar tones, and occasional spoken word really place it nicely in the nu metal family.",
+    "This record captures tenderness (“Angel’s Son”) and intensity (“Crucified”) within the same album. Lajon Witherspoon’s vocals mesh perfectly with the rest of the album. Without Witherspoon, this record might be slightly better than average, with solid riffing and typical rock breakdowns, but his talent really brings the band to the next level.",
+    "“Beautiful” is another elite track, and “Trust” is one of the stronger Sevendust songs in their discography.",
+    "For any fan trying to get into nu metal, or even metal in general, this record is a strong gateway drug."
+  ]
+},{
+
   "slug": "mammoth-wvh-mammoth-wvh",
   "artist": "Mammoth WVH",
   "album": "Mammoth WVH",
