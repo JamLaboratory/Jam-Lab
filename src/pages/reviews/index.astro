@@ -9,6 +9,9 @@ import { genreTaxonomy, reviewGenres } from '../../lib/genres.js';
 
 const sorted = [...reviews].sort((a, b) => b.published.localeCompare(a.published));
 
+// Explicit co-credits are independent; legacy reviews retain their single artist.
+const artistsFor = (review) => [...new Set(review.artists?.length ? review.artists : [review.artist])];
+const artists = [...new Set(sorted.flatMap(artistsFor))].sort((a,b)=>a.localeCompare(b));
 const classified = sorted.map(review => ({review, ...reviewGenres(review)}));
 const genres = Object.keys(genreTaxonomy).filter(genre => classified.some(item => item.primary.includes(genre))).sort();
 const subgenres = [...new Set(classified.flatMap(item => item.subgenres))].sort();
@@ -34,6 +37,11 @@ const decades = [
       placeholder="Search artist or album"
       aria-label="Search reviews"
     />
+
+    <select id="artist" aria-label="Filter by artist">
+      <option value="">All artists</option>
+      {artists.map(artist => <option value={artist}>{artist} ({sorted.filter(review => artistsFor(review).includes(artist)).length})</option>)}
+    </select>
 
     <select id="genre" aria-label="Filter by genre">
       <option value="">All genres</option>
@@ -75,7 +83,8 @@ const decades = [
     <div class="reviewgrid" id="reviewgrid">
       {classified.map(({review, primary, subgenres}) => (
         <article
-          data-search={`${review.artist} ${review.album}`.toLowerCase()}
+          data-search={`${review.artist} ${artistsFor(review).join(" ")} ${review.album}`.toLowerCase()}
+          data-artists={JSON.stringify(artistsFor(review))}
           data-genres={JSON.stringify(primary)}
           data-subgenres={JSON.stringify(subgenres)}
           data-decade={Math.floor(review.year / 10) * 10}
@@ -118,6 +127,7 @@ const decades = [
   <script>
     const grid = document.getElementById('reviewgrid');
     const search = document.getElementById('search');
+    const artist = document.getElementById('artist');
     const genre = document.getElementById('genre');
     const subgenre = document.getElementById('subgenre');
     const distinction = document.getElementById('distinction');
@@ -129,6 +139,7 @@ const decades = [
     if (
       grid &&
       search instanceof HTMLInputElement &&
+      artist instanceof HTMLSelectElement &&
       genre instanceof HTMLSelectElement &&
       subgenre instanceof HTMLSelectElement &&
       decade instanceof HTMLSelectElement &&
@@ -182,6 +193,7 @@ const decades = [
 
           card.hidden = !(
             (card.dataset.search || '').includes(query) &&
+            (!artist.value || JSON.parse(card.dataset.artists || '[]').includes(artist.value)) &&
             (!distinction.value || card.dataset.distinction === distinction.value) &&
             (
               !selectedGenre ||
@@ -205,6 +217,8 @@ const decades = [
       };
 
       const params = new URLSearchParams(window.location.search);
+      const requestedArtist = params.get('artist');
+      if (requestedArtist && Array.from(artist.options).some(option => option.value === requestedArtist)) artist.value = requestedArtist;
       const requestedGenre = params.get('genre');
       const requestedSubgenre = params.get('subgenre');
       if (requestedGenre && Array.from(genre.options).some(option => option.value === requestedGenre)) {
@@ -218,12 +232,13 @@ const decades = [
         syncSubgenres();
         refresh();
       });
-      for (const control of [subgenre, decade, sort, distinction]) {
+      for (const control of [artist, subgenre, decade, sort, distinction]) {
         control.addEventListener('change', refresh);
       }
       search.addEventListener('input', refresh);
       document.getElementById('clear-filters')?.addEventListener('click', () => {
         search.value = '';
+        artist.value = '';
         genre.value = '';
         subgenre.value = '';
         decade.value = '';
