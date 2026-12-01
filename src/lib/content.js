@@ -3,6 +3,34 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "john-coltrane-and-johnny-hartman",
+  "artist": "John Coltrane & Johnny Hartman",
+  "artists": [
+    "John Coltrane",
+    "Johnny Hartman"
+  ],
+  "album": "John Coltrane and Johnny Hartman",
+  "year": 1963,
+  "genre": "Traditional Jazz / Vocal Jazz",
+  "genres": [
+    "Traditional Jazz"
+  ],
+  "published": "2026-12-01",
+  "cover": "https://artwork.jamlaboratory.com/uploads/388b64db-6a24-4f8f-ad58-b36f794416dc.jpg",
+  "scores": {
+    "composition": 8,
+    "writing": 7.5,
+    "performance": 8,
+    "production": 7,
+    "intangibles": 4
+  },
+  "body": [
+    "As the Christmas season begins to peek over the horizon, I usually dip my toes into more jazz and classical music. This morning’s listen to *John Coltrane and Johnny Hartman* was a pleasant glimpse into an intimate, thoroughly romantic side of both artists, but certainly a shift in Coltrane’s typical vibe.",
+    "I really see Hartman as carrying the load here. The songs are beautiful, hopeful, and almost dizzyingly heartwarming. Like a baritone Chet Baker, Hartman croons lovingly around resolutions. This is a prime couple-making-dinner-together record. Coltrane serves a fair purpose, but some of the soloing (“Autumn Serenade”) doesn’t match the tone of the song. He just kind of exists in the right output throughout the record.",
+    "This is nonetheless a sweet, short record to listen to by the fire or before a romantic night out. Still tons of vocal jazz to enjoy."
+  ]
+},{
+
   "slug": "morgan-wallen-im-the-problem",
   "artist": "Morgan Wallen",
   "album": "I'm the Problem",
