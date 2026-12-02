@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "def-leppard-hysteria",
+  "artist": "Def Leppard",
+  "album": "Hysteria",
+  "year": 1987,
+  "genre": "Hard Rock / Classic Rock / Heavy Metal / Pop Rock / Glam Metal",
+  "genres": [
+    "Hard Rock",
+    "Classic Rock",
+    "Heavy Metal",
+    "Pop Rock",
+    "Glam Metal"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/c9c79cc0-e82d-4aba-9aae-609b2405ed50.jpg",
+  "scores": {
+    "composition": 10,
+    "writing": 9.5,
+    "performance": 9.5,
+    "production": 10,
+    "intangibles": 10
+  },
+  "body": [
+    "Following the massive 1983 album *Pyromania* and drummer Rick Allen’s tragic car accident, which left him without an arm, Def Leppard soared into the exosphere with 1987’s *Hysteria*.",
+    "Famously featuring hits such as “Armageddon It” and “Pour Some Sugar on Me,” this album became a staple of classic rock and glam metal during the 1980s. Many of the songs are still getting radio play today, and this record is widely seen as the height of Def Leppard’s success.",
+    "The record is unbelievable from start to finish. The choral roar of Joe Elliott and the boys’ backing vocals, meshed with a more arena-driven production style, creates a massive feeling. There’s a sense of grandiosity and loudness to the record that works really well.",
+    "Mutt Lange’s production style here is really the winner, along with the fun songwriting and composition, which fit the era of rock very well.",
+    "One of the band’s underrated traits is their use of harmony. It’s gritty, but beautiful and immediately recognizable.",
+    "A wonderful aspect of this album is the consistency of composition and the feeling that nearly every song could be released as a single. “Love Bites,” “Animal,” “Hysteria,” “Run Riot,” and “Excitable” all compete with the first two songs mentioned in their accessibility and fun factor.",
+    "This album represents the peak of a band whose influence is broad and whose music is timeless, fun, and energetic."
+  ]
+},{
+
   "slug": "train-save-me-san-francisco",
   "artist": "Train",
   "album": "Save Me, San Francisco",
