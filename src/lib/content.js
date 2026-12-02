@@ -3,6 +3,33 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "stone-sour-audio-secrecy",
+  "artist": "Stone Sour",
+  "album": "Audio Secrecy",
+  "year": 2010,
+  "genre": "Alternative Metal / Hard Rock / Post-Grunge / Alternative Rock",
+  "genres": [
+    "Alternative Metal",
+    "Hard Rock",
+    "Post-Grunge",
+    "Alternative Rock"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/2cd442f8-b934-4a0b-aea7-3bcdd73bda26.jpg",
+  "scores": {
+    "composition": 7.5,
+    "writing": 8,
+    "performance": 6.5,
+    "production": 7,
+    "intangibles": 7.5
+  },
+  "body": [
+    "Stone Sour are an interesting case study in tender hard rock. Not a lot of groups can balance these two elements within their music, but Stone Sour seem to be one of the exceptions. This record sees, especially from a songwriting perspective, more of a sensitive side to Corey Taylor, and a lot of the songs are fairly heart-wrenching and beautiful.",
+    "“Say You’ll Haunt Me” was the massive radio hit here, which has one of the more fun drum intros in hard rock. “Hesitate” is the standout ballad on the album, which I view as the highlight. Other great tracks include “Threadbare” and “Pieces,” which lean on the softer side of Corey Taylor.",
+    "Although this album is maybe in the back half of Stone Sour’s discography in terms of quality, there are still some decent nuggets to pick from, especially for fans who like a good Corey Taylor ballad. It may not be a great experience if you listen from front to back, but it’s a solid album to cherry-pick from."
+  ]
+},{
+
   "slug": "lynyrd-skynyrd-second-helping",
   "artist": "Lynyrd Skynyrd",
   "album": "Second Helping",
