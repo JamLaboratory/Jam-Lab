@@ -3,6 +3,37 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "alter-bridge-the-last-hero",
+  "artist": "Alter Bridge",
+  "album": "The Last Hero",
+  "year": 2016,
+  "genre": "Hard Rock / Alternative Metal / Progressive Metal / Post-Grunge / Heavy Metal",
+  "genres": [
+    "Hard Rock",
+    "Alternative Metal",
+    "Progressive Metal",
+    "Post-Grunge",
+    "Heavy Metal"
+  ],
+  "published": "2026-12-01",
+  "cover": "https://artwork.jamlaboratory.com/uploads/886770da-e724-4947-a2a7-aa651205cce3.jpg",
+  "scores": {
+    "composition": 8,
+    "writing": 9.5,
+    "performance": 9,
+    "production": 6,
+    "intangibles": 7.5
+  },
+  "body": [
+    "Coming off the heels of one of the greatest rock records of all time, *Fortress* in 2013, Alter Bridge released *The Last Hero* with a mild shift in sound and production.",
+    "Although there are still songs that trundle along with the intensity of *Fortress*, this album takes a more restrained and contemporary approach. Songs like “My Champion” or “Poison in Your Veins” are slightly more accessible and follow a more typical song formula.",
+    "This album is undergirded by a softer production style, which seems to mildly soften some of the dynamic qualities that made the first four records so incredible. An example of this is the song “You Will Be Remembered,” which is meant to be a tender tribute but gets hammered by some of the production choices.",
+    "However, there are still some highlights. The title track, “The Last Hero,” is a great opus, and “This Side of Fate” feels like a second opus with one of their more impressive compositions. The solos are impressive as usual, and Myles consistently produces elite vocal work.",
+    "Tracks like “Cradle to the Grave,” “Twilight,” and “Losing Patience” show some weaker composition than we’re used to.",
+    "Despite the step down, relatively speaking, the big picture is that this is still a very solid hard rock record with a lot of juice and heart."
+  ]
+},{
+
   "slug": "corrosion-of-conformity-good-god-baad-man",
   "artist": "Corrosion of Conformity",
   "album": "Good God / Baad Man",
