@@ -3,6 +3,34 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "bullet-for-my-valentine-venom",
+  "artist": "Bullet for My Valentine",
+  "album": "Venom",
+  "year": 2015,
+  "genre": "Metalcore / Heavy Metal / Thrash Metal / Alternative Metal",
+  "genres": [
+    "Metalcore",
+    "Heavy Metal",
+    "Thrash Metal",
+    "Alternative Metal"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/e3833fde-3c34-4690-a245-3ee52ad79699.jpg",
+  "scores": {
+    "composition": 7.5,
+    "writing": 6.5,
+    "performance": 7,
+    "production": 4.5,
+    "intangibles": 5
+  },
+  "body": [
+    "Bullet for My Valentine have been a unique study in an aggressive metalcore band gone soft. With the release of their 2013 album *Temper Temper*, a lot of fans criticized the softer direction, and they returned with an attempt to recapture their original form on 2015’s *Venom*.",
+    "The band’s first few releases are some of the strongest efforts in 2000s metalcore, and they have historically combined aggression and melody in a way that some groups of their ilk can’t quite match.",
+    "For some reason, I can’t get over the middle ground that this album seems to sit in. Although there are components of thrash and intensity on tracks like “Hell or High Water,” “Worthless” and “Venom,” it feels like the commitment to a heavier sound isn’t quite there. The production style seems to be misaligned with the sonic direction that they were attempting. Although the songs are actually quite well written, I just don’t feel that same heaviness that their first two records provided.",
+    "The guitar work, as usual, is nearly flawless in Bullet for My Valentine, with its precision, intensity and speed. This is one of those albums that could sound phenomenal live, but I question some of the decisions made in the studio here. Although I’ll frequently go back to some of the tracks on this record, I often miss what we heard on earlier albums."
+  ]
+},{
+
   "slug": "chevelle-la-gargola",
   "artist": "Chevelle",
   "album": "La Gárgola",
