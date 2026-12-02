@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "foo-fighters-medicine-at-midnight",
+  "artist": "Foo Fighters",
+  "album": "Medicine at Midnight",
+  "year": 2021,
+  "genre": "Alternative Rock / Hard Rock / Pop Rock",
+  "genres": [
+    "Alternative Rock",
+    "Hard Rock",
+    "Pop Rock"
+  ],
+  "published": "2026-12-01",
+  "cover": "https://artwork.jamlaboratory.com/uploads/04d22402-0f8f-49b8-af11-88b43e4d31c8.jpg",
+  "scores": {
+    "composition": 7.5,
+    "writing": 5.5,
+    "performance": 8.5,
+    "production": 4,
+    "intangibles": 4.5
+  },
+  "body": [
+    "As a massive lifelong Foo Fighters fan, I become eager with each release. Coming off a lukewarm release in *Concrete and Gold*, I was looking forward to a solid bounce back with the release of *Medicine at Midnight*.",
+    "This record left me torn—songs have potential and are a little more fun and tight, but the drier production and lack of anything comparably heavy to previous releases are tough to swallow.",
+    "“Making a Fire” has a saucy drum line intertwined with some tight guitar riffing. “Love Dies Young” has a little more gasoline and reminds me of older Foo tracks, but everything here is layered with a glittery, poppier production. Guitars are tampered with, and vocals are run through some mixing that ultimately shifts the tone of Grohl’s voice compared to previous releases.",
+    "Fundamentally, the songs aren’t half bad—some are tight little ditties that feel like tamer versions of what you might hear on *In Your Honor* or *Sonic Highways*, but the heart of what makes the Foo so phenomenal is missing.",
+    "In a vacuum, this record probably wouldn’t garner a no-name rock band much attention, but the Hall of Famers can truly put anything out and it will gather ears.",
+    "*Medicine at Midnight* is a fine album with songs that aren’t necessarily a chore to listen through but won’t have you crawling back for more like *The Colour and the Shape* or *Echoes, Silence, Patience & Grace*."
+  ]
+},{
+
   "slug": "john-coltrane-and-johnny-hartman",
   "artist": "John Coltrane & Johnny Hartman",
   "artists": [
