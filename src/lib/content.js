@@ -3,6 +3,37 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "lynyrd-skynyrd-second-helping",
+  "artist": "Lynyrd Skynyrd",
+  "album": "Second Helping",
+  "year": 1974,
+  "genre": "Southern Rock / Classic Rock / Blues Rock / Country Rock / Hard Rock",
+  "genres": [
+    "Southern Rock",
+    "Classic Rock",
+    "Blues Rock",
+    "Country Rock",
+    "Hard Rock"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/d5b09b31-688d-4fbd-bf3c-f1d76424e718.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 9.5,
+    "performance": 9.5,
+    "production": 8,
+    "intangibles": 7
+  },
+  "body": [
+    "Lynyrd Skynyrd come off of one of the greatest debut albums of all time, *(Pronounced 'Lĕh-'nérd 'Skin-'nérd)*, with this release, *Second Helping*. Some tracks may look familiar to readers, as this album contains “Sweet Home Alabama” and “Call Me the Breeze,” which became staples of classic rock and still receive a lot of airplay today. “Sweet Home Alabama” is one of the more iconic songs in American history.",
+    "There are some great pieces throughout this album on top of things!",
+    "“Call Me the Breeze” is actually a cover of J.J. Cale’s song. It’s an absolute blast, and the piano solo is one of my favorite improvisational solos in classic rock.",
+    "“The Ballad of Curtis Loew” is the real hidden gem, maybe in their entire discography. It’s an absolutely lovely tale and a fun track on top of things. It really puts you into a unique time and place.",
+    "The reason this album doesn’t achieve a more elite status is because a couple of the songs, including “Swamp Music” and “The Needle and the Spoon,” are sort of middle-of-the-pack Southern rock songs. Harmless and enjoyable, but they don’t achieve the same status as many of the tracks on the debut record and the other half of this album.",
+    "This is a great listen for any fan of classic rock or Southern rock, albeit with a few mid-level fillers that ultimately don’t cause too much harm."
+  ]
+},{
+
   "slug": "def-leppard-hysteria",
   "artist": "Def Leppard",
   "album": "Hysteria",
