@@ -73,6 +73,7 @@ const tax = {
   ],
   "Pop": [
     "Pop Rock",
+    "Progressive Pop",
     "Synthpop",
     "New Wave",
     "Power Pop",
