@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "train-save-me-san-francisco",
+  "artist": "Train",
+  "album": "Save Me, San Francisco",
+  "year": 2009,
+  "genre": "Pop Rock / Roots Rock / Alternative Rock / Acoustic Rock / Folk Pop",
+  "genres": [
+    "Pop Rock",
+    "Roots Rock",
+    "Alternative Rock",
+    "Acoustic Rock",
+    "Folk Pop"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/53285f98-0dd4-453d-8d3b-8a42232f0f8c.jpg",
+  "scores": {
+    "composition": 8,
+    "writing": 10,
+    "performance": 9,
+    "production": 9,
+    "intangibles": 7
+  },
+  "body": [
+    "Here’s an uncomfortable reality for those whose brains were numbed by the nonstop play of “Hey, Soul Sister” from Train’s 2009 album *Save Me, San Francisco*: this band is excellent.",
+    "Train has been consistently releasing some of the catchiest songs in pop rock, with a unique songwriting style interweaving heartfelt pieces and comedy, for over 20 years.",
+    "To me, this record represents the peak of their prowess as musicians, cleverness as songwriters, and ability to produce catchy radio hits, led by Pat Monahan’s impressive vocal range and strong pipes. The great thing about this album is that it’s consistent throughout. Even the songs that never really gained the traction of the radio hits are still worth the listen.",
+    "“Parachute” and “You Already Know” are two great examples. “If It’s Love” might be the best song on the album for its creative writing and sky-high chorus.",
+    "2009 starts to mark the end of the adult contemporary radio era, with bands like Lifehouse and Train gradually fading from radio play and indie bands taking over. This is one of the last hurrahs of that era and is worth celebrating."
+  ]
+},{
+
   "slug": "alter-bridge-the-last-hero",
   "artist": "Alter Bridge",
   "album": "The Last Hero",
