@@ -91,22 +91,12 @@ export const ratingScale = [
   },
   {
     "min": 1,
-    "label": "Painful Listen",
-    "color": "#803832"
-  },
-  {
-    "min": 0.5,
     "label": "An Unfettered Trainwreck",
-    "color": "#702B2B"
-  },
-  {
-    "min": 0,
-    "label": "Never Make Music Again",
-    "color": "#541E20"
+    "color": "#803832"
   }
 ];
 export function ratingFor(score) {
- if (typeof score !== 'number' || !Number.isFinite(score) || score < 0 || score > 10) return null;
+ if (typeof score !== 'number' || !Number.isFinite(score) || score < 1 || score > 10) return null;
  const rounded = Number(score.toFixed(1));
  return ratingScale.find(t => rounded >= t.min);
 }
