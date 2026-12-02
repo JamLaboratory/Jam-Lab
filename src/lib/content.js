@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "eagles-one-of-these-nights",
+  "artist": "Eagles",
+  "album": "One of These Nights",
+  "year": 1975,
+  "genre": "Classic Rock / Country Rock / Pop Rock / Roots Rock",
+  "genres": [
+    "Classic Rock",
+    "Country Rock",
+    "Pop Rock",
+    "Roots Rock"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/d350a92a-2da9-463a-b838-6c76890ee743.jpg",
+  "scores": {
+    "composition": 6.5,
+    "writing": 8,
+    "performance": 9,
+    "production": 7.5,
+    "intangibles": 6.5
+  },
+  "body": [
+    "Although longtime fans of the Eagles may reference consistency across their albums as one of the qualities of the band during their initial run, there’s actually a fairly notable shift in their sound from the early ’70s to the mid-’70s.",
+    "Their eponymous debut album really rested on folk and country influences with an iconic Southern California twang. *One of These Nights* introduces a much slicker, R&B-infused sound into the mix.",
+    "“Lyin’ Eyes” does seem to harken back to the old sound, but a lot of the album feels injected with popular tendencies of the time.",
+    "This seems to work broadly in their favor, however. “One of These Nights” is one of the greatest songs of the ’70s, with stunning harmonies, a slick, well-composed guitar solo, and some of the most fun high-register vocal bits of its decade.",
+    "We do experience a little bit of filler in the tracks “Too Many Hands,” “Hollywood Waltz” and “Journey of the Sorcerer.”",
+    "However, “Take It to the Limit” is a beautiful ballad and feels like the slower, younger brother to “One of These Nights.” “After the Thrill Is Gone” is another tender track that shows a soft side of the Eagles, as does the final song, “I Wish You Peace.”",
+    "Despite the inconsistency throughout the album, there’s a lot to enjoy here, including some of the best singles of their career. Cherry-pick the good stuff, and you ultimately have a solid record. This one is maybe worth one listen through: pick out your favorite tracks and enjoy them as they come on shuffle.",
+    "I do feel like this was the precursor to *Hotel California*, which remains one of the greatest rock albums in history, so let’s view it as a stepping stone to something greater."
+  ]
+},{
+
   "slug": "bullet-for-my-valentine-venom",
   "artist": "Bullet for My Valentine",
   "album": "Venom",
