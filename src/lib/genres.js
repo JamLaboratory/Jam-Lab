@@ -24,6 +24,7 @@ const tax = {
   ],
   "Metal": [
     "Progressive Metal",
+    "Glam Metal",
     "Heavy Metal",
     "Thrash Metal",
     "Death Metal",
