@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "chevelle-la-gargola",
+  "artist": "Chevelle",
+  "album": "La Gárgola",
+  "year": 2014,
+  "genre": "Alternative Metal / Hard Rock / Post-Grunge / Alternative Rock",
+  "genres": [
+    "Alternative Metal",
+    "Hard Rock",
+    "Post-Grunge",
+    "Alternative Rock"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/226e843d-61c6-4647-ac7a-d47ec23f266a.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 6.5,
+    "performance": 9,
+    "production": 9,
+    "intangibles": 7
+  },
+  "body": [
+    "Chevelle is one of those groups that seems to consistently put out fantastic music, with a really nice, consistent formula at the helm of their success.",
+    "Following 2011’s *Hats Off to the Bull*, this album piggybacks on the run of records that have brought them significant success in the rock and metal scene.",
+    "The tone of this album is much darker, and it feels like there was an emphasis on heaviness that previous albums often didn’t capture. Great examples are “Jawbreaker” and “Take Out the Gunman,” both of which make you feel like you’re practicing for a boxing match. They somehow balance a punchy feeling with sludgy guitar tones. There’s some element of this album that reminds me of some of the newer Alice in Chains records, maybe their willingness to lean on certain guitar production decisions and darker keys.",
+    "The consistency on this record is notable, and it’s a smooth 10-track listen, which is a perfect length for a Chevelle album.",
+    "Though it doesn’t quite meet the quality of *Sci-Fi Crimes* in its songwriting and sonic diversity, it’s still a high-quality record that any hard rock fan would appreciate. There’s a reason it jumped to number three on the Billboard 200 at the time, which is quite a feat for a band of its caliber."
+  ]
+},{
+
   "slug": "stone-sour-audio-secrecy",
   "artist": "Stone Sour",
   "album": "Audio Secrecy",
