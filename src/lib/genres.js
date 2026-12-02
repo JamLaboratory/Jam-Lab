@@ -34,7 +34,9 @@ const tax = {
     "Nu Metal",
     "Metalcore",
     "Djent",
-    "Extreme Metal"
+    "Extreme Metal",
+    "Sludge Metal",
+    "Stoner Metal"
   ],
   "Punk & Hardcore": [
     "Punk Rock",
