@@ -3,6 +3,40 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "corrosion-of-conformity-good-god-baad-man",
+  "artist": "Corrosion of Conformity",
+  "album": "Good God / Baad Man",
+  "year": 2026,
+  "genre": "Heavy Metal / Thrash Metal / Hardcore / Southern Rock / Blues Rock / Hard Rock / Sludge Metal / Stoner Metal",
+  "genres": [
+    "Heavy Metal",
+    "Thrash Metal",
+    "Hardcore",
+    "Southern Rock",
+    "Blues Rock",
+    "Hard Rock",
+    "Sludge Metal",
+    "Stoner Metal"
+  ],
+  "published": "2026-12-01",
+  "cover": "https://artwork.jamlaboratory.com/uploads/e0b200cf-6476-4cff-966b-b9c4d7f8ec53.jpg",
+  "scores": {
+    "composition": 1,
+    "writing": 1.5,
+    "performance": 2,
+    "production": 4,
+    "intangibles": 1
+  },
+  "body": [
+    "After a hiatus of eight years, the crossover thrash/metal group Corrosion of Conformity comes storming in with *Good God / Baad Man*, a double album coming in at a chunky 66 minutes.",
+    "The group has always meshed genres, oscillating between thrash, hardcore, blues, Southern rock, and sludge metal. This album keeps that train rolling with tracks that sound something like Ozzy-era Black Sabbath (side one), ZZ Top (“Handcuff County”), or some strange whapatooie of sludge/stoner/thrash metal.",
+    "At times, I see the potential in the sound: some gritty guitar work, blues arrangements, and scattered heavy, headbanging moments. The issue at hand—the songs and writing are atrocious.",
+    "This one was a chore. “Run for Your Life” has some uncomfortable influence from “Kiss from a Rose” by Seal. Songs are sung with an annoying grit, delivered as spoken word, or sound like a cringey mockery of a ’70s Lynyrd Skynyrd track.",
+    "“Baad Man” may contend for the worst song I’ve heard this year… just a mess of a song in nearly every facet, particularly in terms of songwriting and vocal performance. That’s really where things fall short here. The vocal melodies are essentially nonexistent and are even off-key at times (“Brickman”).",
+    "It’s hard for me to hope that C.O.C. releases another album, but Lord, you can’t go out like this."
+  ]
+},{
+
   "slug": "foo-fighters-medicine-at-midnight",
   "artist": "Foo Fighters",
   "album": "Medicine at Midnight",
