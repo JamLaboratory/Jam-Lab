@@ -3,6 +3,51 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "slash-living-the-dream",
+  "artist": "Slash",
+  "album": "Living the Dream",
+  "year": 2018,
+  "genre": "Hard Rock / Classic Rock / Blues Rock",
+  "genres": [
+    "Hard Rock",
+    "Classic Rock",
+    "Blues Rock"
+  ],
+  "published": "2026-12-02",
+  "cover": "https://artwork.jamlaboratory.com/uploads/fe75aa4b-d6ad-46f1-84a0-fa75a3771f49.jpg",
+  "scores": {
+    "composition": 7.5,
+    "writing": 6,
+    "performance": 8.5,
+    "production": 5.5,
+    "intangibles": 8.5
+  },
+  "featuredArtists": [
+    "Myles Kennedy and the Conspirators"
+  ],
+  "tracks": [
+    "The Call of the Wild (feat. Myles Kennedy and the Conspirators)",
+    "Serve You Right (feat. Myles Kennedy and the Conspirators)",
+    "My Antidote (feat. Myles Kennedy and the Conspirators)",
+    "Mind Your Manners (feat. Myles Kennedy and the Conspirators)",
+    "Lost Inside the Girl (feat. Myles Kennedy and the Conspirators)",
+    "Read Between the Lines (feat. Myles Kennedy and the Conspirators)",
+    "Slow Grind (feat. Myles Kennedy and the Conspirators)",
+    "The One You Loved Is Gone (feat. Myles Kennedy and the Conspirators)",
+    "Driving Rain (feat. Myles Kennedy and the Conspirators)",
+    "Sugar Cane (feat. Myles Kennedy and the Conspirators)",
+    "The Great Pretender (feat. Myles Kennedy and the Conspirators)",
+    "Boulevard of Broken Hearts (feat. Myles Kennedy and the Conspirators)"
+  ],
+  "body": [
+    "Riding the coattails of the monstrous 2014 album *World on Fire*, which to me represents one of the greatest guitar-driven albums of the 21st century, Slash with Myles Kennedy and the Conspirators released *Living the Dream*.",
+    "The neon artwork fits with the slightly poppier, bite-sized blues rock album that you hear when spinning the record.",
+    "Although there are some high-quality tracks, including “Driving Rain,” “Mind Your Manners,” “Sugar Cane” and “The Call of the Wild,” the record feels a little more restrained and does not retain the same intensity and live feel that *World on Fire* had.",
+    "I will note that the riff from “Sugar Cane” is extremely fun, and that song, after hearing this album for nearly a decade, might be the highlight. “Driving Rain” was a very successful single and represents a great lead single off of a pretty decent hard rock record.",
+    "You’ll appreciate the lead guitar work of Slash on this record, though without the elite composition of *Apocalyptic Love* or *World on Fire*."
+  ]
+},{
+
   "slug": "eagles-one-of-these-nights",
   "artist": "Eagles",
   "album": "One of These Nights",
