@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "maroon-5-hands-all-over",
+  "artist": "Maroon 5",
+  "album": "Hands All Over",
+  "year": 2010,
+  "genre": "Pop Rock / Funk / Soul / Pop / Alternative Rock",
+  "genres": [
+    "Pop Rock",
+    "Funk",
+    "Soul",
+    "Pop",
+    "Alternative Rock"
+  ],
+  "published": "2026-12-03",
+  "cover": "https://artwork.jamlaboratory.com/uploads/4a5db8d2-7e92-4eb0-95bd-32c80735aeac.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": 8.5,
+    "performance": 9.5,
+    "production": 9,
+    "intangibles": 7.5
+  },
+  "body": [
+    "Maroon 5 released their third effort, *Hands All Over*, in 2010, with its subsequent reissue featuring the iconic and inescapable single “Moves Like Jagger.”",
+    "Other notable singles and tracks include “Misery,” “Give a Little More” and “Never Gonna Leave This Bed,” many of which received significant radio play at the time.",
+    "This album shifted Maroon 5 further into the pop-oriented space with more funk influence, drifting a little further away from their soul and rock influences. Tight, Parliament-like guitar riffing on top of Adam Levine’s recognizable voice brought the band into their next era.",
+    "This album actually strikes quite a nice balance. Here, they sound like a mature pop-rock band with flairs of various musical influences rather than a pop act, which is what later albums quickly came to sound like.",
+    "Songs like “Misery,” “Runaway” and “How” are mature yet well-packaged and enjoyable pop tracks. “How” might be the underrated gem on this record: a well-written semi-ballad with a restrained, beautiful vocal performance sprinkled on top.",
+    "“I Can’t Lie” is another dark horse song with an extremely catchy vocal line and feels like a respectable evolution in their sound.",
+    "Although “Moves Like Jagger” often defines the legacy of this era, it’s really not an accurate reflection of this album as a whole. This is an awesome gem for fans of 2000s and 2010s pop rock, with solid production and each instrument playing a significant role, particularly from a piano perspective."
+  ]
+},{
+
   "slug": "slash-living-the-dream",
   "artist": "Slash",
   "album": "Living the Dream",
