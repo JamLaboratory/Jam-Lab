@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "behemoth-i-scvlptor",
+  "artist": "Behemoth",
+  "album": "I, Scvlptor",
+  "year": 2026,
+  "genre": "Black Metal / Death Metal / Extreme Metal / Blackened Death Metal",
+  "genres": [
+    "Black Metal",
+    "Death Metal",
+    "Extreme Metal",
+    "Blackened Death Metal"
+  ],
+  "published": "2026-12-04",
+  "cover": "https://artwork.jamlaboratory.com/uploads/d61c8d1f-718e-4bff-81fe-9d99236c69d7.jpg",
+  "scores": {
+    "composition": 4.5,
+    "writing": 3,
+    "performance": 8,
+    "production": 8,
+    "intangibles": 7.5
+  },
+  "body": [
+    "Behemoth leads the way in the Polish metal scene. As a lukewarm fan of their music, I will say I do get intrigued with each release, as I never really know what I’m going to get.",
+    "At times, we’re rewarded with some pretty sweet black metal riffing and unexpected guitar solos, but other times, we have to push through some cringe pseudo-satanic chanting.",
+    "This album sits somewhere in the middle. It also sits somewhere in the middle between an extended play and a full-length album.",
+    "The highlight is probably the track “Rise of the Blackstorm of Evil,” with a slick solo at the end. Really, they should include more of this throughout their records. It adds a unique, bluesy flavor to black metal that we don’t hear quite enough.",
+    "Overall, this is a halfway decent listen, but at times it gets bogged down by an effort to be more black metal than is necessary. A lion doesn’t need to say that it’s a lion; it just is a lion.",
+    "Nonetheless, I’m looking forward to the next full release, where maybe the band can get back into full form."
+  ]
+},{
+
   "slug": "converge-love-is-not-enough",
   "artist": "Converge",
   "album": "Love Is Not Enough",
