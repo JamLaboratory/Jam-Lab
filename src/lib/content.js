@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "converge-love-is-not-enough",
+  "artist": "Converge",
+  "album": "Love Is Not Enough",
+  "year": 2026,
+  "genre": "Metalcore / Hardcore / Sludge Metal / Post-Metal / Mathcore",
+  "genres": [
+    "Metalcore",
+    "Hardcore",
+    "Sludge Metal",
+    "Post-Metal",
+    "Mathcore"
+  ],
+  "published": "2026-12-04",
+  "cover": "https://artwork.jamlaboratory.com/uploads/b2b3221e-9bbf-4e60-8773-f92b04de1686.jpg",
+  "scores": {
+    "composition": 6.5,
+    "writing": 7,
+    "performance": 9,
+    "production": 8,
+    "intangibles": 5
+  },
+  "body": [
+    "A band known for their massive 2001 album *Jane Doe*, Converge returns with 2026’s *Love Is Not Enough*.",
+    "The album is a brief 31 minutes of chaos and intensity, characterized by swarming guitar riffs, screaming vocals and occasional soft dropouts, which make you feel as though you’re not safe from what’s about to come next.",
+    "I feel as though there’s a strong element of hardcore on this record, with a pretty strong foundation of intelligent guitar work to back it up.",
+    "Highlights for me are the sixth track, “Amon Amok,” and the last track, “We Were Never the Same,” which has a cool vocal line that matches the guitar riff.",
+    "I can’t say this is one of the stronger hardcore records I’ve heard in a while, but if you want to get smashed in the face for 30 minutes by a band with all the metal momentum in the world, this is a great spot to start. I don’t feel like we’re breaking too much ground, but if it ain’t broke, don’t fix it. This band has strong chemistry and a great résumé to back up a very solid effort here."
+  ]
+},{
+
   "slug": "neurosis-an-undying-love-for-a-burning-world",
   "artist": "Neurosis",
   "album": "An Undying Love for a Burning World",
