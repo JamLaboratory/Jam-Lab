@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "herb-ellis-freddie-green-rhythm-willie",
+  "artist": "Herb Ellis & Freddie Green",
+  "artists": [
+    "Herb Ellis",
+    "Freddie Green"
+  ],
+  "album": "Rhythm Willie",
+  "year": 1975,
+  "genre": "Traditional Jazz / Swing / Bebop",
+  "genres": [
+    "Traditional Jazz",
+    "Swing",
+    "Bebop"
+  ],
+  "published": "2026-12-04",
+  "cover": "https://artwork.jamlaboratory.com/uploads/5ee0b3d9-c9db-42a2-992b-dc1ed0115fa0.jpg",
+  "scores": {
+    "composition": 8,
+    "writing": null,
+    "performance": 9.5,
+    "production": 9,
+    "intangibles": 8
+  },
+  "body": [
+    "Herb Ellis and Freddie Green’s 1970s collaboration, *Rhythm Willie*, is a tight little jazz record that pairs Joe Pass-school bebop with an understated, experienced rhythm guitar player, layered over one of jazz’s bass greats, Ray Brown.",
+    "Herb Ellis doesn’t sparkle by being flashy, fast or shocking; rather, he’s a great example of a jazz player who simply picks the right notes and blends his melodic and rhythmic choices extremely well into the team working behind him. This works particularly well with Ray Brown, who often dances quickly around the songs he ties together. A stellar example of this is the track “Orange, Brown and Green,” a five-minute ditty that closes out the album. Truly one of the greats in jazz, Brown gives any record featuring his work a significant advantage.",
+    "Other highlights on this record include “I Want a Little Girl,” which features some of the more tender note choices by Herb Ellis. “It Had to Be You,” the opening track, has one of the few actual riffs that appear on the record, accompanied by great improvisation and a catchy opening.",
+    "Alongside some really nice piano work, this is a nicely balanced guitar record that isn’t overwrought with speedy solos or grand improvisations that leave everybody else in the dust. It’s a perfectly balanced and well-mixed album, perfect for a winter evening with a glass of whiskey.",
+    "It’s hard to compare Herb Ellis to Joe Pass, since Pass has the best chops in all of jazz, but Ellis thrives in selective playing and knowing when to let the band take the helm or take it himself. This is a fantastic record that will get regular play for me, particularly during the holiday season."
+  ]
+},{
+
   "slug": "maroon-5-hands-all-over",
   "artist": "Maroon 5",
   "album": "Hands All Over",
