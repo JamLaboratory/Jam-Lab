@@ -39,7 +39,8 @@ const tax = {
     "Sludge Metal",
     "Stoner Metal",
     "Post-Metal",
-    "Mathcore"
+    "Mathcore",
+    "Blackened Death Metal"
   ],
   "Punk & Hardcore": [
     "Punk Rock",
