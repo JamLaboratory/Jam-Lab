@@ -38,7 +38,8 @@ const tax = {
     "Extreme Metal",
     "Sludge Metal",
     "Stoner Metal",
-    "Post-Metal"
+    "Post-Metal",
+    "Mathcore"
   ],
   "Punk & Hardcore": [
     "Punk Rock",
