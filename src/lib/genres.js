@@ -84,7 +84,9 @@ const tax = {
   "Jazz": [
     "Fusion",
     "Contemporary Jazz",
-    "Traditional Jazz"
+    "Traditional Jazz",
+    "Swing",
+    "Bebop"
   ],
   "Blues": [
     "Blues Rock",
