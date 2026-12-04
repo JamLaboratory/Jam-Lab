@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "neurosis-an-undying-love-for-a-burning-world",
+  "artist": "Neurosis",
+  "album": "An Undying Love for a Burning World",
+  "year": 2026,
+  "genre": "Post-Metal / Sludge Metal / Progressive Metal / Doom Metal",
+  "genres": [
+    "Post-Metal",
+    "Sludge Metal",
+    "Progressive Metal",
+    "Doom Metal"
+  ],
+  "published": "2026-12-04",
+  "cover": "https://artwork.jamlaboratory.com/uploads/167eb27c-bd04-4e43-86dc-26128faa1677.jpg",
+  "scores": {
+    "composition": 6.5,
+    "writing": 6,
+    "performance": 7,
+    "production": 9.5,
+    "intangibles": 7.5
+  },
+  "body": [
+    "After a ten-year hiatus and some personnel changes, the pioneering group Neurosis dropped their record *An Undying Love for a Burning World* earlier this year. Much to the glee of fans and critics alike, this album received a great deal of praise. In my eyes, much of it is deserved, but maybe some of it is exaggerated.",
+    "The first half of the record contains some really nice, deep riffing, and the dry snare and thick, heavy production create a pretty grand sound. This works well for a doom- and sludge-influenced band like Neurosis, but occasionally the band veers off track in some of the movements and gets lost in the experimentation.",
+    "The highlight of the record is the third song, “First Red Rays,” which contains some really nice, deep riffing and a perfect use of tritones, which, when used with intent and skill, can be a really strong element in metal and hardcore music. It is done with perfection on this song. All in all, the vocals on this record are satisfactory. A lot of the deeper roars work better than some of the long, drawn-out, ghoulish calls, but I don’t have much issue with the vocals, and the writing overall isn’t greatly impactful to the album experience in my mind.",
+    "“Mirror Deep” is another great song. However, in the latter half of the album, I sometimes feel like the group gets lost in some longer, deep movements instead of taking advantage of a great recording style and mixing effort. Honestly, the production might be the star of the show on this one. I love how dark and intense the mixing feels, and a great bass underlay with cool riffing creates an awesome sound, but I don’t feel like this is taken advantage of enough.",
+    "I think this is a strong return for a band whose influence is deep and profound. I may not be fully aligned with the overwhelmingly positive critical reception this year, but I still think it’s a solid effort, and sludge metal fans will appreciate this one."
+  ]
+},{
+
   "slug": "herb-ellis-freddie-green-rhythm-willie",
   "artist": "Herb Ellis & Freddie Green",
   "artists": [
