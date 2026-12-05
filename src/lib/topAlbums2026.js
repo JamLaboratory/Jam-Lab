@@ -30,150 +30,150 @@ export const albums = [
   },
   {
     "rank": 5,
+    "title": "The Pulse of Annihilation",
+    "artist": "Psycroptic",
+    "released": "2026-07-17",
+    "cover": "https://artwork.jamlaboratory.com/uploads/ca0a0d37-57ae-4313-8633-ac8637ff00b5.jpg"
+  },
+  {
+    "rank": 6,
     "title": "Alter Bridge",
     "artist": "Alter Bridge",
     "released": "2026-01-09",
     "cover": "/rankings/top-25-albums-2026/05.png"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "title": "Reliance",
     "artist": "Soen",
     "released": "2026-01-16",
     "cover": "/rankings/top-25-albums-2026/06.png"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "title": "Megadeth",
     "artist": "Megadeth",
     "released": "2026-01-23",
     "cover": "/rankings/top-25-albums-2026/07.png"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "title": "Work of Heart",
     "artist": "Flatland Cavalry",
     "released": "2026-03-27",
     "cover": "/rankings/top-25-albums-2026/08.jpeg"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "title": "The Way I Am",
     "artist": "Luke Combs",
     "released": "2026-03-20",
     "cover": "/rankings/top-25-albums-2026/09.png"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "title": "Happier Now",
     "artist": "Movements",
     "released": "2026-09-04",
     "cover": "/rankings/top-25-albums-2026/10.png"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "title": "Requiem for a Village",
     "artist": "Steven Wilson",
     "released": "2026-11-06",
     "cover": "/rankings/top-25-albums-2026/11.jpeg"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "title": "silence outlives the earth",
     "artist": "ERRA",
     "released": "2026-03-06",
     "cover": "/rankings/top-25-albums-2026/12.png"
   },
   {
-    "rank": 13,
+    "rank": 14,
     "title": "Perfecth",
     "artist": "Queens of the Stone Age",
     "released": "2026-10-30",
     "cover": "/rankings/top-25-albums-2026/13.png"
   },
   {
-    "rank": 14,
+    "rank": 15,
     "title": "Werewolf",
     "artist": "The Brook & The Bluff",
     "released": "2026-03-06",
     "cover": "/rankings/top-25-albums-2026/14.png"
   },
   {
-    "rank": 15,
+    "rank": 16,
     "title": "NP Style",
     "artist": "No Pressure",
     "released": "2026-07-24",
     "cover": "/rankings/top-25-albums-2026/15.jpeg"
   },
   {
-    "rank": 16,
+    "rank": 17,
     "title": "Scared of Heights",
     "artist": "Wyatt Flores",
     "released": "2026-07-31",
     "cover": "/rankings/top-25-albums-2026/16.png"
   },
   {
-    "rank": 17,
+    "rank": 18,
     "title": "The Romantic",
     "artist": "Bruno Mars",
     "released": "2026-02-27",
     "cover": "/rankings/top-25-albums-2026/17.png"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "title": "Season of Surrender",
     "artist": "August Burns Red",
     "released": "2026-06-05",
     "cover": "/rankings/top-25-albums-2026/18.png"
   },
   {
-    "rank": 19,
+    "rank": 20,
     "title": "A Pale White Dot",
     "artist": "Periphery",
     "released": "2026-05-15",
     "cover": "/rankings/top-25-albums-2026/19.png"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "title": "With Heaven on Top",
     "artist": "Zach Bryan",
     "released": "2026-01-09",
     "cover": "/rankings/top-25-albums-2026/20.jpeg"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "title": "Weezer (Gold Album)",
     "artist": "Weezer",
     "released": "2026-08-21",
     "cover": "/rankings/top-25-albums-2026/21.png"
   },
   {
-    "rank": 22,
+    "rank": 23,
     "title": "The New Flesh",
     "artist": "Sylosis",
     "released": "2026-02-20",
     "cover": "/rankings/top-25-albums-2026/22.png"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "title": "Down on Earth",
     "artist": "Turnover",
     "released": "2026-05-29",
     "cover": "/rankings/top-25-albums-2026/23.png"
   },
   {
-    "rank": 24,
+    "rank": 25,
     "title": "Moments Before the Wind",
     "artist": "Free Throw",
     "released": "2026-03-27",
     "cover": "/rankings/top-25-albums-2026/24.png"
-  },
-  {
-    "rank": 25,
-    "title": "All Tied Together",
-    "artist": "Ye Vagabonds",
-    "released": "2026-01-30",
-    "cover": "/rankings/top-25-albums-2026/25.png"
   }
 ];
 export const honorableMentions = [
@@ -194,5 +194,11 @@ export const honorableMentions = [
     "artist": "Foo Fighters",
     "released": "2026-04-24",
     "cover": null
+  },
+  {
+    "title": "All Tied Together",
+    "artist": "Ye Vagabonds",
+    "released": "2026-01-30",
+    "cover": "/rankings/top-25-albums-2026/25.png"
   }
 ];
