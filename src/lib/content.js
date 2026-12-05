@@ -1765,7 +1765,7 @@ export const articles = [{
     "I rest my case in favor of delaying our choruses."
   ]
 }];
-export const rankings = [{slug:'top-25-albums-2026',title:'Top 25 Albums of 2026',published:'2026-11-19',description:'Twenty-five records that defined our listening year, plus three honorable mentions.',featured:true,hero:'/rankings/top-25-albums-2026/hero.jpeg',body:[]}];
+export const rankings = [{slug:'top-25-albums-2026',title:'Top 25 Albums of 2026',published:'2026-11-19',updated:'2026-12-05',description:'Twenty-five records that defined our listening year, plus four honorable mentions.',featured:true,hero:'/rankings/top-25-albums-2026/hero.jpeg',body:[]}];
 // Instrumental albums may use writing: null (N/A); all applicable categories are equally weighted.
 export const scoreFor = (scores) => { const values = ['composition','writing','performance','production','intangibles'].filter(key => key !== 'writing' || scores[key] !== null).map(key => scores[key]); return Math.round(values.reduce((a,b)=>a+b,0)/values.length*10)/10; };
 export const dateLabel = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
