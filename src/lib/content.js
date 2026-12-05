@@ -3,6 +3,37 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "psycroptic-the-pulse-of-annihilation",
+  "artist": "Psycroptic",
+  "album": "The Pulse of Annihilation",
+  "year": 2026,
+  "genre": "Technical Death Metal / Death Metal / Progressive Metal / Thrash Metal / Extreme Metal",
+  "genres": [
+    "Technical Death Metal",
+    "Death Metal",
+    "Progressive Metal",
+    "Thrash Metal",
+    "Extreme Metal"
+  ],
+  "published": "2026-12-05",
+  "cover": "https://artwork.jamlaboratory.com/uploads/ca0a0d37-57ae-4313-8633-ac8637ff00b5.jpg",
+  "scores": {
+    "composition": 9.5,
+    "writing": 9,
+    "performance": 10,
+    "production": 8.5,
+    "intangibles": 9.5
+  },
+  "body": [
+    "Psycroptic are one of the few extreme metal bands who both keep technicality at the heart of their music and continuously push the boundaries of what’s possible in metal.",
+    "They, along with what I perceive to be their musical cousin, Archspire, carry the torch of tech-death at this moment in time. Both bands release consistently solid and blisteringly fast records, all while staying fresh and very listenable.",
+    "This record monstrously keeps this arms race alive. The guitar grooves are saucy, punchy and resolve beautifully (as we’ve come to expect). The group has thrown in some Devin Townsend-inspired melodic screams, but the growls are at the heart of the album, which sonically works best by far.",
+    "“Gathering a Venomous Herd” is a stellar example of this, with probably the tastiest groove on the album.",
+    "Understanding how a speedy, repetitive yet melodic tech riff can weave intricately within a needle-tight rhythm section is how one understands why this Australian group is so incredible.",
+    "This is probably the extreme metal record of the year in my eyes, with its consistency, elite riffing, creativity and pure chops."
+  ]
+},{
+
   "slug": "behemoth-i-scvlptor",
   "artist": "Behemoth",
   "album": "I, Scvlptor",
