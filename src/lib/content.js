@@ -3,6 +3,41 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "my-morning-jacket-evil-urges",
+  "artist": "My Morning Jacket",
+  "album": "Evil Urges",
+  "year": 2008,
+  "genre": "Alternative Rock / Indie Rock / Psychedelic Rock / Art Rock / Country Rock / Funk / Soul / Jam Rock / Americana",
+  "genres": [
+    "Alternative Rock",
+    "Indie Rock",
+    "Psychedelic Rock",
+    "Art Rock",
+    "Country Rock",
+    "Funk",
+    "Soul",
+    "Jam Rock",
+    "Americana"
+  ],
+  "published": "2026-12-06",
+  "cover": "https://artwork.jamlaboratory.com/uploads/3238f346-c1f6-41a5-b8c1-f274c44f8b80.jpg",
+  "scores": {
+    "composition": 7,
+    "writing": 6,
+    "performance": 5.5,
+    "production": 9,
+    "intangibles": 2
+  },
+  "body": [
+    "My Morning Jacket is one of those bands with a strange mix of immense talent, elite compositional ability, and notably questionable musical directions.",
+    "*Evil Urges* feels like an amalgamation of 19 genres into one indie record. “Highly Suspicious” is some odd combination of Jim James singing like Prince over an imitation of the Eagles’ “Those Shoes,” with a touch of comedy.",
+    "“Evil Urges” opens with some really stellar drumming and creative guitar work, but Jim James’s nearly intolerable use of falsetto consumes the remainder of the song.",
+    "Although the composition here is really phenomenal, the lack of direction and odd musical choices really hamper things for me.",
+    "“I’m Amazed” is the highlight here, with a blues and soul injection into the indie underbelly of the album. Great solos and tender harmonies make it worth going back to. The pedal steel guitar is actually quite a nice incorporation into the diversity of sound on many of the tracks.",
+    "Overall, the record feels like Arcade Fire trying to write a song in the style of each Americana subgenre with occasional but limited success. The intangibles simply aren’t there, which really hardens my take here."
+  ]
+},{
+
   "slug": "royal-blood-royal-blood",
   "artist": "Royal Blood",
   "album": "Royal Blood",
