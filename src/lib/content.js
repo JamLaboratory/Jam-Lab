@@ -3,6 +3,35 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "dark-tranquillity-haven",
+  "artist": "Dark Tranquillity",
+  "album": "Haven",
+  "year": 2000,
+  "genre": "Melodic Death Metal / Death Metal / Progressive Metal / Extreme Metal",
+  "genres": [
+    "Melodic Death Metal",
+    "Death Metal",
+    "Progressive Metal",
+    "Extreme Metal"
+  ],
+  "published": "2026-12-06",
+  "cover": "https://artwork.jamlaboratory.com/uploads/e05c3983-cb2b-4083-921c-5d4ba41a401e.jpg",
+  "scores": {
+    "composition": 6,
+    "writing": 5,
+    "performance": 9,
+    "production": 8.5,
+    "intangibles": 6.5
+  },
+  "body": [
+    "Dark Tranquillity is one of the most influential melodic death metal bands of all time. *Haven* was released well into their career after establishing a stronghold within the Gothenburg metal sound and pushing the boundaries of what could be possible within death metal.",
+    "As fans of Dark Tranquillity know, the band adopted some more progressive sounds, including electronic elements, particularly dancing electronic keyboard sounds that add to the macabre nature of their sound—somewhat like a John Carpenter-influenced soundscape.",
+    "*Haven* was the first record to really incorporate these sounds deeply into the mix. Here, we can appreciate the boundary-pushing nature of these efforts, but at times, the direction feels a little uncertain and some of the choices come as a bit of a surprise. A notable example of this is the song “The Same,” which feels a little disjointed in its composition. Other tracks, like “Emptier Still,” include some vocal styles that draw away from Stanne’s classic harsh sound, and to me, again, this detracts from the effort.",
+    "Death metal in general is difficult to experiment with, and this is a great example of a record in which it works half the time and doesn’t work half the time.",
+    "“Not Built to Last” is an excellent song, along with “Feast of Burden,” as these maintain that classic Gothenburg sound with selective but respectable incorporations of electronic elements."
+  ]
+},{
+
   "slug": "my-morning-jacket-evil-urges",
   "artist": "My Morning Jacket",
   "album": "Evil Urges",
