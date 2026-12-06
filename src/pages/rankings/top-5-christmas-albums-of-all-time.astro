@@ -43,7 +43,7 @@ const albums = [
   <div class="kicker">JAM LAB RANKINGS · CHRISTMAS EDITION</div>
   <h1>The Top 5 Christmas Albums of All Time</h1><p class="byline">By Nick Walsh · December 5, 2026</p>
   <p class="lead">Five timeless Christmas records, ranked by Jam Lab. No Good Song Left Behind.</p>
-  <img class="ranking-hero" src="https://artwork.jamlaboratory.com/uploads/8042403c-c62c-4500-b98d-1aea62d9724d.jpg" alt="Vintage forest-green Christmas record shop with a red-haired man wearing a Santa hat" />
+  <img class="ranking-hero" src="https://artwork.jamlaboratory.com/uploads/847af672-cfd7-4273-86ec-28f7a4540e24.png" alt="Vintage Christmas illustration of a red record player beneath evergreen branches" />
   <hr class="rule"/>
   <div class="album-list">
     {[...albums].sort((a,b)=>b.rank-a.rank).map(album => <article class="album-entry">
@@ -52,6 +52,6 @@ const albums = [
     </article>)}
   </div>
 <footer class="signature"><em>Nick Walsh</em><p>December 5, 2026</p></footer><Engagement type="ranking" slug="top-5-christmas-albums-of-all-time"/></Base>
-<style>.honorable-list{display:grid;gap:1rem;margin:1.5rem 0}.honorable-entry{padding-bottom:1rem;border-bottom:1px solid #b69a5560}.honorable-entry h3,.honorable-entry p{margin:.2rem 0}.ranking-hero{display:block;width:100%;height:auto;aspect-ratio:2.4/1;max-height:340px;margin:1.25rem 0 1.5rem;object-fit:cover;object-position:center top}.byline{font-size:.9rem;letter-spacing:.04em}.signature{text-align:right;padding:2rem 0}.signature em{font-size:1.5rem}
+<style>.honorable-list{display:grid;gap:1rem;margin:1.5rem 0}.honorable-entry{padding-bottom:1rem;border-bottom:1px solid #b69a5560}.honorable-entry h3,.honorable-entry p{margin:.2rem 0}.ranking-hero{display:block;width:100%;max-width:600px;height:auto;margin:1.25rem auto 1.5rem;object-fit:contain}.byline{font-size:.9rem;letter-spacing:.04em}.signature{text-align:right;padding:2rem 0}.signature em{font-size:1.5rem}
 .album-list{display:grid;gap:1.25rem;margin:2rem 0}.album-entry{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:1.5rem;padding-bottom:1.25rem;border-bottom:1px solid #b69a5560}.album-entry h2,.album-entry h3{margin:.25rem 0}.album-entry p{margin:.25rem 0}.album-art{aspect-ratio:1;background:#f5f0e3;border:1px solid #b69a55;display:grid;place-items:center;overflow:hidden}.album-art img{width:100%;height:100%;object-fit:cover}.album-art span{font-size:.6rem;letter-spacing:.06em;color:#214b3b;text-align:center;padding:.5rem}@media(min-width:700px){.album-entry{grid-template-columns:150px 1fr}}
 </style>
