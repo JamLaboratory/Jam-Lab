@@ -67,7 +67,8 @@ const tax = {
     "Alternative Country",
     "Outlaw Country",
     "Country Rock",
-    "Americana"
+    "Americana",
+    "Country Pop"
   ],
   "Folk": [
     "Americana",
@@ -85,7 +86,8 @@ const tax = {
     "New Wave",
     "Power Pop",
     "Folk Pop",
-    "Indie Pop"
+    "Indie Pop",
+    "Country Pop"
   ],
   "Jazz": [
     "Fusion",
