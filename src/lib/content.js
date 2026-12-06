@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "royal-blood-royal-blood",
+  "artist": "Royal Blood",
+  "album": "Royal Blood",
+  "year": 2014,
+  "genre": "Hard Rock / Alternative Rock / Blues Rock / Stoner Rock / Garage Rock",
+  "genres": [
+    "Hard Rock",
+    "Alternative Rock",
+    "Blues Rock",
+    "Stoner Rock",
+    "Garage Rock"
+  ],
+  "published": "2026-12-06",
+  "cover": "https://artwork.jamlaboratory.com/uploads/d6760af9-7f43-42ab-b450-c334a4cb11fb.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": 5.5,
+    "performance": 8.5,
+    "production": 8,
+    "intangibles": 9.5
+  },
+  "body": [
+    "A brand-new British rock group by the name of Royal Blood burst onto the scene in 2014 with this eponymous debut album, *Royal Blood*.",
+    "The glaring characteristic of this album is the enormous sound and unique musical choices predicated on having only a drummer and a bassist on the record. Mike Kerr, singer and bassist, writes songs here based on octave effects and call-and-response riffs, since he really provides the only instrumental melody throughout the entire record. This is a simple but fairly effective sound that we haven’t seen many bands attempt. With the help of these effects and modern mixing, it works really well, and the album actually sounds quite like a live record, which I particularly enjoy.",
+    "A great example of this call-and-response style is the song “Careless,” which has probably the most fun back-and-forth riffing throughout the record. The winner on this record is definitely the first track, “Out of the Black,” which was one of the main singles off the record at the time. It has a strong chorus with a very effective compositional skeleton, featuring a necessarily tight rhythm section, which is showcased throughout the album, truthfully.",
+    "“Figure It Out” is another unique track with some guitar-like effects that create a distinct, echo-like sound.",
+    "The songs are brief but heavy and make for good little additions to any workout playlist, featuring a heavier, darker side of what garage rock can be.",
+    "Kerr’s straightforward vocal work fits in nicely with the sound of the album, but the drum-and-bass duo is really the star of the show here. The writing is satisfactory, though at times a little boring and predictable.",
+    "This is one of the better hard rock debuts of the 2010s and is an easy half-hour listen to spur a nice morning run or commute."
+  ]
+},{
+
   "slug": "psycroptic-the-pulse-of-annihilation",
   "artist": "Psycroptic",
   "album": "The Pulse of Annihilation",
