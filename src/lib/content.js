@@ -3,6 +3,41 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "bilmuri-american-motor-sports",
+  "artist": "Bilmuri",
+  "album": "AMERICAN MOTOR SPORTS",
+  "year": 2024,
+  "genre": "Country Rock / Metalcore / Post-Hardcore / Pop Rock / Alternative Rock / Pop Punk / Country Pop",
+  "genres": [
+    "Country Rock",
+    "Metalcore",
+    "Post-Hardcore",
+    "Pop Rock",
+    "Alternative Rock",
+    "Pop Punk",
+    "Country Pop"
+  ],
+  "published": "2026-12-06",
+  "cover": "https://artwork.jamlaboratory.com/uploads/47889d2e-c587-4dfd-bf32-f09b6e4ab27d.jpg",
+  "scores": {
+    "composition": 6,
+    "writing": 8,
+    "performance": 6,
+    "production": 7,
+    "intangibles": 8.5
+  },
+  "body": [
+    "One-third Sleep Token, one-third Jake Owen, and one-third A Day to Remember, Bilmuri released the ambitious *AMERICAN MOTOR SPORTS* in 2024.",
+    "Seemingly a clash of genres, Bilmuri, led by former Attack Attack! member Johnny Franck, spearheads what I once heard referred to as “Y’allternative,” which is exactly what this album is.",
+    "The songwriting and sense of melody are strongly influenced by modern country, so much so that stripped-down versions could probably top the charts if sung by Morgan Wallen. A blend of metal breakdowns and pop-metal guitar tones makes this a unique experience.",
+    "“EMPTYHANDED” is probably the winner here, most appropriately blending the melodic sensibilities of pop country with the swagger and power of alternative rock and metal. It may be one of the catchiest songs of the year.",
+    "Other highlights include “BETTER HELL (Thicc boi),” “MISS ME,” and “2016 CAVALIERS (Ohio).”",
+    "Some songs get a little lost from a melodic perspective, with not enough instrumental guidance for the vocal lines. The latter half suffers a little more from this.",
+    "The writing is honest and introspective, which contrasts almost comedically with the self-aware absurdity of the sonic effort and aesthetic. But it works!",
+    "This feels like a strong push toward a more approachable, country-influenced side of the band without abandoning its alternative roots. With a little more ironing out from a compositional perspective, there’s a lot of potential here, and we can’t deny the fun nuggets that nonetheless appear on this record."
+  ]
+},{
+
   "slug": "dark-tranquillity-haven",
   "artist": "Dark Tranquillity",
   "album": "Haven",
