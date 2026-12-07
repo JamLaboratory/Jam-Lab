@@ -22,7 +22,8 @@ const tax = {
     "Jam Rock",
     "Pop Rock",
     "Garage Rock",
-    "Stoner Rock"
+    "Stoner Rock",
+    "Post-Rock"
   ],
   "Metal": [
     "Progressive Metal",
