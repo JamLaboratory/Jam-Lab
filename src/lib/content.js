@@ -3,6 +3,39 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "toe-for-long-tomorrow",
+  "artist": "toe",
+  "album": "For Long Tomorrow",
+  "year": 2009,
+  "genre": "Math Rock / Post-Rock / Progressive Rock / Indie Rock / Fusion / Experimental Electronic / Emo",
+  "genres": [
+    "Math Rock",
+    "Post-Rock",
+    "Progressive Rock",
+    "Indie Rock",
+    "Fusion",
+    "Experimental Electronic",
+    "Emo"
+  ],
+  "published": "2026-12-06",
+  "cover": "https://artwork.jamlaboratory.com/uploads/a2d84cef-54a3-4015-81c3-ad5b80f534ae.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": null,
+    "performance": 10,
+    "production": 10,
+    "intangibles": 8.5
+  },
+  "body": [
+    "Introducing a band like toe into your musical bandwidth can be either highly rewarding or perhaps a little puzzling. They are a Japanese, primarily instrumental math rock band that blends acoustic elements, dry electric guitar arrangements, and subtle electronic elements into a soundscape largely influenced by steady but intricate guitar riffs. These essentially lay the foundation for a highly active and unique drumming canvas for their drummer, Takashi Kashikura.",
+    "The album is basically a 50-minute foray into instrumental math rock. This is a great starting point for anyone trying to get into math rock, since it is a nearly flawless effort from a musical perspective. There are some creative choices that could have been better, like some of the early vocal work on the album, but the dry, steady guitar riffing behind such tight drumming really gives one a sense of what this genre of music can be.",
+    "In particular, tracks nine and ten, “Last Night” and “Goodbye,” feel like a strong centerpiece for the album.",
+    "Occasional whistling and electronic elements actually create quite a nice backdrop for an otherwise very dry record from a timbral perspective. I actually think that this drier mixing works really well for math rock, since it creates very clear delineations between instruments.",
+    "One has to remove their preconceived notions of verses, choruses, and bridges to just enjoy the intricacies of this kind of music.",
+    "I wouldn’t say this is necessarily ground zero for math rock, but it’s an excellent starting point for anyone trying to understand what this genre of music can even be."
+  ]
+},{
+
   "slug": "bilmuri-american-motor-sports",
   "artist": "Bilmuri",
   "album": "AMERICAN MOTOR SPORTS",
