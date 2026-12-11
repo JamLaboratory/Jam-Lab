@@ -36691,6 +36691,2952 @@
         "https://musicbrainz.org/artist/46e63d3b-d91b-4791-bb73-e9f638a45ea0"
       ],
       "retrievedAt": "2026-12-11T21:19:11.290Z"
+    },
+    "jamle-jasonaldean": {
+      "status": "discography-review",
+      "mbid": "f24df11a-7e35-4979-a4db-a3b2a170ce27",
+      "aliases": [
+        "Jason Aldean Williams"
+      ],
+      "countryCode": "US",
+      "originArea": "Macon",
+      "genreCandidates": [
+        "bro-country",
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock"
+      ],
+      "albums": [
+        {
+          "mbid": "089ee5fe-8f2e-308e-812c-f1913ee48f13",
+          "title": "Relentless",
+          "date": "2007-05-29"
+        },
+        {
+          "mbid": "24fb7539-65b0-44d7-8a82-019a4b7e8af2",
+          "title": "MACON",
+          "date": "2021-11-12"
+        },
+        {
+          "mbid": "3a522baa-9f2a-4a7d-a8f5-aebe5cb0b7e0",
+          "title": "Rearview Town",
+          "date": "2018-04-13"
+        },
+        {
+          "mbid": "5af5c6e5-8bc6-4780-a1d6-90622593c5a0",
+          "title": "9",
+          "date": "2019-11-22"
+        },
+        {
+          "mbid": "5cc61925-457a-4a60-b212-d8e558bd0ecd",
+          "title": "GEORGIA",
+          "date": "2022-04-22"
+        },
+        {
+          "mbid": "5f45cca4-cda2-4c1f-80de-82c9c2e41580",
+          "title": "Night Train",
+          "date": "2012-10-16"
+        },
+        {
+          "mbid": "664266b9-db3d-3e68-9ac1-1f89aed4d80c",
+          "title": "Wide Open",
+          "date": "2009-04-07"
+        },
+        {
+          "mbid": "a22324bb-ee44-3831-9fb6-670325f3a008",
+          "title": "Jason Aldean",
+          "date": "2005-07-26"
+        },
+        {
+          "mbid": "a5572828-f7f2-405d-8853-a2019b019e07",
+          "title": "Old Boots, New Dirt",
+          "date": "2014-10-07"
+        },
+        {
+          "mbid": "c1697547-91ee-4e53-b656-6670175e6d44",
+          "title": "Songs About Us",
+          "date": "2026-04-24"
+        },
+        {
+          "mbid": "e25c26bb-57e8-4c9f-9b66-8dbba5648e3a",
+          "title": "My Kinda Party",
+          "date": "2010-11-02"
+        },
+        {
+          "mbid": "efbda42c-03d4-4291-a258-52aa45cb1c70",
+          "title": "Highway Desperado",
+          "date": "2023-11-03"
+        },
+        {
+          "mbid": "f838f311-8750-48f0-bda1-a181198f240c",
+          "title": "They Don’t Know",
+          "date": "2016-09-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f24df11a-7e35-4979-a4db-a3b2a170ce27"
+      ],
+      "retrievedAt": "2026-12-11T21:19:25.614Z"
+    },
+    "jamle-jeffbuckley": {
+      "status": "discography-review",
+      "mbid": "e6e879c0-3d56-4f12-b3c5-3ce459661a8e",
+      "aliases": [
+        "Jeff Buckley",
+        "Jeffrey Scott Buckley"
+      ],
+      "countryCode": "US",
+      "originArea": "Anaheim",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative rock",
+        "blues",
+        "folk rock",
+        "rock",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "93a596e9-778d-44b0-8638-5d0bcd129683",
+          "title": "Born Again From the Rhythm: The Grace Outtakes",
+          "date": "2006-12-01"
+        },
+        {
+          "mbid": "ea29c347-696f-3165-986d-7bad1394b178",
+          "title": "Grace",
+          "date": "1994-08-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2006,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e6e879c0-3d56-4f12-b3c5-3ce459661a8e"
+      ],
+      "retrievedAt": "2026-12-11T21:19:35.743Z"
+    },
+    "jamle-jeffersonairplane": {
+      "status": "discography-review",
+      "mbid": "39c2a93d-9afa-4a22-9bba-c087ab056e1c",
+      "aliases": [
+        "Jefferson Aeroplane",
+        "Jefferson Airplaine",
+        "Jefferson Airplane/Starship",
+        "The Jefferson Airplane"
+      ],
+      "countryCode": "US",
+      "originArea": "San Francisco",
+      "genreCandidates": [
+        "acid rock",
+        "folk rock",
+        "garage rock",
+        "pop rock",
+        "psychedelic",
+        "psychedelic folk",
+        "psychedelic pop",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "20ce79fe-2987-3506-87fb-82fa8d0c6850",
+          "title": "Volunteers",
+          "date": "1969-11"
+        },
+        {
+          "mbid": "5a737b23-6f9b-39d5-9ffb-55be35b96b0c",
+          "title": "Jefferson Airplane",
+          "date": "1989-10"
+        },
+        {
+          "mbid": "6e01fe59-f48a-337c-95e6-d67e22900bba",
+          "title": "Long John Silver",
+          "date": "1972-06"
+        },
+        {
+          "mbid": "7580fcad-3459-3f5c-a300-d7d0df98e14e",
+          "title": "Jefferson Airplane Takes Off",
+          "date": "1966-08-15"
+        },
+        {
+          "mbid": "8b2b0602-018e-3877-abe8-d21f22a0f59b",
+          "title": "Crown of Creation",
+          "date": "1968-08-18"
+        },
+        {
+          "mbid": "a4f9d4f4-c2db-3134-9143-2afe22c0f061",
+          "title": "Bark",
+          "date": "1971-09"
+        },
+        {
+          "mbid": "bb178c25-91e9-3fbf-bfc9-0ce399784293",
+          "title": "After Bathing at Baxter’s",
+          "date": "1967-11-30"
+        },
+        {
+          "mbid": "e6440cd2-5e8e-367d-bc49-cc042b5ef524",
+          "title": "Surrealistic Pillow",
+          "date": "1967-02-01"
+        },
+        {
+          "mbid": "37d539ac-813f-46e8-890f-5f55a3ef0ce7",
+          "title": "High Flyin' Bird",
+          "date": "1994-01"
+        },
+        {
+          "mbid": "a440c1ec-bb8c-486a-a519-b41cfe2bd4ab",
+          "title": "Last Stand at Winterland",
+          "date": "2014"
+        },
+        {
+          "mbid": "f58200e4-792a-4211-ae82-eccaec2e1093",
+          "title": "Live",
+          "date": "1995"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2014,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/39c2a93d-9afa-4a22-9bba-c087ab056e1c"
+      ],
+      "retrievedAt": "2026-12-11T21:19:43.515Z"
+    },
+    "jamle-joebonamassa": {
+      "status": "discography-review",
+      "mbid": "984f8239-8fe1-4683-9c54-10ffb14439e9",
+      "aliases": [
+        "ジョー・ボナマッサ"
+      ],
+      "countryCode": "US",
+      "originArea": "Utica",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "electric blues",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "07a40259-acd5-451b-9119-9e97567385c7",
+          "title": "Different Shades of Blue",
+          "date": "2014-09-19"
+        },
+        {
+          "mbid": "10ed8687-1c13-37f2-94b7-f08ac08eb61a",
+          "title": "You & Me",
+          "date": "2006-04-10"
+        },
+        {
+          "mbid": "1774e056-5890-43e2-9ecf-f89da06c1f1c",
+          "title": "Seesaw",
+          "date": "2013-05-16"
+        },
+        {
+          "mbid": "283a59c2-25ce-43e1-978a-9463f8694152",
+          "title": "A New Day Now (20th anniversary edition)",
+          "date": "2020-08-07"
+        },
+        {
+          "mbid": "2f82d4cd-acf1-4e57-a3f1-d2ef02bc9ee7",
+          "title": "Christmas 2017 Album",
+          "date": "2017-11-26"
+        },
+        {
+          "mbid": "3299a7b5-7363-3463-baf6-f73835eae9dd",
+          "title": "Blues Deluxe",
+          "date": "2003-08-26"
+        },
+        {
+          "mbid": "36a0304b-ac1b-4581-b6d4-7c4e33cbea75",
+          "title": "Breakthrough",
+          "date": "2025-07-18"
+        },
+        {
+          "mbid": "406aebd4-c604-4009-9680-757e05295bbb",
+          "title": "Black Coffee",
+          "date": "2018-01-26"
+        },
+        {
+          "mbid": "45017130-d783-4a09-97e1-780a3fd40382",
+          "title": "Blues of Desperation",
+          "date": "2016-03-25"
+        },
+        {
+          "mbid": "45c15af6-8197-3352-a3f2-2f1feddd4e05",
+          "title": "So, It’s Like That",
+          "date": "2002"
+        },
+        {
+          "mbid": "4a1c51ec-0b75-46e6-9fd9-5153bb7133fc",
+          "title": "Royal Tea",
+          "date": "2020-10-23"
+        },
+        {
+          "mbid": "53982e5f-04fe-3319-84af-6b2fff3773b0",
+          "title": "Had to Cry Today",
+          "date": "2004-08-30"
+        },
+        {
+          "mbid": "56bbe5b1-db77-4ca4-8e5d-c605780229df",
+          "title": "Easy to Buy, Hard to Sell",
+          "date": "2020-04-10"
+        },
+        {
+          "mbid": "5d9e13f3-dc33-4ca8-883b-57d19d98a0b8",
+          "title": "Time Clocks",
+          "date": "2021-10-29"
+        },
+        {
+          "mbid": "64bd7fc0-f337-41fd-a6f0-2a32aabb1c4c",
+          "title": "Driving Towards the Daylight",
+          "date": "2012-05-18"
+        },
+        {
+          "mbid": "676bf556-4d7b-39f4-a231-21f02746349b",
+          "title": "Sloe Gin",
+          "date": "2007-08-21"
+        },
+        {
+          "mbid": "7a013af1-4358-47c3-a8fd-5f06ac982bdb",
+          "title": "Blues Deluxe, Vol. 2",
+          "date": "2023-10-06"
+        },
+        {
+          "mbid": "7a3dc6ef-ea26-4bc4-8430-cb3537be934a",
+          "title": "Redemption",
+          "date": "2018-09-21"
+        },
+        {
+          "mbid": "7cfe6565-22d2-32e5-84b8-f37059571f41",
+          "title": "A New Day Yesterday",
+          "date": "2000-10-24"
+        },
+        {
+          "mbid": "b2ca0c4a-eec6-4f13-b733-4e831b310ebe",
+          "title": "Live at the Inter-Media Arts Center, Huntington, NY",
+          "date": "2005-02-26"
+        },
+        {
+          "mbid": "b5bbea93-d2ba-4c05-ac44-c0ccf0b2e6ad",
+          "title": "Dust Bowl",
+          "date": "2011-03-18"
+        },
+        {
+          "mbid": "bb20f843-bedf-4135-a5e2-8e31f505f058",
+          "title": "Black Rock",
+          "date": "2010-03-10"
+        },
+        {
+          "mbid": "d8e78928-1936-39df-9017-d36cb3419baf",
+          "title": "The Ballad of John Henry",
+          "date": "2009-02-20"
+        },
+        {
+          "mbid": "d920208e-4eb2-4d51-8555-d243812ee132",
+          "title": "Ooh Yea!: The Betty Davis Songbook",
+          "date": "2015-02-23"
+        },
+        {
+          "mbid": "e00305af-1c72-469b-9a7c-6dc665ca9adc",
+          "title": "Don’t Explain",
+          "date": "2011-09-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 25,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/984f8239-8fe1-4683-9c54-10ffb14439e9"
+      ],
+      "retrievedAt": "2026-12-11T21:19:47.188Z"
+    },
+    "jamle-joewalsh": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c6f5969f-1f65-465c-8603-ec2d1e31e39d",
+          "name": "Joe Walsh",
+          "score": 100,
+          "disambiguation": "Eagles/James Gang",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "52a3ab01-53d6-4ac3-b8fa-5edc76ec99ca",
+          "name": "Joe Walsh",
+          "score": 76,
+          "disambiguation": "mandolin",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "8c9539ff-7008-484f-b83c-87f5821c9b1c",
+          "name": "Joe Walsh",
+          "score": 76,
+          "disambiguation": "Psyence",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "7f69157a-8153-4f49-9cd6-fd51044187b0",
+          "name": "Joe Walsh",
+          "score": 76,
+          "disambiguation": "Dignan Porch, guitar, vocals",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-johndenver": {
+      "status": "discography-review",
+      "mbid": "34e10b51-b5c6-4bc1-b70e-f05f141eda1e",
+      "aliases": [
+        "Denver, John",
+        "H.J. Deutschendorf, Jr.",
+        "Henry John Deutschendorf, Jr.",
+        "John Dennver"
+      ],
+      "countryCode": "US",
+      "originArea": "Roswell",
+      "genreCandidates": [
+        "country",
+        "country folk",
+        "folk",
+        "folk rock",
+        "pop",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "09cae38e-c609-30ea-8dae-3d230fe2f1a9",
+          "title": "The Flower That Shattered the Stone",
+          "date": "1990-09"
+        },
+        {
+          "mbid": "119cf9c2-3645-3be8-9d52-d4319e9a7cde",
+          "title": "Higher Ground",
+          "date": "1988"
+        },
+        {
+          "mbid": "1a278468-ff03-3a9c-8022-18a6d44b1a71",
+          "title": "Windsong",
+          "date": "1975-09-19"
+        },
+        {
+          "mbid": "21ddca31-84fb-33f8-8240-7320560569a4",
+          "title": "John Denver Sings",
+          "date": "1966"
+        },
+        {
+          "mbid": "2b77644e-7008-3a62-9e47-b9b19be2a019",
+          "title": "Christmas Like a Lullaby",
+          "date": "1990"
+        },
+        {
+          "mbid": "32153013-337a-3294-989b-815ece5df038",
+          "title": "Rocky Mountain Christmas",
+          "date": "1975"
+        },
+        {
+          "mbid": "381cedb2-1209-36a7-870c-178b077ea62c",
+          "title": "Seasons of the Heart",
+          "date": "1982-02"
+        },
+        {
+          "mbid": "39dbb14e-2433-3f30-8f8a-836c9a0aad03",
+          "title": "It's About Time",
+          "date": "1983"
+        },
+        {
+          "mbid": "4521cf9d-ee17-3aae-bf63-b266281b17a9",
+          "title": "Rhymes & Reasons",
+          "date": "1969"
+        },
+        {
+          "mbid": "4523c83b-1a17-48fe-adc3-f2e6dd8dab94",
+          "title": "A Christmas Together",
+          "date": "1979"
+        },
+        {
+          "mbid": "4a687734-ab84-3da5-af86-6085d43c1bc1",
+          "title": "Different Directions",
+          "date": "1991-09"
+        },
+        {
+          "mbid": "55a2f448-945f-3fa7-a41e-2078e1942dcb",
+          "title": "Farewell Andromeda",
+          "date": "1973"
+        },
+        {
+          "mbid": "6be05be8-707a-35a3-9b8d-7a23cb142083",
+          "title": "Some Days Are Diamonds",
+          "date": "1981-06"
+        },
+        {
+          "mbid": "6d2a70d5-1e9c-45a7-abe9-7c8882756521",
+          "title": "Stonehaven Sunrise",
+          "date": "1989"
+        },
+        {
+          "mbid": "7378d3cf-a3a9-3fe3-825b-70d6f0230250",
+          "title": "Poems, Prayers & Promises",
+          "date": "1971-05"
+        },
+        {
+          "mbid": "803db5a1-d92d-35bc-a74f-1847e8f403e4",
+          "title": "Rocky Mountain High",
+          "date": "1972"
+        },
+        {
+          "mbid": "83bb4546-1a12-3f30-80dd-bc40c1546545",
+          "title": "I Want to Live",
+          "date": "1977"
+        },
+        {
+          "mbid": "8728aa9d-8ae2-3d62-8af4-7645a5b29347",
+          "title": "Spirit",
+          "date": "1976"
+        },
+        {
+          "mbid": "8df06606-0103-3178-a851-f4066192afb5",
+          "title": "Earth Songs",
+          "date": "1990"
+        },
+        {
+          "mbid": "9119b3ef-0f80-487c-a8d5-37294fea4990",
+          "title": "Rare and Unreleased Volume 2",
+          "date": "2007"
+        },
+        {
+          "mbid": "a63017ad-b6a1-3fed-8d40-6d6a8bcd0cdb",
+          "title": "Love Again: Greatest and Latest",
+          "date": "1996"
+        },
+        {
+          "mbid": "bcce3444-239d-3214-b7a9-9a8fa5511d28",
+          "title": "Take Me to Tomorrow",
+          "date": "1970"
+        },
+        {
+          "mbid": "bd8e2bce-1fc2-3f7e-9289-14112092c573",
+          "title": "John Denver",
+          "date": "1979"
+        },
+        {
+          "mbid": "c8f37cf3-a26f-4587-a166-921c525b7ac5",
+          "title": "Back Home Again",
+          "date": "1974-06-15"
+        },
+        {
+          "mbid": "c99a2bd3-9527-372e-8529-b912aa44ff5b",
+          "title": "One World",
+          "date": "1986-06"
+        },
+        {
+          "mbid": "ce0f21fc-1696-323f-88a7-454d8bd6347c",
+          "title": "All Aboard!",
+          "date": "1997-08-26"
+        },
+        {
+          "mbid": "cff6fcad-60cf-3702-9676-1ea965c5fede",
+          "title": "Whose Garden Was This",
+          "date": "1970"
+        },
+        {
+          "mbid": "d8ce5ae5-3334-39f3-924b-6045d9f6e9d4",
+          "title": "Dreamland Express",
+          "date": "1985-06"
+        },
+        {
+          "mbid": "e9cdbdf8-2f66-39e0-b689-f861eb16251b",
+          "title": "Perhaps Love",
+          "date": "1981"
+        },
+        {
+          "mbid": "ea63d6c2-9c69-38a7-8a03-bb8608e5e84e",
+          "title": "Aerie",
+          "date": "1971-12"
+        },
+        {
+          "mbid": "eab5ae61-09c3-37d6-bbc7-f9b657b4eecf",
+          "title": "Autograph",
+          "date": "1980"
+        },
+        {
+          "mbid": "fee62f7e-9e06-438c-b400-da991f596f61",
+          "title": "The 2nd John Denver Radio Show",
+          "date": "1974"
+        }
+      ],
+      "studioAlbumCountCandidate": 32,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/34e10b51-b5c6-4bc1-b70e-f05f141eda1e"
+      ],
+      "retrievedAt": "2026-12-11T21:21:44.029Z"
+    },
+    "jamle-johnleehooker": {
+      "status": "discography-review",
+      "mbid": "b0122194-c49a-46a1-ade7-84d1d76bd8e9",
+      "aliases": [
+        "Birmingham Sam and his Magic Guitar",
+        "Delta John",
+        "Hooker",
+        "John Lee Booker",
+        "John Lee Hooker (as Johnny Williams)",
+        "Johnny Lee",
+        "Johnny Lee Hooker",
+        "Johnny Williams",
+        "Jonh Lee",
+        "Texas Slim",
+        "The Boogie Man"
+      ],
+      "countryCode": "US",
+      "originArea": "Coahoma County",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "classic blues",
+        "country blues",
+        "delta blues",
+        "electric blues",
+        "jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "06423920-401c-3632-a2c3-ef32fe8410d0",
+          "title": "Free Beer and Chicken",
+          "date": "1974"
+        },
+        {
+          "mbid": "0ef46c8c-527f-4408-bb8e-30e50e804c4d",
+          "title": "Jealous",
+          "date": "1986"
+        },
+        {
+          "mbid": "10ad6761-c24c-3226-b19e-58eff74e77d4",
+          "title": "Get Back Home in the U.S.A.",
+          "date": "1970"
+        },
+        {
+          "mbid": "11f1fcc8-2dc1-3a90-a390-ca922935d898",
+          "title": "Endless Boogie",
+          "date": "1971"
+        },
+        {
+          "mbid": "183589a1-e186-399d-a69d-ef0dec1aeaac",
+          "title": "Boom Boom",
+          "date": "1992-10-01"
+        },
+        {
+          "mbid": "1ac5ad6e-6a25-3d96-aa0c-201aa88cd3be",
+          "title": "Any Where / Any Time / Any Place",
+          "date": "1971"
+        },
+        {
+          "mbid": "1b530f28-3fa9-4647-92e8-afe681d27297",
+          "title": "Moanin' Blues",
+          "date": "1990"
+        },
+        {
+          "mbid": "2825de98-4b21-37f2-8cae-33c5967425b7",
+          "title": "Urban Blues",
+          "date": "1967"
+        },
+        {
+          "mbid": "2de52330-f003-310c-bc99-94438bf5a904",
+          "title": "The Healer",
+          "date": "1989"
+        },
+        {
+          "mbid": "2e6c6f00-57d8-350c-a114-93cfdd3e25f7",
+          "title": "Plays and Sings the Blues",
+          "date": "1961"
+        },
+        {
+          "mbid": "30bac55a-aff8-4d0a-8c45-d4aa949a0bc5",
+          "title": "Highway of Blues",
+          "date": "1959"
+        },
+        {
+          "mbid": "3696da78-996f-3db1-a725-66694b5de646",
+          "title": "Don’t Turn Me From Your Door",
+          "date": "1963-02"
+        },
+        {
+          "mbid": "45957655-34ff-3bdf-940a-e983fa4babb2",
+          "title": "Hard Times",
+          "date": "1997"
+        },
+        {
+          "mbid": "54d00a79-ef37-3f13-9a9f-9c8b9654b0b8",
+          "title": "The Folk Lore of John Lee Hooker",
+          "date": "1961"
+        },
+        {
+          "mbid": "57e12470-24f4-3732-9df7-37902d5c96ae",
+          "title": "The Big Soul of John Lee Hooker",
+          "date": "1963"
+        },
+        {
+          "mbid": "62c28d3c-6cc2-310f-ab00-5740e8240753",
+          "title": "The Country Blues of John Lee Hooker",
+          "date": "1959"
+        },
+        {
+          "mbid": "6d68de93-51fe-4107-8676-b003944cca27",
+          "title": "On Campus",
+          "date": "1963"
+        },
+        {
+          "mbid": "7046821f-5f86-4e5b-9958-d15964ee001f",
+          "title": "The Charcot Sessions",
+          "date": "2024"
+        },
+        {
+          "mbid": "704e1286-b985-36c9-879d-f92f76ee4ff7",
+          "title": "The Real Folk Blues",
+          "date": "1966"
+        },
+        {
+          "mbid": "71042907-1fe9-4bf5-b3f9-ad4997fd8c98",
+          "title": "I Wanna Dance All Night",
+          "date": "1970"
+        },
+        {
+          "mbid": "71e2c427-371a-3577-a00f-903b20242e45",
+          "title": "That’s My Story: John Lee Hooker Sings the Blues",
+          "date": "1960-05"
+        },
+        {
+          "mbid": "77a02f01-a52b-3f6e-88f5-5c6dd429317f",
+          "title": "Burnin’",
+          "date": "1962"
+        },
+        {
+          "mbid": "7a356422-3710-3682-b460-239c15ff61f4",
+          "title": "I Feel Good!",
+          "date": "1971"
+        },
+        {
+          "mbid": "8a2ef5b9-5069-4563-8ddb-393959fabf39",
+          "title": "Born in Mississippi, Raised Up in Tennessee",
+          "date": "1973"
+        },
+        {
+          "mbid": "8ba9b383-ae4e-4b6c-b402-6c945179485a",
+          "title": "On the Waterfront",
+          "date": "1970"
+        },
+        {
+          "mbid": "8f5b08da-9083-38c7-b141-f22f5b8e5df5",
+          "title": "Travelin’",
+          "date": "1960-08"
+        },
+        {
+          "mbid": "9a63b45f-773c-3f96-9f9a-c0c388130381",
+          "title": "Mr. Lucky",
+          "date": "1991"
+        },
+        {
+          "mbid": "a3c35527-aaab-4621-b66c-bbe821ca6acb",
+          "title": "I’m John Lee Hooker",
+          "date": "1959"
+        },
+        {
+          "mbid": "a610d4ca-3b0c-3333-b47d-0a8575a3e78e",
+          "title": "Hooker ’n Heat",
+          "date": "1971-01"
+        },
+        {
+          "mbid": "a8f9706c-b56c-44e9-8f88-e376605577c9",
+          "title": "Never Get Out of These Blues Alive",
+          "date": "1972"
+        },
+        {
+          "mbid": "aabfbbe3-645d-37ea-ba2c-71485faaac18",
+          "title": "Burning Hell",
+          "date": "1964"
+        },
+        {
+          "mbid": "ab839119-492f-4589-8ff7-e7ba712adf00",
+          "title": "The Great John Lee Hooker",
+          "date": "1963"
+        },
+        {
+          "mbid": "ac52123c-8b78-31ba-b151-7e0d6544ba4d",
+          "title": "Chill Out",
+          "date": "1995-02-20"
+        },
+        {
+          "mbid": "b549cb33-ca69-4348-8ec7-734a54bf45eb",
+          "title": "Black Cat Blues",
+          "date": "2018"
+        },
+        {
+          "mbid": "b8c0f495-559b-3ae3-8083-dec1e801a6e1",
+          "title": "Don’t Look Back",
+          "date": "1997-03-04"
+        },
+        {
+          "mbid": "c10027ca-4dc5-3fe4-a446-29ee3180da6d",
+          "title": "If You Miss ’Im… I Got ’Im",
+          "date": "1969"
+        },
+        {
+          "mbid": "ced7b302-4f1e-34bc-84ec-cb3d0ca91050",
+          "title": "John Lee Hooker Sings Blues",
+          "date": "1960"
+        },
+        {
+          "mbid": "d119fdb8-acd8-365e-885d-b7ac5ea139dc",
+          "title": "House of the Blues",
+          "date": "1959"
+        },
+        {
+          "mbid": "d170e2ba-3ac5-32bb-84de-a9b2ad70f5e8",
+          "title": "That's Where It's At!",
+          "date": "1969"
+        },
+        {
+          "mbid": "d5c843ce-dfbb-4883-a245-eeac185cb812",
+          "title": "John Lee Hooker",
+          "date": "1962"
+        },
+        {
+          "mbid": "dacbb87b-559b-3912-b137-d71a9b71b3fa",
+          "title": "Simply the Truth",
+          "date": "1969"
+        },
+        {
+          "mbid": "e4d9340c-a43f-3911-9d20-6b275ac7ec46",
+          "title": "It Serve You Right to Suffer",
+          "date": "1966-06"
+        },
+        {
+          "mbid": "f564e7d1-b683-3e4a-8880-91fa7bcbee09",
+          "title": "…and Seven Nights",
+          "date": "1966"
+        },
+        {
+          "mbid": "323bf4e9-0580-4da7-94f6-26e8fb924142",
+          "title": "The Night Of The Hook",
+          "date": "1986"
+        },
+        {
+          "mbid": "70bcea93-6219-4771-9875-3f56aade5fa2",
+          "title": "Together",
+          "date": "2007"
+        },
+        {
+          "mbid": "bc90d5b9-c0c2-4065-b36e-3c8f37217057",
+          "title": "Together",
+          "date": "1992"
+        }
+      ],
+      "studioAlbumCountCandidate": 46,
+      "debutYearCandidate": 1959,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b0122194-c49a-46a1-ade7-84d1d76bd8e9"
+      ],
+      "retrievedAt": "2026-12-11T21:22:01.868Z"
+    },
+    "jamle-johnlegend": {
+      "status": "discography-review",
+      "mbid": "75a72702-a5ef-4513-bca5-c5b944903546",
+      "aliases": [
+        "John Legend",
+        "John Roger Stephens",
+        "John Stephens",
+        "ジョン・レジェンド"
+      ],
+      "countryCode": "US",
+      "originArea": "Springfield",
+      "genreCandidates": [
+        "contemporary r&b",
+        "hip hop",
+        "neo soul",
+        "r&b",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "28541d9c-bbb8-47d9-8ac0-04b907bf09f6",
+          "title": "LEGEND (solo piano version)",
+          "date": "2023-02-08"
+        },
+        {
+          "mbid": "2bb517f2-5ac6-40c0-914f-4a909a2ff431",
+          "title": "A Legendary Christmas",
+          "date": "2018-10-26"
+        },
+        {
+          "mbid": "3d8b3f88-114d-34e5-abe1-0809563b78e4",
+          "title": "Evolver",
+          "date": "2008-10-22"
+        },
+        {
+          "mbid": "563d758b-aa16-4e35-8986-6d402ea3cef8",
+          "title": "Wake Up!",
+          "date": "2010-09-17"
+        },
+        {
+          "mbid": "56c54ef0-e424-452e-9094-13c7ca755f7b",
+          "title": "Love in the Future",
+          "date": "2013-08-30"
+        },
+        {
+          "mbid": "62bde254-fac5-4399-a73f-180163d17476",
+          "title": "Darkness and Light",
+          "date": "2016-12-02"
+        },
+        {
+          "mbid": "8686dcdd-e356-4adc-8706-7592b79ff6a1",
+          "title": "LEGEND",
+          "date": "2022-09-09"
+        },
+        {
+          "mbid": "886953dd-0ba1-4d47-ae08-5ce3f93c3f95",
+          "title": "The Duets (EP)",
+          "date": null
+        },
+        {
+          "mbid": "b8b72707-fe7f-4231-9081-cda4876d6705",
+          "title": "My Favorite Dream",
+          "date": "2024-08-30"
+        },
+        {
+          "mbid": "d33afbf3-2b26-45d6-8da3-6b0e832fb7c5",
+          "title": "Bigger Love",
+          "date": "2020-06-19"
+        },
+        {
+          "mbid": "d45faf6d-4e0e-31f2-ac5b-8eb762b00ee2",
+          "title": "Once Again",
+          "date": "2006-10-21"
+        },
+        {
+          "mbid": "dbef3d1e-5a5d-4571-b5b2-c5197f3436c4",
+          "title": "Muse",
+          "date": "2026-10-23"
+        },
+        {
+          "mbid": "fa6e1004-d4f8-3a12-9cdd-2c0ec0c7ea41",
+          "title": "Get Lifted",
+          "date": "2004-10-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/75a72702-a5ef-4513-bca5-c5b944903546"
+      ],
+      "retrievedAt": "2026-12-11T21:22:11.841Z"
+    },
+    "jamle-johnlennon": {
+      "status": "discography-review",
+      "mbid": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "aliases": [
+        "Booker Table and The Maitre D's",
+        "Dad",
+        "Dr. Dream",
+        "Dr. Winston O'Boogie",
+        "Dwarf McDougal",
+        "Dž.Lenons",
+        "Hon. John St. John Johnson",
+        "J. Lennon",
+        "Joel Nohnn",
+        "John Lennon",
+        "John O'Cean",
+        "John Winston Lennon",
+        "John Winston Ono Lennon",
+        "Kaptain Kundalini",
+        "Lennon",
+        "Lhennj Ono",
+        "Mel Torment",
+        "Musketeer Gripweed & The Third Troop",
+        "Rev. Fred Ghurkin",
+        "Winston Leg-Thigh",
+        "Джон",
+        "Джон Леннон",
+        "ジョン・レノン"
+      ],
+      "countryCode": "GB",
+      "originArea": "Liverpool",
+      "genreCandidates": [
+        "classic rock",
+        "experimental",
+        "pop",
+        "pop rock",
+        "rock",
+        "rock and roll",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "06b574d7-709e-43df-b057-d6e237438f5a",
+          "title": "The Lost Lennon Tapes, Volume 6",
+          "date": "2003"
+        },
+        {
+          "mbid": "06f0a2e8-b7e9-4e07-8e92-3b2aa8aa3683",
+          "title": "Archives Volume Two",
+          "date": "1988"
+        },
+        {
+          "mbid": "07902319-a055-4bb0-b749-16b84cbaf441",
+          "title": "Archives Volume One",
+          "date": "1988"
+        },
+        {
+          "mbid": "0adab95d-b36f-43d4-8bb2-63e47c768992",
+          "title": "Archives Volume Five",
+          "date": "1988"
+        },
+        {
+          "mbid": "15a14cc1-9bf5-3c7e-a6f4-65e11a4d069c",
+          "title": "The Dream Is Over",
+          "date": null
+        },
+        {
+          "mbid": "217ab169-0261-47a7-9215-bf9acfb3112d",
+          "title": "Archives Volume Eight",
+          "date": "1988"
+        },
+        {
+          "mbid": "316bd588-952e-34b0-aeff-b8fd43ef9cf8",
+          "title": "Rock ’n’ Roll",
+          "date": "1975-02-17"
+        },
+        {
+          "mbid": "378c85dd-9216-47be-8b67-d4e0e86c3386",
+          "title": "Mind Games Sessions",
+          "date": null
+        },
+        {
+          "mbid": "40aba913-346e-457c-a071-110927e70e42",
+          "title": "A Guitar's All Right John But You'll Never Earn Your Living By It",
+          "date": "1975"
+        },
+        {
+          "mbid": "4a7429ab-f98c-4775-a62b-9c78742a14fc",
+          "title": "Off The Walls (Summer Of 1974)",
+          "date": "1997"
+        },
+        {
+          "mbid": "4ea69767-a33d-45be-9724-24037a2c3dc9",
+          "title": "Holy Grails, Upgrades & Reconstructions Vol.1",
+          "date": "2017"
+        },
+        {
+          "mbid": "5e6f4d68-764a-4761-aa28-0046ff68e008",
+          "title": "Roots: John Lennon Sings the Great Rock & Roll Hits",
+          "date": "1998"
+        },
+        {
+          "mbid": "611a001d-dae3-390c-babf-bba33ee4ba31",
+          "title": "Mind Games",
+          "date": "1973-10-29"
+        },
+        {
+          "mbid": "6bb1fc37-e583-4032-99cb-9cd49b7d71d3",
+          "title": "The Lost Lennon Tapes, Volume 8",
+          "date": "2003"
+        },
+        {
+          "mbid": "754d6f62-0021-3e10-a6ad-dacd7c2920ff",
+          "title": "The Lost Sleepy Blind Lemon Lennon Album",
+          "date": "1990"
+        },
+        {
+          "mbid": "7611ba82-52e0-4250-a7ad-ec8f63da2482",
+          "title": "The Alternate Double Fantasy",
+          "date": "2005"
+        },
+        {
+          "mbid": "77554db5-8763-43a4-9cb5-3f7e948c1dc9",
+          "title": "Archives Volume Three",
+          "date": "1988"
+        },
+        {
+          "mbid": "790ec782-7344-366c-af67-4a427bcaf991",
+          "title": "Double Fantasy",
+          "date": "1980-11-17"
+        },
+        {
+          "mbid": "7ada40a7-d82e-435e-ba4d-367986101e6c",
+          "title": "The Lost Lennon Tapes, Volume 5",
+          "date": "2003"
+        },
+        {
+          "mbid": "7dc1c34b-64e6-4ee9-98b8-17f75c046279",
+          "title": "Archives Volume Seven",
+          "date": "1988"
+        },
+        {
+          "mbid": "7f23eaf1-eee3-445f-8fe4-a96364f2b8ca",
+          "title": "The Lost Lennon Tapes, Volume 7",
+          "date": "2003"
+        },
+        {
+          "mbid": "7fe39de8-b822-39d7-ad06-709dbeb83d26",
+          "title": "Absolute Elsewhere: The Ultimate Mind Games Anthology",
+          "date": "1997"
+        },
+        {
+          "mbid": "8562e97b-02a6-3fb6-9d4b-e792f823f110",
+          "title": "Studio Tracks, Volume 4",
+          "date": null
+        },
+        {
+          "mbid": "8bcbdc1e-f81c-4ea9-9ba1-bcf5dad24205",
+          "title": "The Lost Lennon Tapes Volume 10",
+          "date": "2003"
+        },
+        {
+          "mbid": "8be83468-4917-390d-82b6-d890f058cd22",
+          "title": "John Lennon/Plastic Ono Band",
+          "date": "1970-12-11"
+        },
+        {
+          "mbid": "907be9cd-a525-448e-969a-c07243367f2b",
+          "title": "Imagine: The Alternate Album",
+          "date": "1990"
+        },
+        {
+          "mbid": "9e51160b-c309-334a-84f9-80feb0112a8f",
+          "title": "Milk and Honey",
+          "date": "1984-01-19"
+        },
+        {
+          "mbid": "9ea6179c-075e-3784-b0e0-62813bd94723",
+          "title": "Wedding Album",
+          "date": "1969-10-20"
+        },
+        {
+          "mbid": "a9296e94-d5b2-3551-b4db-2ee896abc082",
+          "title": "The Lost Lennon Tapes, Volume 2",
+          "date": "1988"
+        },
+        {
+          "mbid": "ae59682d-3dfe-3a0c-b9e5-87623bd0ae6f",
+          "title": "Unfinished Music No. 2: Life With the Lions",
+          "date": "1969-05-26"
+        },
+        {
+          "mbid": "b7cb0753-b05f-35c7-bcc2-85e1c783bd0f",
+          "title": "Unfinished Music No. 1: Two Virgins",
+          "date": "1968-11-11"
+        },
+        {
+          "mbid": "bcdecb2d-630c-3ea0-8d88-a058301492df",
+          "title": "Free as a Bird: The Dakota Beatle Demos",
+          "date": "1996"
+        },
+        {
+          "mbid": "c4482f95-baa6-35ec-afad-4f18b898c9e9",
+          "title": "The Lost Lennon Tapes, Volume 1",
+          "date": "1988"
+        },
+        {
+          "mbid": "c69c25b8-9ea3-4eb8-a3ea-df6dfb2271f1",
+          "title": "Hushed Bells Over",
+          "date": null
+        },
+        {
+          "mbid": "c892c0e3-6ed0-4016-a1d2-8f28fb8d16b3",
+          "title": "Archives Volume Four",
+          "date": "1988"
+        },
+        {
+          "mbid": "cf90044e-b161-3cda-99c7-2390802023b9",
+          "title": "Walls and Bridges",
+          "date": "1974-09-26"
+        },
+        {
+          "mbid": "d7820aaa-17a9-4bd6-b6e3-af2dff75aa2c",
+          "title": "The Lost Lennon Tapes, Volume 9",
+          "date": "2003"
+        },
+        {
+          "mbid": "e5153705-e798-343c-aeaf-1777db763dd6",
+          "title": "Some Time in New York City",
+          "date": "1972-09-15"
+        },
+        {
+          "mbid": "f242f304-0f1f-33a5-81a2-7a965b30e3b5",
+          "title": "Imagine",
+          "date": "1971-09-09"
+        },
+        {
+          "mbid": "f69c57ab-3cc7-3991-bf76-8114eae6b463",
+          "title": "Imagine: All the Outtakes",
+          "date": "1994"
+        },
+        {
+          "mbid": "f6fc3f03-2fc6-3b16-9261-c2bea33633ec",
+          "title": "The Lost Lennon Tapes, Volume 4",
+          "date": "1988"
+        },
+        {
+          "mbid": "ff5b6cf6-d54d-32b9-990f-495f2ce2f7e9",
+          "title": "The Lost Lennon Tapes, Volume 3",
+          "date": "1988"
+        }
+      ],
+      "studioAlbumCountCandidate": 42,
+      "debutYearCandidate": 1968,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4d5447d7-c61c-4120-ba1b-d7f471d385b9"
+      ],
+      "retrievedAt": "2026-12-11T21:22:22.988Z"
+    },
+    "jamle-johnmayer": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "144ef525-85e9-40c3-8335-02c32d0861f3",
+          "name": "John Mayer",
+          "score": 100,
+          "disambiguation": "US singer‐songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "8a81edd9-6f62-4ac7-afee-17dc0fec5fe7",
+          "name": "John Mayer",
+          "score": 78,
+          "disambiguation": "violin, Indo‐jazz composer",
+          "country": "IN",
+          "type": "Person"
+        },
+        {
+          "mbid": "57771af7-6c52-4fb0-83cc-751005267567",
+          "name": "John Mayer",
+          "score": 71,
+          "disambiguation": "Australian(?)",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "939d132a-1029-4b7f-ae84-d6e263ef295f",
+          "name": "John Mayer",
+          "score": 71,
+          "disambiguation": "guitar, jazz",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "68090438-cd3d-4ec6-b0e6-522a7c03461d",
+          "name": "John Mayer",
+          "score": 71,
+          "disambiguation": "The Offspring",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "51097569-28a9-4915-9085-f42f6a4f01ac",
+          "name": "John Mayer",
+          "score": 71,
+          "disambiguation": "owner of Phoenix Records",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-johnmellencamp": {
+      "status": "discography-review",
+      "mbid": "0aad6b52-fd93-4ea4-9c5d-1f66e1bc9f0a",
+      "aliases": [
+        "John Cougar",
+        "John Cougar Mellencamp",
+        "John Couger",
+        "John Cugar Mellencamp",
+        "John J. Mellencamp",
+        "Johnny Cougar"
+      ],
+      "countryCode": "US",
+      "originArea": "Seymour",
+      "genreCandidates": [
+        "americana",
+        "aor",
+        "classic rock",
+        "contemporary folk",
+        "folk rock",
+        "hard rock",
+        "heartland rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "rock and roll",
+        "roots rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "093490bc-6210-32f1-8cd4-73fb04a3eea6",
+          "title": "Freedom's Road",
+          "date": "2007-01-23"
+        },
+        {
+          "mbid": "095baef0-19cd-330a-a9db-2fd3eece4a17",
+          "title": "Life, Death, Love and Freedom",
+          "date": "2008-07-15"
+        },
+        {
+          "mbid": "1edff386-3696-378a-a657-9a0c3dbf92b0",
+          "title": "Mr. Happy Go Lucky",
+          "date": "1996-09-10"
+        },
+        {
+          "mbid": "21144e5e-29af-4aab-951e-86bc00b91cf9",
+          "title": "On The Road With John Mellencamp",
+          "date": "2026-07-24"
+        },
+        {
+          "mbid": "2ee04d2a-fdf2-4474-958b-ee63689a9917",
+          "title": "Orpheus Descending",
+          "date": "2023-06-02"
+        },
+        {
+          "mbid": "340d76ef-aea4-348d-8c70-5c0a9109e2d1",
+          "title": "John Cougar",
+          "date": "1979"
+        },
+        {
+          "mbid": "38ac8424-79d9-3a18-8497-84a80f1f4f90",
+          "title": "Nothin’ Matters and What If It Did",
+          "date": "1980-09-15"
+        },
+        {
+          "mbid": "3aae74cd-90ce-4790-bebf-1078e7b88f98",
+          "title": "The 4th of July",
+          "date": "1992"
+        },
+        {
+          "mbid": "3bb25161-4c97-3d8e-a092-1a9a6d4915ef",
+          "title": "A Biography",
+          "date": "1978-03-06"
+        },
+        {
+          "mbid": "3fe5a460-8fed-3766-8046-569abc5e7e2c",
+          "title": "Uh‐Huh",
+          "date": "1983-08-07"
+        },
+        {
+          "mbid": "407f0cdd-b79f-47a1-8162-179eed8083ce",
+          "title": "Strictly a One‐Eyed Jack",
+          "date": "2022-01-21"
+        },
+        {
+          "mbid": "51727914-89bb-36af-bf2f-15e68e7ef0ab",
+          "title": "Human Wheels",
+          "date": "1993-09-07"
+        },
+        {
+          "mbid": "53bc159b-dd34-3486-a37d-e4f7a2b94991",
+          "title": "Scarecrow",
+          "date": "1985-09-05"
+        },
+        {
+          "mbid": "64b39e3e-05c1-4889-982f-0cffc8138e0e",
+          "title": "Sad Clowns & Hillbillies",
+          "date": "2017-04-17"
+        },
+        {
+          "mbid": "68fb3c0a-b13c-3097-9c58-4cbd50f6dd88",
+          "title": "Rough Harvest",
+          "date": "1999-08-17"
+        },
+        {
+          "mbid": "71c12ec1-dd3b-3f17-9ef0-b22076c84109",
+          "title": "Whenever We Wanted",
+          "date": "1991-10-08"
+        },
+        {
+          "mbid": "8b2fb702-fcbe-398b-8461-b9225a4cfe2e",
+          "title": "John Mellencamp",
+          "date": "1998-10-06"
+        },
+        {
+          "mbid": "9a10b99b-d597-42f8-9c89-e8a50a3e3cb0",
+          "title": "No Better Than This",
+          "date": "2010-08-17"
+        },
+        {
+          "mbid": "be0ed7b8-dbac-348e-9ab1-130dc7ea3fd5",
+          "title": "Cuttin’ Heads",
+          "date": "2001-10-16"
+        },
+        {
+          "mbid": "c1d9dcdd-1071-4164-a521-91bafcd74b5b",
+          "title": "Key West Intermezzo (I Saw You First)",
+          "date": "1996"
+        },
+        {
+          "mbid": "c3167403-1362-3a94-9c72-1d0697bcb541",
+          "title": "Trouble No More",
+          "date": "2003-06-03"
+        },
+        {
+          "mbid": "c52bda92-b2e9-3d42-baa0-32b4130090e6",
+          "title": "American Fool",
+          "date": "1982-04"
+        },
+        {
+          "mbid": "ca0d8539-4c0e-3ea1-9fa5-e8a9eafaae50",
+          "title": "Big Daddy",
+          "date": "1989-05-09"
+        },
+        {
+          "mbid": "cec564ae-1c88-3461-ad16-5e55ca6fefe0",
+          "title": "Dance Naked",
+          "date": "1994-06-21"
+        },
+        {
+          "mbid": "cee6fd05-70e9-3052-b8b0-b71a6d3d5a1c",
+          "title": "The Lonesome Jubilee",
+          "date": "1987-08-24"
+        },
+        {
+          "mbid": "eaf94733-d365-48ed-833f-126acd225238",
+          "title": "Plain Spoken",
+          "date": "2014-09-23"
+        },
+        {
+          "mbid": "f584f9e3-b8c0-3663-a78e-60438dedb79b",
+          "title": "Chestnut Street Incident",
+          "date": "1976"
+        },
+        {
+          "mbid": "f664cf65-5625-31bc-9e56-dacf78012ebf",
+          "title": "The Kid Inside",
+          "date": "1983-01-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 28,
+      "debutYearCandidate": 1976,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0aad6b52-fd93-4ea4-9c5d-1f66e1bc9f0a"
+      ],
+      "retrievedAt": "2026-12-11T21:22:30.961Z"
+    },
+    "jamle-johnprine": {
+      "status": "discography-review",
+      "mbid": "e86492c1-0376-4df0-8042-8ba058c83960",
+      "aliases": [
+        "John Edward Prine"
+      ],
+      "countryCode": "US",
+      "originArea": "Maywood",
+      "genreCandidates": [
+        "country",
+        "folk",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "034e6b4c-bc03-3e80-ac07-92a5f9d96cca",
+          "title": "Fair & Square",
+          "date": "2005-04-26"
+        },
+        {
+          "mbid": "05401b49-7761-4222-b30f-82545392df15",
+          "title": "An Irish Pipedream",
+          "date": "2005-11-11"
+        },
+        {
+          "mbid": "0578bc88-9a51-3ce6-97c2-1dc0686f49d7",
+          "title": "Lost Dogs and Mixed Blessings",
+          "date": "1995-04-04"
+        },
+        {
+          "mbid": "19f67871-5861-37b2-bacd-13ae2598bd8d",
+          "title": "Bruised Orange",
+          "date": "1978"
+        },
+        {
+          "mbid": "2ee8c1cc-5e27-32cd-9a32-50dfdff399f3",
+          "title": "The Missing Years",
+          "date": "1991-09-24"
+        },
+        {
+          "mbid": "39e2e75e-03b5-3428-a856-84c4c2c639a4",
+          "title": "Sweet Revenge",
+          "date": "1973"
+        },
+        {
+          "mbid": "3d857012-b9a4-3470-9201-0ffd61971956",
+          "title": "German Afternoons",
+          "date": "1986"
+        },
+        {
+          "mbid": "41714b68-b219-333d-8a7d-cf143d492984",
+          "title": "In Spite of Ourselves",
+          "date": "1999-09-14"
+        },
+        {
+          "mbid": "4791975e-2bc7-47af-a81a-575610d66a1e",
+          "title": "The 1970 Broadcast · 5th Peg Chicago & Studs Terkel",
+          "date": "2015"
+        },
+        {
+          "mbid": "5ca56847-be05-49af-a108-076ea00a8634",
+          "title": "The BBC Sessions (The Lost Broadcasts 1971 - 1973)",
+          "date": "2019"
+        },
+        {
+          "mbid": "68efcb98-7045-3b87-b8f2-6adc66047cf5",
+          "title": "Aimless Love",
+          "date": "1984"
+        },
+        {
+          "mbid": "8b5fb7f7-1cae-3bd5-855e-a66a2b1333fe",
+          "title": "Pink Cadillac",
+          "date": "1979"
+        },
+        {
+          "mbid": "9e2e5c18-2929-3b01-8d67-f23104bc4f99",
+          "title": "Storm Windows",
+          "date": "1980"
+        },
+        {
+          "mbid": "a13154a4-14a1-3344-ae14-3bea728ebe58",
+          "title": "John Prine",
+          "date": "1971"
+        },
+        {
+          "mbid": "a763b8fa-f8ee-3b73-b55c-5f2848a7898c",
+          "title": "Common Sense",
+          "date": "1975"
+        },
+        {
+          "mbid": "bea7aa7d-756c-347f-805a-1f278d1e6899",
+          "title": "Standard Songs for Average People",
+          "date": "2007-04-24"
+        },
+        {
+          "mbid": "c64b3b15-d8ff-4784-9818-077a9cf528d9",
+          "title": "The Tree of Forgiveness",
+          "date": "2018-04-13"
+        },
+        {
+          "mbid": "c6e9c788-a81e-3256-9496-423d3dec9e38",
+          "title": "Souvenirs",
+          "date": "2000-10-31"
+        },
+        {
+          "mbid": "de580260-83aa-4a3a-82cd-6d5180fe8d18",
+          "title": "For Better, or Worse",
+          "date": "2016-09-30"
+        },
+        {
+          "mbid": "ed3daa9c-4974-311d-9686-f5b0c547bffb",
+          "title": "Diamonds in the Rough",
+          "date": "1972"
+        },
+        {
+          "mbid": "f27afaa2-e2a7-3563-bbc9-44c2a64ec781",
+          "title": "A John Prine Christmas",
+          "date": "1993"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e86492c1-0376-4df0-8042-8ba058c83960"
+      ],
+      "retrievedAt": "2026-12-11T21:22:37.820Z"
+    },
+    "jamle-johnsummit": {
+      "status": "discography-review",
+      "mbid": "2547c5e3-314c-4332-981d-f18c902a4086",
+      "aliases": [
+        "John Schuster",
+        "John Walter Schuster"
+      ],
+      "countryCode": "US",
+      "originArea": null,
+      "genreCandidates": [
+        "dance",
+        "edm",
+        "house",
+        "progressive house"
+      ],
+      "albums": [
+        {
+          "mbid": "2b8b5c60-4d7b-488b-9a10-43948781aa98",
+          "title": "Comfort in Chaos",
+          "date": "2024-07-12"
+        },
+        {
+          "mbid": "324f381f-ebef-4003-8885-c06659395d8b",
+          "title": "CTRL ESCAPE",
+          "date": "2026-04-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2024,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2547c5e3-314c-4332-981d-f18c902a4086"
+      ],
+      "retrievedAt": "2026-12-11T21:22:47.588Z"
+    },
+    "jamle-johnwilliams": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "53b106e7-0cc6-42cc-ac95-ed8d30a3a98e",
+          "name": "John Williams",
+          "score": 100,
+          "disambiguation": "American score composer and conductor",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "8b8a38a9-a290-4560-84f6-3d4466e8d791",
+          "name": "John Williams",
+          "score": 82,
+          "disambiguation": "classical guitarist",
+          "country": "AU",
+          "type": "Person"
+        },
+        {
+          "mbid": "fb9719bf-c477-4223-b319-986eb4168a91",
+          "name": "John Williams",
+          "score": 65,
+          "disambiguation": "acoustic blues guitarist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "d08ce74d-f303-4311-9204-17805d494300",
+          "name": "John Williams",
+          "score": 63,
+          "disambiguation": "accordion and concertina player",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "37a38c8d-46b3-4f27-b106-90a71375a7c8",
+          "name": "John Williams",
+          "score": 63,
+          "disambiguation": "UK 60s psychedelic, lead vocalist of The Authentics",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "2e1ff295-7882-4fe1-ad60-26e6e102f878",
+          "name": "John Williams",
+          "score": 61,
+          "disambiguation": "countertenor",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "aec03c82-7e0f-41db-b624-640fb8e65d80",
+          "name": "John Williams",
+          "score": 61,
+          "disambiguation": "UK drum n bass DJ/producer aka Skyjack",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "cac3c47f-2f82-4964-878a-b027f259c390",
+          "name": "John Williams",
+          "score": 60,
+          "disambiguation": "funk & gospel musician, founder of Glass",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "df386fc6-666a-4a4b-ba94-c8fbe71bc85b",
+          "name": "John Williams",
+          "score": 60,
+          "disambiguation": "American jazz pianist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "eca10e3b-daf8-4ea1-a50d-be71afb5ab77",
+          "name": "John Williams",
+          "score": 60,
+          "disambiguation": "oboist",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-johnnycash": {
+      "status": "discography-review",
+      "mbid": "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
+      "aliases": [
+        "J. R. Cash",
+        "Johhny Cash",
+        "John R. Cash",
+        "Jonny Cash"
+      ],
+      "countryCode": "US",
+      "originArea": "Kingsland",
+      "genreCandidates": [
+        "americana",
+        "blues",
+        "classic country",
+        "country",
+        "country gospel",
+        "folk",
+        "gospel",
+        "outlaw country",
+        "rock and roll",
+        "rockabilly"
+      ],
+      "albums": [
+        {
+          "mbid": "00da4796-a49b-370f-8ac9-88cd90a4a5ac",
+          "title": "The Fabulous Johnny Cash",
+          "date": "1958-11"
+        },
+        {
+          "mbid": "0d29ae2e-afda-4b13-8295-68a65c60eb9e",
+          "title": "Country Boy",
+          "date": "1990"
+        },
+        {
+          "mbid": "113d91cf-f78b-35ba-98d1-840f9d2e44b7",
+          "title": "Classic Cash: Hall of Fame Series",
+          "date": "1988"
+        },
+        {
+          "mbid": "157409b1-9135-4a35-98b9-756c6d550ed1",
+          "title": "More Songs from Johnny’s Personal File",
+          "date": "2007"
+        },
+        {
+          "mbid": "19095126-f289-44ec-89f6-a559bceaff64",
+          "title": "The Junkie and the Juicehead Minus Me",
+          "date": "1974-09-01"
+        },
+        {
+          "mbid": "198fc609-4304-4f0a-94a3-e7a137320fc4",
+          "title": "The Rambler",
+          "date": "1977-07"
+        },
+        {
+          "mbid": "1b96ebf0-de98-31ff-9502-a5426c1e2a9c",
+          "title": "Johnny Cash Is Coming to Town",
+          "date": "1987-04-03"
+        },
+        {
+          "mbid": "1e2773f6-5e57-31dc-acda-3819a5774ff6",
+          "title": "The Sound of Johnny Cash",
+          "date": "1962-06-04"
+        },
+        {
+          "mbid": "1e896abe-d5d5-348b-ad6e-6c9068793dad",
+          "title": "From Sea to Shining Sea",
+          "date": "1968-01"
+        },
+        {
+          "mbid": "209054b9-2cb1-4a46-94b8-eaa5bfd265a2",
+          "title": "Believe in Him",
+          "date": "1986"
+        },
+        {
+          "mbid": "2191a882-8798-4d6d-8683-2d30ff9721d1",
+          "title": "I Walk the Line… Songs of Love",
+          "date": "2005-09-27"
+        },
+        {
+          "mbid": "2379d5a7-b5ec-445c-bf0f-bb76ae84dd0a",
+          "title": "The Lure of the Grand Canyon",
+          "date": "1961"
+        },
+        {
+          "mbid": "288b58ea-6b89-3dae-8428-2822fb15c7cb",
+          "title": "Johnny Cash With His Hot and Blue Guitar",
+          "date": "1957-10-11"
+        },
+        {
+          "mbid": "296922b7-fdd7-4e0f-b6d1-3d0c2e05b2a4",
+          "title": "Legends",
+          "date": "2012"
+        },
+        {
+          "mbid": "2d944e9c-46a5-4ca3-9714-a12943a231c8",
+          "title": "Countrypolitan Classics - Johnny Cash (100 Essential Tracks)",
+          "date": "2013-12-17"
+        },
+        {
+          "mbid": "2ec3dc56-82eb-439f-bc42-0ab6ddc80eb9",
+          "title": "A Believer Sings the Truth",
+          "date": "1979"
+        },
+        {
+          "mbid": "394beb31-b770-3d4e-a40d-7fa99b6f0d1a",
+          "title": "I Walk the Line",
+          "date": "1964-06"
+        },
+        {
+          "mbid": "458e8cad-8269-3961-a7e4-b63a075918b6",
+          "title": "Johnny Cash Sings Precious Memories",
+          "date": "1975-01"
+        },
+        {
+          "mbid": "46a247e5-4d60-3213-872a-b3345f8454e3",
+          "title": "Blood, Sweat and Tears",
+          "date": "1963-01-07"
+        },
+        {
+          "mbid": "4c301360-e5ef-3a4c-befc-1ef642de8b50",
+          "title": "Man in Black",
+          "date": "1971-05"
+        },
+        {
+          "mbid": "4c59b7f1-23e2-3f9b-9c98-74e35ea72996",
+          "title": "Johnny Cash Sings the Ballads of the True West",
+          "date": "1965"
+        },
+        {
+          "mbid": "4cc447fa-4649-4551-8fed-d7d2b4e14632",
+          "title": "American VI: Ain’t No Grave",
+          "date": "2010-02-22"
+        },
+        {
+          "mbid": "50031fc5-b480-368a-a7f2-a5db73fd3370",
+          "title": "Carryin’ On With Johnny Cash & June Carter",
+          "date": "1967"
+        },
+        {
+          "mbid": "5013fdcb-e87a-47bf-b313-103cd72a70f3",
+          "title": "Out Among the Stars",
+          "date": "2014-03-21"
+        },
+        {
+          "mbid": "50538762-7373-4818-9610-9f9d2e3fac82",
+          "title": "Christmas Album",
+          "date": "1996"
+        },
+        {
+          "mbid": "51d7fe2f-b616-302d-9274-ace06d99b5ae",
+          "title": "Class of ’55: Memphis Rock & Roll Homecoming",
+          "date": "1986"
+        },
+        {
+          "mbid": "5667e24d-6fa8-49f3-81ea-69d576836d7e",
+          "title": "All Aboard The Blue Train",
+          "date": "1963"
+        },
+        {
+          "mbid": "5b34c369-8d4e-4d6e-b887-ec23a0dd17e8",
+          "title": "Gone Girl",
+          "date": "1978-01-01"
+        },
+        {
+          "mbid": "5d783581-59e0-4453-8fc0-16680e9365e5",
+          "title": "Johnny Cash and His Woman",
+          "date": "1973"
+        },
+        {
+          "mbid": "6795e81e-69fd-3ff5-8521-57e8371e8bf4",
+          "title": "Country Christmas",
+          "date": "1991-09-20"
+        },
+        {
+          "mbid": "687df0ac-d420-4809-9bfc-ccd69363783a",
+          "title": "Hymns by Johnny Cash",
+          "date": "1959-05"
+        },
+        {
+          "mbid": "6f6628d3-1659-33b0-91ae-dd1ee6d24aa5",
+          "title": "The Johnny Cash Children’s Album",
+          "date": "1975-01"
+        },
+        {
+          "mbid": "7201df58-d4e8-37cc-ba0f-c448cc8bc578",
+          "title": "America: A 200-Year Salute in Story and Song",
+          "date": "1972"
+        },
+        {
+          "mbid": "7534d959-215f-42b8-b4db-9d66c39962e8",
+          "title": "Songwriter",
+          "date": "2024-06-28"
+        },
+        {
+          "mbid": "77fd27bd-ffed-3384-87ca-8191fe9e42cb",
+          "title": "The Christmas Spirit",
+          "date": "1963-11"
+        },
+        {
+          "mbid": "79620023-4a8e-3809-b103-37a37fc09dd9",
+          "title": "A Thing Called Love",
+          "date": "1972-04"
+        },
+        {
+          "mbid": "7c68f93d-f042-4fae-a4e7-7bcc027df3b6",
+          "title": "The Last Gunfighter Ballad",
+          "date": "1977-01"
+        },
+        {
+          "mbid": "7c7716a8-77b3-4d5b-9481-7b8d18e6db3c",
+          "title": "Sings with the BC Goodpasture Christian School",
+          "date": "1980"
+        },
+        {
+          "mbid": "7ee343b6-5c20-3776-8791-c3dc7a65e0fe",
+          "title": "Rockabilly Blues",
+          "date": "1980"
+        },
+        {
+          "mbid": "7fe38ba5-1e2a-3a14-81e5-cae7c8c9520d",
+          "title": "Look at Them Beans",
+          "date": "1975-09"
+        },
+        {
+          "mbid": "8546d6ff-c1da-32c8-8171-13a7bc287158",
+          "title": "Everybody Loves a Nut",
+          "date": "1966"
+        },
+        {
+          "mbid": "8708fa67-0ce2-351b-bfd7-84aa4e711b75",
+          "title": "Silver",
+          "date": "1979"
+        },
+        {
+          "mbid": "8fc2a449-90b5-3698-8dc9-de127b812b1d",
+          "title": "Bitter Tears: Ballads of the American Indian",
+          "date": "1964"
+        },
+        {
+          "mbid": "95f5ba76-f661-3eed-a954-42fa1d16ed71",
+          "title": "Songs of Our Soil",
+          "date": "1959-09"
+        },
+        {
+          "mbid": "96aba043-4897-3a86-a8b9-e23655b63722",
+          "title": "Boom Chicka Boom",
+          "date": "1989"
+        },
+        {
+          "mbid": "98cfdc81-c6d5-31be-a63c-ee3ec1a707ec",
+          "title": "Hello, I’m Johnny Cash",
+          "date": "1970-01"
+        },
+        {
+          "mbid": "98dd2686-39cc-31e9-9637-fa4e612e038e",
+          "title": "American III: Solitary Man",
+          "date": "2000-10-16"
+        },
+        {
+          "mbid": "9a8b2078-54db-34f2-bf5d-8dc42df3d896",
+          "title": "Unchained",
+          "date": "1996-11-05"
+        },
+        {
+          "mbid": "9b3f001a-682e-49d9-ab28-cfb23fc7ed5b",
+          "title": "The Adventures of Johnny Cash",
+          "date": "1982-08"
+        },
+        {
+          "mbid": "9e16b2a7-114c-3173-a49b-f67361712d33",
+          "title": "Happiness Is You",
+          "date": "1966"
+        },
+        {
+          "mbid": "a4e748bc-d200-3a3d-bd51-d366a0785a40",
+          "title": "American Recordings",
+          "date": "1994-04-26"
+        },
+        {
+          "mbid": "a7e836c8-88d8-3e70-a235-7d4529eb5304",
+          "title": "Ragged Old Flag",
+          "date": "1974-04-05"
+        },
+        {
+          "mbid": "ac7804d4-7c88-358b-b02e-98022495e51e",
+          "title": "Any Old Wind That Blows",
+          "date": "1973"
+        },
+        {
+          "mbid": "aca4ccc8-5d1b-361e-ab21-396b2c6d42d3",
+          "title": "American IV: The Man Comes Around",
+          "date": "2002-11-05"
+        },
+        {
+          "mbid": "acfb03c5-f8e2-43a7-b778-ced3af6dbca3",
+          "title": "The Johnny Cash Family Christmas",
+          "date": "2017"
+        },
+        {
+          "mbid": "ad4f68e8-59be-35e1-bc92-8d2b42068c5d",
+          "title": "Johnny 99",
+          "date": "1983"
+        },
+        {
+          "mbid": "b657899c-2f8e-3411-b794-6056a7bd44e0",
+          "title": "Ride This Train",
+          "date": "1960-08-01"
+        },
+        {
+          "mbid": "b7b44840-602a-3202-94ce-47f15f38e792",
+          "title": "Orange Blossom Special",
+          "date": "1965"
+        },
+        {
+          "mbid": "c2c96c62-f99a-39db-adb1-9b7114e033d1",
+          "title": "John R. Cash",
+          "date": "1975-03"
+        },
+        {
+          "mbid": "c6cc5722-1ef3-3e52-838a-91d5f44b584f",
+          "title": "I Would Like to See You Again",
+          "date": "1978-04"
+        },
+        {
+          "mbid": "c959dbbe-087f-3a1e-9dd0-6609fc9aded0",
+          "title": "Heroes",
+          "date": "1986"
+        },
+        {
+          "mbid": "d59b78ec-6507-3800-9028-05c8789d0471",
+          "title": "Water From the Wells of Home",
+          "date": "1988-05"
+        },
+        {
+          "mbid": "d7cbe9ab-098d-41c3-88a0-6de37dae0d12",
+          "title": "Classic Christmas",
+          "date": "1980"
+        },
+        {
+          "mbid": "de0ead03-22a3-3569-9c26-559dd9a059a0",
+          "title": "The Holy Land",
+          "date": "1969-01"
+        },
+        {
+          "mbid": "df7986b0-f387-3b08-9aa0-6c1d4b6bc451",
+          "title": "The Mystery of Life",
+          "date": "1991-09-29"
+        },
+        {
+          "mbid": "e0152bdc-48e3-4ace-a385-8ec8204844ba",
+          "title": "Rainbow",
+          "date": "1985"
+        },
+        {
+          "mbid": "eb598fe7-0281-3333-8dfb-8f1faaac6bcd",
+          "title": "My Mother’s Hymn Book",
+          "date": "2004-04-06"
+        },
+        {
+          "mbid": "ec0eeb48-6221-4571-8aec-90dfb148a879",
+          "title": "Blue Train",
+          "date": "1996"
+        },
+        {
+          "mbid": "f39282bd-ba09-4e8f-a39a-54b7f4baa9bd",
+          "title": "Keep on the Sunny Side",
+          "date": "1964"
+        },
+        {
+          "mbid": "f7753b55-3bd3-30a0-887f-0e186e1b7305",
+          "title": "Now, There Was a Song!",
+          "date": "1960"
+        },
+        {
+          "mbid": "f8572b9e-79b6-4803-86d8-6a6c8ca4a3e8",
+          "title": "Johnny Cash and the Royal Philharmonic Orchestra",
+          "date": "2020-11-13"
+        },
+        {
+          "mbid": "f884417a-4e14-341a-9913-b9399f3ab9a2",
+          "title": "The Baron",
+          "date": "1981"
+        },
+        {
+          "mbid": "fb232775-b189-3af3-bbcc-47aaf5da0e3f",
+          "title": "One Piece at a Time",
+          "date": "1976-05"
+        },
+        {
+          "mbid": "fc6b647d-8915-3578-9465-44be5408c5e6",
+          "title": "Hymns From the Heart",
+          "date": "1962-04-02"
+        },
+        {
+          "mbid": "fe01aaec-4a70-38cc-a173-e95c5d3a372b",
+          "title": "American V: A Hundred Highways",
+          "date": "2006-06-30"
+        },
+        {
+          "mbid": "ff2b99e8-52cb-4cfb-a988-b78d54e8ae65",
+          "title": "The Early Years",
+          "date": "2009-02-16"
+        },
+        {
+          "mbid": "2d93b3ce-c42b-45e3-9bb7-10fababc88c0",
+          "title": "I Shall Not Be Moved",
+          "date": "2013"
+        },
+        {
+          "mbid": "31548fc9-03d8-432a-8c39-5f4d91a50694",
+          "title": "1973-05-05: Ahmanson Theatre, Los Angeles, CA, USA",
+          "date": "2020"
+        },
+        {
+          "mbid": "3290bb2c-713d-4252-8fa2-9ac2e0407778",
+          "title": "Unsurpassed “American” Masters",
+          "date": "1995"
+        },
+        {
+          "mbid": "3c28445c-4252-4d23-8a76-e162576fbe64",
+          "title": "Complete Nashville Sessions 1969",
+          "date": "2021"
+        },
+        {
+          "mbid": "cc88c482-1802-4bdc-8f40-759224efbb50",
+          "title": "The One and Only",
+          "date": null
+        },
+        {
+          "mbid": "e5b2b505-7b4c-4a13-8caa-b1d105c08e39",
+          "title": "Songs From The Real America",
+          "date": "2009"
+        },
+        {
+          "mbid": "f1760962-403c-3ff8-bcd9-4378abc5ed00",
+          "title": "American Outtakes",
+          "date": null
+        },
+        {
+          "mbid": "fc192920-2f17-4779-82e1-d2bcc24d512f",
+          "title": "Deutschlandhalle • Berlin • Germany",
+          "date": "1975-09-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 84,
+      "debutYearCandidate": 1957,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d43d12a1-2dc9-4257-a2fd-0a3bb1081b86"
+      ],
+      "retrievedAt": "2026-12-11T21:23:29.117Z"
+    },
+    "jamle-jonasbrothers": {
+      "status": "discography-review",
+      "mbid": "6e019bc6-5c23-4935-94f0-4a896631d846",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Wyckoff",
+      "genreCandidates": [
+        "pop",
+        "pop rock",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "08214095-90f2-408c-912c-09aa9827586e",
+          "title": "Greetings from Your Hometown",
+          "date": "2025-08-08"
+        },
+        {
+          "mbid": "26058608-6189-4986-8f93-f6b50487a4e3",
+          "title": "The Album",
+          "date": "2023-05-12"
+        },
+        {
+          "mbid": "53727913-ab77-4894-9475-5cce747d6faf",
+          "title": "Lines, Vines and Trying Times",
+          "date": "2009-06-16"
+        },
+        {
+          "mbid": "814bf326-0e90-3a56-bbfc-98b36aefad98",
+          "title": "A Little Bit Longer",
+          "date": "2008-08-12"
+        },
+        {
+          "mbid": "ae73a96e-01fa-3ac2-8985-fbd955300be8",
+          "title": "Jonas Brothers",
+          "date": "2007-08-07"
+        },
+        {
+          "mbid": "afc7437c-ae97-3f3c-9360-b2ac1e151615",
+          "title": "It’s About Time",
+          "date": "2006-08-08"
+        },
+        {
+          "mbid": "e6f63f4a-951d-4e31-8f34-4e2e16757912",
+          "title": "Happiness Begins",
+          "date": "2019-06-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6e019bc6-5c23-4935-94f0-4a896631d846"
+      ],
+      "retrievedAt": "2026-12-11T21:23:38.985Z"
+    },
+    "jamle-jonimitchell": {
+      "status": "discography-review",
+      "mbid": "a6de8ef9-b1a1-4756-97aa-481bbb8a4069",
+      "aliases": [
+        "Joni Mitchell",
+        "Roberta Joan Anderson",
+        "Roberta Joan Mitchell",
+        "ジョニ・ミッチェル"
+      ],
+      "countryCode": "CA",
+      "originArea": "Fort Macleod",
+      "genreCandidates": [
+        "contemporary folk",
+        "folk",
+        "folk pop",
+        "folk rock",
+        "jazz",
+        "jazz pop",
+        "pop",
+        "rock",
+        "singer-songwriter",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "039f2ae4-36dd-3608-9103-67ce7f6c9288",
+          "title": "Hejira",
+          "date": "1976-11"
+        },
+        {
+          "mbid": "0e361dbc-ef9e-368f-bd09-eadd9949403c",
+          "title": "Dog Eat Dog",
+          "date": "1985-10"
+        },
+        {
+          "mbid": "169a1a7e-f91e-3b10-a136-d94eba6eee2e",
+          "title": "The Hissing of Summer Lawns",
+          "date": "1975-11"
+        },
+        {
+          "mbid": "2813f90b-2b06-472f-8fc5-2e967a67a109",
+          "title": "Carnegie Hall 1972 (The New York Broadcast)",
+          "date": "2020"
+        },
+        {
+          "mbid": "3b76abe2-fd30-4a5a-afdf-2f2eed2fe191",
+          "title": "BBC In Concert",
+          "date": "2004"
+        },
+        {
+          "mbid": "3bd19e28-698e-3b7e-a8ec-f872bf001651",
+          "title": "Court and Spark",
+          "date": "1974-01-17"
+        },
+        {
+          "mbid": "42d725fb-a8b7-388c-8866-3b02789af326",
+          "title": "Blue",
+          "date": "1971-06-22"
+        },
+        {
+          "mbid": "44c2e136-1f25-3497-bf10-cce444ed8003",
+          "title": "Turbulent Indigo",
+          "date": "1994-10-25"
+        },
+        {
+          "mbid": "6be55409-66a3-39a1-bab1-be3e1abb9f3e",
+          "title": "Taming the Tiger",
+          "date": "1998-09-28"
+        },
+        {
+          "mbid": "77460a4d-7800-3eac-9446-ba6fde5a8553",
+          "title": "Don Juan’s Reckless Daughter",
+          "date": "1977-12"
+        },
+        {
+          "mbid": "7755111c-36a7-396b-b1e7-d7aaea1fc051",
+          "title": "Shine",
+          "date": "2007-09-24"
+        },
+        {
+          "mbid": "946a077e-59c9-38eb-87c2-8770b0038873",
+          "title": "Travelogue",
+          "date": "2002-11-19"
+        },
+        {
+          "mbid": "a35cd15c-cb4f-3897-b282-acbf0c7b0236",
+          "title": "Ghosts",
+          "date": null
+        },
+        {
+          "mbid": "a3e128bc-eebc-4640-83a5-9d9d4c4bab10",
+          "title": "A Woman In The East (The 1983 Tokyo Broadcast)",
+          "date": "2015"
+        },
+        {
+          "mbid": "a5b7d474-4a69-31fc-86c9-c14eb6a1f963",
+          "title": "For the Roses",
+          "date": "1972-10"
+        },
+        {
+          "mbid": "a702faab-2459-45b1-922c-1bb92e13dde9",
+          "title": "Live at the Fez 1995",
+          "date": "1995"
+        },
+        {
+          "mbid": "a8579333-0a29-3f17-95e2-ec58d5c94a2d",
+          "title": "Mingus",
+          "date": "1979-06"
+        },
+        {
+          "mbid": "acf0a079-ce99-327e-b0fc-c325d64c643d",
+          "title": "Night Ride Home",
+          "date": "1991-03-05"
+        },
+        {
+          "mbid": "b04408f3-7a41-30f0-89c0-eba1efea3aae",
+          "title": "Ladies of the Canyon",
+          "date": "1970-04"
+        },
+        {
+          "mbid": "c81018ae-b141-4418-b716-19fef52b925f",
+          "title": "Comfort In Meloncholy (Music And Conversation)",
+          "date": "2016"
+        },
+        {
+          "mbid": "df5414f0-7a20-34fd-bd41-8cd862b9dfe2",
+          "title": "Chalk Mark in a Rain Storm",
+          "date": "1988"
+        },
+        {
+          "mbid": "e0f5f627-ce00-3ed1-a3d4-8e19440b7acf",
+          "title": "Clouds",
+          "date": "1969-05"
+        },
+        {
+          "mbid": "e4ef3a81-ca60-3dfe-84de-c858ce967f84",
+          "title": "Both Sides Now",
+          "date": "2000-02-08"
+        },
+        {
+          "mbid": "f8d2916c-b1ce-3918-9038-3f3dec7ec682",
+          "title": "Song to a Seagull",
+          "date": "1968-03"
+        },
+        {
+          "mbid": "fbd0f3a8-8f84-3ca6-bb89-47f4f1710ded",
+          "title": "Wild Things Run Fast",
+          "date": "1982-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 25,
+      "debutYearCandidate": 1968,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a6de8ef9-b1a1-4756-97aa-481bbb8a4069"
+      ],
+      "retrievedAt": "2026-12-11T21:23:52.323Z"
+    },
+    "jamle-joshgroban": {
+      "status": "discography-review",
+      "mbid": "12be5b16-915f-44bc-978a-8ddfab235b79",
+      "aliases": [
+        "Josh Groben",
+        "Joshua Winslow Groban",
+        "ジョシュ・グローバン"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "classical",
+        "classical crossover",
+        "easy listening",
+        "gospel",
+        "operatic pop",
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "238499c2-ef01-4e21-aa68-7018871cb9cc",
+          "title": "Stages",
+          "date": "2015-04-24"
+        },
+        {
+          "mbid": "4761a07d-acb6-3650-bf38-7f12cc774353",
+          "title": "Closer",
+          "date": "2003-08-11"
+        },
+        {
+          "mbid": "6adfa45c-64be-4592-b227-f2063706c534",
+          "title": "Illuminations",
+          "date": "2010-11-12"
+        },
+        {
+          "mbid": "6bd3bd9c-9b21-32cc-a61a-39c9c2deda66",
+          "title": "Josh Groban",
+          "date": "2001-11-10"
+        },
+        {
+          "mbid": "6df1c4e0-fa4a-4107-a108-37ac3fbb80e1",
+          "title": "All That Echoes",
+          "date": "2013-02-05"
+        },
+        {
+          "mbid": "994bfa60-f29f-4b35-9794-905f9781244a",
+          "title": "Gems",
+          "date": "2025-05-02"
+        },
+        {
+          "mbid": "c1769e67-c16c-3e99-8296-2754d8683867",
+          "title": "Noël",
+          "date": "2007-10-09"
+        },
+        {
+          "mbid": "cd432411-3559-4895-865d-eace303dc4fd",
+          "title": "The Worst Pies in London (2023 Broadway cast recording)",
+          "date": "2023-08-04"
+        },
+        {
+          "mbid": "d604e90c-7793-4da6-8569-790bed11f119",
+          "title": "Harmony",
+          "date": "2020-11-20"
+        },
+        {
+          "mbid": "e29719d9-8977-4353-8dca-63b30e9a2327",
+          "title": "Bridges",
+          "date": "2018-09-21"
+        },
+        {
+          "mbid": "f3d697ed-bd16-3c76-8e23-1c8e6d2a5247",
+          "title": "Awake",
+          "date": "2006-11-07"
+        },
+        {
+          "mbid": "f903427e-c247-40f6-b385-8a5e13987acd",
+          "title": "CINEMATIC",
+          "date": "2026-05-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/12be5b16-915f-44bc-978a-8ddfab235b79"
+      ],
+      "retrievedAt": "2026-12-11T21:24:02.319Z"
+    },
+    "jamle-journey": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "abd506e1-6f2b-4d6f-b937-92c267f6f88b",
+          "name": "Journey",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "a26ff336-32ef-4adc-a800-3581c9a517a9",
+          "name": "Journey",
+          "score": 69,
+          "disambiguation": "the trance project of Free-Spirit Records' founder Jay OM",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "a3f82a99-26cc-49da-9d81-6c2b3c53d654",
+          "name": "Journey",
+          "score": 67,
+          "disambiguation": "Soca",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "4d0a9084-841d-4777-8f90-b076e187836b",
+          "name": "Journey",
+          "score": 66,
+          "disambiguation": "Hip-hop",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-joydivision": {
+      "status": "discography-review",
+      "mbid": "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd",
+      "aliases": [
+        "ジョイ・ディヴィジョン",
+        "조이 디비전"
+      ],
+      "countryCode": "GB",
+      "originArea": "Salford",
+      "genreCandidates": [
+        "gothic rock",
+        "new wave",
+        "post-punk",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "42352def-1aab-3000-b548-895ebd869cb6",
+          "title": "Unknown Pleasures",
+          "date": "1979-06-15"
+        },
+        {
+          "mbid": "852f9715-24b3-37d5-b8a5-456f5e19b41e",
+          "title": "Closer",
+          "date": "1980-07-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 1979,
+      "latestYearCandidate": 1980,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9a58fda3-f4ed-4080-a3a5-f457aac9fcdd"
+      ],
+      "retrievedAt": "2026-12-11T21:24:17.487Z"
+    },
+    "jamle-judaspriest": {
+      "status": "discography-review",
+      "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349",
+      "aliases": [
+        "Iudas Sacerdos",
+        "Judus Prist",
+        "Џудас прист",
+        "Джудас Прийст",
+        "ג'ודס פריסט",
+        "דזשודאס פריסט",
+        "جوداس بريست",
+        "जुडास प्रीस्ट",
+        "জুডাস প্রিস্ট",
+        "જુડાસ પ્રિસ્ટ",
+        "జుడాస్ ప్రీస్",
+        "ಜುದಾಸ್ ಪ್ರೀಸ್ಟ್‌",
+        "จูดาสพรีสต์",
+        "ジューダス・プリースト",
+        "猶太祭司",
+        "주다스 프리스트"
+      ],
+      "countryCode": "GB",
+      "originArea": "Birmingham",
+      "genreCandidates": [
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "nwobhm",
+        "speed metal"
+      ],
+      "albums": [
+        {
+          "mbid": "04b8ba32-4b02-3f06-a533-f9938b70b925",
+          "title": "Sad Wings of Destiny",
+          "date": "1976"
+        },
+        {
+          "mbid": "13a24fdc-2fb4-3ca6-8304-0c2357f541de",
+          "title": "Jugulator",
+          "date": "1997-10-16"
+        },
+        {
+          "mbid": "14801eea-668c-3f50-bd59-b7c0bcbf3145",
+          "title": "Angel of Retribution",
+          "date": "2005-01-27"
+        },
+        {
+          "mbid": "19a085d1-21de-371d-8715-87779489154d",
+          "title": "Nostradamus",
+          "date": "2008-06-13"
+        },
+        {
+          "mbid": "21ec2311-2d78-4b60-9e4d-bbc696c1c2fa",
+          "title": "Invincible Shield",
+          "date": "2024-03-06"
+        },
+        {
+          "mbid": "289cd041-e5fb-4cbe-8a8c-608d95281bd4",
+          "title": "Redeemer of Souls",
+          "date": "2014-07-08"
+        },
+        {
+          "mbid": "2a295027-dccc-3ebf-8068-6b1defb47747",
+          "title": "Point of Entry",
+          "date": "1981-02-17"
+        },
+        {
+          "mbid": "384f9bb3-6437-386f-8f1e-ff7c1b772455",
+          "title": "Painkiller",
+          "date": "1990-09-03"
+        },
+        {
+          "mbid": "40f3885e-7158-3154-826d-676f2b79c6fb",
+          "title": "Screaming for Vengeance",
+          "date": "1982-07-17"
+        },
+        {
+          "mbid": "53cfffd1-c126-3156-9adc-ba32a735ad16",
+          "title": "Demolition",
+          "date": "2001-07-14"
+        },
+        {
+          "mbid": "5bd56af7-2bd6-392e-a815-b39354e3780d",
+          "title": "British Steel",
+          "date": "1980-04-14"
+        },
+        {
+          "mbid": "6742f103-624f-3759-8182-f88e5b9b36cf",
+          "title": "Killing Machine",
+          "date": "1978-10-09"
+        },
+        {
+          "mbid": "7ce1b3f3-4524-3db3-a228-5624bafec8e0",
+          "title": "Sin After Sin",
+          "date": "1977-04-08"
+        },
+        {
+          "mbid": "8f9f2743-6299-3d1a-9191-b42ac1f279e2",
+          "title": "Ram It Down",
+          "date": "1988-05-17"
+        },
+        {
+          "mbid": "9a88237d-083c-41a3-ba99-7451bdd78115",
+          "title": "Firepower",
+          "date": "2018-03-07"
+        },
+        {
+          "mbid": "a00ff762-f474-39f0-9fa2-b5e24db7fd97",
+          "title": "Defenders of the Faith",
+          "date": "1984-01-04"
+        },
+        {
+          "mbid": "a323f028-9a93-36af-ae53-c72c2d8fa3f2",
+          "title": "Rocka Rolla",
+          "date": "1974-08"
+        },
+        {
+          "mbid": "c035f09e-430c-3510-9a4d-7cb33dd56ed8",
+          "title": "Stained Class",
+          "date": "1978-02-10"
+        },
+        {
+          "mbid": "ca8ab259-1720-37ad-8bf3-31c067f0e4de",
+          "title": "Turbo",
+          "date": "1986-04-14"
+        },
+        {
+          "mbid": "de76a527-7ec6-4912-9a1b-3b46e7f3fb78",
+          "title": "Mudd Quake",
+          "date": "2015"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6b335658-22c8-485d-93de-0bc29a1d0349"
+      ],
+      "retrievedAt": "2026-12-11T21:24:50.071Z"
+    },
+    "jamle-juicewrld": {
+      "status": "discography-review",
+      "mbid": "4e4ebde4-0c56-4dec-844b-6c73adcdd92d",
+      "aliases": [
+        "Jarad Anthony Higgins",
+        "Jarad Higgins",
+        "Juice",
+        "Juice The Kidd",
+        "Juice WORLD",
+        "JuiceTheKidd"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "alternative hip hop",
+        "chicago drill",
+        "cloud rap",
+        "east coast hip hop",
+        "emo rap",
+        "hip hop",
+        "nightcore",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "2722933e-e925-4062-a4bd-bc4e42cfaa53",
+          "title": "Outsiders (Sessions)",
+          "date": null
+        },
+        {
+          "mbid": "404f27c9-e659-4a22-8ade-cd5814ecf067",
+          "title": "Juice WRLD Unreleased",
+          "date": "2019-07-17"
+        },
+        {
+          "mbid": "4e00f0bb-e8fe-499e-baa2-e8d62ec388f9",
+          "title": "Goodbye & Good Riddance (Sessions)",
+          "date": "2018"
+        },
+        {
+          "mbid": "4e228a6f-6ff6-4c54-a898-d4647ed3dec9",
+          "title": "Death Race For Love (Sessions)",
+          "date": "2019"
+        },
+        {
+          "mbid": "8bd7dded-24ea-488c-a3e3-3c7158ea12ee",
+          "title": "Goodbye & Good Riddance",
+          "date": "2018-05-23"
+        },
+        {
+          "mbid": "a77ca67d-a946-4582-b365-0fac3fa1bb10",
+          "title": "Legends Never Die",
+          "date": "2020-07-10"
+        },
+        {
+          "mbid": "bcc30c6a-85fb-4376-b300-1dbd93c9eba5",
+          "title": "Fighting Demons",
+          "date": "2021-12-10"
+        },
+        {
+          "mbid": "e856dbb8-18c3-45f5-abe3-0983c64372cc",
+          "title": "Death Race for Love",
+          "date": "2019-03-08"
+        },
+        {
+          "mbid": "f09e0208-e082-4dc7-8dc5-49d03c3d7ec9",
+          "title": "Outsiders",
+          "date": "2026-10-22"
+        },
+        {
+          "mbid": "f48c062a-639e-487c-b75c-87f382f2d26d",
+          "title": "The Party Never Ends",
+          "date": "2024-11-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4e4ebde4-0c56-4dec-844b-6c73adcdd92d"
+      ],
+      "retrievedAt": "2026-12-11T21:24:59.978Z"
+    },
+    "jamle-jungkook": {
+      "status": "discography-review",
+      "mbid": "23c8056b-ee13-4cfc-a772-2f5292e35bb5",
+      "aliases": [
+        "Jeon Jung-kook",
+        "Jung Kook",
+        "Jungkook",
+        "전정국",
+        "정국"
+      ],
+      "countryCode": "KR",
+      "originArea": "Busan",
+      "genreCandidates": [
+        "edm",
+        "k-pop",
+        "pop",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "e51c54ea-71d2-413a-9fbe-1be9389b0fa6",
+          "title": "GOLDEN",
+          "date": "2023-11-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 1,
+      "debutYearCandidate": 2023,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/23c8056b-ee13-4cfc-a772-2f5292e35bb5"
+      ],
+      "retrievedAt": "2026-12-11T21:25:09.910Z"
+    },
+    "jamle-justinbieber": {
+      "status": "discography-review",
+      "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+      "aliases": [
+        "Justin Beiber",
+        "Justin Bieber",
+        "Justin Bieber",
+        "Justin Bieber",
+        "Justin Drew Bieber",
+        "ジャスティン・ビーバー"
+      ],
+      "countryCode": "CA",
+      "originArea": "London",
+      "genreCandidates": [
+        "contemporary country",
+        "contemporary r&b",
+        "dance-pop",
+        "gospel",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "r&b",
+        "reggaeton",
+        "teen pop",
+        "tropical house"
+      ],
+      "albums": [
+        {
+          "mbid": "0f9d5103-dd09-4fcd-8fe1-223612668f09",
+          "title": "Justice",
+          "date": "2021-03-19"
+        },
+        {
+          "mbid": "2660de3c-56db-4bd1-bf99-e162c68e5712",
+          "title": "Purpose",
+          "date": "2015-11-12"
+        },
+        {
+          "mbid": "5708e8f4-71a5-4f47-9b30-d36a0e3bdc56",
+          "title": "Under the Mistletoe",
+          "date": "2011-11-01"
+        },
+        {
+          "mbid": "7f673bef-5e95-46a7-baa2-8f29df0624cf",
+          "title": "Changes",
+          "date": "2020-02-14"
+        },
+        {
+          "mbid": "97279f13-990a-44fe-b729-64e4613d6497",
+          "title": "SWAG II",
+          "date": "2025-09-05"
+        },
+        {
+          "mbid": "df46f245-7f62-4982-9d2c-e83d7be91cbf",
+          "title": "Believe",
+          "date": "2012-01-19"
+        },
+        {
+          "mbid": "eb68ecd6-fb1e-483a-9cda-b595fb4664a7",
+          "title": "My World 2.0",
+          "date": "2010-03-23"
+        },
+        {
+          "mbid": "fe9cce8b-2f9e-4016-b6cb-859d4d3d0d5d",
+          "title": "SWAG",
+          "date": "2025-07-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e0140a67-e4d1-4f13-8a01-364355bee46e"
+      ],
+      "retrievedAt": "2026-12-11T21:25:13.504Z"
+    },
+    "jamle-justintimberlake": {
+      "status": "discography-review",
+      "mbid": "596ffa74-3d08-44ef-b113-765d43d12738",
+      "aliases": [
+        "J. Timberlake",
+        "Justin \"TENNMAN\" Timberlake",
+        "Justin R. Timberlake",
+        "Justin Randall Timberlake",
+        "Justine Timberlake",
+        "Trousersnake",
+        "ジャスティン・ティンバーレイク"
+      ],
+      "countryCode": "US",
+      "originArea": "Memphis",
+      "genreCandidates": [
+        "boogie",
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "disco",
+        "electropop",
+        "hip hop",
+        "latin",
+        "neo soul",
+        "pop",
+        "r&b",
+        "soul",
+        "synth funk",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "00de8e96-b902-3d80-b980-1298937b0b2a",
+          "title": "FutureSex/LoveSounds",
+          "date": "2006-08"
+        },
+        {
+          "mbid": "424620c6-e416-3ce8-bfcc-d5c59952456d",
+          "title": "Justified",
+          "date": "2002-11-04"
+        },
+        {
+          "mbid": "7cc6c164-bd3d-4920-9342-9cb8cd87d8de",
+          "title": "The 20/20 Experience (2 of 2)",
+          "date": "2013-09-27"
+        },
+        {
+          "mbid": "82c8d464-7247-44e4-a10a-8a1cdb6d45c4",
+          "title": "Man of the Woods",
+          "date": "2018-01-29"
+        },
+        {
+          "mbid": "deae6fc2-a675-4f35-9565-d2aaea4872c7",
+          "title": "The 20/20 Experience",
+          "date": "2013-03-15"
+        },
+        {
+          "mbid": "e15f3cbb-9aab-47fa-8580-0c5e62e004fd",
+          "title": "Mr. Timberlake",
+          "date": null
+        },
+        {
+          "mbid": "eb3493b9-2ef7-47b6-a246-678fd499bd23",
+          "title": "Everything I Thought It Was",
+          "date": "2024-03-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/596ffa74-3d08-44ef-b113-765d43d12738"
+      ],
+      "retrievedAt": "2026-12-11T21:25:41.733Z"
     }
   }
 }
