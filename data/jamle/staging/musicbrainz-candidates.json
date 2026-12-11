@@ -20985,6 +20985,3038 @@
         "https://musicbrainz.org/artist/a56bd8f9-8ef8-4d63-89a4-794ed1360dd2"
       ],
       "retrievedAt": "2026-12-11T20:30:18.233Z"
+    },
+    "jamle-dannyelfman": {
+      "status": "discography-review",
+      "mbid": "5b24fbab-c58f-4c37-a59d-ab232e2d98c4",
+      "aliases": [
+        "D. Elfman",
+        "Dani Elfman",
+        "Daniel Elfman",
+        "Daniel Robert",
+        "Daniel Robert Elfman",
+        "Danni Elfman",
+        "Danny Elf Man",
+        "Danny Elffman",
+        "Danny Elfmain",
+        "Danny Elfman",
+        "Danny Elfmann",
+        "Danny Elfmen",
+        "Danny Elfmenn",
+        "Danny Elphman",
+        "Dany Elfman",
+        "Denny Elfman",
+        "Donny Elfman",
+        "Elfman",
+        "Robert Elfman"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "modern classical"
+      ],
+      "albums": [
+        {
+          "mbid": "1f3c80ac-bbce-45e4-84ac-7b53d4c4c01c",
+          "title": "Violin Concerto \"Eleven Eleven\" / Piano Quartet",
+          "date": "2019-03-22"
+        },
+        {
+          "mbid": "2a718e38-a3ca-4d27-b206-8daaeb6ceccb",
+          "title": "Danny Elfman: Violin Concerto \"Eleven Eleven\" / Adolphus Hailstork: Piano Concerto no. 1",
+          "date": "2023-03-10"
+        },
+        {
+          "mbid": "35ad34b5-3423-3745-a6eb-97655fdef5fc",
+          "title": "Serenada Schizophrana",
+          "date": "2006-10-03"
+        },
+        {
+          "mbid": "6c648b24-4e58-4f88-aa66-51f94dce0d3b",
+          "title": "Big Mess",
+          "date": "2021-06-11"
+        },
+        {
+          "mbid": "a7140319-9d29-3390-a28d-4ef0fb3f29a4",
+          "title": "So-Lo",
+          "date": "1984"
+        },
+        {
+          "mbid": "b4253b19-078c-4f3b-a2d0-55dd3f9a908b",
+          "title": "Cello Concerto & Film Music",
+          "date": "2026-11-20"
+        },
+        {
+          "mbid": "d7a014dd-70cf-4733-9327-1342909d1b03",
+          "title": "Percussion Concerto / Wunderkammer",
+          "date": "2024-05-17"
+        },
+        {
+          "mbid": "074b9037-0118-48d3-96a8-01be87b59502",
+          "title": "Beetlejuice CD Sampler",
+          "date": "2008"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5b24fbab-c58f-4c37-a59d-ab232e2d98c4"
+      ],
+      "retrievedAt": "2026-12-11T20:30:33.635Z"
+    },
+    "jamle-disturbed": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "4bb4e4e4-5f66-4509-98af-62dbb90c45c5",
+          "name": "Disturbed",
+          "score": 100,
+          "disambiguation": "USA metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "bcee4d7d-72e6-44d0-8361-2d3b92fb8de5",
+          "name": "Disturbed",
+          "score": 76,
+          "disambiguation": "1980s US thrash metal band from Minneapolis",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "7bd7bf68-505f-49a5-8642-50a87d096490",
+          "name": "Disturbed",
+          "score": 75,
+          "disambiguation": "Hard House",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "448579df-6b71-4c98-a8ba-5f8be40f2b90",
+          "name": "Disturbed",
+          "score": 74,
+          "disambiguation": "70s UK punk band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "f3018a14-7a61-49d6-830a-7e088912dee3",
+          "name": "Disturbed",
+          "score": 74,
+          "disambiguation": "DNB",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "dc75517c-d268-486d-bd5b-0eaff34eeef9",
+          "name": "Disturbed",
+          "score": 74,
+          "disambiguation": "video game arranger Mark Dillon",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-dizzygillespie": {
+      "status": "discography-review",
+      "mbid": "e9ba8ccb-505f-4e5c-b909-65998d0d35b5",
+      "aliases": [
+        "B. Bopstein",
+        "Diz",
+        "Dizzie Gilespie",
+        "Dizzie Gillespie",
+        "Dizzy",
+        "Dizzy Gilespy",
+        "Dizzy Gillepsie",
+        "Dizzy Gillespie's Big 4",
+        "Gabriel",
+        "Hen Gates",
+        "J. Burk",
+        "J.B. Gillespie",
+        "John Berks",
+        "John Birks",
+        "John Birks Gillespie",
+        "John Burk",
+        "John Gillespie",
+        "John Kildare",
+        "John “Dizzy” Gillespie",
+        "“Izzy” Goldberg",
+        "ディジー・ガレスピー"
+      ],
+      "countryCode": "US",
+      "originArea": "Cheraw",
+      "genreCandidates": [
+        "afro-cuban jazz",
+        "bebop",
+        "big band",
+        "jazz",
+        "jazz-funk",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "02a37803-18ba-4f38-9f88-bbb5be6a8338",
+          "title": "A Jazz Hour With Dizzy Gillespie",
+          "date": "1992"
+        },
+        {
+          "mbid": "0438b56e-35c9-43be-ae9d-9f2cbd9eb1bf",
+          "title": "Gillespiana",
+          "date": "1960"
+        },
+        {
+          "mbid": "04ec0d22-5ef8-47a1-98e0-a7da8f5f76e4",
+          "title": "The Trumpet Kings Meet Joe Turner",
+          "date": "1975-04"
+        },
+        {
+          "mbid": "069a4693-1752-36da-9707-d98b47a57146",
+          "title": "Bird and Diz",
+          "date": "1952"
+        },
+        {
+          "mbid": "06aa2858-c049-4187-9f16-fb92ece42004",
+          "title": "The Source",
+          "date": "1981"
+        },
+        {
+          "mbid": "0762b35a-9a27-4116-852c-6c08c5a652ce",
+          "title": "Oop-Pop-A-Da",
+          "date": "1988"
+        },
+        {
+          "mbid": "07ace679-45ee-3e42-b7a7-bedde65341b7",
+          "title": "Roy and Diz",
+          "date": "1994"
+        },
+        {
+          "mbid": "095878f4-58ac-43f4-93ae-92a1e6588d8d",
+          "title": "Modern Jazz Trumpets",
+          "date": "1951"
+        },
+        {
+          "mbid": "13d7b002-0a84-4080-a1db-4bf17a3dba31",
+          "title": "Shaw 'Nuff",
+          "date": "1988"
+        },
+        {
+          "mbid": "1490f2f2-3b75-4edd-918c-5089c9e4d9f8",
+          "title": "Jazz Tribune Nr 2 Dizzy Gillespie (1946-1949) CD2",
+          "date": "1992"
+        },
+        {
+          "mbid": "14f0b7f3-d78e-4bee-a8b5-ebec75dad47d",
+          "title": "Dizzy Goes Hollywood",
+          "date": "1964"
+        },
+        {
+          "mbid": "17a4ab83-ee2c-4f74-a1f0-b7ffc3037f70",
+          "title": "Jazz Maturity... Where It's Coming From",
+          "date": "1978"
+        },
+        {
+          "mbid": "185961f7-dc9c-46b8-b397-06c03fb130e7",
+          "title": "The Bop Session",
+          "date": "1995-11-18"
+        },
+        {
+          "mbid": "1973468b-7432-3719-880c-7ddec16b989f",
+          "title": "Bird Songs",
+          "date": "1997"
+        },
+        {
+          "mbid": "19f3ecb4-eef6-418c-8c01-da2c90ecf7c7",
+          "title": "Sonny Side Up",
+          "date": "1959"
+        },
+        {
+          "mbid": "1a093bc7-4cf8-4170-9184-41d02f8cd033",
+          "title": "Dizzy Gillespie",
+          "date": "1952"
+        },
+        {
+          "mbid": "1cd06a7a-5705-416c-8f4f-15533e28e7f9",
+          "title": "Jazz Recital",
+          "date": "1955"
+        },
+        {
+          "mbid": "1dcfc813-8cf5-4e6d-898e-fd3f8f8b0622",
+          "title": "Dizzy, Volume I",
+          "date": "1952"
+        },
+        {
+          "mbid": "1e973372-6910-3bb9-b78f-de19a1e662c2",
+          "title": "The Real Thing",
+          "date": "1970"
+        },
+        {
+          "mbid": "1ef147a7-bc98-4574-8f7d-a90554d15a66",
+          "title": "Live",
+          "date": "1982"
+        },
+        {
+          "mbid": "2008e225-ca63-42e1-bb1d-d88c4620c8f5",
+          "title": "Dizzy Gilespie With Gil Fuller, The Monterey Jazz Festival Orchestra",
+          "date": "1992"
+        },
+        {
+          "mbid": "24d442d8-71c8-3bf6-9193-df95a3fd3a8e",
+          "title": "Oscar Peterson & Dizzy Gillespie",
+          "date": "1987-07-05"
+        },
+        {
+          "mbid": "26fe2673-8e7f-4d11-a0be-9487c7cd95f4",
+          "title": "Show Time",
+          "date": "1988"
+        },
+        {
+          "mbid": "27ec0525-9a3d-4ac4-94a0-2c0b837b7a94",
+          "title": "Soul & Salvation",
+          "date": "1969"
+        },
+        {
+          "mbid": "2ce6dc4f-d4f0-404f-b91e-9f222228e28b",
+          "title": "Con Alma",
+          "date": "1994"
+        },
+        {
+          "mbid": "2ed04b6e-a682-383f-9ce9-12e36e41f381",
+          "title": "Dizzy's Big 4",
+          "date": "1990"
+        },
+        {
+          "mbid": "2f25d193-ba93-3d72-94c1-5d99c2a97ccb",
+          "title": "To a Finland Station",
+          "date": "1983"
+        },
+        {
+          "mbid": "30be9901-50ec-4dc1-bf55-a57e884774bb",
+          "title": "Dizzy Gillespie Meets Phil Woods Quintet",
+          "date": "1987"
+        },
+        {
+          "mbid": "325ea65b-9d6f-38aa-882b-89392069789d",
+          "title": "Free Ride",
+          "date": "1977"
+        },
+        {
+          "mbid": "34bdd2eb-8dc7-31fe-8753-98ff96450f0a",
+          "title": "For Musicians Only",
+          "date": "1957"
+        },
+        {
+          "mbid": "39f9450c-1dd6-4e99-b6c0-0f1fde5ed5c7",
+          "title": "The Dizzy Gillespie Story",
+          "date": "1957"
+        },
+        {
+          "mbid": "3aa5ead6-19c8-44fd-8bad-d33b9684e443",
+          "title": "Dizzy Gillespie In Paris, Volume 1",
+          "date": "1995"
+        },
+        {
+          "mbid": "41142a00-224e-4dd5-88a5-4c44c7cafd7f",
+          "title": "Cool Breeze",
+          "date": "2000"
+        },
+        {
+          "mbid": "415d7b60-41eb-3ead-a7d7-cbb148742268",
+          "title": "Duets",
+          "date": "1958"
+        },
+        {
+          "mbid": "428c96bd-10b2-4bbb-ad7a-564bdfda4617",
+          "title": "Dizzy in Greece",
+          "date": "1957"
+        },
+        {
+          "mbid": "477e11b4-c449-3fcb-b7f4-ea72095ba44c",
+          "title": "Something Old, Something New",
+          "date": "1998"
+        },
+        {
+          "mbid": "4de4fd1b-502b-3bb9-9010-778f499f5fc7",
+          "title": "The Gifted Ones",
+          "date": "1979"
+        },
+        {
+          "mbid": "4e7b8621-ae76-4c0f-9e68-b55afcf2a5a9",
+          "title": "New Wave",
+          "date": "1963-03"
+        },
+        {
+          "mbid": "55e853a9-768d-43ae-9ac6-cae93cbbf7d9",
+          "title": "Sweet Stuff",
+          "date": "2001"
+        },
+        {
+          "mbid": "5a37b69d-f60c-4e46-9af1-9366617a940b",
+          "title": "Closer to the Source",
+          "date": "1998"
+        },
+        {
+          "mbid": "5e8400bd-09da-4b29-9731-04f60cc1464f",
+          "title": "I Grandi Del Jazz - Dizzie Gillespie - Ultimate Dizzy Gillespie",
+          "date": "2002"
+        },
+        {
+          "mbid": "5f138074-8687-3a11-8ec3-f9d3f6e44da6",
+          "title": "Lady Be Good",
+          "date": "1994-05-23"
+        },
+        {
+          "mbid": "605be763-5c70-40a0-8f1f-760392b02b1b",
+          "title": "Portrait of Jenny",
+          "date": "1970"
+        },
+        {
+          "mbid": "6894074f-414f-46d7-af81-32666f289100",
+          "title": "Swings",
+          "date": "1999"
+        },
+        {
+          "mbid": "6ab6d193-d4c4-4e8d-b3c8-0c2961a1b3e4",
+          "title": "Cornucopia",
+          "date": "1970"
+        },
+        {
+          "mbid": "6bd9b719-4dae-4d26-96e5-283e4f352663",
+          "title": "Dizzy Gillespie Plays in Paris",
+          "date": "1953"
+        },
+        {
+          "mbid": "6c6b7a7c-e467-325d-b49b-c23cae0ac5fc",
+          "title": "Have Trumpet, Will Excite!",
+          "date": "1959"
+        },
+        {
+          "mbid": "705118ea-1ad0-32f8-85f7-927a5fa9c1b8",
+          "title": "Afro-Cuban Jazz Moods",
+          "date": "1976"
+        },
+        {
+          "mbid": "73fd61a1-ab59-4ef8-b018-6ff19145024b",
+          "title": "Jazz Creations of Dizzy Gillespie",
+          "date": "1956"
+        },
+        {
+          "mbid": "75df359d-8766-41cf-9aa5-aec6cf3a03bc",
+          "title": "Dizzy at Home and Abroad",
+          "date": "1957"
+        },
+        {
+          "mbid": "76086feb-5cb3-4af2-821d-778cf81623dd",
+          "title": "The Alternate Blues",
+          "date": "1982"
+        },
+        {
+          "mbid": "7710b610-20aa-3458-8b27-14fee6480707",
+          "title": "Hot House",
+          "date": "1994"
+        },
+        {
+          "mbid": "792ee7d5-7b77-4502-9998-63c0e22c547d",
+          "title": "The Trumpet Kings",
+          "date": "1956"
+        },
+        {
+          "mbid": "80da7361-9615-4e07-b30e-2f6b54f46f98",
+          "title": "Tour de Force",
+          "date": "1957"
+        },
+        {
+          "mbid": "810e0bfb-f502-3ad0-a345-e25eb4ac140e",
+          "title": "Diz and Getz",
+          "date": "1955"
+        },
+        {
+          "mbid": "869fcb30-9f17-3065-ba03-8fcc77ab15ab",
+          "title": "New Faces",
+          "date": "1985"
+        },
+        {
+          "mbid": "887fd004-b11a-31af-a77f-2ce39c573966",
+          "title": "The Symphony Sessions: August 25th, 1989",
+          "date": "1989"
+        },
+        {
+          "mbid": "88bb0b69-c1fe-3b36-9d48-b179a05e212e",
+          "title": "Dizzy Gillespie & The Double Six of Paris",
+          "date": "1963"
+        },
+        {
+          "mbid": "8a5a5fcf-9b1f-4c1a-a5d1-56bddae9b242",
+          "title": "Roy & Diz",
+          "date": "1955"
+        },
+        {
+          "mbid": "8bdc36fb-a81b-4efe-a166-b8256058a11f",
+          "title": "Dizzy Gillespie's Big Band Jazz",
+          "date": "1957"
+        },
+        {
+          "mbid": "8e67e0f4-b8ef-4576-95b3-63443dac93df",
+          "title": "Jazz At The Philharmonic - The Challenges 1954",
+          "date": "1983"
+        },
+        {
+          "mbid": "8ede04ec-e6eb-4fd9-8fa4-4e02a04f95f2",
+          "title": "Hot Vs. Cool (A Battle of Jazz)",
+          "date": "1952"
+        },
+        {
+          "mbid": "9526704a-de72-366f-a025-2ebf84394c6a",
+          "title": "Benny Carter, Dizzy Gillespie, Inc.",
+          "date": "1992-02-21"
+        },
+        {
+          "mbid": "989d5915-8822-36ee-98ca-038594a65e44",
+          "title": "The Champ",
+          "date": "1956"
+        },
+        {
+          "mbid": "9c1e4880-442b-4bcd-a836-29d29720db00",
+          "title": "Dizzy Over Paris",
+          "date": "1953"
+        },
+        {
+          "mbid": "9f4d1225-204a-460b-8b94-6b842f8b5051",
+          "title": "World Statesman",
+          "date": "1956"
+        },
+        {
+          "mbid": "a01fb9ad-cc22-3cdf-aedc-60abc9a4a3c5",
+          "title": "Bahiana",
+          "date": "1976"
+        },
+        {
+          "mbid": "a2234bab-81d6-4846-b19b-43642a643d09",
+          "title": "Groovin' High",
+          "date": "1994"
+        },
+        {
+          "mbid": "a290825f-e322-44ac-9659-a6a843acdd7c",
+          "title": "Bird - Diz - Bud - Max",
+          "date": "1953"
+        },
+        {
+          "mbid": "a48340c0-0df6-37dd-badb-15e986038221",
+          "title": "Jambo Caribe",
+          "date": "1964"
+        },
+        {
+          "mbid": "a8939008-4ca2-4865-906d-7eaebc40a886",
+          "title": "Dizzy Gillespie and Stuff Smith",
+          "date": "1957"
+        },
+        {
+          "mbid": "a9a59c78-caae-30df-b264-4875c76bec50",
+          "title": "Jazz Studies: The Best of the Perception Years",
+          "date": "2001-05-14"
+        },
+        {
+          "mbid": "acc76aad-2aa2-4b17-9732-5599d65d1e2f",
+          "title": "Gil Fuller & The Monterey Jazz Festival Orchestra Featuring Dizzy Gillespie",
+          "date": "1965"
+        },
+        {
+          "mbid": "af3b6f1b-4739-4aa2-acad-866dc30fe8d7",
+          "title": "Blow That Horn! Dizzy Gillespie, Vol. 1",
+          "date": "1954"
+        },
+        {
+          "mbid": "b32f881e-d62a-460e-9b28-87770b4e48d5",
+          "title": "The Great Dizzy Gillespie",
+          "date": "1965"
+        },
+        {
+          "mbid": "b3fd63bb-e2fd-406f-a265-7218faa04bd5",
+          "title": "It's My Way",
+          "date": "1969"
+        },
+        {
+          "mbid": "b50f73e4-54d4-4bbf-abe0-04805b446438",
+          "title": "Dizzy, Volume 2",
+          "date": "1952"
+        },
+        {
+          "mbid": "b61c49f7-93ce-4b7b-9881-199a785210c3",
+          "title": "Dizzy Gillespie And The Mitchell-Ruff Duo",
+          "date": "1993"
+        },
+        {
+          "mbid": "b7b5ecfe-b8a3-42cf-92dd-9bd49b1e51b4",
+          "title": "Red Norvo's Fabulous Jam Session",
+          "date": "1951"
+        },
+        {
+          "mbid": "b80c9e1d-f77b-4b4f-8f5e-191d64ae5029",
+          "title": "Jazz Tribune Nr 2 Dizzy Gillespie (1946-1949) CD1",
+          "date": "1992"
+        },
+        {
+          "mbid": "c1d01f68-ad63-418b-a8fa-27938c73b858",
+          "title": "The Roots of Jazz/ Dizzy Gillespie",
+          "date": "1997"
+        },
+        {
+          "mbid": "c45f51f3-9a17-4436-b8fc-77e91076d787",
+          "title": "New Jazz Sounds",
+          "date": "1955"
+        },
+        {
+          "mbid": "c722b15c-afa1-487d-8f93-023765b8638e",
+          "title": "Dizzy and Strings",
+          "date": "1955"
+        },
+        {
+          "mbid": "caba770e-13ac-48b2-9eff-0e4b0621505d",
+          "title": "Giants",
+          "date": "1971"
+        },
+        {
+          "mbid": "cce4d59d-68b1-4884-a1e7-063abfffdd3e",
+          "title": "Perceptions",
+          "date": "1961"
+        },
+        {
+          "mbid": "d89a195a-c167-4d23-a15c-2b60a7aebdaf",
+          "title": "Dizzy Gillespie Plays & Johnny Richards Conducts",
+          "date": "1950"
+        },
+        {
+          "mbid": "dbfdc6bb-35b0-4def-916f-8d8b0b37294c",
+          "title": "The Melody Lingers On",
+          "date": "1966"
+        },
+        {
+          "mbid": "e4064d60-9811-4ddd-8927-9f12a4197ffa",
+          "title": "Endlessly",
+          "date": "1988"
+        },
+        {
+          "mbid": "e5fb739f-f465-4ca6-86fc-e9c6d4f9554c",
+          "title": "Good Bait",
+          "date": "2000"
+        },
+        {
+          "mbid": "e647b0b3-be29-4b2b-b5c7-9224d1cc395c",
+          "title": "Soul Mates",
+          "date": "1966"
+        },
+        {
+          "mbid": "e825ca92-48a2-4ce0-bf02-4b8e923e6456",
+          "title": "Rhythmstick",
+          "date": "1991"
+        },
+        {
+          "mbid": "ea3fb3b4-a1e3-4a93-a320-a5efce4eff33",
+          "title": "Horn of Plenty",
+          "date": "1953"
+        },
+        {
+          "mbid": "edc1fa94-55a7-4106-9ac8-d7667a31e015",
+          "title": "Manteca",
+          "date": "1996"
+        },
+        {
+          "mbid": "f127d4c2-e8d0-4735-8a23-578b272a8f15",
+          "title": "Dizzy Gillespie, Vol. 2",
+          "date": "1952"
+        },
+        {
+          "mbid": "f349df88-5bdf-4735-aba1-337e4cb52f09",
+          "title": "Dizzy Gillespie and His All-Stars",
+          "date": "1947-03"
+        },
+        {
+          "mbid": "f56b589b-f0da-3095-bb1a-7b849aad9cee",
+          "title": "The Trumpet Summit Meets the Oscar Peterson Big Four",
+          "date": "1980"
+        },
+        {
+          "mbid": "f7f21129-39b5-4a36-8c71-96abdb8dac4f",
+          "title": "School Days",
+          "date": "1957"
+        },
+        {
+          "mbid": "fd2682ee-2914-4d4f-abb5-771a2a86bd06",
+          "title": "Dizzy in Paris",
+          "date": "1953"
+        },
+        {
+          "mbid": "ffdadeed-60d0-4185-8f7a-408985efc4cb",
+          "title": "The Giant",
+          "date": "1975"
+        },
+        {
+          "mbid": "fff18132-bbf2-4045-9abd-059dbe3d824b",
+          "title": "Sittin' In",
+          "date": "1958"
+        },
+        {
+          "mbid": "14c27733-e9b0-48bd-bae2-536c703ab4c2",
+          "title": "The best of Dizzy Gillespie",
+          "date": "2005"
+        },
+        {
+          "mbid": "158e093b-9951-4c25-8038-6726299cdeaf",
+          "title": "Neuland",
+          "date": "2013-03-05"
+        },
+        {
+          "mbid": "17d11059-dc52-4249-881d-bf82b0a59c5b",
+          "title": "BD Music Presents: Dizzy Gillespie",
+          "date": "2003-03-25"
+        },
+        {
+          "mbid": "1dd4f11f-eb65-3a3d-8956-6482913533fe",
+          "title": "I Love Paris",
+          "date": "2008-04-21"
+        },
+        {
+          "mbid": "35dc0d81-3124-4073-838e-e5ba2d76ece9",
+          "title": "Night In Tunisia",
+          "date": "2017"
+        },
+        {
+          "mbid": "5d5e3bb7-d734-46bd-ab41-236af4390b0b",
+          "title": "Sound of Jazz",
+          "date": null
+        },
+        {
+          "mbid": "6008a0d7-2288-4e1f-b266-8f17537d9f00",
+          "title": "The Essential Dizzy Gillespie",
+          "date": "2017-10-20"
+        },
+        {
+          "mbid": "7da05a4d-aad9-494f-a88d-d061915671f6",
+          "title": "For Musicians Only - The Complete Sessions: Live & Studio",
+          "date": "2019"
+        },
+        {
+          "mbid": "804f170f-e9ed-423a-b6f2-d22ac707cc13",
+          "title": "Live in Paris & Copenhagen 1974",
+          "date": "2008"
+        },
+        {
+          "mbid": "89837641-b494-4937-ab24-399e1dae130e",
+          "title": "Manteca",
+          "date": "2024-03-08"
+        },
+        {
+          "mbid": "8f3439d1-cce1-41a1-abe0-e6c7c14dc007",
+          "title": "Featuring Charlie Parker",
+          "date": "2009"
+        },
+        {
+          "mbid": "8fcf6645-1f32-366b-ac0b-5af0c4de6573",
+          "title": "Marian McPartland's Piano Jazz",
+          "date": "2003-02-25"
+        },
+        {
+          "mbid": "9e8fdd9b-64ab-42dc-a942-5ab81966ad7a",
+          "title": "Diggin' Dizz",
+          "date": "2009"
+        },
+        {
+          "mbid": "9fd16ad5-224a-4312-b85c-38898779a2ff",
+          "title": "Their Greatest Recordings Together",
+          "date": "2025-05-07"
+        },
+        {
+          "mbid": "a232b402-6157-406f-b713-75fccfef2358",
+          "title": "The Trumpet Kings Meet Joe Turner",
+          "date": "2006-09-18"
+        },
+        {
+          "mbid": "ad7f810f-3cea-47b8-b0a4-83907a39e562",
+          "title": "The Great Modern Jazz Trumpet",
+          "date": null
+        },
+        {
+          "mbid": "b0794b56-588b-4e93-b907-d1286ea5061d",
+          "title": "When Be-Bop Was King",
+          "date": "2010-04-26"
+        },
+        {
+          "mbid": "ba0d439d-6d68-4b05-a7cf-9d47d1870166",
+          "title": "The Verve & Philips Small Group Sessions",
+          "date": "2006-08-29"
+        },
+        {
+          "mbid": "cd552aec-3dde-41c2-a170-5e7f9548f0cb",
+          "title": "The Discovery of Jazz: Dizzy Gillespie",
+          "date": "2004"
+        },
+        {
+          "mbid": "d182179e-0c03-4956-b009-2fd7f1ce1069",
+          "title": "No Brasil com Trio Mocotó",
+          "date": "2011-05-17"
+        },
+        {
+          "mbid": "d8bae497-5fc6-372d-b344-62bff690025e",
+          "title": "Sittin' In",
+          "date": "2005-04-12"
+        },
+        {
+          "mbid": "de1289b7-26a4-4acf-becc-c11ec07800a9",
+          "title": "The Ebullient Mr. Gillespie",
+          "date": "2024-07-12"
+        },
+        {
+          "mbid": "e4e99975-9fac-488f-adca-7ed8bb75fe9a",
+          "title": "Live At Monterey Jazz Festival, Monterey, CA. September 17th 1982, KJAZ‐FM Broadcast (Remastered)",
+          "date": "2019-11-17"
+        },
+        {
+          "mbid": "a138a685-d81d-46be-9edc-ef61cd5c5fca",
+          "title": "Dizzy Gillespie Meets Mary Lou Williams",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 124,
+      "debutYearCandidate": 1947,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e9ba8ccb-505f-4e5c-b909-65998d0d35b5"
+      ],
+      "retrievedAt": "2026-12-11T20:32:48.401Z"
+    },
+    "jamle-djkhaled": {
+      "status": "discography-review",
+      "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+      "aliases": [
+        "Khaled Khaled",
+        "Khaled Mohamed Khaled",
+        "Khaled."
+      ],
+      "countryCode": "US",
+      "originArea": "New Orleans",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dirty south",
+        "gangsta rap",
+        "hip hop",
+        "pop rap",
+        "southern hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "16ea728d-2037-4d93-8fb2-692c9d5e9070",
+          "title": "Victory",
+          "date": "2010-03-02"
+        },
+        {
+          "mbid": "323eab14-f401-45a6-a05e-7c0425e90af8",
+          "title": "We the Best",
+          "date": "2007-06-12"
+        },
+        {
+          "mbid": "3973c0c8-1e7e-4da0-a776-4dc9e781ef4f",
+          "title": "Father of Asahd",
+          "date": "2019-05-17"
+        },
+        {
+          "mbid": "72e5131c-e059-3f9d-9817-804418faa7cd",
+          "title": "Gutta",
+          "date": "2008-11-18"
+        },
+        {
+          "mbid": "833d692a-2909-4007-9949-8dab17615fe1",
+          "title": "Major Key",
+          "date": "2016-07-29"
+        },
+        {
+          "mbid": "a7407018-e8f7-463e-98ac-8968374c4c39",
+          "title": "Kiss the Ring",
+          "date": "2012-08-21"
+        },
+        {
+          "mbid": "b1b3963c-11c7-4318-908d-94e2ba64ae26",
+          "title": "I Changed a Lot",
+          "date": "2015-10-23"
+        },
+        {
+          "mbid": "b25e6372-ae59-4ef2-b33b-677ee0cd52a4",
+          "title": "KHALED KHALED",
+          "date": "2021-04-30"
+        },
+        {
+          "mbid": "bfaf077b-50ed-3a4b-b646-ae96d228ad7f",
+          "title": "Listennn… The Album",
+          "date": "2006-06-06"
+        },
+        {
+          "mbid": "ce15f619-d9f6-4a76-be1d-321c719f51e5",
+          "title": "GOD DID",
+          "date": "2022-08-26"
+        },
+        {
+          "mbid": "da04aa2d-134a-4b5b-ae10-cda5321773fe",
+          "title": "Grateful",
+          "date": "2017-06-23"
+        },
+        {
+          "mbid": "df7642b2-96e1-3541-9cfd-edf61efb747e",
+          "title": "We Global",
+          "date": "2008-09-16"
+        },
+        {
+          "mbid": "f9cbd588-23f3-4de8-b06f-f48bef0ffe1c",
+          "title": "Suffering From Success",
+          "date": "2013-10-22"
+        },
+        {
+          "mbid": "fbcf99f6-ec6f-4048-bc41-e099be84796c",
+          "title": "We the Best Forever",
+          "date": "2011-07-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/081a2d60-9791-4e05-a075-f1890355eeee"
+      ],
+      "retrievedAt": "2026-12-11T20:32:58.376Z"
+    },
+    "jamle-djsnake": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "31445b1e-96f3-4c7f-84ec-dd02e647e690",
+          "name": "DJ Snake",
+          "score": 100,
+          "disambiguation": "French EDM/trap producer William Grigahcine",
+          "country": "FR",
+          "type": "Person"
+        },
+        {
+          "mbid": "aa114151-4a17-42b0-8e20-37b434627479",
+          "name": "DJ Snake",
+          "score": 80,
+          "disambiguation": "US hip‐hop DJ/producer Don Brown",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "c6634121-d420-4a77-b6de-751211f78526",
+          "name": "DJ Snake",
+          "score": 79,
+          "disambiguation": "big bass, SoSouth",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-dmx": {
+      "status": "discography-review",
+      "mbid": "f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8",
+      "aliases": [
+        "DMX - The Great Depression",
+        "Earl Simmons"
+      ],
+      "countryCode": "US",
+      "originArea": "Mount Vernon",
+      "genreCandidates": [
+        "conscious hip hop",
+        "east coast hip hop",
+        "hardcore hip hop",
+        "hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "0dbd87fd-16dd-4d02-bec9-3ba1de2c155d",
+          "title": "Exodus",
+          "date": "2021-05-28"
+        },
+        {
+          "mbid": "1d3b2069-05c2-4078-8788-6220e000083a",
+          "title": "Undisputed",
+          "date": "2012-09-11"
+        },
+        {
+          "mbid": "209b96ad-1846-34ff-ac3c-871f2e633d80",
+          "title": "It’s Dark and Hell Is Hot",
+          "date": "1998-05-19"
+        },
+        {
+          "mbid": "31166f5b-1db7-3ae5-9eef-3fa77b2d0801",
+          "title": "Grand Champ",
+          "date": "2003-01-01"
+        },
+        {
+          "mbid": "3d052cc8-0c9e-344a-9b9d-b104d96e7925",
+          "title": "Year of the Dog… Again",
+          "date": "2006-07-28"
+        },
+        {
+          "mbid": "4c32c19b-e8c7-366e-8851-7450e93ee309",
+          "title": "The Great Depression",
+          "date": "2001-10-22"
+        },
+        {
+          "mbid": "52ccc5e0-3209-4d67-9e22-9d9538509065",
+          "title": "Let Us Pray: Chapter X",
+          "date": "2024-12-13"
+        },
+        {
+          "mbid": "550d253f-7b44-42c4-b894-1164ab0c5d8f",
+          "title": "DMX Ryders",
+          "date": "2019"
+        },
+        {
+          "mbid": "706cdb85-8ab6-35c9-a63a-45cbfb721d4d",
+          "title": "Flesh of My Flesh, Blood of My Blood",
+          "date": "1998-12-22"
+        },
+        {
+          "mbid": "b13da6b0-4db2-3191-9a25-a7e5a1a00891",
+          "title": "…And Then There Was X",
+          "date": "1999-12-21"
+        },
+        {
+          "mbid": "b50ddf65-97df-4feb-b3c7-0b2c71bf145e",
+          "title": "Walk With Me Now: The Prequel",
+          "date": "2010"
+        },
+        {
+          "mbid": "e4f5c910-19ee-4a6c-9baf-da39706a4ca1",
+          "title": "Here We Go Again",
+          "date": "2005-08-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8"
+      ],
+      "retrievedAt": "2026-12-11T20:33:09.403Z"
+    },
+    "jamle-dojacat": {
+      "status": "discography-review",
+      "mbid": "5df62a88-cac9-490a-b62c-c7c88f4020f4",
+      "aliases": [
+        "Amala Ratna Zandile Dlamini",
+        "Amalaratna Zandile Dlamini",
+        "Doja Cat",
+        "ドージャ・キャット",
+        "도자",
+        "도자 캣"
+      ],
+      "countryCode": "US",
+      "originArea": "Tarzana",
+      "genreCandidates": [
+        "alternative rock",
+        "grunge",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "post-grunge",
+        "power pop",
+        "rock",
+        "trap",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "6c90cb91-e615-4545-854b-6d6f10c5cb6d",
+          "title": "Planet Her",
+          "date": "2021-06-25"
+        },
+        {
+          "mbid": "77434d0b-1c5f-48c3-8694-050cb378ebd2",
+          "title": "Scarlet",
+          "date": "2023-09-22"
+        },
+        {
+          "mbid": "8446f969-5e4b-42d8-a6e5-fbe0a58adc0d",
+          "title": "Amala",
+          "date": "2018-03-30"
+        },
+        {
+          "mbid": "88e46272-f172-42ad-ae4a-6df5dbfb5ae0",
+          "title": "Hot Pink",
+          "date": "2019-11-07"
+        },
+        {
+          "mbid": "cf6e7477-2b23-4aab-930a-53eed6a3bc68",
+          "title": "Vie",
+          "date": "2025-09-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5df62a88-cac9-490a-b62c-c7c88f4020f4"
+      ],
+      "retrievedAt": "2026-12-11T20:33:16.187Z"
+    },
+    "jamle-dokken": {
+      "status": "discography-review",
+      "mbid": "09ade3bd-b110-4277-b923-7dc32e6a3f92",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "glam metal",
+        "hard rock",
+        "heavy metal"
+      ],
+      "albums": [
+        {
+          "mbid": "1cb07ed6-5ea5-3ac8-ace8-09aebaafb195",
+          "title": "Back for the Attack",
+          "date": "1987-11-17"
+        },
+        {
+          "mbid": "2c14a2da-ecaf-322c-9036-1d92e70432dc",
+          "title": "Lightning Strikes Again",
+          "date": "2008-03"
+        },
+        {
+          "mbid": "4ffe7e68-8d2e-3fae-931c-b452baff4223",
+          "title": "Tooth and Nail",
+          "date": "1984-09-13"
+        },
+        {
+          "mbid": "5cfa77ba-880a-31a6-a7ce-7056e2b6bd8d",
+          "title": "Under Lock and Key",
+          "date": "1985-11-22"
+        },
+        {
+          "mbid": "68cb81a2-0e2d-4a84-a391-76fea69d45ab",
+          "title": "Broken Bones",
+          "date": "2012-05-04"
+        },
+        {
+          "mbid": "8873ce7c-d224-4288-b083-0f902b658f49",
+          "title": "Heaven Comes Down",
+          "date": "2023-10-27"
+        },
+        {
+          "mbid": "a5616ae9-290c-32f2-af8b-0d069d4bf814",
+          "title": "Erase the Slate",
+          "date": "1999-06-15"
+        },
+        {
+          "mbid": "a6d76952-c8c4-46d0-87fb-97d741cd96c9",
+          "title": "Dokken",
+          "date": "1994-12-07"
+        },
+        {
+          "mbid": "b124f46a-65bf-3719-b680-0995616bf0f0",
+          "title": "Shadowlife",
+          "date": "1997-04-09"
+        },
+        {
+          "mbid": "cd8b1be8-c81a-390b-8518-cd4c147d0250",
+          "title": "Dysfunctional",
+          "date": "1995-05-16"
+        },
+        {
+          "mbid": "d263959c-722b-33c5-9e69-ac1096f18e83",
+          "title": "Long Way Home",
+          "date": "2002-04-22"
+        },
+        {
+          "mbid": "d9f0c34c-0220-31b9-b1ca-6a599604bf65",
+          "title": "Breaking the Chains",
+          "date": "1981"
+        },
+        {
+          "mbid": "f80a7838-6973-37c4-ae3a-62e1a3425d82",
+          "title": "Hell to Pay",
+          "date": "2004-07-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/09ade3bd-b110-4277-b923-7dc32e6a3f92"
+      ],
+      "retrievedAt": "2026-12-11T20:33:32.292Z"
+    },
+    "jamle-dollyparton": {
+      "status": "discography-review",
+      "mbid": "1d543e07-d0d2-4834-a8db-d65c50c2a856",
+      "aliases": [
+        "Dolly Parton and Friends",
+        "Dolly Rebecca Parton",
+        "Parton, Dolly"
+      ],
+      "countryCode": "US",
+      "originArea": "Locust Ridge",
+      "genreCandidates": [
+        "ballad",
+        "bluegrass",
+        "classic country",
+        "contemporary country",
+        "country",
+        "country pop",
+        "dance",
+        "folk",
+        "hip hop",
+        "honky tonk",
+        "nashville sound",
+        "pop",
+        "progressive country",
+        "rock",
+        "singer-songwriter",
+        "traditional country",
+        "urban cowboy"
+      ],
+      "albums": [
+        {
+          "mbid": "014176b5-9503-3b9c-b1cc-a89dc4f4ca0e",
+          "title": "Two of a Kind",
+          "date": "1971-02"
+        },
+        {
+          "mbid": "01899e05-31f0-3c6f-9da0-3437c66dacdb",
+          "title": "Porter & Dolly",
+          "date": "1980-06"
+        },
+        {
+          "mbid": "0450e830-b6a2-3590-adfb-6c7b7c4c13dd",
+          "title": "Halos & Horns",
+          "date": "2002-07-09"
+        },
+        {
+          "mbid": "099a1bdd-8e50-3fdd-98ea-5b7caee0e686",
+          "title": "Real Love",
+          "date": "1985-01-21"
+        },
+        {
+          "mbid": "0d9c22f1-4437-4431-8653-7abdad1714e5",
+          "title": "Brothers Craig",
+          "date": null
+        },
+        {
+          "mbid": "1590e228-fcc5-3693-9757-307bb1053b14",
+          "title": "Dolly, Dolly, Dolly",
+          "date": "1980-04-14"
+        },
+        {
+          "mbid": "1ac61cd9-4c06-3b12-84be-e386a47162ed",
+          "title": "New Harvest… First Gathering",
+          "date": "1977-02-11"
+        },
+        {
+          "mbid": "21717c25-2fbf-4a18-8e47-b58ef9531075",
+          "title": "Blue Smoke",
+          "date": "2014-01-31"
+        },
+        {
+          "mbid": "27c6da07-1e1f-3860-ac58-e6d1893908d0",
+          "title": "The Winning Hand",
+          "date": "1982-11-01"
+        },
+        {
+          "mbid": "2c98f21a-e2af-3412-a253-de9a1e06d7f7",
+          "title": "Coat of Many Colors",
+          "date": "1971-10"
+        },
+        {
+          "mbid": "3221881e-3125-34e4-bfb4-a36abc1d16dd",
+          "title": "Precious Memories",
+          "date": "1999-04-17"
+        },
+        {
+          "mbid": "363abb8c-b603-3df7-88ab-34343765ae78",
+          "title": "The Great Pretender",
+          "date": "1984-01-23"
+        },
+        {
+          "mbid": "3d65ac79-afb8-3b59-aac0-c88748ce3b02",
+          "title": "Here You Come Again",
+          "date": "1977-10-29"
+        },
+        {
+          "mbid": "3f57d8ab-12e1-374f-83d7-df4f202893df",
+          "title": "The Grass Is Blue",
+          "date": "1999-10-26"
+        },
+        {
+          "mbid": "3f98cc96-657d-371d-a6dc-db9bdb25bb2f",
+          "title": "White Limozeen",
+          "date": "1989-05-30"
+        },
+        {
+          "mbid": "43266705-6c68-393b-8302-0f4ffb5b61e7",
+          "title": "Heartbreaker",
+          "date": "1978-07-17"
+        },
+        {
+          "mbid": "492b36d4-e97f-3566-8b78-80d07749e87f",
+          "title": "Joshua",
+          "date": "1971-05-01"
+        },
+        {
+          "mbid": "4b264a26-52bd-3d8f-8d13-9a1aadbc97c6",
+          "title": "For God and Country",
+          "date": "2003-11-11"
+        },
+        {
+          "mbid": "4cb77c65-8837-3252-a798-0343dffb8876",
+          "title": "Just Between You and Me",
+          "date": "1968-01"
+        },
+        {
+          "mbid": "52991dbb-2a24-3c64-a4fb-2f37adc1c52b",
+          "title": "Heartbreak Express",
+          "date": "1982-03-29"
+        },
+        {
+          "mbid": "5aebdd78-a670-4efe-86d9-ef3460ad9b6f",
+          "title": "In the Good Old Days (When Times Were Bad)",
+          "date": "1969-02-15"
+        },
+        {
+          "mbid": "5d1fad8a-db3f-4237-8105-d66a22279ade",
+          "title": "Smoky Mountain DNA: Family, Faith and Fables",
+          "date": "2024-11-15"
+        },
+        {
+          "mbid": "5e187555-0c0e-3232-b521-93ab733d7c30",
+          "title": "Trio II",
+          "date": "1998-11-17"
+        },
+        {
+          "mbid": "61e091dd-39ab-3b74-9a19-55e3ac885bea",
+          "title": "We Found It",
+          "date": "1973-02"
+        },
+        {
+          "mbid": "625346fb-1aaa-3930-bc82-b93281f853aa",
+          "title": "All I Can Do",
+          "date": "1976-08-16"
+        },
+        {
+          "mbid": "64271433-780e-46d0-97c5-07e2de60d4e5",
+          "title": "I Believe in You",
+          "date": "2017-09-29"
+        },
+        {
+          "mbid": "6826a352-9019-3751-81f6-aa73be4ea1d1",
+          "title": "Slow Dancing With the Moon",
+          "date": "1993-02-23"
+        },
+        {
+          "mbid": "69973594-5822-39ed-b8be-f212a41e6453",
+          "title": "Little Sparrow",
+          "date": "2001-01-23"
+        },
+        {
+          "mbid": "6c237a72-deef-3275-b6a7-b52bf5a6bd3b",
+          "title": "Once More",
+          "date": "1970-08"
+        },
+        {
+          "mbid": "6de7760a-7a85-4249-8835-3f081a8e8e42",
+          "title": "Pure & Simple",
+          "date": "2016-08-19"
+        },
+        {
+          "mbid": "7703474b-4953-385d-89de-66c1e0f0b156",
+          "title": "Trio",
+          "date": "1987-03-02"
+        },
+        {
+          "mbid": "7d9b3cc3-4b64-3975-b3cc-380d956ca115",
+          "title": "Great Balls of Fire",
+          "date": "1979-05-24"
+        },
+        {
+          "mbid": "7f80feb8-312f-3baa-aa78-5e25bf80680f",
+          "title": "Hungry Again",
+          "date": "1998-08-25"
+        },
+        {
+          "mbid": "86e73186-3025-4413-ae18-44f1c0907eed",
+          "title": "My Blue Ridge Mountain Boy",
+          "date": "1969-09-08"
+        },
+        {
+          "mbid": "89eb88b9-63a0-4345-8563-7837ce21f794",
+          "title": "Porter ’n’ Dolly",
+          "date": "1974-05"
+        },
+        {
+          "mbid": "91a243f7-914f-4811-b42a-336917b371b4",
+          "title": "Always, Always",
+          "date": "1969-07"
+        },
+        {
+          "mbid": "a02e7f84-13a5-3b9e-9b99-bdb8aa5d0ae5",
+          "title": "Those Were the Days",
+          "date": "2005-10-11"
+        },
+        {
+          "mbid": "ac023204-2559-3c59-95f4-d53dc4f489db",
+          "title": "Bubbling Over",
+          "date": "1973-10-14"
+        },
+        {
+          "mbid": "adb12dfe-a804-384f-b280-7593196be067",
+          "title": "Backwoods Barbie",
+          "date": "2008-02-26"
+        },
+        {
+          "mbid": "b1b32373-79fe-4464-8399-b94c3ad1db20",
+          "title": "Together Always",
+          "date": "1972-09"
+        },
+        {
+          "mbid": "b2b4bf04-066e-4448-bda6-ccf36453d65a",
+          "title": "The Golden Streets of Glory",
+          "date": "1971-02-25"
+        },
+        {
+          "mbid": "b2ccb01d-9719-4fda-aa6f-795a5ffe96b3",
+          "title": "Porter Wayne and Dolly Rebecca",
+          "date": "1970-03"
+        },
+        {
+          "mbid": "b5a5f688-ba75-420f-862b-c0c148fd7068",
+          "title": "Better Day",
+          "date": "2011-06-28"
+        },
+        {
+          "mbid": "b730be5c-edc6-3b60-aa3c-e92d0e300146",
+          "title": "Honky Tonk Angels",
+          "date": "1993-11-02"
+        },
+        {
+          "mbid": "bf83cfbc-08a4-32c4-90b8-745dc4ddf0c6",
+          "title": "The Bargain Store",
+          "date": "1975-03-16"
+        },
+        {
+          "mbid": "c654b9a7-c32b-3298-b756-43ad7a57eb32",
+          "title": "My Tennessee Mountain Home",
+          "date": "1973-04-21"
+        },
+        {
+          "mbid": "c81abe96-9ae8-458b-956a-98b7cc4ff14e",
+          "title": "20 Great Songs",
+          "date": "2001"
+        },
+        {
+          "mbid": "c8947701-84c3-427b-b848-4bf248be5b30",
+          "title": "Run, Rose, Run",
+          "date": "2022-03-04"
+        },
+        {
+          "mbid": "c8e3da70-e0ce-4547-9fc3-3daebe6f7f5a",
+          "title": "Dolly: The Seeker/We Used To",
+          "date": "1975-09-15"
+        },
+        {
+          "mbid": "cd9cc584-bb94-3fb2-9067-f96e2de29f68",
+          "title": "Treasures",
+          "date": "1996-09-24"
+        },
+        {
+          "mbid": "cf6ecf66-4da9-3ea3-802b-56d42d71c736",
+          "title": "Home for Christmas",
+          "date": "1990-09-11"
+        },
+        {
+          "mbid": "d1770abd-f0d4-33a4-8bef-887ebc1c9ab5",
+          "title": "Rainbow",
+          "date": "1987-11-25"
+        },
+        {
+          "mbid": "d4add775-a403-38ca-ac39-0340f2d94c90",
+          "title": "Touch Your Woman",
+          "date": "1972-03-10"
+        },
+        {
+          "mbid": "d572fee5-bc07-34c4-910b-17a1962321fb",
+          "title": "Just the Two of Us",
+          "date": "1968-09"
+        },
+        {
+          "mbid": "d76d10a4-e3f8-3c99-952a-67d366aef8bb",
+          "title": "Eagle When She Flies",
+          "date": "1991-03"
+        },
+        {
+          "mbid": "d88a20fe-80ea-33b0-a246-0413b77f4167",
+          "title": "Once Upon a Christmas",
+          "date": "1984-12"
+        },
+        {
+          "mbid": "db49c2d2-5470-46a3-9e5b-8d444b19fbbb",
+          "title": "The Right Combination: Burning the Midnight Oil",
+          "date": "1972-01"
+        },
+        {
+          "mbid": "dec60b2b-e234-43bc-8298-8886cb30cd89",
+          "title": "The Fairest of Them All",
+          "date": "1970-02-02"
+        },
+        {
+          "mbid": "e13af55a-84e8-31d5-a4cd-f5681616235b",
+          "title": "Jolene",
+          "date": "1974-02-04"
+        },
+        {
+          "mbid": "e7fd537f-b859-4e5c-9ea6-d9d767f07733",
+          "title": "Just Because I’m a Woman",
+          "date": "1968-05-04"
+        },
+        {
+          "mbid": "e9708baa-37ef-456e-9bf4-126be29dbd84",
+          "title": "My Favorite Songwriter, Porter Wagoner",
+          "date": "1972-10-29"
+        },
+        {
+          "mbid": "ea24c6d2-0f6e-31ad-bd44-6a66545aaa50",
+          "title": "Burlap & Satin",
+          "date": "1983-05-02"
+        },
+        {
+          "mbid": "ea28dc74-ff29-44e4-b989-0d1c3285f5dc",
+          "title": "Love and Music",
+          "date": "1973-07"
+        },
+        {
+          "mbid": "efca4de0-b23c-4e15-b582-874c238a06ca",
+          "title": "Love Is Like a Butterfly",
+          "date": "1974-09-16"
+        },
+        {
+          "mbid": "f28e8c53-7f29-3905-855c-1a4948127046",
+          "title": "9 to 5 and Odd Jobs",
+          "date": "1980-11-17"
+        },
+        {
+          "mbid": "f38880ec-e8ac-4b2e-8293-f289e4be31fd",
+          "title": "A Holly Dolly Christmas",
+          "date": "2020-10-02"
+        },
+        {
+          "mbid": "f58199d9-1c73-4922-900c-8e258ee022c7",
+          "title": "Rockstar",
+          "date": "2023-11-17"
+        },
+        {
+          "mbid": "f9697225-cd83-406d-b032-21cd4f9ea203",
+          "title": "Trio: Farther Along",
+          "date": "2016-09-09"
+        },
+        {
+          "mbid": "fb886591-ec3a-4e07-a675-d185786a4627",
+          "title": "Say Forever You’ll Be Mine",
+          "date": "1975-08"
+        },
+        {
+          "mbid": "fc756c01-d5a2-37d4-bc91-a755e59a995d",
+          "title": "Hello, I’m Dolly",
+          "date": "1967-09-18"
+        },
+        {
+          "mbid": "fc7bc481-e4c1-3070-99d2-af6fb4d64d54",
+          "title": "Something Special",
+          "date": "1995-08-22"
+        },
+        {
+          "mbid": "78e58e49-aaaa-318c-b43f-39a746b03283",
+          "title": "I Will Always Love You",
+          "date": null
+        },
+        {
+          "mbid": "87ab8789-cbc4-3a14-822d-bfdd4a7bea3b",
+          "title": "Kenny Rogers Demos",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 73,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1d543e07-d0d2-4834-a8db-d65c50c2a856"
+      ],
+      "retrievedAt": "2026-12-11T20:33:44.938Z"
+    },
+    "jamle-domdolla": {
+      "status": "discography-review",
+      "mbid": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
+      "aliases": [
+        "Dolla Dolla",
+        "Dominic Louis Matheson",
+        "Dominic Matheson"
+      ],
+      "countryCode": "AU",
+      "originArea": null,
+      "genreCandidates": [
+        "tech house"
+      ],
+      "albums": [],
+      "studioAlbumCountCandidate": 0,
+      "debutYearCandidate": null,
+      "latestYearCandidate": null,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9b8548a9-5991-42a9-ba96-fe83bd238b7a"
+      ],
+      "retrievedAt": "2026-12-11T20:33:54.440Z"
+    },
+    "jamle-donhenley": {
+      "status": "discography-review",
+      "mbid": "b2c2d4fe-8c1e-44ec-8be6-ff500e105a90",
+      "aliases": [
+        "DonHenley",
+        "Donald Hugh Henley"
+      ],
+      "countryCode": "US",
+      "originArea": "Gilmer",
+      "genreCandidates": [
+        "folk",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0fa219c7-197d-3850-982f-cc5ae49061e4",
+          "title": "I Can’t Stand Still",
+          "date": "1982-08-13"
+        },
+        {
+          "mbid": "18cf5ffb-3415-42fc-8104-2158f0d0c91f",
+          "title": "The End Of The Innocence",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "2b1dc198-79da-48c4-995f-943052742692",
+          "title": "Don't Look Back: 1985 Radio Broadcast",
+          "date": "2014"
+        },
+        {
+          "mbid": "3806abc5-ed69-36ad-b6bd-62321e255eab",
+          "title": "Inside Job",
+          "date": "2000-05-22"
+        },
+        {
+          "mbid": "73f5263b-b323-3730-b50a-0b92439ec9a1",
+          "title": "The End of the Innocence",
+          "date": "1989-06-27"
+        },
+        {
+          "mbid": "cb763b61-26ae-3fbb-80ff-946275a4e697",
+          "title": "Building the Perfect Beast",
+          "date": "1984-12-21"
+        },
+        {
+          "mbid": "d68defae-7ce8-45a3-954a-8e511596315f",
+          "title": "Cass County",
+          "date": "2015-05-25"
+        },
+        {
+          "mbid": "f30a504b-9c28-4f0d-b976-bd6e747b449b",
+          "title": "The Concert for Walden Woods",
+          "date": "2015-12-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b2c2d4fe-8c1e-44ec-8be6-ff500e105a90"
+      ],
+      "retrievedAt": "2026-12-11T20:34:04.368Z"
+    },
+    "jamle-donmclean": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "fa19ee38-c2a9-4ed1-9b24-a18100cf9db3",
+          "name": "Don McLean",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "18836d7a-2c12-4d62-9d6e-d25776d2887c",
+          "name": "Don McLean",
+          "score": 73,
+          "disambiguation": "cello",
+          "country": "CA",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-dontoliver": {
+      "status": "discography-review",
+      "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
+      "aliases": [
+        "Caleb Toliver",
+        "Caleb Zackery Toliver"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "alternative r&b",
+        "electro house",
+        "hip hop",
+        "pop rap",
+        "r&b",
+        "trap",
+        "trap soul"
+      ],
+      "albums": [
+        {
+          "mbid": "180c2861-089c-418b-b54a-a3228386fd2c",
+          "title": "Life of a DON",
+          "date": "2021-10-08"
+        },
+        {
+          "mbid": "25b63144-8711-47ba-b989-0a5cde590abc",
+          "title": "OCTANE",
+          "date": "2026-01-29"
+        },
+        {
+          "mbid": "54c94cb8-57cb-47ac-b074-0ae1c3090f08",
+          "title": "Love Sick",
+          "date": "2023-02-24"
+        },
+        {
+          "mbid": "68f01934-5662-4982-90f6-7d9c700ecb2d",
+          "title": "Heaven or Hell",
+          "date": "2020-03-13"
+        },
+        {
+          "mbid": "a9e7b811-5900-4398-af60-6db7ef02b536",
+          "title": "HARDSTONE PSYCHO",
+          "date": "2024-06-14"
+        },
+        {
+          "mbid": "bcfd3ea2-b5ee-44a5-893d-0b47793d2d9b",
+          "title": "NITROUS",
+          "date": "2026-12-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2020,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a0723a3c-4135-438e-85c5-012712144ede"
+      ],
+      "retrievedAt": "2026-12-11T20:34:15.492Z"
+    },
+    "jamle-donwilliams": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "741bd697-e595-4e47-a97d-688b4b9e0df2",
+          "name": "Don Williams",
+          "score": 100,
+          "disambiguation": "country singer-songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "2fdddb8b-e983-46e4-97fe-4491af6557f5",
+          "name": "Don Williams",
+          "score": 72,
+          "disambiguation": "German techno producer, half of Soul Travellers",
+          "country": "DE",
+          "type": "Person"
+        },
+        {
+          "mbid": "4c7007de-60ba-4362-b1e1-453e56278fca",
+          "name": "Don Williams",
+          "score": 70,
+          "disambiguation": "older brother of US pop singer Andy Williams",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "a670c8fa-74e8-4983-9688-e115eb31fba2",
+          "name": "Don Williams",
+          "score": 70,
+          "disambiguation": "alias for Thomas Wendel",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "404a0038-c7fc-475b-aba4-b82a40498aa4",
+          "name": "Don Williams",
+          "score": 70,
+          "disambiguation": "Producer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "32e2dd25-a532-45b9-abb7-b430621937d5",
+          "name": "Don Williams",
+          "score": 70,
+          "disambiguation": "drums, percussion, jazz",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "654ca59e-44f9-4f74-9a16-6ef2ea4d0bae",
+          "name": "Don Williams",
+          "score": 70,
+          "disambiguation": "Co‐writer song “Love Is in Your Eyes”",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-donnasummer": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+          "name": "Donna Summer",
+          "score": 100,
+          "disambiguation": "soul/disco diva",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "5c01ba41-ab67-47c4-ba4c-4f40b2724afd",
+          "name": "Donna Summer",
+          "score": 80,
+          "disambiguation": "electronic musician Jason Forrest",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-down": {
+      "status": "discography-review",
+      "mbid": "4c01333f-e8e8-43bd-9923-8de83ef6f63d",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "New Orleans",
+      "genreCandidates": [
+        "metal",
+        "sludge metal",
+        "southern metal",
+        "stoner metal",
+        "stoner rock"
+      ],
+      "albums": [
+        {
+          "mbid": "02d9193d-d3e1-38dc-bb58-58ac277accbf",
+          "title": "Down III: Over the Under",
+          "date": "2007-08-16"
+        },
+        {
+          "mbid": "604243d3-d6af-436a-9db7-d2ef5e0f5704",
+          "title": "Volume V",
+          "date": "2026-11-20"
+        },
+        {
+          "mbid": "cafc1dc7-7a92-3efd-a99d-58d49a90b095",
+          "title": "Down II: A Bustle in Your Hedgerow…",
+          "date": "2002-03-26"
+        },
+        {
+          "mbid": "e08d1d50-f2f3-3b30-8ddc-d1ac4946f82c",
+          "title": "NOLA",
+          "date": "1995-09-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1995,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4c01333f-e8e8-43bd-9923-8de83ef6f63d"
+      ],
+      "retrievedAt": "2026-12-11T20:34:46.292Z"
+    },
+    "jamle-drdre": {
+      "status": "discography-review",
+      "mbid": "5f6ab597-f57a-40da-be9e-adad48708203",
+      "aliases": [
+        "A. Young",
+        "Andre R. Young",
+        "Andre Romell Young",
+        "Andre Young",
+        "Doctor Dre",
+        "Dr .Dre",
+        "Dr Dre",
+        "Dr. Dre",
+        "Dr. Dré",
+        "Dr.Dre",
+        "Dre.."
+      ],
+      "countryCode": "US",
+      "originArea": "Compton",
+      "genreCandidates": [
+        "g-funk",
+        "gangsta rap",
+        "hardcore hip hop",
+        "hip hop",
+        "instrumental hip hop",
+        "pop rap",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "0f7a9bb0-c99a-48ea-93fb-ecdcc0ed636e",
+          "title": "Compton",
+          "date": "2015-08-07"
+        },
+        {
+          "mbid": "5a6a5a1b-9686-4c78-8c4c-f44adf3435fd",
+          "title": "Shady Beats",
+          "date": "2016-04-08"
+        },
+        {
+          "mbid": "a862d9cd-c1af-4b54-ac95-126cf9a8212f",
+          "title": "Back to the Basics",
+          "date": "2013-12-03"
+        },
+        {
+          "mbid": "ad444843-7160-33d7-b0c9-fc99f2c14a99",
+          "title": "The Chronic",
+          "date": "1992-12-15"
+        },
+        {
+          "mbid": "c523413d-fb08-4bd0-a0ff-161f643b0faf",
+          "title": "Detox Nation",
+          "date": "2013-01-11"
+        },
+        {
+          "mbid": "c91222b5-5674-496a-835d-052e756c7c2f",
+          "title": "The Classic Collection",
+          "date": "1999"
+        },
+        {
+          "mbid": "f28e065d-fd56-3929-b0a4-6aa1b4c78bdb",
+          "title": "2001",
+          "date": "1999-11-16"
+        },
+        {
+          "mbid": "fade9d86-5c8c-405c-bcd8-d7664b0bae4b",
+          "title": "Legendary",
+          "date": "2021-10-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5f6ab597-f57a-40da-be9e-adad48708203"
+      ],
+      "retrievedAt": "2026-12-11T20:35:02.201Z"
+    },
+    "jamle-dragonforce": {
+      "status": "discography-review",
+      "mbid": "ef58d4c9-0d40-42ba-bfab-9186c1483edd",
+      "aliases": [
+        "DragonForce",
+        "DragonHeart"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "heavy metal",
+        "metal",
+        "power metal",
+        "speed metal"
+      ],
+      "albums": [
+        {
+          "mbid": "531516fa-6318-44d5-9ad1-92eefbe3a1bb",
+          "title": "Maximum Overload",
+          "date": "2014-08-08"
+        },
+        {
+          "mbid": "55534e75-a37d-4692-af0e-fd5c33f322aa",
+          "title": "Reaching Into Infinity",
+          "date": "2017-05-17"
+        },
+        {
+          "mbid": "70c41b71-17df-4ba8-9192-bf28929b979f",
+          "title": "Extreme Power Metal",
+          "date": "2019-09-25"
+        },
+        {
+          "mbid": "7c3e75cd-109d-3b03-86e3-e5359a329725",
+          "title": "Ultra Beatdown",
+          "date": "2008-08-20"
+        },
+        {
+          "mbid": "880c6868-1c27-32e3-9fea-2faac2d82a0e",
+          "title": "Valley of the Damned",
+          "date": "2003-01-27"
+        },
+        {
+          "mbid": "97801c06-1752-492e-9ed4-5429b758381d",
+          "title": "The Power Within",
+          "date": "2012-04-11"
+        },
+        {
+          "mbid": "9f7d7652-cf16-3384-86a2-f14bc0f1a67b",
+          "title": "Inhuman Rampage",
+          "date": "2005-12-28"
+        },
+        {
+          "mbid": "bc210daa-b1cd-36d8-a3df-dd71d9a4dd7b",
+          "title": "Sonic Firestorm",
+          "date": "2004-03-24"
+        },
+        {
+          "mbid": "db5b4b22-43a1-45ba-a490-2c5ec341a7b2",
+          "title": "Warp Speed Warriors",
+          "date": "2024-03-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ef58d4c9-0d40-42ba-bfab-9186c1483edd"
+      ],
+      "retrievedAt": "2026-12-11T20:35:12.202Z"
+    },
+    "jamle-drake": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+          "name": "Drake",
+          "score": 100,
+          "disambiguation": "Canadian rapper",
+          "country": "CA",
+          "type": "Person"
+        },
+        {
+          "mbid": "131f2976-f781-48df-9aab-71531b4fa0b4",
+          "name": "Drake",
+          "score": 71,
+          "disambiguation": "Chilean heavy metal band",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-dreamtheater": {
+      "status": "discography-review",
+      "mbid": "28503ab7-8bf2-4666-a7bd-2644bfc7cb1d",
+      "aliases": [
+        "Dream Theatre",
+        "DreamTheater",
+        "Majesty",
+        "드림 씨어터"
+      ],
+      "countryCode": "US",
+      "originArea": "Boston",
+      "genreCandidates": [
+        "heavy metal",
+        "metal",
+        "progressive",
+        "progressive metal"
+      ],
+      "albums": [
+        {
+          "mbid": "1b537b55-6543-436e-b569-91fc789eff43",
+          "title": "Dream Theater",
+          "date": "2013-09-18"
+        },
+        {
+          "mbid": "27c67830-6dc8-3af8-a970-7a1fb2fc6f1b",
+          "title": "Falling Into Infinity",
+          "date": "1997-09-23"
+        },
+        {
+          "mbid": "37302ce5-6ce0-336e-8b9d-9c73930a7bea",
+          "title": "When Dream and Day Unite",
+          "date": "1989-03-06"
+        },
+        {
+          "mbid": "3d2ef7c3-f13e-4f23-9e83-51ec75023017",
+          "title": "Distance Over Time",
+          "date": "2019-02-22"
+        },
+        {
+          "mbid": "3eb5524e-34c6-31d8-97cc-fb98356825fb",
+          "title": "Train of Thought",
+          "date": "2003-11-07"
+        },
+        {
+          "mbid": "44aef5b4-36fc-3b45-b58b-59f2ca69d453",
+          "title": "Systematic Chaos",
+          "date": "2007-05-23"
+        },
+        {
+          "mbid": "5a52d5f9-9173-3d88-bc27-569e333f9207",
+          "title": "Octavarium",
+          "date": "2005-06-06"
+        },
+        {
+          "mbid": "676ab2e6-17e6-32e8-9060-191a931ea7b2",
+          "title": "Awake",
+          "date": "1994-10-04"
+        },
+        {
+          "mbid": "74a4416f-1c7f-3f67-8208-b978c7b9379d",
+          "title": "Six Degrees of Inner Turbulence",
+          "date": "2002-01-21"
+        },
+        {
+          "mbid": "85791a2b-ce2f-4dcd-96e6-3935420666b9",
+          "title": "A Dramatic Turn of Events",
+          "date": "2011-08-25"
+        },
+        {
+          "mbid": "a6e607ef-5c6e-4feb-97f7-a5b49efbdd87",
+          "title": "The Astonishing",
+          "date": "2016-01-29"
+        },
+        {
+          "mbid": "ba5ef564-b2f8-3bb5-9d8f-57828cfa767c",
+          "title": "Black Clouds & Silver Linings",
+          "date": "2009-06-19"
+        },
+        {
+          "mbid": "d8ae7015-d78b-307e-bcde-5b0dd1e61528",
+          "title": "Metropolis, Pt. 2: Scenes From a Memory",
+          "date": "1999-10-25"
+        },
+        {
+          "mbid": "d8dd9dab-00ea-4814-b4d4-ca16f8779cc8",
+          "title": "Parasomnia",
+          "date": "2025-02-07"
+        },
+        {
+          "mbid": "eb48fa61-985e-4020-97d7-0f1dfe7fc109",
+          "title": "A View From the Top of the World",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "ee30c026-b4f4-3e2a-94cf-7e586f1ccae0",
+          "title": "Images and Words",
+          "date": "1992-07-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1989,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/28503ab7-8bf2-4666-a7bd-2644bfc7cb1d"
+      ],
+      "retrievedAt": "2026-12-11T20:35:34.265Z"
+    },
+    "jamle-drowningpool": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "87a73cf0-ebdf-483d-8b5a-3db1e5e72122",
+          "name": "Drowning Pool",
+          "score": 100,
+          "disambiguation": "US alternative metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "261b028a-d4dd-4992-87ec-cdc72ccb52a2",
+          "name": "Drowning Pool",
+          "score": 88,
+          "disambiguation": "1980s Indie Rock band, not associated with group formed in 1999",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-dualipa": {
+      "status": "discography-review",
+      "mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+      "aliases": [
+        "Dua Lipa",
+        "Dula Peep",
+        "デュア・リパ",
+        "두아 리파",
+        "두아리파"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "alternative pop",
+        "boogie",
+        "contemporary r&b",
+        "dance-pop",
+        "dream pop",
+        "electropop",
+        "europop",
+        "funktronica",
+        "house",
+        "indie pop",
+        "leftfield",
+        "nu disco",
+        "pop",
+        "r&b",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "4804b18b-f40d-47b1-933d-6b3f7651c964",
+          "title": "Dua Lipa [Unreleased]",
+          "date": "2017-06-02"
+        },
+        {
+          "mbid": "93747376-b698-4610-a023-d256de075460",
+          "title": "Dua Lipa",
+          "date": "2017-06-02"
+        },
+        {
+          "mbid": "aa366795-92d7-4d67-91fa-6741f82a4858",
+          "title": "Future Nostalgia",
+          "date": "2020-03-21"
+        },
+        {
+          "mbid": "c358634d-b58d-4635-aca3-246cee2577f0",
+          "title": "Radical Optimism",
+          "date": "2024-05-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f"
+      ],
+      "retrievedAt": "2026-12-11T20:35:54.229Z"
+    },
+    "jamle-dukeellington": {
+      "status": "discography-review",
+      "mbid": "3af06bc4-68ad-4cae-bb7a-7eeeb45e411f",
+      "aliases": [
+        "D Ellington",
+        "D. Ellington",
+        "Duke Elington",
+        "Duke Elinton",
+        "Duke Elligton",
+        "Duke Elliington",
+        "Duke Ellington",
+        "Duke Ellingtton",
+        "Duke Ellinton",
+        "Duke, Ellington",
+        "Edward Ellington",
+        "Edward Kennedy Ellington",
+        "Elligton, Duke",
+        "Ellington",
+        "The Duke",
+        "Д. Эллингтон"
+      ],
+      "countryCode": "US",
+      "originArea": "Washington, D.C.",
+      "genreCandidates": [
+        "bebop",
+        "big band",
+        "blues",
+        "jazz",
+        "swing"
+      ],
+      "albums": [
+        {
+          "mbid": "00efaf6c-0b31-4aa3-9d61-0ef3d0ecf044",
+          "title": "Blue Note Jazz Inspiration",
+          "date": "2012"
+        },
+        {
+          "mbid": "019f4e8f-8830-4813-829b-db7bca8b027d",
+          "title": "Music by Ellington & Bartók",
+          "date": "1986"
+        },
+        {
+          "mbid": "03510992-9fd7-30e3-9a17-cf8b20bed0b3",
+          "title": "Ella at Duke’s Place",
+          "date": "1966"
+        },
+        {
+          "mbid": "06f91386-bb75-4aa0-a91a-548cfe5e7059",
+          "title": "Ellington Moods",
+          "date": "1959"
+        },
+        {
+          "mbid": "07f3688f-16a3-4bd9-a9db-ceee1ae3a02c",
+          "title": "Concept of Freedom",
+          "date": "2005"
+        },
+        {
+          "mbid": "0bbc462f-554b-3cc3-b4c5-a78c6a313d5a",
+          "title": "Duke Ellington Meets Coleman Hawkins",
+          "date": "1963-02"
+        },
+        {
+          "mbid": "0c4b1457-7312-45e3-b03a-746e6afd287c",
+          "title": "Columbia Jazz Profiles",
+          "date": "2008"
+        },
+        {
+          "mbid": "18b7bee0-7539-4ba6-ae01-bdff95100fe8",
+          "title": "The Intimate Ellington",
+          "date": "1992"
+        },
+        {
+          "mbid": "1c18538e-e9be-3449-8be1-f3cdc7b493e0",
+          "title": "Money Jungle",
+          "date": "1962"
+        },
+        {
+          "mbid": "1eee4d87-0b3b-4e7e-9698-c7d05d383de4",
+          "title": "Piano Reflections",
+          "date": "1989"
+        },
+        {
+          "mbid": "1f74b467-4db3-4765-943b-9af8e4e19728",
+          "title": "Ellington In Order, Volume 4 (1932)",
+          "date": "2023-09-15"
+        },
+        {
+          "mbid": "201b620f-4940-48e0-9d95-7f65f852d2ab",
+          "title": "Piano Duets: Great Times!",
+          "date": "2018-09-22"
+        },
+        {
+          "mbid": "2228d8bf-d5b6-4962-a6f6-75e8783db1c0",
+          "title": "Echoes of Harlem",
+          "date": "1988"
+        },
+        {
+          "mbid": "2467d52a-ac6e-4b11-9aae-2123de6e0138",
+          "title": "Blues In Orbit + The Cosmic Scene",
+          "date": "2017-01-13"
+        },
+        {
+          "mbid": "2a9d2a63-2026-3cdc-9541-84a8cf554642",
+          "title": "New Orleans Suite",
+          "date": "1971"
+        },
+        {
+          "mbid": "2c526bbc-b187-4b86-bae6-7b8fc8694225",
+          "title": "Duke Ellington's My People - The Complete Show",
+          "date": "2012"
+        },
+        {
+          "mbid": "2d201a53-e917-3746-a4e2-023764cbe3fa",
+          "title": "Duke's Big 4",
+          "date": "1974"
+        },
+        {
+          "mbid": "2d4661a6-11cc-4fc0-9569-547e141be9f7",
+          "title": "Francis A. & Edward K.",
+          "date": "1967"
+        },
+        {
+          "mbid": "2d953acf-626c-423b-b4c2-8960c40446d8",
+          "title": "Ellington: Suite from \"The River\" / Harlem / Solitude / Dawson: Negro Folk Symphony",
+          "date": "2001-04-17"
+        },
+        {
+          "mbid": "2df15f20-10e1-4724-92f4-4427f14a75c5",
+          "title": "Up In Duke's Workshop",
+          "date": "1991"
+        },
+        {
+          "mbid": "3175b9a1-50ea-4eb5-be09-696ca4836ea8",
+          "title": "Battle of Swing, Vol. 2",
+          "date": "2013-10-09"
+        },
+        {
+          "mbid": "317998ff-0f2a-4ae4-ad9b-6b96bc49413b",
+          "title": "The Early Duke Ellington",
+          "date": "1963-01-23"
+        },
+        {
+          "mbid": "381b6851-36ee-49e1-8508-c6f5f1fbb5eb",
+          "title": "A Tone Parallel to Harlem",
+          "date": "1999-11-09"
+        },
+        {
+          "mbid": "3abb8463-f84b-4513-b0fd-5841cff068fb",
+          "title": "Take the Holiday Train",
+          "date": "1990"
+        },
+        {
+          "mbid": "3c24b56c-3c87-4e67-b2e1-0cc86aad1be8",
+          "title": "Duke Ellington, Fletcher Henderson, Artie Shaw and Their Orchestras",
+          "date": "1965"
+        },
+        {
+          "mbid": "3cf984eb-95d2-4ded-9695-973be4b1c5e6",
+          "title": "A Broadway Extravaganza!",
+          "date": "1987"
+        },
+        {
+          "mbid": "3fc549b1-c701-49d2-aba3-ff97cd492000",
+          "title": "An Intimate Piano Session",
+          "date": "2017-02-17"
+        },
+        {
+          "mbid": "403574d3-4139-46db-86c5-349ec9619d2a",
+          "title": "Duke Ellington Sacred Concerts",
+          "date": "2016"
+        },
+        {
+          "mbid": "44c7e02e-e60e-4428-9ba3-23df9cd3613c",
+          "title": "Serenade to Sweden",
+          "date": "1966"
+        },
+        {
+          "mbid": "46d402fc-44f4-40ea-af53-2c5f1fb299ad",
+          "title": "Dance Air Force Date 1960",
+          "date": "1960"
+        },
+        {
+          "mbid": "491ff9e7-aa29-41cc-8635-cd4f95a32ad4",
+          "title": "Jazz Caravan",
+          "date": "2002"
+        },
+        {
+          "mbid": "4c97b662-91b5-4927-8ee4-58fc9c4ca3ba",
+          "title": "Duke Ellington and Billy Strayhorn",
+          "date": "2018-01-06"
+        },
+        {
+          "mbid": "4dea6f3c-c220-42b7-b97a-5a9a86fba31d",
+          "title": "The Piano Player",
+          "date": "2005"
+        },
+        {
+          "mbid": "4edbc3ed-ce3d-479c-ae23-5b116790c09b",
+          "title": "Africa Sings",
+          "date": "2022"
+        },
+        {
+          "mbid": "4f64c4fc-1de9-3b28-970c-e86f78c631be",
+          "title": "Duke Ellington & John Coltrane",
+          "date": "1963"
+        },
+        {
+          "mbid": "5477c828-4fd8-4710-90dd-f243fd79794e",
+          "title": "Braggin' in Brass: The Immortal 1938 Year",
+          "date": "1989"
+        },
+        {
+          "mbid": "59d8af5a-1465-4e52-8077-f9f4a756b325",
+          "title": "Rockin' in Rhythm",
+          "date": "2005"
+        },
+        {
+          "mbid": "5a1e1c50-e710-4e8c-8214-ea3f342705c8",
+          "title": "Piano Reflections",
+          "date": "1953"
+        },
+        {
+          "mbid": "5d4e3325-b027-46ee-84af-bc105884c085",
+          "title": "Duke Ellington Meets Leonard Feather",
+          "date": null
+        },
+        {
+          "mbid": "5d84708d-64f6-4443-8962-7781a10eda59",
+          "title": "Duke Ellington and Billy Strayhorn",
+          "date": "2018-01-06"
+        },
+        {
+          "mbid": "620dd228-71ac-4c58-9e96-adc0edb48105",
+          "title": "At Newport",
+          "date": "1956"
+        },
+        {
+          "mbid": "65890654-7523-33e0-a825-2bf9fe8efe41",
+          "title": "First Time! The Count Meets the Duke",
+          "date": "1961"
+        },
+        {
+          "mbid": "6593f3db-9c40-4eea-8daf-7c3138173f67",
+          "title": "In Gröna Lund 1963",
+          "date": "2014-05-14"
+        },
+        {
+          "mbid": "6a986cf3-212a-4ca9-9a33-f6a600e3a303",
+          "title": "Manhattan Intermezzo: American and British Works for Piano and Orchestra",
+          "date": "2016-01-08"
+        },
+        {
+          "mbid": "6aba6f03-8136-3b1e-b82a-16c10320db53",
+          "title": "Classic Ellington",
+          "date": "2000"
+        },
+        {
+          "mbid": "6c118ed1-dad3-368b-82aa-2093011778e6",
+          "title": "Reflections on Duke",
+          "date": "1999"
+        },
+        {
+          "mbid": "7013ec16-c638-48f5-b241-45896e710258",
+          "title": "Copenhagen 1958 (bonus: After Hours 1950)",
+          "date": "2024-05-10"
+        },
+        {
+          "mbid": "758f25f0-cdd0-4c34-a861-e44acd517b14",
+          "title": "Still: Symphony no. 2 \"Song of a New Race\" / Dawson: Negro Folk Symphony / Ellington: Harlem",
+          "date": "1993"
+        },
+        {
+          "mbid": "76af1eb8-a68d-48a5-84dc-68b5668afcdb",
+          "title": "One O'Clock Jump",
+          "date": "1996"
+        },
+        {
+          "mbid": "783a784f-8b61-4437-8ef4-617bbde86e89",
+          "title": "The Duke",
+          "date": "1940"
+        },
+        {
+          "mbid": "796d8b13-a2d9-4eaa-8589-ba600d88c511",
+          "title": "Piano Duets: Great Times!",
+          "date": "2018-09-22"
+        },
+        {
+          "mbid": "7cd30504-c66b-3195-abb8-fd7da4563d86",
+          "title": "Four Symphonic Works by Duke Ellington",
+          "date": "1989"
+        },
+        {
+          "mbid": "7d8a5136-1029-46de-877c-7e2035c01eb2",
+          "title": "American Classical Masterpieces",
+          "date": "2025-07-23"
+        },
+        {
+          "mbid": "82288008-c546-499b-9395-e28b18be2b92",
+          "title": "In My Solitude: Solo Piano and Small Group Performances",
+          "date": "2021-04-16"
+        },
+        {
+          "mbid": "85c83ec3-d66d-4d76-8695-39bcf0f17133",
+          "title": "Ellington: Suite from The River / Mayuzumi: Essay for String Orchestra",
+          "date": "1983"
+        },
+        {
+          "mbid": "86ba50d8-ff17-3b8e-94a8-08e02e6926fa",
+          "title": "Back to Back: Duke Ellington and Johnny Hodges Play the Blues",
+          "date": "1959"
+        },
+        {
+          "mbid": "8770232a-f76c-42b2-bba2-e32381c64c3b",
+          "title": "In My Solitude: Solo Piano and Small Group Performances",
+          "date": "2021-04-16"
+        },
+        {
+          "mbid": "8ff24ec6-701d-43bc-b00a-a2f39a6b01cd",
+          "title": "Classic Recordings, Vol. 5 (1938): Braggin' in Brass",
+          "date": "2004-01-01"
+        },
+        {
+          "mbid": "9032cfdc-4a1a-4364-b43f-ec26a1e7f272",
+          "title": "Blues in Orbit",
+          "date": "1960-01-01"
+        },
+        {
+          "mbid": "927619a7-d6de-4fc9-af26-38ea2b776bf0",
+          "title": "The Feeling of Jazz",
+          "date": "1988"
+        },
+        {
+          "mbid": "9d096210-fafa-4ae4-b928-4eafe4f555e5",
+          "title": "My People",
+          "date": "1992"
+        },
+        {
+          "mbid": "a080ccbb-1d5c-4c17-a91c-80e99a06d319",
+          "title": "Take the A Train",
+          "date": "2017-10-19"
+        },
+        {
+          "mbid": "a1915c4f-211c-449f-8714-a13754c480e0",
+          "title": "The Duke Plays Ellington",
+          "date": "1954-08"
+        },
+        {
+          "mbid": "a2a439e6-35b8-4be8-ac40-e7794e402091",
+          "title": "Recording Together for the First Time",
+          "date": "1961"
+        },
+        {
+          "mbid": "a6015061-b98e-439a-9de1-51ee60f7f14e",
+          "title": "Black, Brown, and Beige",
+          "date": "2013-02-26"
+        },
+        {
+          "mbid": "a89c0397-9073-4086-9a21-5e6c69794086",
+          "title": "The Girl's Suite and The Perfume Suite",
+          "date": "1982"
+        },
+        {
+          "mbid": "ab5452cb-b559-4426-bbf2-309cbf866ff3",
+          "title": "Jazz Tribune No.69: Indispensable",
+          "date": "1993"
+        },
+        {
+          "mbid": "adfee37a-06ca-342d-b6b9-60eb2b02ceab",
+          "title": "The Great Reunion",
+          "date": "1963"
+        },
+        {
+          "mbid": "b1cf2a77-b5cb-3051-b501-215112fc9373",
+          "title": "Orchestral Works",
+          "date": "1989"
+        },
+        {
+          "mbid": "b94d3985-64da-4025-99bb-c87e345e0e51",
+          "title": "New Mood Indigo",
+          "date": "1989"
+        },
+        {
+          "mbid": "b9a08eaf-c51b-4c90-89d6-f1c4448ccf01",
+          "title": "Battle of Swing, Vol. 1",
+          "date": "2013-10-30"
+        },
+        {
+          "mbid": "ba7da87f-aae7-4b9b-aa45-4ace18c15648",
+          "title": "The Blues I Love To Sing",
+          "date": "2003"
+        },
+        {
+          "mbid": "c3c2a399-53aa-4ff0-8a8a-937314c640c3",
+          "title": "Jazz Moods - Hot",
+          "date": "2004"
+        },
+        {
+          "mbid": "c4709ac7-91f6-4335-9b06-82304fd63a5b",
+          "title": "Happy Reunion",
+          "date": "1991"
+        },
+        {
+          "mbid": "c5176862-2fc7-4410-ba2b-46a6c440ede3",
+          "title": "The Far East Suite",
+          "date": "1967"
+        },
+        {
+          "mbid": "c556b291-3e21-4b3c-94b3-1e37a09979d3",
+          "title": "Nutcracker Suites",
+          "date": "2013-09-30"
+        },
+        {
+          "mbid": "c67ec5b5-0a13-36fa-878f-2209b5fcc29b",
+          "title": "Piano in the Foreground",
+          "date": "1961"
+        },
+        {
+          "mbid": "ce4d0379-ee9c-47a2-ad54-c36acff58619",
+          "title": "One Night Stand",
+          "date": "1945-11-18"
+        },
+        {
+          "mbid": "d056a1d1-5db6-482e-96fc-a76ea8ff8c53",
+          "title": "Love You Madly",
+          "date": "2002"
+        },
+        {
+          "mbid": "d149dfa4-e212-35cc-b915-23ea036a6439",
+          "title": "This One's for Blanton!",
+          "date": "1975"
+        },
+        {
+          "mbid": "d26c859b-901b-48ba-843d-fcebcc9c77d8",
+          "title": "I Grandi Del Jazz - Duke Ellington",
+          "date": "2002"
+        },
+        {
+          "mbid": "d5e0ea91-d566-4b8b-9eba-0db0f78c202f",
+          "title": "Duke Ellington's Jazz Violin Session",
+          "date": "1976"
+        },
+        {
+          "mbid": "d8454465-d93a-4eb8-b445-281311a764be",
+          "title": "Ties & Tails",
+          "date": "1986"
+        },
+        {
+          "mbid": "dbb15b1b-ade3-429f-84f2-32a24a085401",
+          "title": "The Duke: Historically Speaking",
+          "date": "2014-07-24"
+        },
+        {
+          "mbid": "de2dafb3-9958-4c8f-8158-3b185059c311",
+          "title": "It Don’t Mean a Thing If It Ain’t Got That Swing",
+          "date": "1982"
+        },
+        {
+          "mbid": "deac222d-a10e-42f0-9d0e-fcb0494741ea",
+          "title": "Swingin' With The Duke",
+          "date": "2000"
+        },
+        {
+          "mbid": "def25101-3e36-40b2-a9c9-5fadadfa3e5b",
+          "title": "Caravan",
+          "date": "2001"
+        },
+        {
+          "mbid": "e018f7dd-f76e-40ff-878f-07a549400c15",
+          "title": "West Coast Swing",
+          "date": "2006"
+        },
+        {
+          "mbid": "e510fa7e-9deb-4061-b3be-f958109926a6",
+          "title": "Black Brown and Beige: A Duke Ellington Tone Parallel to the American Negro",
+          "date": "1946"
+        },
+        {
+          "mbid": "e8b6c9cb-ba81-4d07-8125-f1f6a99db106",
+          "title": "Mercer Records Presents the Billy Strayhorn Trio",
+          "date": "1951-06"
+        },
+        {
+          "mbid": "e9bbdc99-637b-4ad0-af66-83f791bf0ad9",
+          "title": "Concert of Sacred Music",
+          "date": "1966"
+        },
+        {
+          "mbid": "ed20696d-5b6e-4d40-8bca-3f29e7422602",
+          "title": "All Star Road Band - Volume 2",
+          "date": "1988"
+        },
+        {
+          "mbid": "f03bd470-b642-42f1-b4b5-a3f5a39c5fda",
+          "title": "The Duke At Tanglewood",
+          "date": "1966"
+        },
+        {
+          "mbid": "f4e9a283-4130-3dc5-b719-6dccc3a803c8",
+          "title": "Collages",
+          "date": "2001"
+        },
+        {
+          "mbid": "f52afee0-e1d3-462f-ae8a-d016908a2604",
+          "title": "Jump For Joy",
+          "date": "1985"
+        },
+        {
+          "mbid": "f53204cb-6a65-496e-a968-0a9b4542e333",
+          "title": "Battle Of Swing, Vol. 3",
+          "date": "2013-10-09"
+        },
+        {
+          "mbid": "f89bbe8e-eb85-4a17-af4c-4f0b7fa44c3e",
+          "title": "Still: Symphony no. 1 \"Afro-American\" / Ellington: Suite from \"The River\"",
+          "date": "1993"
+        },
+        {
+          "mbid": "f8d5a1fd-04c9-338c-b1a4-811e3b65f684",
+          "title": "Side by Side",
+          "date": "1959"
+        },
+        {
+          "mbid": "fb9e9ff4-d496-43d4-817f-f1fa50833a71",
+          "title": "Unknown Session",
+          "date": "1979"
+        },
+        {
+          "mbid": "fc2984ba-7e6a-43ac-80f2-060657a9459c",
+          "title": "Duke Ellington \"North Of The Border\" In Canada",
+          "date": "1968"
+        },
+        {
+          "mbid": "05caed0b-ab28-4484-a175-3ea518e70807",
+          "title": "Lullaby of Birdland",
+          "date": null
+        },
+        {
+          "mbid": "cdbef3d2-2ac3-4d99-82bb-8c6ac5de318c",
+          "title": "Timon of Athens",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 102,
+      "debutYearCandidate": 1940,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3af06bc4-68ad-4cae-bb7a-7eeeb45e411f"
+      ],
+      "retrievedAt": "2026-12-11T20:36:24.889Z"
+    },
+    "jamle-duranduran": {
+      "status": "discography-review",
+      "mbid": "1a1cd7f3-e5df-4eca-bae2-2757c9e656b5",
+      "aliases": [
+        "デュラン・デュラン"
+      ],
+      "countryCode": "GB",
+      "originArea": "Birmingham",
+      "genreCandidates": [
+        "alternative rock",
+        "dance",
+        "electro",
+        "electronic",
+        "new romantic",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "032b7bcb-6887-4921-a190-d9f5e3440270",
+          "title": "Return Return",
+          "date": null
+        },
+        {
+          "mbid": "278be704-5c7d-4e45-a7dc-99120bf61926",
+          "title": "All You Need Is Now",
+          "date": "2010-12-21"
+        },
+        {
+          "mbid": "314309e1-7c84-41de-af04-4f2fb7279d7f",
+          "title": "Paper Gods",
+          "date": "2015-09-11"
+        },
+        {
+          "mbid": "3c638420-8208-3c01-b723-f061b10e3f3a",
+          "title": "Rio",
+          "date": "1982-05-10"
+        },
+        {
+          "mbid": "4b1785cb-b5fd-35d9-92e1-41df0dc2e7f1",
+          "title": "Medazzaland",
+          "date": "1997-09-10"
+        },
+        {
+          "mbid": "5c0e2a25-f850-34bb-82af-e09a17932e6f",
+          "title": "Liberty",
+          "date": "1990-08-20"
+        },
+        {
+          "mbid": "62597714-271e-3de8-bad6-a5853aef1e9b",
+          "title": "Astronaut",
+          "date": "2004-10-04"
+        },
+        {
+          "mbid": "730a502f-0c34-355e-9338-c617c4fd89b8",
+          "title": "Hollywood1993",
+          "date": "1993"
+        },
+        {
+          "mbid": "98497584-48dd-4716-b659-0f49d124ac09",
+          "title": "Danse Macabre",
+          "date": "2023-10-27"
+        },
+        {
+          "mbid": "b3dc018a-9fa2-356e-9512-ec349f6644e3",
+          "title": "Red Carpet Massacre",
+          "date": "2007-11-13"
+        },
+        {
+          "mbid": "c574bd67-dbac-352a-8783-cb5a43b369cc",
+          "title": "Seven and the Ragged Tiger",
+          "date": "1983-11-21"
+        },
+        {
+          "mbid": "c59da6f6-779e-35ff-8828-7149f7bff411",
+          "title": "Notorious",
+          "date": "1986-12-06"
+        },
+        {
+          "mbid": "c5be9f5c-4c9e-3d74-a4a6-a225d03ffcf4",
+          "title": "Duran Duran",
+          "date": "1981-06-15"
+        },
+        {
+          "mbid": "d2b54719-0a85-4a40-ad4d-7001469ec8bc",
+          "title": "Italian Acoustic",
+          "date": "1993"
+        },
+        {
+          "mbid": "da546d74-bb57-4f73-94ca-6395cf14e4b2",
+          "title": "Future Past",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "e4bd35c9-26bb-3d7a-8c13-5126aed68878",
+          "title": "Pop Trash",
+          "date": "2000-06-07"
+        },
+        {
+          "mbid": "e976c862-1503-397f-8c6d-f32ff972ecfb",
+          "title": "Thank You",
+          "date": "1995-03-27"
+        },
+        {
+          "mbid": "ea8005ed-d145-35bc-910b-812f359c3de0",
+          "title": "Big Thing",
+          "date": "1988-10-16"
+        },
+        {
+          "mbid": "f142408e-753f-392c-b8d3-8b61190f2581",
+          "title": "The Medicine: Big Thing Rough Takes and Alternatives",
+          "date": null
+        },
+        {
+          "mbid": "faedc66c-59ae-36ee-a89d-9dda4a9ea393",
+          "title": "Duran Duran",
+          "date": "1993-02-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1a1cd7f3-e5df-4eca-bae2-2757c9e656b5"
+      ],
+      "retrievedAt": "2026-12-11T20:36:35.717Z"
+    },
+    "jamle-dustyspringfield": {
+      "status": "discography-review",
+      "mbid": "b896aa8c-2761-40ce-b485-0e1fffd26167",
+      "aliases": [
+        "Mary Isobel Catherine Bernadette O'Brien",
+        "ダスティ・スプリングフィールド",
+        "ダスティ・スプリング・フィールド"
+      ],
+      "countryCode": "GB",
+      "originArea": "West Hampstead",
+      "genreCandidates": [
+        "baroque pop",
+        "blue-eyed soul",
+        "philly soul",
+        "pop",
+        "pop soul",
+        "r&b",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "07d28efd-cde2-4832-9edb-3a68450dcbd0",
+          "title": "It Begins Again…",
+          "date": "1978"
+        },
+        {
+          "mbid": "3b1f5e17-adf1-3645-9ad7-8bbf326f8710",
+          "title": "A Very Fine Love",
+          "date": "1995-06-20"
+        },
+        {
+          "mbid": "3c5feea3-292c-3bfc-ba8c-2df3d9221a69",
+          "title": "Dusty",
+          "date": "1964-10"
+        },
+        {
+          "mbid": "5020aa1f-4ab3-36c8-ae02-fcd4d069deee",
+          "title": "Where Am I Going?",
+          "date": "1967-10-27"
+        },
+        {
+          "mbid": "64d59aea-dffd-3146-9967-e1741de178eb",
+          "title": "Brand New Me",
+          "date": "1970-01-15"
+        },
+        {
+          "mbid": "6a608095-7cb5-31d3-987e-c6e7460b8b7c",
+          "title": "Ooooooweeee!!!",
+          "date": "1965-03"
+        },
+        {
+          "mbid": "6d776632-4ac5-4644-ba30-15172bfbde1c",
+          "title": "Longing",
+          "date": "2025-06-06"
+        },
+        {
+          "mbid": "813ecf80-7a92-3188-8eda-915dbbdbd43d",
+          "title": "A Girl Called Dusty",
+          "date": "1964-04-17"
+        },
+        {
+          "mbid": "899d5ca1-0ced-4509-9029-c4e2c9756832",
+          "title": "You Don’t Have to Say You Love Me",
+          "date": "1966"
+        },
+        {
+          "mbid": "8c59c117-0869-3e79-ab50-fc03eeb260ab",
+          "title": "See All Her Faces",
+          "date": "1972"
+        },
+        {
+          "mbid": "aa6ef883-ebf2-3963-bc80-4ccecd4bd273",
+          "title": "Dusty… Definitely",
+          "date": "1968-11-22"
+        },
+        {
+          "mbid": "aac8700b-8f62-30fc-ac2a-23b6cb37e3c3",
+          "title": "Dusty in Memphis",
+          "date": "1969-03-31"
+        },
+        {
+          "mbid": "af11e053-1589-3d9d-a7e6-fe659721fbb3",
+          "title": "Stay Awhile / I Only Want to Be With You",
+          "date": "1964-06-26"
+        },
+        {
+          "mbid": "b1f1c1bc-aae4-46a9-a085-e4fcee444877",
+          "title": "Faithful",
+          "date": "2015"
+        },
+        {
+          "mbid": "b5f4e53f-2eac-38da-b07f-950e79dd200a",
+          "title": "White Heat",
+          "date": "1982"
+        },
+        {
+          "mbid": "b709b9e7-8ea5-4d6f-82b6-c3fa77211faa",
+          "title": "Living Without Your Love",
+          "date": "1978"
+        },
+        {
+          "mbid": "c19de945-fc16-398c-9494-48b4c6be286c",
+          "title": "Ev’rything’s Coming Up Dusty",
+          "date": "1965"
+        },
+        {
+          "mbid": "c24f368c-3c57-3ffb-9fe2-c8bf926d816a",
+          "title": "The Look of Love",
+          "date": "1967-12"
+        },
+        {
+          "mbid": "cf429681-0510-3cdc-be58-3d9db8c9469f",
+          "title": "Cameo",
+          "date": "1973-02"
+        },
+        {
+          "mbid": "cf43498d-52b7-3e0b-a032-aee664c48e4c",
+          "title": "Reputation",
+          "date": "1990"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b896aa8c-2761-40ce-b485-0e1fffd26167"
+      ],
+      "retrievedAt": "2026-12-11T20:36:45.676Z"
     }
   }
 }
