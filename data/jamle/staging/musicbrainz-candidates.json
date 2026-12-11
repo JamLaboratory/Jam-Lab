@@ -12920,6 +12920,2809 @@
         "https://musicbrainz.org/artist/260b6184-8828-48eb-945c-bc4cb6fc34ca"
       ],
       "retrievedAt": "2026-12-11T20:08:38.923Z"
+    },
+    "jamle-bonjovi": {
+      "status": "discography-review",
+      "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+      "aliases": [
+        "Bon Giovi",
+        "Bon Jovi",
+        "Bon Jovi",
+        "Bon Jovi and Baktabak",
+        "BonJovi",
+        "ボン・ジョヴィ"
+      ],
+      "countryCode": "US",
+      "originArea": "Sayreville",
+      "genreCandidates": [
+        "aor",
+        "arena rock",
+        "classic rock",
+        "country pop",
+        "country rock",
+        "glam metal",
+        "glam rock",
+        "hard rock",
+        "heartland rock",
+        "pop",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0dd13464-edfd-3466-bb16-f63ca268ab37",
+          "title": "These Days",
+          "date": "1995-06-02"
+        },
+        {
+          "mbid": "0e2ccac6-fd7b-3b8e-8dfe-07b56b61cb29",
+          "title": "Keep the Faith",
+          "date": "1992-10-30"
+        },
+        {
+          "mbid": "3c6fe7fd-0d0f-4e11-a217-8f0304f0b319",
+          "title": "2020",
+          "date": "2020-10-02"
+        },
+        {
+          "mbid": "6024045a-2d30-3ab5-8eb2-b6e5f61a78d3",
+          "title": "Crush",
+          "date": "2000-05-17"
+        },
+        {
+          "mbid": "63d759cc-eec6-3db5-933c-3f210627806a",
+          "title": "7800° Fahrenheit",
+          "date": "1985-06-05"
+        },
+        {
+          "mbid": "73a6c7ae-0fd3-49dd-9a3a-d843ace27612",
+          "title": "Burning Bridges",
+          "date": "2015-08-21"
+        },
+        {
+          "mbid": "90cc8a89-a76c-44aa-9d5a-f163daa2710e",
+          "title": "Forever",
+          "date": "2024-06-07"
+        },
+        {
+          "mbid": "9105c0d4-eeaf-3c7e-9f68-278860b08c01",
+          "title": "Lost Highway",
+          "date": "2007-06-11"
+        },
+        {
+          "mbid": "a23332f4-584b-4898-994d-6ba81cee0d63",
+          "title": "In These Arms (Unauthorised)",
+          "date": null
+        },
+        {
+          "mbid": "a5651aef-e3bf-46dd-86f1-cf3091e4a388",
+          "title": "The Circle",
+          "date": "2009-10-30"
+        },
+        {
+          "mbid": "aa1ba758-0a80-3734-9bf8-4f554822b153",
+          "title": "New Jersey",
+          "date": "1988-09-19"
+        },
+        {
+          "mbid": "befa2cac-ae63-32d5-a50f-9bec784ad2e3",
+          "title": "With a Little Help From My Friends",
+          "date": null
+        },
+        {
+          "mbid": "d60113b0-ab11-3c61-b74b-160cb1ed5fc6",
+          "title": "Bon Jovi",
+          "date": "1984-01-23"
+        },
+        {
+          "mbid": "dba189a4-8a49-4227-bbea-16c0e85b0a26",
+          "title": "Only for You, Volume 1 (Unauthorised)",
+          "date": null
+        },
+        {
+          "mbid": "df345e43-0e8b-35d4-9a67-616d3a073d24",
+          "title": "Bounce",
+          "date": "2002-09-11"
+        },
+        {
+          "mbid": "e02f8bbd-27a1-4d93-aced-ad32dd51d6bf",
+          "title": "What About Now",
+          "date": "2013-01-01"
+        },
+        {
+          "mbid": "e2838c6e-a8b4-3a8e-9877-8d32faf33a9f",
+          "title": "Have a Nice Day",
+          "date": "2005-09-14"
+        },
+        {
+          "mbid": "f07346e6-c889-33b8-83c8-ad987d7b14f6",
+          "title": "Slippery When Wet",
+          "date": "1986-08-10"
+        },
+        {
+          "mbid": "fd527e07-7928-4b28-89f2-965bdbfc04ae",
+          "title": "This House Is Not for Sale",
+          "date": "2016-10-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5dcdb5eb-cb72-4e6e-9e63-b7bace604965"
+      ],
+      "retrievedAt": "2026-12-11T20:08:55.147Z"
+    },
+    "jamle-brunomars": {
+      "status": "discography-review",
+      "mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+      "aliases": [
+        "Bruno Mars",
+        "Bruno Mars",
+        "Peter Gene Hernandez",
+        "ブルーノ・マーズ",
+        "브루노 마스"
+      ],
+      "countryCode": "US",
+      "originArea": "Honolulu",
+      "genreCandidates": [
+        "contemporary r&b",
+        "funk",
+        "hip hop",
+        "new jack swing",
+        "new wave",
+        "pop",
+        "r&b",
+        "reggae",
+        "rock",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "6427df4c-634e-41d1-91ce-263051e02f32",
+          "title": "Tomorrow's King",
+          "date": "1990"
+        },
+        {
+          "mbid": "80ea43b7-2c32-4a79-9fb0-8ff1761ebe09",
+          "title": "24K Magic",
+          "date": "2016-11-17"
+        },
+        {
+          "mbid": "978d88db-60ec-41d9-ade7-beea020941b0",
+          "title": "Unorthodox Jukebox",
+          "date": "2012-12-07"
+        },
+        {
+          "mbid": "a868464a-2e60-484b-bacd-aaeaee71284e",
+          "title": "The Romantic",
+          "date": "2026-02-27"
+        },
+        {
+          "mbid": "b3d1fbf7-dd1c-4119-a16e-58c2feb5bcb0",
+          "title": "Doo-Wops & Hooligans",
+          "date": "2010-10-04"
+        },
+        {
+          "mbid": "c63488d2-fc51-4e47-ac4d-16a6e9ad55c3",
+          "title": "XXIVK Magic",
+          "date": "2016"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/afb680f2-b6eb-4cd7-a70b-a63b25c763d5"
+      ],
+      "retrievedAt": "2026-12-11T20:09:05.103Z"
+    },
+    "jamle-buddyholly": {
+      "status": "discography-review",
+      "mbid": "d352f5dd-3023-4565-a7bb-52396bf8821d",
+      "aliases": [
+        "Charles Hardin",
+        "Charles Hardin Holley",
+        "Charles Holley",
+        "バディ・ホリー"
+      ],
+      "countryCode": "US",
+      "originArea": "Lubbock",
+      "genreCandidates": [
+        "pop",
+        "pop rock",
+        "rock",
+        "rock and roll",
+        "rockabilly"
+      ],
+      "albums": [
+        {
+          "mbid": "01522dff-0f0a-4540-a4d3-b9d22b0c12e5",
+          "title": "Buddy Holly",
+          "date": "1958-07"
+        },
+        {
+          "mbid": "43ba50c9-854a-4f25-82a0-8d15738dbf19",
+          "title": "Purely … Buddy Holly",
+          "date": "2008"
+        },
+        {
+          "mbid": "4fe76169-e068-490a-bb60-224f0f480474",
+          "title": "True Love Ways",
+          "date": "2018-11-16"
+        },
+        {
+          "mbid": "8906f6e8-a8a7-4de8-8a37-ffd0b39f7456",
+          "title": "That’ll Be the Day",
+          "date": "1958"
+        },
+        {
+          "mbid": "18c0dfc1-d3bf-43c5-bab8-13536b8e510b",
+          "title": "Buddy Holly “In Person ”, Volume 2",
+          "date": "1977"
+        },
+        {
+          "mbid": "8611abe4-d523-352c-8eb6-9162f0f50e7e",
+          "title": "Countrywise",
+          "date": "1997"
+        },
+        {
+          "mbid": "d9f6b2a0-3dab-4b21-be98-f5b4c6c25ba0",
+          "title": "Apartment Demos",
+          "date": "2008"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1958,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d352f5dd-3023-4565-a7bb-52396bf8821d"
+      ],
+      "retrievedAt": "2026-12-11T20:09:20.539Z"
+    },
+    "jamle-chancetherapper": {
+      "status": "discography-review",
+      "mbid": "373a4c98-a46b-48e4-86ec-f6ca65b4f438",
+      "aliases": [
+        "Chance",
+        "Chancelor Bennet",
+        "Chancelor Johnathan Bennet"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "abstract hip hop",
+        "alternative hip hop",
+        "cloud rap",
+        "conscious hip hop",
+        "experimental",
+        "hip hop",
+        "jazz rap",
+        "pop rap",
+        "r&b",
+        "trap",
+        "underground hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "00c005d9-b516-4707-b27a-394a9a92f9ed",
+          "title": "Star Line",
+          "date": "2025-08-15"
+        },
+        {
+          "mbid": "20802b79-0b52-4053-9f7b-fad69d4a34f7",
+          "title": "The Big Day",
+          "date": "2019-07-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2019,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/373a4c98-a46b-48e4-86ec-f6ca65b4f438"
+      ],
+      "retrievedAt": "2026-12-11T20:09:36.611Z"
+    },
+    "jamle-charlieparker": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c7356af9-9ea6-4a78-a55b-c73775716312",
+          "name": "Charlie Parker",
+          "score": 100,
+          "disambiguation": "aka “Bird”, jazz alto saxophonist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "321b19b1-e9a9-4026-9c47-febbd873a999",
+          "name": "Charlie Parker",
+          "score": 64,
+          "disambiguation": "appears on RRR 500",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "55e33230-0aa7-4461-931f-ea5e74fefa39",
+          "name": "Charlie Parker",
+          "score": 64,
+          "disambiguation": "obscure old-time musician",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1b51db0c-ccf1-417a-9daa-ac97a0a367f8",
+          "name": "Charlie Parker",
+          "score": 63,
+          "disambiguation": "designer",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-charlieputh": {
+      "status": "discography-review",
+      "mbid": "525f1f1c-03f0-4bc8-8dfd-e7521f87631b",
+      "aliases": [
+        "Charles Otto Puth Jr.",
+        "チャーリー・プース",
+        "찰리 푸스",
+        "찰리푸스"
+      ],
+      "countryCode": "US",
+      "originArea": "Rumson",
+      "genreCandidates": [
+        "ballad",
+        "contemporary r&b",
+        "dance-pop",
+        "neo soul",
+        "pop",
+        "r&b",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0af42a2a-1c27-4ed5-b29e-361e27ed597a",
+          "title": "Whatever’s Clever!",
+          "date": "2026-03-27"
+        },
+        {
+          "mbid": "3c82ff29-b9f1-4348-b20e-11d24d295845",
+          "title": "Nine Track Mind",
+          "date": "2015-11-05"
+        },
+        {
+          "mbid": "b2cc73b2-0b80-4f59-8782-244b086830e2",
+          "title": "Voicenotes",
+          "date": "2018-01-19"
+        },
+        {
+          "mbid": "e1fe2431-b5aa-4aed-890c-cef0fdbbaca7",
+          "title": "CHARLIE",
+          "date": "2022-10-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/525f1f1c-03f0-4bc8-8dfd-e7521f87631b"
+      ],
+      "retrievedAt": "2026-12-11T20:09:57.062Z"
+    },
+    "jamle-cheaptrick": {
+      "status": "discography-review",
+      "mbid": "9f870653-72b0-4c6d-8c59-439a95963e09",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Rockford",
+      "genreCandidates": [
+        "aor",
+        "arena rock",
+        "classic rock",
+        "glam",
+        "glam rock",
+        "hard rock",
+        "new wave",
+        "pop rock",
+        "power pop",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0987cd62-3919-3864-af5d-8304ceca1482",
+          "title": "The Doctor",
+          "date": "1986"
+        },
+        {
+          "mbid": "0d0bc7f5-65d8-4ed5-9e50-fce83735a14b",
+          "title": "From Tokyo to You",
+          "date": "1978"
+        },
+        {
+          "mbid": "163544bc-e496-430b-9c0b-235556ef7801",
+          "title": "We’re All Alright!",
+          "date": "2017-06-16"
+        },
+        {
+          "mbid": "16737576-a6d1-44df-9819-b4a6e2b2fa0a",
+          "title": "Christmas Christmas",
+          "date": "2017-10-20"
+        },
+        {
+          "mbid": "30ebaf22-4e6d-3958-8150-744093195c74",
+          "title": "Cheap Trick",
+          "date": "1977"
+        },
+        {
+          "mbid": "3bef72cb-bd5f-46c8-a2f6-8234da13ba97",
+          "title": "The Latest",
+          "date": "2009-06-23"
+        },
+        {
+          "mbid": "510055a4-f876-4e72-af55-43132de5af25",
+          "title": "In Another World",
+          "date": "2021-04-09"
+        },
+        {
+          "mbid": "54cd8010-102e-4f08-9eb5-3508e43f7810",
+          "title": "On Top of the World",
+          "date": "2014"
+        },
+        {
+          "mbid": "56f8dc86-6243-3fdd-af13-3481c2521f47",
+          "title": "In Color",
+          "date": "1977-09"
+        },
+        {
+          "mbid": "6429496c-1e8e-49e6-82c1-e8cc61d8b3e6",
+          "title": "All Washed Up",
+          "date": "2025-11-14"
+        },
+        {
+          "mbid": "6a4d9619-2c43-3f1d-a4b8-7c8ebab4437a",
+          "title": "Special One",
+          "date": "2003-07-08"
+        },
+        {
+          "mbid": "6bd0fd2d-1682-3e5c-b2ae-99f8d5c70988",
+          "title": "Lap of Luxury",
+          "date": "1988-04-12"
+        },
+        {
+          "mbid": "845190c5-55b9-454b-8e1f-075895d74f09",
+          "title": "Bang, Zoom, Crazy… Hello",
+          "date": "2016-04-01"
+        },
+        {
+          "mbid": "866110f0-34f9-31fa-9eeb-cde4d647bcd0",
+          "title": "Rockford",
+          "date": "2006-06-06"
+        },
+        {
+          "mbid": "94d1c71a-918f-3109-89aa-f994cbadc73e",
+          "title": "All Shook Up",
+          "date": "1980"
+        },
+        {
+          "mbid": "a0b59a7b-ac87-3223-a110-c83c8f982584",
+          "title": "Woke Up With a Monster",
+          "date": "1994-03-22"
+        },
+        {
+          "mbid": "bad1771f-3a28-31e8-9ae2-19553886d114",
+          "title": "Cheap Trick",
+          "date": "1997-02-14"
+        },
+        {
+          "mbid": "bbd3a3d4-fad4-3ec5-8876-b7f8d34f340e",
+          "title": "Busted",
+          "date": "1990"
+        },
+        {
+          "mbid": "bdbcb225-1f7a-44ec-ab4b-9c3752db1361",
+          "title": "Super Hits",
+          "date": "2007-08-02"
+        },
+        {
+          "mbid": "c49d0b02-88bb-39f3-a0b9-d41909777a19",
+          "title": "One on One",
+          "date": "1982-04-30"
+        },
+        {
+          "mbid": "c84b16fd-f67e-3799-b805-c320fcba8f8f",
+          "title": "Standing on the Edge",
+          "date": "1985-08"
+        },
+        {
+          "mbid": "d9a71468-533a-3ba2-a41d-13c02f2c00ff",
+          "title": "Dream Police",
+          "date": "1979"
+        },
+        {
+          "mbid": "e2e2862f-30f5-47aa-83ed-5c2d1105b181",
+          "title": "Who Needs Robin?",
+          "date": "2001"
+        },
+        {
+          "mbid": "f535705e-c29e-3ef4-b938-4be2db8ef0f2",
+          "title": "Next Position Please",
+          "date": "1983"
+        },
+        {
+          "mbid": "fa4b314b-7881-3319-8c47-a6ffd5f88771",
+          "title": "Heaven Tonight",
+          "date": "1978"
+        }
+      ],
+      "studioAlbumCountCandidate": 25,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9f870653-72b0-4c6d-8c59-439a95963e09"
+      ],
+      "retrievedAt": "2026-12-11T20:10:07.139Z"
+    },
+    "jamle-cher": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+          "name": "Cher",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "861913ff-c690-464b-ae82-7f73dbeaeef5",
+          "name": "Cher",
+          "score": 68,
+          "disambiguation": "Cher Koper",
+          "country": "NL",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-chetbaker": {
+      "status": "discography-review",
+      "mbid": "1ba1d493-7114-45e2-b163-a36d49a0c065",
+      "aliases": [
+        "Baker Chet",
+        "Chet",
+        "Chey Baker"
+      ],
+      "countryCode": "US",
+      "originArea": "Yale",
+      "genreCandidates": [
+        "blues",
+        "cool jazz",
+        "jazz",
+        "smooth jazz",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "02213941-bfe6-338d-8014-ded6faf61c76",
+          "title": "Cool Cat",
+          "date": "1989"
+        },
+        {
+          "mbid": "06097366-7f60-376a-a82e-7bbac2c769df",
+          "title": "The Most Important Jazz Album of 1964/65",
+          "date": "1964"
+        },
+        {
+          "mbid": "06b832fe-ab0e-4b60-a0eb-9059f3d73790",
+          "title": "Chet Baker live in Rosenheim",
+          "date": "1989"
+        },
+        {
+          "mbid": "0f31f032-02b0-3d41-9c0c-8c9a8740e3d2",
+          "title": "The Best Thing for You",
+          "date": "1989"
+        },
+        {
+          "mbid": "10e7133b-ec16-3092-9f97-77ec7e5d9e00",
+          "title": "Portrait",
+          "date": "2002"
+        },
+        {
+          "mbid": "123d0b8e-25df-4d99-a669-9000f194a381",
+          "title": "Leaving",
+          "date": "1980"
+        },
+        {
+          "mbid": "127e2e17-fed1-3867-b3dc-f37be0e0f7b7",
+          "title": "Albert's House",
+          "date": "1969"
+        },
+        {
+          "mbid": "12e9fb6b-54fc-4da7-a287-b8ff7b35d2ac",
+          "title": "Chet Baker Sings And Plays (Remastered 2004)",
+          "date": "2004-09-21"
+        },
+        {
+          "mbid": "1392672b-f022-3e2d-b004-1595ca3436fd",
+          "title": "But not For Me",
+          "date": "2003"
+        },
+        {
+          "mbid": "16c689a6-0959-3722-b357-36f38acae2f1",
+          "title": "Blåmann! Blåmann!",
+          "date": "1988"
+        },
+        {
+          "mbid": "1735d6af-63e5-4d9e-9f2b-ef25b825e19c",
+          "title": "Blood, Chet and Tears",
+          "date": "1970-07-06"
+        },
+        {
+          "mbid": "19ed5947-f3b8-383f-bf39-b7d90cecfae6",
+          "title": "Oh You Crazy Moon",
+          "date": "2003-04-08"
+        },
+        {
+          "mbid": "1a1f75ca-b650-3700-b899-09f5d6db3bcb",
+          "title": "Chet Baker With Fifty Italian Strings",
+          "date": "1991-07-01"
+        },
+        {
+          "mbid": "1e5f4d51-decf-41ec-a181-2a40a102c9fd",
+          "title": "Chet Baker in Europe",
+          "date": "1993"
+        },
+        {
+          "mbid": "2452308c-159d-42bc-9633-cc5b1f29149d",
+          "title": "Quietly There",
+          "date": "1966"
+        },
+        {
+          "mbid": "25cfe8ce-db87-395b-b0ff-d0c5cffb62df",
+          "title": "The Incredible Chet Baker Plays and Sings Recorded in 1977",
+          "date": "1993"
+        },
+        {
+          "mbid": "272f2e56-61e6-4b06-a310-6b48962a8c51",
+          "title": "Gerry Mulligan Quartet",
+          "date": "1955"
+        },
+        {
+          "mbid": "27b4c9df-e3ef-397f-ac31-edf2be35e828",
+          "title": "Rique Pantoja & Chet Baker",
+          "date": "1989"
+        },
+        {
+          "mbid": "2915af88-bf22-3f22-a49b-dd387f998129",
+          "title": "Chet Baker in New York",
+          "date": "1958-09-01"
+        },
+        {
+          "mbid": "292c8b18-822d-4ca5-ad45-10bf30d33c5c",
+          "title": "Quartet: Russ Freeman Chet Baker",
+          "date": "1957"
+        },
+        {
+          "mbid": "29511d54-d66c-4c3d-a567-f8c5fd04c17d",
+          "title": "All Blues",
+          "date": "1979"
+        },
+        {
+          "mbid": "2f60873b-e87e-47f6-ad6a-a0659d7d72bc",
+          "title": "Swings Pretty",
+          "date": "1968"
+        },
+        {
+          "mbid": "2f66e175-f08a-46a8-a44d-898028034ad5",
+          "title": "I Remember...",
+          "date": "1999"
+        },
+        {
+          "mbid": "3233c0fa-090a-42af-b06c-14f1fc882704",
+          "title": "A Man Who Used To Be",
+          "date": "2001"
+        },
+        {
+          "mbid": "34b40696-0d6c-3a86-991c-cf04a072a23a",
+          "title": "The Italian Sessions",
+          "date": "1990"
+        },
+        {
+          "mbid": "360c6bb7-d855-3a84-8173-df1aefcbfca8",
+          "title": "Grey December",
+          "date": "1992"
+        },
+        {
+          "mbid": "3b7b06f9-6b73-4339-a9be-596ef2c0f03a",
+          "title": "Le Prince De La Ballade",
+          "date": "2003"
+        },
+        {
+          "mbid": "3e092dbe-dfa5-30ff-8082-1e75e398298e",
+          "title": "Chet",
+          "date": "1959"
+        },
+        {
+          "mbid": "4394c4be-df01-39f7-8bf0-2882d6f5a872",
+          "title": "Little Girl Blue",
+          "date": "1988"
+        },
+        {
+          "mbid": "4bb76fc9-5976-45de-830f-8fedba400510",
+          "title": "Chet Baker with Strings / Heartbreak",
+          "date": "1991"
+        },
+        {
+          "mbid": "4e55ecf7-36c4-4af7-aaf2-5b4d49ebe01b",
+          "title": "The Heart of the Ballad",
+          "date": "1988"
+        },
+        {
+          "mbid": "4e7f4b9f-43a8-3a0b-928f-329fe9b28685",
+          "title": "Chet Baker Quartet featuring Russ Freeman",
+          "date": "1953"
+        },
+        {
+          "mbid": "50d2a400-fb9d-331a-b20e-80c2f8014d14",
+          "title": "Love Song",
+          "date": "1987-05-21"
+        },
+        {
+          "mbid": "53948b9e-aec1-4702-903a-88c23aace3f7",
+          "title": "L.A. Get-Together!",
+          "date": "1992"
+        },
+        {
+          "mbid": "569bf631-8fe9-4b24-a05f-7c6e134b5409",
+          "title": "Chet Baker & Wolfgang Lackerschmid",
+          "date": "1980"
+        },
+        {
+          "mbid": "5728e2c1-7a32-3c8a-8ef4-17e9193f096a",
+          "title": "The Route",
+          "date": "1989"
+        },
+        {
+          "mbid": "58cc1cdc-72a1-4b73-897c-3477317e60be",
+          "title": "Chet Baker - Sings Again Vol. 2",
+          "date": "2004"
+        },
+        {
+          "mbid": "5c44b16b-a9a8-3418-b934-97aa4370c141",
+          "title": "Chet Is Back!",
+          "date": "1962-03-12"
+        },
+        {
+          "mbid": "60072735-5508-4b6e-ad07-8636a6b63553",
+          "title": "Double Shot",
+          "date": "1966"
+        },
+        {
+          "mbid": "6121880c-7bf0-3889-a80e-b037f1117251",
+          "title": "Candy",
+          "date": "1985"
+        },
+        {
+          "mbid": "617b6019-d5fc-34cf-a6f8-9b4b60bf1b2b",
+          "title": "Hazy Hugs",
+          "date": "1998"
+        },
+        {
+          "mbid": "630c67b0-fec0-4175-84f2-fde47787dc04",
+          "title": "Strollin'",
+          "date": "1985-07"
+        },
+        {
+          "mbid": "6447be13-9cc5-4dc5-b89d-416ad7f45ebc",
+          "title": "Chet On Poetry",
+          "date": "1989"
+        },
+        {
+          "mbid": "66a424a2-6e4d-4d46-b6fe-3ab75c2f04e7",
+          "title": "Ballads for Two",
+          "date": "1979"
+        },
+        {
+          "mbid": "67bb0b8c-2182-3bc0-8289-500e85e90b07",
+          "title": "Mister B.",
+          "date": "1984"
+        },
+        {
+          "mbid": "6804424b-5a37-3e71-90fe-7bc2f175025f",
+          "title": "Welcome Back",
+          "date": "1995-12-19"
+        },
+        {
+          "mbid": "6e81e613-8362-3bed-8d51-312ee17943c9",
+          "title": "White Blues",
+          "date": "1997"
+        },
+        {
+          "mbid": "702326d8-cffd-4c06-b925-a956138f9163",
+          "title": "Chet Baker & The Boto Brasilian Quartet",
+          "date": "1991"
+        },
+        {
+          "mbid": "7067ea9c-f7c4-4a91-b396-16483a897e1c",
+          "title": "\"The Pacific Years\" 1952-1957",
+          "date": "1990"
+        },
+        {
+          "mbid": "7af2b87a-70a1-3146-810c-3a11b67ac55c",
+          "title": "Jazz Profile",
+          "date": "1997-04-01"
+        },
+        {
+          "mbid": "7d5ee030-5b88-4ff6-9a27-1cada042dd43",
+          "title": "Peace",
+          "date": "1982"
+        },
+        {
+          "mbid": "802ed0e8-ca5b-3373-b296-769af455378c",
+          "title": "Chet Baker Big Band",
+          "date": "1993"
+        },
+        {
+          "mbid": "8718ce49-2362-464c-a761-1e04ccb9cff1",
+          "title": "Everything Happens to Me",
+          "date": "1983"
+        },
+        {
+          "mbid": "8981fb80-9111-36f5-8123-6059ef870a12",
+          "title": "Witch Doctor",
+          "date": "1991"
+        },
+        {
+          "mbid": "9262bd70-456d-4020-bd6d-3d34bc879514",
+          "title": "Chet Baker",
+          "date": "1993"
+        },
+        {
+          "mbid": "940f6db3-73aa-4445-81bc-a6e0da56afb4",
+          "title": "\"Broken Wing\"",
+          "date": "1981"
+        },
+        {
+          "mbid": "946a11fe-3751-4820-8525-da8827d6dce4",
+          "title": "Nights At The Turntable",
+          "date": "2003"
+        },
+        {
+          "mbid": "94c53e17-5a4d-3db7-ae0c-471168c5840d",
+          "title": "Chet Baker & Strings",
+          "date": "1954-04-14"
+        },
+        {
+          "mbid": "97716d41-c8e8-39d0-9e88-00009d1df39c",
+          "title": "Baby Breeze",
+          "date": "1965-02"
+        },
+        {
+          "mbid": "98a5be96-906a-4683-bafc-669e64863af1",
+          "title": "Goodbye, Chet",
+          "date": "1991"
+        },
+        {
+          "mbid": "9bf8ed81-86c4-4886-be4e-7e73105584e0",
+          "title": "Gerry Mulligan Quartet featuring Chet Baker",
+          "date": "1995"
+        },
+        {
+          "mbid": "9e18a607-ef3e-3499-a91e-0c0ad6e2e101",
+          "title": "Autumn in New York",
+          "date": "1995-10"
+        },
+        {
+          "mbid": "9ec5da0d-6b39-32b2-8877-864d9f719e7c",
+          "title": "At Capolinea",
+          "date": "1996"
+        },
+        {
+          "mbid": "a0aabd83-2341-335d-a0d6-e0ea609b0b3f",
+          "title": "Chet Baker Sings",
+          "date": "1954"
+        },
+        {
+          "mbid": "a0ff8e10-a813-317a-ba61-b8e63e0319cc",
+          "title": "You Can’t Go Home Again",
+          "date": "1977"
+        },
+        {
+          "mbid": "a61e3c7c-7e2c-3901-93cc-27635ebaa189",
+          "title": "Chet Baker - The Jazz Masters",
+          "date": "1997"
+        },
+        {
+          "mbid": "aca2c479-87b3-440f-ac48-585fc90c525e",
+          "title": "She Was Too Good To Me",
+          "date": "1974"
+        },
+        {
+          "mbid": "afc9a618-f034-4155-855f-ae6d00b0bb27",
+          "title": "Quartet Featuring Dick Twardzik",
+          "date": "2003"
+        },
+        {
+          "mbid": "b13ab00d-3be6-30b1-a913-8b2a76dc6070",
+          "title": "Once Upon a Summertime",
+          "date": "1998-03-25"
+        },
+        {
+          "mbid": "b2a9a112-314e-4f33-9078-194d0221fc4d",
+          "title": "Studio Trieste",
+          "date": "1982"
+        },
+        {
+          "mbid": "b85356e2-576a-48f2-9b8c-1cf4d8b66ae2",
+          "title": "The Trumpet Artistry of Chet Baker",
+          "date": "1955-01-01"
+        },
+        {
+          "mbid": "b90093c9-5f33-3c97-8b4d-23c0547d93e1",
+          "title": "The Touch of Your Lips",
+          "date": "1980"
+        },
+        {
+          "mbid": "ba4c3097-4deb-40d2-9207-659cc38ee530",
+          "title": "Sings and Plays With Bud Shank, Russ Freeman and Strings",
+          "date": "1955"
+        },
+        {
+          "mbid": "bef6e9dd-9790-31e1-b168-87c625b4a426",
+          "title": "Crystal Bells",
+          "date": "1983-09"
+        },
+        {
+          "mbid": "bfba6dcd-e9cb-4c3a-b7a8-7a01e0068d3b",
+          "title": "In The Mood",
+          "date": "1966"
+        },
+        {
+          "mbid": "c15dff36-409a-34cb-ae28-f737af7b614a",
+          "title": "Silence",
+          "date": "1989"
+        },
+        {
+          "mbid": "c5be8993-7cb5-400d-84e7-5999af243a82",
+          "title": "Two a Day",
+          "date": "1991"
+        },
+        {
+          "mbid": "c6dbcff6-6e97-3764-a725-11723ee939df",
+          "title": "Stella by Starlight",
+          "date": "1989"
+        },
+        {
+          "mbid": "cabb7bbb-5171-44f9-9e5f-aed4042952ac",
+          "title": "Chet Baker - Steve Houben",
+          "date": "1991"
+        },
+        {
+          "mbid": "cb532775-7974-4e12-a1d5-58d5a93fbf73",
+          "title": "I Grandi Del Jazz - Chet Baker - Jazz Round Midnight",
+          "date": "2002"
+        },
+        {
+          "mbid": "d72b74ce-9fd7-3559-b57c-0d18f7ed1e12",
+          "title": "I Remember You",
+          "date": "1999"
+        },
+        {
+          "mbid": "d781a9ad-7949-386d-b658-b7dd78eb09a9",
+          "title": "Baker’s Holiday",
+          "date": "1965"
+        },
+        {
+          "mbid": "d8485051-0ce7-42b4-a0b2-6cf6c3c045ab",
+          "title": "Once Upon a Summertime",
+          "date": "1984"
+        },
+        {
+          "mbid": "dc81447a-6110-3fa1-9014-d9e936d41660",
+          "title": "Chet Baker Plays the Best of Lerner & Loewe",
+          "date": "1959"
+        },
+        {
+          "mbid": "dcb181b7-7a86-3c66-aea2-cc2a179dce74",
+          "title": "'Round Midnight",
+          "date": "1998"
+        },
+        {
+          "mbid": "e248d5fe-fd96-3f46-9075-3cc01ecccee2",
+          "title": "It Could Happen to You: Chet Baker Sings",
+          "date": "1958"
+        },
+        {
+          "mbid": "e2a9fdf9-7742-3352-b0f4-cf953cce9095",
+          "title": "Chet Baker Sings Again",
+          "date": "1986"
+        },
+        {
+          "mbid": "e42bd466-549f-3613-83dc-be233b94a88c",
+          "title": "Nightbird",
+          "date": "1996"
+        },
+        {
+          "mbid": "e57cd92b-9d79-33ca-8be9-53c62a0cba19",
+          "title": "Diane",
+          "date": "1985"
+        },
+        {
+          "mbid": "e7ebb8b1-a7c7-4442-b1b3-72b5b6bc8a44",
+          "title": "A Taste of Tequila",
+          "date": "1966"
+        },
+        {
+          "mbid": "ee380267-b06b-4163-8b1a-ee2a161886fb",
+          "title": "The Best of Chet Baker Plays",
+          "date": "1992-01-14"
+        },
+        {
+          "mbid": "eee6eb67-f8b9-3e9f-acd8-9a1c36105c28",
+          "title": "Embraceable You",
+          "date": "1995"
+        },
+        {
+          "mbid": "f3ae459f-99cb-38c0-9124-337cf8618c42",
+          "title": "Gerry Mulligan Quartet & Chubby Jackson Big Band",
+          "date": "1993-06-22"
+        },
+        {
+          "mbid": "f427713b-2f97-4751-a179-bd71bfc18fc5",
+          "title": "Hats Off",
+          "date": "1966"
+        },
+        {
+          "mbid": "fa78da01-2ebf-3cb2-81ca-49c69da9127b",
+          "title": "Sentimental Walk in Paris",
+          "date": "2002"
+        },
+        {
+          "mbid": "fc33e1ab-ea70-3183-8d7a-430a0dac76d2",
+          "title": "As Time Goes By",
+          "date": "1990"
+        },
+        {
+          "mbid": "fcd360a9-5d92-47b1-a702-097621bc93b5",
+          "title": "Chet Baker Introduces Johnny Pace",
+          "date": "1990"
+        },
+        {
+          "mbid": "fde379be-d9fc-3202-bde5-9843b1c48395",
+          "title": "Stan Meets Chet",
+          "date": "1996"
+        },
+        {
+          "mbid": "ffb39de8-d0bb-398d-993a-418ea10711e5",
+          "title": "Soft Journey: Chet Baker Meets Enrico Pieranunzi",
+          "date": "1980"
+        },
+        {
+          "mbid": "ffbffe34-64bb-3a5c-9fd6-b192f1744420",
+          "title": "Playboys",
+          "date": "1956"
+        },
+        {
+          "mbid": "048a0b51-4555-460e-814f-7c11ece3fe20",
+          "title": "Original Jazz Classics Collection - Chet Baker",
+          "date": null
+        },
+        {
+          "mbid": "0972dfd5-859e-4cad-8659-1cdf3c5279ec",
+          "title": "Essential Classics, Vol. 284: Chet Baker",
+          "date": "2024-01-03"
+        },
+        {
+          "mbid": "0b71e5e3-21cc-369d-9ab4-d02188048f26",
+          "title": "Night Birds & Broken Wings",
+          "date": "2005-06"
+        },
+        {
+          "mbid": "13277ad8-d71a-475a-8444-5035de0e797f",
+          "title": "The Hits",
+          "date": "2019-10-19"
+        },
+        {
+          "mbid": "17aacc44-4af9-4791-ad69-a3116408f74f",
+          "title": "Chet in Chicago",
+          "date": "2008"
+        },
+        {
+          "mbid": "2570b9b2-5c51-4b1d-acb1-717591401d23",
+          "title": "Baker's Holiday",
+          "date": "2013-10-13"
+        },
+        {
+          "mbid": "28c558bc-e090-4f21-a6cc-399efc79b0d9",
+          "title": "Original Sessions 1952–1953",
+          "date": "2008"
+        },
+        {
+          "mbid": "2e7d7aef-faa3-4084-9a98-7beb3bcf1ec8",
+          "title": "Telemark Blue",
+          "date": "2010"
+        },
+        {
+          "mbid": "3918241c-872a-4fd6-9358-abc999ad801a",
+          "title": "The Music of Bob Zieff: His Compositions & Arrangements",
+          "date": "2016"
+        },
+        {
+          "mbid": "3c20c467-9d43-41b4-9e83-4f3555c73e11",
+          "title": "Alone Together",
+          "date": "2016"
+        },
+        {
+          "mbid": "41ae884f-8cc6-3f61-9180-9082335e9adc",
+          "title": "Italian Movies: Music by Piero Umiliani",
+          "date": null
+        },
+        {
+          "mbid": "53d4f170-59ef-4b19-a153-1788c5613b1e",
+          "title": "In Perfect Harmony: The Lost Album",
+          "date": "2024-04-26"
+        },
+        {
+          "mbid": "5bd615b0-544c-4438-93c3-b812fda92f18",
+          "title": "In Paris: 1955-56 (Remastered)",
+          "date": "2019-03-19"
+        },
+        {
+          "mbid": "61f04c71-78b3-4323-8c4f-ea3934647c9b",
+          "title": "A Lonely Winter",
+          "date": "2022-12-16"
+        },
+        {
+          "mbid": "6772256a-b5e8-4231-b263-9a183155b14f",
+          "title": "Early Chet (Chet Baker In Germany 1955-1959)",
+          "date": "2018-03-02"
+        },
+        {
+          "mbid": "6e5ff280-2622-4d37-9719-d711a19f0e2a",
+          "title": "Swing House",
+          "date": "2004"
+        },
+        {
+          "mbid": "6eb7b449-f4ee-4af6-a62d-c65fe309162e",
+          "title": "Hit Collection",
+          "date": "2024-03-29"
+        },
+        {
+          "mbid": "6edcc72b-74d2-4789-8d4b-b53213f99c82",
+          "title": "On a Misty Night",
+          "date": null
+        },
+        {
+          "mbid": "70bb58f3-dc33-45a5-9e0b-fb2fc2e8d0e7",
+          "title": "Blue Thoughts",
+          "date": "2011"
+        },
+        {
+          "mbid": "7275e41c-3acf-40b7-88eb-a7eaea13545e",
+          "title": "In Paris:1955-56 Vol. 2 (remastered)",
+          "date": "2019-03-19"
+        },
+        {
+          "mbid": "781f1f41-ff71-44d4-b0cd-599a3dfc7987",
+          "title": "Embraceable You (The Complete Session)",
+          "date": "2017"
+        },
+        {
+          "mbid": "78720563-248c-4942-a09c-82506d2a5419",
+          "title": "Sextet & Quartet",
+          "date": "2018"
+        },
+        {
+          "mbid": "836afaef-7501-41b0-881e-5fde0264fb75",
+          "title": "Complete Studio Sessions with Dick Twardzik",
+          "date": "2004"
+        },
+        {
+          "mbid": "85c45d73-969f-4a1f-b328-2a7b7a21990c",
+          "title": "Sounds Of The City",
+          "date": null
+        },
+        {
+          "mbid": "89f995db-7177-4c31-873e-3651ac6f541d",
+          "title": "Ballads for Two",
+          "date": "2018"
+        },
+        {
+          "mbid": "962d3bd1-5d58-4744-aa45-f8d21b5c7cc3",
+          "title": "Early Chet (Chet Baker in Germany 1955–1959)",
+          "date": "2013"
+        },
+        {
+          "mbid": "9a759dd2-830a-48a8-a558-e505b0254129",
+          "title": "Original Jazz Recordings",
+          "date": "2018-08-10"
+        },
+        {
+          "mbid": "a9529c47-b58c-4c8c-988a-09dd22766882",
+          "title": "Chet and Me",
+          "date": null
+        },
+        {
+          "mbid": "adab5b05-89cd-4d8a-9e5d-3258e78ec596",
+          "title": "Blue Room - The 1979 VARA Studio Sessions in Holland",
+          "date": "2023-04-20"
+        },
+        {
+          "mbid": "ae08af3a-860d-4a5d-9a23-d9f09721e506",
+          "title": "The Complete Chet Baker",
+          "date": "2010-10-19"
+        },
+        {
+          "mbid": "b71b52ef-1c7f-4525-b040-1b81e0702e1a",
+          "title": "Sings Sessions",
+          "date": "2010"
+        },
+        {
+          "mbid": "cca2a49c-91d8-4701-a452-1b6a4600bc9c",
+          "title": "Chet Baker in Paris: The Complete Original Recordings",
+          "date": "2012-10-09"
+        },
+        {
+          "mbid": "d062af73-a6ae-4972-9eb9-586a338e7966",
+          "title": "In Paris: The Complete 1955-1956 Barclay Sessions",
+          "date": "2007"
+        },
+        {
+          "mbid": "d7b2c2b4-a769-478e-8fbc-8abda7fa2ed5",
+          "title": "Chet Baker",
+          "date": null
+        },
+        {
+          "mbid": "dd38dee0-b793-4d66-ab7c-fa08f35af03e",
+          "title": "The Sesjun Radio Shows",
+          "date": "2010-05-14"
+        },
+        {
+          "mbid": "df69f602-cace-4e6d-8eae-4886eb5b884b",
+          "title": "Let's Get Lost - Cool and Iconic Sides",
+          "date": "2007"
+        },
+        {
+          "mbid": "e7c8b5ea-2c9e-4fec-8b53-4f8f2f441c68",
+          "title": "Chet Baker's Finest",
+          "date": "2009-02-19"
+        },
+        {
+          "mbid": "ee660a1e-39cd-4921-9f9e-c99915e257d3",
+          "title": "At Onkel Pö's Carnegie Hall Hamburg 1979",
+          "date": "2017-03-17"
+        },
+        {
+          "mbid": "f39813d6-4679-354d-8b7b-a617af45ea80",
+          "title": "Riverside Profiles",
+          "date": "2006"
+        }
+      ],
+      "studioAlbumCountCandidate": 139,
+      "debutYearCandidate": 1953,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1ba1d493-7114-45e2-b163-a36d49a0c065"
+      ],
+      "retrievedAt": "2026-12-11T20:10:28.004Z"
+    },
+    "jamle-chevelle": {
+      "status": "discography-review",
+      "mbid": "8456e9f7-debf-4579-a86c-33a325a35d2d",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Grayslake",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "nu metal"
+      ],
+      "albums": [
+        {
+          "mbid": "24f654ae-1316-3bcf-9805-14507646f86b",
+          "title": "Wonder What’s Next",
+          "date": "2002-08-27"
+        },
+        {
+          "mbid": "4ae1d590-4135-4fd4-8d98-922cdb9b53bd",
+          "title": "Sci‐Fi Crimes",
+          "date": "2009-08-31"
+        },
+        {
+          "mbid": "6d80fd4d-4de0-3b81-af98-c8b1584725ef",
+          "title": "Vena Sera",
+          "date": "2007-04-03"
+        },
+        {
+          "mbid": "7d58e1cf-9490-4348-9535-2c1fcd4cefcf",
+          "title": "The North Corridor",
+          "date": "2016-07-08"
+        },
+        {
+          "mbid": "92e1287f-c4bf-49b2-94cc-b18a28f3cd15",
+          "title": "Bright as Blasphemy",
+          "date": "2025-08-15"
+        },
+        {
+          "mbid": "99ac2205-efd7-4e00-9717-b17672142d1a",
+          "title": "NIRATIAS",
+          "date": "2021-03-05"
+        },
+        {
+          "mbid": "ac57206e-2884-39a4-8969-eaf9a4c14232",
+          "title": "Point #1",
+          "date": "1999-05-04"
+        },
+        {
+          "mbid": "d132db5b-d7b4-4c06-b3ed-ea0d6e4b39ca",
+          "title": "Hats Off to the Bull",
+          "date": "2011-12-02"
+        },
+        {
+          "mbid": "dabb19c6-f5ac-354a-b49b-4823e954ee54",
+          "title": "This Type of Thinking (Could Do Us In)",
+          "date": "2004-09-21"
+        },
+        {
+          "mbid": "eb397436-c727-4aa4-9cdd-57e98ebc4d62",
+          "title": "La Gárgola",
+          "date": "2014-04-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8456e9f7-debf-4579-a86c-33a325a35d2d"
+      ],
+      "retrievedAt": "2026-12-11T20:10:34.761Z"
+    },
+    "jamle-chicago": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "3f5be744-e867-42fb-8913-5fd69e4099b5",
+          "name": "Chicago",
+          "score": 100,
+          "disambiguation": "American pop rock/jazz fusion band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "137a8dcf-4756-4756-ad6c-73bc6388aaa7",
+          "name": "Chicago",
+          "score": 65,
+          "disambiguation": "psy-trance DJ and producer David Potter Christman",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-chickcorea": {
+      "status": "discography-review",
+      "mbid": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+      "aliases": [
+        "Armando Anthony Corea",
+        "C. Corea",
+        "チック・コリア"
+      ],
+      "countryCode": "US",
+      "originArea": "Chelsea",
+      "genreCandidates": [
+        "avant-garde jazz",
+        "contemporary jazz",
+        "jazz",
+        "jazz fusion",
+        "latin jazz",
+        "post-bop",
+        "world fusion"
+      ],
+      "albums": [
+        {
+          "mbid": "0016ac3c-217b-4d55-b239-e8aaaf68f2bb",
+          "title": "Doppelkonzert / Krönungskonzert",
+          "date": "1989"
+        },
+        {
+          "mbid": "0022b3cb-5325-4900-8f35-85bdd7428aab",
+          "title": "Solo Piano - Portraits",
+          "date": "2014-05-02"
+        },
+        {
+          "mbid": "04977a9a-8058-3791-80e1-a5da8d6ced6e",
+          "title": "The Meeting",
+          "date": "1983"
+        },
+        {
+          "mbid": "08bec0dc-d9a6-45f3-a449-939bef50505d",
+          "title": "Remembrance",
+          "date": "2024-05-10"
+        },
+        {
+          "mbid": "0f388ffa-01ad-4efd-a255-0a0bb07012ff",
+          "title": "Mystic Bridge",
+          "date": "1997"
+        },
+        {
+          "mbid": "11dca4a6-aae6-4f81-998b-2271e537246d",
+          "title": "The Vigil",
+          "date": "2013-01-01"
+        },
+        {
+          "mbid": "136d71d7-d911-3d0d-816e-3701b539df28",
+          "title": "The Mozart Sessions",
+          "date": "1996-10-01"
+        },
+        {
+          "mbid": "1582805b-3ac4-4e01-8bed-4208e3044671",
+          "title": "The Legend & I",
+          "date": null
+        },
+        {
+          "mbid": "16943c0e-346f-4a98-b746-4e33098c0582",
+          "title": "The Spanish Heart Band - Antidote",
+          "date": "2019-06-28"
+        },
+        {
+          "mbid": "18d0a225-4cae-309a-b5e2-788a6f973922",
+          "title": "No Mystery",
+          "date": "1975"
+        },
+        {
+          "mbid": "1ae85c2b-1818-3fbf-8919-e7ef9ca6ef95",
+          "title": "The Leprechaun",
+          "date": "1976"
+        },
+        {
+          "mbid": "20339da0-1932-474c-92dd-46e3ed312291",
+          "title": "In Concert",
+          "date": "2000-05-16"
+        },
+        {
+          "mbid": "20416bbb-4317-3263-81d3-c5af8d6a29f5",
+          "title": "Tap Step",
+          "date": "1980"
+        },
+        {
+          "mbid": "21aa71bf-0702-43ae-b825-0c2924e3042a",
+          "title": "Fiesta Piano Solo",
+          "date": "1988"
+        },
+        {
+          "mbid": "24cce166-af2f-3916-b02a-02dca453455f",
+          "title": "Friends",
+          "date": "1978"
+        },
+        {
+          "mbid": "26f6d68d-b3bc-4fc2-8c08-81cd1d4f2f98",
+          "title": "Resonance",
+          "date": "2021-08-25"
+        },
+        {
+          "mbid": "296e72dd-9abf-4044-be8b-b610baf1a935",
+          "title": "Gymnopédie: The Classical Side of Tommy Smith",
+          "date": "1999"
+        },
+        {
+          "mbid": "2b62026c-e456-32d1-ad2b-f2aca8715a74",
+          "title": "The Mad Hatter",
+          "date": "1978"
+        },
+        {
+          "mbid": "2e179873-3e6c-4316-ad8e-b1b0ece1f411",
+          "title": "Historia de la música rock - 54",
+          "date": "1982"
+        },
+        {
+          "mbid": "3515c836-64a6-433c-a74e-ad75dd96fc5a",
+          "title": "The Mystery",
+          "date": "2007"
+        },
+        {
+          "mbid": "352c7f91-b3e8-3e1f-a4f0-ea8209a19515",
+          "title": "Children’s Songs",
+          "date": "1984-05-01"
+        },
+        {
+          "mbid": "375bd269-8698-41a2-bd2b-9f46d6400475",
+          "title": "From Nothing: Solo Piano",
+          "date": "1996-11-21"
+        },
+        {
+          "mbid": "38feebb9-23ef-4277-a0d3-a61267106a00",
+          "title": "Infinite Winds",
+          "date": "2015-04-14"
+        },
+        {
+          "mbid": "3914eb9f-fcb7-48fb-a072-c956c4bbd1ca",
+          "title": "Sardinia",
+          "date": "2023-09-15"
+        },
+        {
+          "mbid": "39d518da-1e09-3f4c-96c0-080ad9bc6b0c",
+          "title": "Corea.Concerto",
+          "date": "1999-10-26"
+        },
+        {
+          "mbid": "3b56ef81-a005-36a0-92e9-a44953a43d83",
+          "title": "The Seventies",
+          "date": "1993"
+        },
+        {
+          "mbid": "3b5aed6c-b327-3b88-a96a-e01c424c2746",
+          "title": "The Ultimate Adventure",
+          "date": "2006-02-07"
+        },
+        {
+          "mbid": "3edc8ce1-858f-4082-9ad0-a3a89cbc23c5",
+          "title": "A.R.C.",
+          "date": "1971"
+        },
+        {
+          "mbid": "3f37ff43-48f3-3032-ad5f-d7ed57841cf7",
+          "title": "Now He Sings, Now He Sobs",
+          "date": "1968"
+        },
+        {
+          "mbid": "4049e1d5-6397-4f49-8488-af31d7cf062d",
+          "title": "Is",
+          "date": "1969"
+        },
+        {
+          "mbid": "404d1d5f-929e-40a4-8389-535718ba3d52",
+          "title": "Converge",
+          "date": "2002-10-25"
+        },
+        {
+          "mbid": "46fa76ea-8bed-3f13-808b-ac313db502b8",
+          "title": "Return to Forever",
+          "date": "1972-07-01"
+        },
+        {
+          "mbid": "487522e4-b8e0-3773-8328-591832c77758",
+          "title": "Piano Improvisations, Volume 1",
+          "date": "1971"
+        },
+        {
+          "mbid": "4b6e776d-dc9c-3a45-add4-498a0f2eb9c6",
+          "title": "Three Quartets",
+          "date": "1981"
+        },
+        {
+          "mbid": "4b9f84d5-7a48-387d-bf73-2b5871031d3d",
+          "title": "Hymn of the Seventh Galaxy",
+          "date": "1973"
+        },
+        {
+          "mbid": "4bb04def-9374-4e87-85d3-e592b9d6e566",
+          "title": "The Boston Three Party",
+          "date": "2007-11-14"
+        },
+        {
+          "mbid": "4f2e3e13-8592-3bb3-beab-0c3667e950e4",
+          "title": "Chick Corea featuring Lionel Hampton",
+          "date": "1988"
+        },
+        {
+          "mbid": "50ded32c-8ead-4fc7-ae05-9619980f8d0e",
+          "title": "Electric Chick",
+          "date": "2008-05-06"
+        },
+        {
+          "mbid": "52b8a6c1-6d65-31e2-9968-bda3c8fae77d",
+          "title": "Circle 2: Gathering",
+          "date": "1996-07-24"
+        },
+        {
+          "mbid": "5868aa2d-58b4-3f9d-990d-df5499e6b597",
+          "title": "Expressions",
+          "date": "1994"
+        },
+        {
+          "mbid": "67111d58-d02b-36f3-9215-e196523b58a4",
+          "title": "Where Have I Known You Before",
+          "date": "1974"
+        },
+        {
+          "mbid": "6a6fef91-7abb-4013-affc-d6f3fac7b324",
+          "title": "Tradition de la transcription",
+          "date": "2005"
+        },
+        {
+          "mbid": "6b2edcf0-ba15-4317-9a41-7b926f27069e",
+          "title": "Hot House",
+          "date": "2012-01-01"
+        },
+        {
+          "mbid": "714af5b6-d3f3-346a-a1b9-5b3691f122fe",
+          "title": "Crystal Silence",
+          "date": "1973"
+        },
+        {
+          "mbid": "7325e8ac-7cb7-4c61-b776-90c4a5759217",
+          "title": "Return To Tomorrow",
+          "date": null
+        },
+        {
+          "mbid": "73cc2d3b-9e27-41de-a060-d365370931a2",
+          "title": "Voyage",
+          "date": "1985"
+        },
+        {
+          "mbid": "73cf957e-97f4-4cd7-944e-9e3b9ba3acf7",
+          "title": "From Miles",
+          "date": "2007-10-17"
+        },
+        {
+          "mbid": "78d28428-1a04-4006-ae75-983b1c515c57",
+          "title": "The Continents: Concerto for Jazz Quintet & Chamber Orchestra",
+          "date": "2012-02-07"
+        },
+        {
+          "mbid": "792dc1dd-cbbc-45b3-84ce-2f98749d7a05",
+          "title": "Y Bolanzero",
+          "date": "2001"
+        },
+        {
+          "mbid": "828d6da5-7694-4ff1-bf55-459bf8ce89be",
+          "title": "Compact Jazz - The Seventies",
+          "date": "1987-01-01"
+        },
+        {
+          "mbid": "830a2f9b-3b71-4103-9a56-51149cf0e259",
+          "title": "Going to the Rainbow",
+          "date": "1971"
+        },
+        {
+          "mbid": "83ab80df-c5b6-3cee-b856-44747a46cb1a",
+          "title": "Duet",
+          "date": "1979"
+        },
+        {
+          "mbid": "83e1a343-39d1-3278-b064-85fcdf749c24",
+          "title": "Secret Agent",
+          "date": "1978"
+        },
+        {
+          "mbid": "847dcc5e-88c9-41a4-9480-b83e3165335e",
+          "title": "The Song of Singing",
+          "date": "1971"
+        },
+        {
+          "mbid": "8689b19f-47fc-491b-834d-3738b2606bd5",
+          "title": "Joe's Tango: Concerto for Trombone & Other Works",
+          "date": "2023-11-17"
+        },
+        {
+          "mbid": "87c46ab8-213e-4df6-b793-eb1327e88f16",
+          "title": "The Griffith Park Collection",
+          "date": "1982"
+        },
+        {
+          "mbid": "87f604c0-d06e-4e88-b007-144457dd4fbb",
+          "title": "The Sun",
+          "date": "1971"
+        },
+        {
+          "mbid": "8a0cce1d-5d69-4647-ab53-1e823e54e37f",
+          "title": "Acoustic",
+          "date": null
+        },
+        {
+          "mbid": "8ab07fb7-45be-47fd-865c-942d117e2c4a",
+          "title": "Brass Concertos",
+          "date": "2025-12-05"
+        },
+        {
+          "mbid": "8aef1fad-4253-3b91-9ce4-33b88e499807",
+          "title": "Gershwin: 3 Preludes / 6 Songs / Corea: 20 Children's Songs",
+          "date": "1990"
+        },
+        {
+          "mbid": "8bac43f0-e78b-356d-b404-64c9deb663ed",
+          "title": "Touchstone",
+          "date": "1982"
+        },
+        {
+          "mbid": "8d0cabc2-6b82-4300-845a-cdb980f8636b",
+          "title": "Delphi I",
+          "date": "1979"
+        },
+        {
+          "mbid": "8e647014-470e-306c-aaf1-8f31037074b6",
+          "title": "House of Jazz",
+          "date": "2004"
+        },
+        {
+          "mbid": "8fdfbc49-b88d-3b2e-8082-df5880dd4eec",
+          "title": "Sundance",
+          "date": "1972-02"
+        },
+        {
+          "mbid": "905d905e-1a84-448e-8c43-5c1359fa3da8",
+          "title": "The Song Is You",
+          "date": "2004-12-31"
+        },
+        {
+          "mbid": "991ab41d-8cc5-39c8-bb12-83058e813223",
+          "title": "Mirror, Mirror",
+          "date": "1980"
+        },
+        {
+          "mbid": "9af6e389-9cf0-478e-847a-506c8e646cca",
+          "title": "What Game Shall We Play Today",
+          "date": "2018"
+        },
+        {
+          "mbid": "9d0ba007-2eaf-3764-894c-a74e77b49846",
+          "title": "My Spanish Heart",
+          "date": "1976"
+        },
+        {
+          "mbid": "9e3f1090-3de8-4464-ba24-376d773535ca",
+          "title": "Waltz for Bill Evans",
+          "date": "1996-01-01"
+        },
+        {
+          "mbid": "a57ca28c-33e7-3d6d-b919-ae5240c6d620",
+          "title": "Like Minds",
+          "date": "1998-11-03"
+        },
+        {
+          "mbid": "a63207a9-19db-3f20-8a1d-1e91298b4b7f",
+          "title": "Again and Again",
+          "date": "1982-03-23"
+        },
+        {
+          "mbid": "a6b4b8d6-4006-4c22-beef-9f9865982643",
+          "title": "Inner Space",
+          "date": "1973"
+        },
+        {
+          "mbid": "aaf9af68-5de0-3d16-9272-1fd08986f363",
+          "title": "Remembering Bud Powell",
+          "date": "1997"
+        },
+        {
+          "mbid": "ada1db4d-38cb-41f8-b66e-ce32390c9cea",
+          "title": "Mirror Mirror",
+          "date": "2021-09-10"
+        },
+        {
+          "mbid": "ae41928e-6147-363e-9533-e45a2c960556",
+          "title": "Trio Music",
+          "date": "1982"
+        },
+        {
+          "mbid": "ae9991a5-4663-475c-9882-3622777f7847",
+          "title": "Further Explorations",
+          "date": "2012-01-30"
+        },
+        {
+          "mbid": "b39cdabb-2659-4914-b5b7-eea272e6e510",
+          "title": "Blanchard: New Earth Sonata / Telemann: Suite in A Minor (Overture/Air a L'Italien/Rejouissance)",
+          "date": "1985"
+        },
+        {
+          "mbid": "b88795c4-c028-3fae-bfd6-385ce71efd25",
+          "title": "Piano Improvisations, Volume 2",
+          "date": "1971"
+        },
+        {
+          "mbid": "ba9cf4bc-f76c-49e3-adcd-37b46564a97c",
+          "title": "Voices",
+          "date": "2008-08-01"
+        },
+        {
+          "mbid": "bbb58424-9805-4d6f-85b4-105f3ae1cc5e",
+          "title": "Chick Corea & Bernie Wallace Trio",
+          "date": "1985"
+        },
+        {
+          "mbid": "bd0ad2df-0cb0-33e5-8619-fcee0dc0502a",
+          "title": "Light as a Feather",
+          "date": "1973"
+        },
+        {
+          "mbid": "c79eed12-0ca7-3823-a884-ac34fbd65b8a",
+          "title": "The Enchantment",
+          "date": "2007-05-16"
+        },
+        {
+          "mbid": "ca0d00b1-0de4-440f-ae20-a252b20b14ea",
+          "title": "Circulus",
+          "date": "1978"
+        },
+        {
+          "mbid": "ccb4bf21-40ef-3e6e-a923-2c9267076bd5",
+          "title": "Tones for Joan's Bones",
+          "date": "1968"
+        },
+        {
+          "mbid": "cec8ba04-33ab-369e-83b8-a1dc0188a98f",
+          "title": "Septet",
+          "date": "1985"
+        },
+        {
+          "mbid": "d1da2a2b-8c9c-467d-aec3-ca2988ccc764",
+          "title": "Mozart: Double Concerto / Corea - Gulda: Compositions",
+          "date": "1984"
+        },
+        {
+          "mbid": "d715c9c7-c664-4ce4-b7d3-583d074908e6",
+          "title": "Dr. Joe",
+          "date": "2007"
+        },
+        {
+          "mbid": "dd031e02-40bd-40e0-acb2-2b58d3c046d1",
+          "title": "Round Trip",
+          "date": "1970"
+        },
+        {
+          "mbid": "e623afee-d2ec-35f8-9960-8d17856058c0",
+          "title": "Piano Giants",
+          "date": "1973-01-01"
+        },
+        {
+          "mbid": "e629c6bf-cab3-4490-a7d5-dbfa95c3edb3",
+          "title": "Corea: Spain & Piano Concerto No. 1",
+          "date": "1999-10-25"
+        },
+        {
+          "mbid": "ec524b63-9f4b-3299-82a1-9733db26c9a2",
+          "title": "Lyric Suite for Sextet",
+          "date": "2000-08-15"
+        },
+        {
+          "mbid": "f47f930c-efc6-4404-9320-f90635ab258d",
+          "title": "The Beginning",
+          "date": "1996"
+        },
+        {
+          "mbid": "f98fbac7-a86e-376a-9bef-c19fb455e0f9",
+          "title": "A.R.C. / Children's Songs",
+          "date": "2001"
+        },
+        {
+          "mbid": "fd61a9bc-7110-3656-9ab9-81baa4339e90",
+          "title": "Native Sense: The New Duets",
+          "date": "1997-10-14"
+        },
+        {
+          "mbid": "9cba759e-2790-3418-8710-f86f5b131629",
+          "title": "Solo Improvisations From Japan",
+          "date": "2005"
+        }
+      ],
+      "studioAlbumCountCandidate": 95,
+      "debutYearCandidate": 1968,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8446fcca-109e-4c6d-a2ff-5a269b32b4c2"
+      ],
+      "retrievedAt": "2026-12-11T20:10:50.259Z"
+    },
+    "jamle-chiefkeef": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9118f524-be76-4eaf-875c-ccf15e2a2ad6",
+          "name": "Chief Keef",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "c0e766aa-ab2b-4bc7-be6c-0bedf760f3b7",
+          "name": "Chief Keef",
+          "score": 77,
+          "disambiguation": "Russian",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-childrenofbodom": {
+      "status": "discography-review",
+      "mbid": "f57e14e4-b030-467c-b202-539453f504ec",
+      "aliases": [
+        "Children of Bodom",
+        "CoB",
+        "チルドレン・オブ・ボドム"
+      ],
+      "countryCode": "FI",
+      "originArea": "Espoo",
+      "genreCandidates": [
+        "death metal",
+        "heavy metal",
+        "melodic death metal",
+        "metal",
+        "power metal",
+        "speed metal",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "1886b1c6-3a6d-3e04-9932-c46dc8cbee47",
+          "title": "Are You Dead Yet?",
+          "date": "2005-09-14"
+        },
+        {
+          "mbid": "353ee1b0-f7bf-4601-8856-694ae87ec5d5",
+          "title": "Relentless Reckless Forever",
+          "date": "2011-03-02"
+        },
+        {
+          "mbid": "4ab5cf84-2080-3375-b9c5-e125adf9855c",
+          "title": "Hatebreeder",
+          "date": "1999-04-21"
+        },
+        {
+          "mbid": "5ced9e98-94b3-4103-b797-c817a6d4c477",
+          "title": "Hexed",
+          "date": "2019-03-08"
+        },
+        {
+          "mbid": "aaa99ef8-4655-38dc-bdb1-a553a49699d7",
+          "title": "Something Wild",
+          "date": "1997-11-16"
+        },
+        {
+          "mbid": "abc09520-67ec-436a-a5dd-89217819a4d4",
+          "title": "I Worship Chaos",
+          "date": "2015-09-30"
+        },
+        {
+          "mbid": "b23e0d99-5919-4968-8887-136563044df5",
+          "title": "Halo of Blood",
+          "date": "2013-05-29"
+        },
+        {
+          "mbid": "cb30f09c-a736-376f-9445-cf5886f34fea",
+          "title": "Hate Crew Deathroll",
+          "date": "2003-01-06"
+        },
+        {
+          "mbid": "d7326eb6-c9a6-36d6-8657-492f211a8709",
+          "title": "Follow the Reaper",
+          "date": "2000-10-30"
+        },
+        {
+          "mbid": "dba2ec84-3e53-3e8d-8e50-e753df4c53af",
+          "title": "Blooddrunk",
+          "date": "2008-04-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f57e14e4-b030-467c-b202-539453f504ec"
+      ],
+      "retrievedAt": "2026-12-11T20:11:50.664Z"
+    },
+    "jamle-chrisbrown": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+          "name": "Chris Brown",
+          "score": 100,
+          "disambiguation": "US R&B/pop singer and dancer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "548bae0a-223e-4825-a79f-951e1f737a84",
+          "name": "Chris Brown",
+          "score": 76,
+          "disambiguation": "experimental composer and musician at Mills College, Oakland CA",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "b0a7f8f3-51e2-4569-a6dc-ba2068709b74",
+          "name": "Chris Brown",
+          "score": 74,
+          "disambiguation": "production music composer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "1e544c7f-a7b7-47b6-9280-e4f2f987152e",
+          "name": "Chris Brown",
+          "score": 73,
+          "disambiguation": "CCM Artist, Known by Elevation Worship",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "59f06a94-5d1f-48fe-9e73-fa47d15e6fc2",
+          "name": "Chris Brown",
+          "score": 73,
+          "disambiguation": "Canadian singer-songwriter and multi-instrumentalist",
+          "country": "CA",
+          "type": "Person"
+        },
+        {
+          "mbid": "2c1828a2-e46b-4ade-a6e9-065ca265d679",
+          "name": "Chris Brown",
+          "score": 70,
+          "disambiguation": "SF Bay Area indie filmmaker & power pop singer-songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "a9e9d82e-4ebd-4227-91c1-567fd15e5391",
+          "name": "Chris Brown",
+          "score": 70,
+          "disambiguation": "Asbury Park, NJ singer-songwriter and guitarist",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "126759e7-ca12-4bb4-884e-eba160e9e406",
+          "name": "Chris Brown",
+          "score": 69,
+          "disambiguation": "UK happy hardcore/trance producer, member of Ruff Driverz",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "a7f9fe7b-dc45-4a18-b083-25aa667892bf",
+          "name": "Chris Brown",
+          "score": 69,
+          "disambiguation": "jazz drummer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "eec37724-4450-41e2-bfa0-a0c7046ea06e",
+          "name": "Chris Brown",
+          "score": 69,
+          "disambiguation": "London based engineer",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-chriscornell": {
+      "status": "discography-review",
+      "mbid": "cbf9738d-8f81-4a92-bc64-ede09341652d",
+      "aliases": [
+        "Christopher John Boyle"
+      ],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative rock",
+        "electropop",
+        "pop rock",
+        "post-grunge",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "081c3842-542d-4ad6-8acd-746e1e0d381e",
+          "title": "Supermainstream",
+          "date": "1994"
+        },
+        {
+          "mbid": "0df35c0e-9abd-4f5a-8f1c-00473d5cc0a4",
+          "title": "Live in Denver (Feb. 12th, 2000)",
+          "date": "2000-02-12"
+        },
+        {
+          "mbid": "19b0a3a0-5ce8-3abc-8aae-6f850b6ffd3b",
+          "title": "Carry On",
+          "date": "2007-06-05"
+        },
+        {
+          "mbid": "36566ed8-0792-4af2-8a34-18f5326d5b8d",
+          "title": "Euphoria Mourning",
+          "date": "1999-09-21"
+        },
+        {
+          "mbid": "645e1796-89aa-4afe-b35d-e6cbd094af2d",
+          "title": "Higher Truth",
+          "date": "2015-09-17"
+        },
+        {
+          "mbid": "776d0c26-d59c-40ea-9e51-924d474d467a",
+          "title": "No One Sings Like You Anymore",
+          "date": "2020-12-11"
+        },
+        {
+          "mbid": "c515e7cc-27cf-3051-8c0c-4affb109d349",
+          "title": "Scream",
+          "date": "2009-03-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/cbf9738d-8f81-4a92-bc64-ede09341652d"
+      ],
+      "retrievedAt": "2026-12-11T20:12:23.264Z"
+    },
+    "jamle-chrisstapleton": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "71d58182-aa37-4c04-b21a-efe46ea0f221",
+          "name": "Chris Stapleton",
+          "score": 100,
+          "disambiguation": "American singer‐songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "d996d607-52e4-40c7-b369-211653df6d18",
+          "name": "Chris Stapleton",
+          "score": 85,
+          "disambiguation": "Not the famous singer-songwriter",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d5ff759e-89ad-4f1c-85b1-bfce485a0fe4",
+          "name": "Chris Stapleton",
+          "score": 83,
+          "disambiguation": "Rounder Records affiliate",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-chuckmangione": {
+      "status": "discography-review",
+      "mbid": "4861e415-2a6e-4682-98c0-ae212683faf4",
+      "aliases": [
+        "CHUCK MANGIONE",
+        "Charles Frank Mangione",
+        "チャック・マンジョーネ"
+      ],
+      "countryCode": "US",
+      "originArea": "Rochester",
+      "genreCandidates": [
+        "contemporary jazz",
+        "easy listening",
+        "jazz",
+        "jazz pop",
+        "smooth jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "00100e63-cd75-410a-a7f8-9c8ebebf815b",
+          "title": "70 Miles Young",
+          "date": "1982-11-16"
+        },
+        {
+          "mbid": "0257ea0b-0002-4cce-b846-d0c2e6a95df8",
+          "title": "Alive!",
+          "date": "1972"
+        },
+        {
+          "mbid": "1cf70b98-1beb-38e4-9baa-1aae939e40e8",
+          "title": "Everything for Love",
+          "date": "2000-09-26"
+        },
+        {
+          "mbid": "255fc970-f7dd-34d7-b4b0-8cac546799cc",
+          "title": "Eyes of the Veiled Temptress",
+          "date": "1988-04-20"
+        },
+        {
+          "mbid": "34127502-6a01-3ec6-89d2-2e65ab53b73d",
+          "title": "The Hat's Back",
+          "date": "1994-03-01"
+        },
+        {
+          "mbid": "7000fc18-57d9-312e-83a5-1a9431ce1a11",
+          "title": "Love Notes",
+          "date": "1982-06-11"
+        },
+        {
+          "mbid": "72d34663-1a74-344c-a665-48ff2f307e90",
+          "title": "Hey Baby!",
+          "date": "1961"
+        },
+        {
+          "mbid": "7934fde8-7d42-3743-8c99-c95d502a7dce",
+          "title": "Disguise",
+          "date": "1984-08-03"
+        },
+        {
+          "mbid": "8831099f-15dc-380a-a4b2-d746eaccb76c",
+          "title": "Feels So Good",
+          "date": "1977-03"
+        },
+        {
+          "mbid": "92cfd4d8-77a1-3cdc-bea7-89fbffb55775",
+          "title": "Main Squeeze",
+          "date": "1976"
+        },
+        {
+          "mbid": "9cf52873-d9a9-3195-a00e-5d7cb68e3b0f",
+          "title": "Journey to a Rainbow",
+          "date": "1983-05-20"
+        },
+        {
+          "mbid": "a56ac0cc-c0f0-3bf7-8e8c-f56460ea2ed1",
+          "title": "The Feeling's Back",
+          "date": "1999-04-27"
+        },
+        {
+          "mbid": "a8cf883a-5af1-30b4-8e98-b4c70e284ec9",
+          "title": "Spring Fever",
+          "date": "1990"
+        },
+        {
+          "mbid": "d3e43392-807c-380e-966f-5e11f3167a5a",
+          "title": "Save Tonight for Me",
+          "date": "1986-03-26"
+        },
+        {
+          "mbid": "e1c7f41a-e786-4048-9913-f3415b54e519",
+          "title": "Together Forever",
+          "date": "1994"
+        },
+        {
+          "mbid": "eab41824-cad2-3ebf-8908-6868c3e9f346",
+          "title": "Fun and Games",
+          "date": "1979"
+        },
+        {
+          "mbid": "fb755312-3f82-4e7d-99b1-5454ff74f862",
+          "title": "The Boys From Rochester",
+          "date": "1989"
+        },
+        {
+          "mbid": "fc2d8225-d55c-370c-b86d-eef3f940f70b",
+          "title": "Chase the Clouds Away",
+          "date": "1975"
+        }
+      ],
+      "studioAlbumCountCandidate": 18,
+      "debutYearCandidate": 1961,
+      "latestYearCandidate": 2000,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4861e415-2a6e-4682-98c0-ae212683faf4"
+      ],
+      "retrievedAt": "2026-12-11T20:14:06.383Z"
+    },
+    "jamle-ciara": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "03172286-f7ed-4864-a4db-459cd5ca9790",
+          "name": "Ciara",
+          "score": 100,
+          "disambiguation": "American singer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "a7628cc4-9aa5-4f2d-b7f6-19d8782ca410",
+          "name": "Ciara",
+          "score": 75,
+          "disambiguation": "French underground rapper near Swift Guad",
+          "country": "FR",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-cinderella": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8b07bb3d-aff5-4ce5-9f41-2872bc79320f",
+          "name": "Cinderella",
+          "score": 100,
+          "disambiguation": "US hair metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "7c4c0164-1fc9-45fc-9e51-bd3c0e6b0de5",
+          "name": "Cinderella",
+          "score": 78,
+          "disambiguation": "Filipino band",
+          "country": "PH",
+          "type": "Group"
+        },
+        {
+          "mbid": "e90bd5f6-224e-438d-b317-1f0565f47404",
+          "name": "Cinderella",
+          "score": 76,
+          "disambiguation": "Disney Princess",
+          "country": null,
+          "type": "Character"
+        },
+        {
+          "mbid": "3e83108a-2ae3-4f3c-88d7-0042986d1093",
+          "name": "Cinderella",
+          "score": 75,
+          "disambiguation": "Danish prog rock band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "49c34447-a51e-465f-8745-741907e88a3a",
+          "name": "Cinderella",
+          "score": 75,
+          "disambiguation": "trance artist",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "30933329-8dc7-4481-8648-9bacb0fe5524",
+          "name": "Cinderella",
+          "score": 74,
+          "disambiguation": "Dutch psychedelic folk rock",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "aeb6ec9d-b2a9-4839-a3df-be530dde7c11",
+          "name": "CINDERELLA",
+          "score": 74,
+          "disambiguation": "Toru Shirase a.k.a. Lunch, speedcore",
+          "country": "JP",
+          "type": "Person"
+        },
+        {
+          "mbid": "969f204a-6dcd-4428-91ef-07e3e0e3ec06",
+          "name": "Cinderella",
+          "score": 73,
+          "disambiguation": "hip-hop",
+          "country": "AU",
+          "type": "Group"
+        },
+        {
+          "mbid": "31e56f06-b7bc-4d3e-9bd4-1a8074e2d793",
+          "name": "Cinderella",
+          "score": 73,
+          "disambiguation": "Austrian synthpop, single “To Be a Star”",
+          "country": "AT",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-clutch": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "0cdb0359-5698-487d-9aae-a25fb4dcdc4d",
+          "name": "Clutch",
+          "score": 100,
+          "disambiguation": "US rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "d6b563a2-3b19-44ce-aa6e-42a5571c8067",
+          "name": "Clutch",
+          "score": 75,
+          "disambiguation": "Italian eurohouse project",
+          "country": "IT",
+          "type": "Group"
+        },
+        {
+          "mbid": "cda21e22-c20b-42c0-9b29-57d5faa9876b",
+          "name": "Clutch！",
+          "score": 74,
+          "disambiguation": "八月のシンデレラナイン",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "f83b3fc3-01aa-4c0a-8fe6-07792f8c8c90",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "Barbershop Quartet",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "644b41ae-2f9a-4c0f-a5b0-975364f88a48",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "hip-hop artist",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "4fc9a833-2d24-4cea-a945-6da878a74dd0",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "US jungle DJ",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1265f7b2-04e4-420b-81a9-0e73a8d6a293",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "70s rock band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "4dbf3364-7b73-466d-b854-0fcdc656f1cd",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "Japanese Trance DJ",
+          "country": "JP",
+          "type": null
+        },
+        {
+          "mbid": "5ef838bb-f111-4a5d-bc6c-7259b042d216",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "90's hip hop",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "a156b23a-f48e-4601-a8a9-e6219309479d",
+          "name": "Clutch",
+          "score": 74,
+          "disambiguation": "member of Nitronoise",
+          "country": "CA",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-coheedandcambria": {
+      "status": "discography-review",
+      "mbid": "ae1b47d5-5128-431c-9d30-e08fd90e0767",
+      "aliases": [
+        "Coheed & Cambria",
+        "Coheed And Cambria"
+      ],
+      "countryCode": "US",
+      "originArea": "Nyack",
+      "genreCandidates": [
+        "alternative rock",
+        "hard rock",
+        "progressive metal",
+        "progressive rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1fd81010-94d0-45c2-b057-172951c7d060",
+          "title": "The Afterman: Ascension",
+          "date": "2012-10-08"
+        },
+        {
+          "mbid": "26a37115-4fd5-391b-b3ad-d135fef3203b",
+          "title": "In Keeping Secrets of Silent Earth: 3",
+          "date": "2003-03-30"
+        },
+        {
+          "mbid": "3298d33e-7d78-3cfe-b1f0-5122aab8b0a1",
+          "title": "The Second Stage Turbine Blade",
+          "date": "2002-03-05"
+        },
+        {
+          "mbid": "481c0fbf-f261-4a0f-b6fb-3f160a61cf33",
+          "title": "Vaxis – Act I: The Unheavenly Creatures",
+          "date": "2018-05-10"
+        },
+        {
+          "mbid": "75ed7bcf-5d76-4868-9fbc-253dc4b656b5",
+          "title": "The Color Before the Sun",
+          "date": "2015-10-16"
+        },
+        {
+          "mbid": "8fe00242-6d13-3f6a-a9d7-a3fec58ed631",
+          "title": "Good Apollo I’m Burning Star IV, Volume One: From Fear Through the Eyes of Madness",
+          "date": "2005-09-20"
+        },
+        {
+          "mbid": "a1349143-2f27-407c-b3c7-3afea36c2581",
+          "title": "Year of the Black Rainbow",
+          "date": "2010-04-12"
+        },
+        {
+          "mbid": "a4907974-c705-48bb-b9e5-f7755d96d725",
+          "title": "The Afterman: Descension",
+          "date": "2013-02-04"
+        },
+        {
+          "mbid": "b31a1cb3-1e3d-4b56-aea3-ddfe7759a576",
+          "title": "Vaxis – Act II: A Window of the Waking Mind",
+          "date": "2022-06-24"
+        },
+        {
+          "mbid": "c6056b6a-ad82-324f-9247-2a4a63b49469",
+          "title": "Good Apollo I’m Burning Star IV, Volume Two: No World for Tomorrow",
+          "date": "2007-10-22"
+        },
+        {
+          "mbid": "d39234fe-f899-489b-b630-6ba900ebaebb",
+          "title": "Vaxis – Act III: The Father of Make Believe",
+          "date": "2025-03-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ae1b47d5-5128-431c-9d30-e08fd90e0767"
+      ],
+      "retrievedAt": "2026-12-11T20:16:01.182Z"
+    },
+    "jamle-colbiecaillat": {
+      "status": "discography-review",
+      "mbid": "efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9",
+      "aliases": [
+        "Colbie Marie Caillat"
+      ],
+      "countryCode": "US",
+      "originArea": "Malibu",
+      "genreCandidates": [
+        "country",
+        "folk pop",
+        "pop",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "00fee57f-d150-40a7-a44f-6843d5097ee9",
+          "title": "Christmas in the Sand",
+          "date": "2012-10-22"
+        },
+        {
+          "mbid": "01ceb4b8-43bb-3cb6-93ae-f1f51c8e8cb5",
+          "title": "Coco",
+          "date": "2007-07-10"
+        },
+        {
+          "mbid": "0a8ec738-8fd5-49ad-b4df-1148c65ad8d9",
+          "title": "This Time Around",
+          "date": "2025-09-26"
+        },
+        {
+          "mbid": "35b17910-65a6-44bc-bb65-16153bf24f73",
+          "title": "Gypsy Heart",
+          "date": "2014-09-26"
+        },
+        {
+          "mbid": "485b5bf1-20e1-4c68-acb2-19a7aff8f5c2",
+          "title": "Breakthrough",
+          "date": "2009-08-19"
+        },
+        {
+          "mbid": "796e76c9-0bb7-458a-8a2c-9e2011cb9076",
+          "title": "All of You",
+          "date": "2011-07-06"
+        },
+        {
+          "mbid": "7aeee2e0-d3fc-439b-91e0-ffbbf70e65ea",
+          "title": "Along the Way",
+          "date": "2023-10-06"
+        },
+        {
+          "mbid": "bf84ed56-907c-47ab-bd93-4f704ae4ca25",
+          "title": "The Malibu Sessions",
+          "date": "2016-10-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9"
+      ],
+      "retrievedAt": "2026-12-11T20:16:11.073Z"
+    },
+    "jamle-coldplay": {
+      "status": "discography-review",
+      "mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+      "aliases": [
+        "Cold Play",
+        "Coolplay",
+        "The Coldplay",
+        "コールドプレイ",
+        "콜드플레이"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "alternative rock",
+        "art pop",
+        "britpop",
+        "dream pop",
+        "indie rock",
+        "piano rock",
+        "pop",
+        "pop rock",
+        "post-britpop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "120c786d-a3b2-3c19-b4ff-2b7b3b4435bf",
+          "title": "A Rush of Blood to the Head",
+          "date": "2002-08-12"
+        },
+        {
+          "mbid": "177c168a-58f1-4cb5-a60f-75e593a4ee17",
+          "title": "Postcards From Glasgow",
+          "date": "2009-10-15"
+        },
+        {
+          "mbid": "1dc4c347-a1db-32aa-b14f-bc9cc507b843",
+          "title": "Parachutes",
+          "date": "2000-07-10"
+        },
+        {
+          "mbid": "27da3ef8-f3b0-47bf-898d-9bdf4af7fc04",
+          "title": "A Head Full of Dreams",
+          "date": "2015-12-04"
+        },
+        {
+          "mbid": "3988c875-b35f-4c3e-b143-ccb484d45347",
+          "title": "Moon Music",
+          "date": "2024-10-03"
+        },
+        {
+          "mbid": "61b7b6cd-86a6-4728-9478-b58c93bca8fd",
+          "title": "Mylo Xyloto",
+          "date": "2011-10-19"
+        },
+        {
+          "mbid": "9c5aa9d2-068b-4626-b352-ae6f4f4e0b15",
+          "title": "Ghost Stories",
+          "date": "2014-05-16"
+        },
+        {
+          "mbid": "a1084754-8bb5-3ebc-bbd2-6a27d48e798a",
+          "title": "Viva la Vida or Death and All His Friends",
+          "date": "2008-05-26"
+        },
+        {
+          "mbid": "add66ff4-a30b-45b5-a0a0-3eb480d261e2",
+          "title": "Viva La Vida (Remixes)",
+          "date": "2008"
+        },
+        {
+          "mbid": "c169f440-90bf-4a0b-aa6a-c83072bd7eed",
+          "title": "Music of the Spheres",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "c50b180a-12c9-3153-8ba5-eac6a6537d6f",
+          "title": "X&Y",
+          "date": "2005-06-01"
+        },
+        {
+          "mbid": "e45c32be-8e8b-48b5-8bbb-60f1a3115532",
+          "title": "Everyday Life",
+          "date": "2019-10-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234"
+      ],
+      "retrievedAt": "2026-12-11T20:16:31.523Z"
+    },
+    "jamle-collectivesoul": {
+      "status": "discography-review",
+      "mbid": "aa266ac7-d919-4132-982e-76cbd95591a7",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Stockbridge",
+      "genreCandidates": [
+        "alternative pop",
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "pop",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0652191a-7e84-4b1d-8677-d352d2021353",
+          "title": "Collective Soul",
+          "date": "2009-08-25"
+        },
+        {
+          "mbid": "17480f0d-f2ed-45d4-86df-afac506a702c",
+          "title": "See What You Started by Continuing",
+          "date": "2015-10-02"
+        },
+        {
+          "mbid": "5324e486-5590-34ea-bbab-9574f8dd22cf",
+          "title": "Disciplined Breakdown",
+          "date": "1997-03-11"
+        },
+        {
+          "mbid": "58ee32fa-08e3-4807-af00-f728e919d111",
+          "title": "Touch and Go",
+          "date": "2026-07-31"
+        },
+        {
+          "mbid": "63023d26-86cb-35ae-8a4a-1c69f60cb726",
+          "title": "Hints Allegations and Things Left Unsaid",
+          "date": "1993-06-22"
+        },
+        {
+          "mbid": "6bf5b68b-525d-3f76-8397-c6db6bf6a072",
+          "title": "Collective Soul",
+          "date": "1995-03-14"
+        },
+        {
+          "mbid": "76a98803-a3aa-3ccf-8e02-d04948de4714",
+          "title": "Dosage",
+          "date": "1999-02-09"
+        },
+        {
+          "mbid": "79fbf9a9-4f13-444d-88d8-966dcced53a0",
+          "title": "Blood",
+          "date": "2019-06-21"
+        },
+        {
+          "mbid": "9ada8c6a-948e-3d7b-afda-1956c5417383",
+          "title": "Blender",
+          "date": "2000-10-10"
+        },
+        {
+          "mbid": "b7d2f023-5b6e-342c-a281-d1b610c2674b",
+          "title": "Youth",
+          "date": "2004-11-16"
+        },
+        {
+          "mbid": "c28ad88d-5a92-4b59-9891-a5f699daa055",
+          "title": "Here to Eternity",
+          "date": "2024-05-17"
+        },
+        {
+          "mbid": "f2b22bf3-65c2-4822-9645-ee3fc5a8ecaa",
+          "title": "Afterwords",
+          "date": "2007-08-27"
+        },
+        {
+          "mbid": "f369f6db-dbc8-4df0-aea0-5af8d6d9b8a4",
+          "title": "Vibrating",
+          "date": "2022-08-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/aa266ac7-d919-4132-982e-76cbd95591a7"
+      ],
+      "retrievedAt": "2026-12-11T20:16:41.615Z"
     }
   }
 }
