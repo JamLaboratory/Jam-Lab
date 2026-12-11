@@ -113,8 +113,10 @@ const tax = {
   "R&B & Soul": [
     "Soul",
     "Funk",
-    "Contemporary R&B"
+    "Contemporary R&B",
+    "Southern Soul"
   ],
+  "Gospel": [],
   "Jam": [
     "Jam Rock",
     "Jamgrass"
