@@ -71756,6 +71756,1449 @@
           "type": null
         }
       ]
+    },
+    "jamle-theblackcrowes": {
+      "status": "discography-review",
+      "mbid": "02ceff75-7363-493e-a78d-912dc86c7460",
+      "aliases": [
+        "Black Crowes",
+        "Black Crowes, The",
+        "Black Crows",
+        "The Black Crows"
+      ],
+      "countryCode": "US",
+      "originArea": "Atlanta",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "jam band",
+        "rock",
+        "roots rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1b8855b9-1c3f-3f0b-9fe6-0bbac6e3823d",
+          "title": "The Band",
+          "date": "1997"
+        },
+        {
+          "mbid": "3c2da0e5-06eb-3e14-9fed-df6642846ed5",
+          "title": "Meet the Band: Session Rehearsals",
+          "date": "1997"
+        },
+        {
+          "mbid": "456a8f06-5f7f-3c30-9be9-111355526469",
+          "title": "Shake Your Money Maker",
+          "date": "1990-01-24"
+        },
+        {
+          "mbid": "4ff28513-0b41-303c-b4a0-717713fe7b83",
+          "title": "Stick Out Your Corkscrew",
+          "date": null
+        },
+        {
+          "mbid": "560d6ff4-7c03-489f-956f-6c359d32d838",
+          "title": "Three Snakes and One Charm",
+          "date": "1996-07-23"
+        },
+        {
+          "mbid": "6aa62c8f-f201-4ea6-955d-376540bcc158",
+          "title": "A Pound of Feathers",
+          "date": "2026-03-13"
+        },
+        {
+          "mbid": "8301eece-240d-408d-9dca-6b0f73c06eb7",
+          "title": "Original Lives",
+          "date": null
+        },
+        {
+          "mbid": "85654237-a4d8-4458-bfb4-83ced14bd27a",
+          "title": "Wiser For The Time (Acoustic Tracks)",
+          "date": "2013"
+        },
+        {
+          "mbid": "a4f0d657-19cc-3730-a672-096fb5e83dcb",
+          "title": "Amorica",
+          "date": "1994-10-25"
+        },
+        {
+          "mbid": "af9c09f4-efab-31ae-ae31-f75d27074bf5",
+          "title": "By Your Side",
+          "date": "1998"
+        },
+        {
+          "mbid": "b69ed62b-99bb-39a1-a287-75e88f01e3ed",
+          "title": "The Southern Harmony and Musical Companion",
+          "date": "1992-05-11"
+        },
+        {
+          "mbid": "bf986905-f2b9-3715-87d0-54a66d032a78",
+          "title": "Taller",
+          "date": "1994"
+        },
+        {
+          "mbid": "cc7e76ee-0820-341d-80b5-c4ddafac1d25",
+          "title": "Tall",
+          "date": "1993"
+        },
+        {
+          "mbid": "dffd04c1-7ba4-3904-ac3a-e33de148a25e",
+          "title": "Lions",
+          "date": "2001-04-25"
+        },
+        {
+          "mbid": "e557a58a-ff15-3163-b63a-3e043b3bbd7c",
+          "title": "Warpaint",
+          "date": "2008-03-03"
+        },
+        {
+          "mbid": "f3b56ab3-9178-44cf-ba60-8dd0a37d830b",
+          "title": "Happiness Bastards",
+          "date": "2024-03-15"
+        },
+        {
+          "mbid": "fb03adeb-1829-4c03-8a0c-93e63cc297d3",
+          "title": "Wiser For The Time (Electric Tracks)",
+          "date": "2013"
+        }
+      ],
+      "studioAlbumCountCandidate": 17,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/02ceff75-7363-493e-a78d-912dc86c7460"
+      ],
+      "retrievedAt": "2026-12-11T23:16:51.877Z"
+    },
+    "jamle-thehives": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "487bfd74-71bf-46dd-b89c-80b7a0f06f2f",
+          "name": "The Hives",
+          "score": 100,
+          "disambiguation": "Swedish rock band",
+          "country": "SE",
+          "type": "Group"
+        },
+        {
+          "mbid": "ab1ef862-b182-491d-b7a3-802f980c5f5a",
+          "name": "The Hives",
+          "score": 77,
+          "disambiguation": "dance techno house",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-thehumanleague": {
+      "status": "discography-review",
+      "mbid": "7adaabfb-acfb-47bc-8c7c-59471c2f0db8",
+      "aliases": [
+        "Human League",
+        "League Unlimited Orchestra",
+        "The League Unlimited Orchestra"
+      ],
+      "countryCode": "GB",
+      "originArea": "Sheffield",
+      "genreCandidates": [
+        "electronic",
+        "minimal synth",
+        "new romantic",
+        "new wave",
+        "pop",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0aca24c5-d99d-3bc7-913c-8761e3409304",
+          "title": "Crash",
+          "date": "1986-10-22"
+        },
+        {
+          "mbid": "1d41c0ad-ceb4-39bc-9885-4bb3c9cc27af",
+          "title": "Reproduction",
+          "date": "1979-10-01"
+        },
+        {
+          "mbid": "25e99f78-f69f-34f0-b257-fd45b3ec0114",
+          "title": "Hysteria",
+          "date": "1984-05-07"
+        },
+        {
+          "mbid": "6d284293-a175-388a-a8d1-0c15bcf01009",
+          "title": "Romantic?",
+          "date": "1990-08-31"
+        },
+        {
+          "mbid": "79b39e3d-6860-3cf5-a5b2-1c4b028667fa",
+          "title": "Octopus",
+          "date": "1995-01-23"
+        },
+        {
+          "mbid": "e30d6387-674f-3489-8b57-138735f5f9cf",
+          "title": "Travelogue",
+          "date": "1980-05-23"
+        },
+        {
+          "mbid": "e883a9ca-9e75-4477-ab93-28a739ce02e3",
+          "title": "Credo",
+          "date": "2011-03-21"
+        },
+        {
+          "mbid": "e8e7999e-0b87-3298-947d-2ad22717fc27",
+          "title": "Dare",
+          "date": "1981-10-16"
+        },
+        {
+          "mbid": "f96d9032-11c7-3919-919a-1b942641ba11",
+          "title": "Secrets",
+          "date": "2001-10-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1979,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7adaabfb-acfb-47bc-8c7c-59471c2f0db8"
+      ],
+      "retrievedAt": "2026-12-11T23:17:58.219Z"
+    },
+    "jamle-thelumineers": {
+      "status": "discography-review",
+      "mbid": "bfcb6630-9b31-4e63-b11f-7b0363be72b5",
+      "aliases": [
+        "Lumineers"
+      ],
+      "countryCode": "US",
+      "originArea": "Ramsey",
+      "genreCandidates": [
+        "alternative country",
+        "americana",
+        "country folk",
+        "folk",
+        "folk pop",
+        "folk rock",
+        "indie folk",
+        "indie pop",
+        "piano rock",
+        "stomp and holler"
+      ],
+      "albums": [
+        {
+          "mbid": "0304f1e1-0547-4fd9-a0cc-90bfdb7945b0",
+          "title": "The Lumineers",
+          "date": "2012-04-03"
+        },
+        {
+          "mbid": "374840e6-1695-49bb-91ea-7ec1d16dbadb",
+          "title": "BRIGHTSIDE",
+          "date": "2022-01-01"
+        },
+        {
+          "mbid": "3afcf111-fc5d-4b7c-9712-55d225f4b2eb",
+          "title": "Cleopatra",
+          "date": "2016-04-08"
+        },
+        {
+          "mbid": "6e5f6742-b735-47a1-9270-ed50aaefab09",
+          "title": "Automatic",
+          "date": "2025-02-14"
+        },
+        {
+          "mbid": "cbb4db12-a97e-4d49-8e98-710df987b0bb",
+          "title": "III",
+          "date": "2019-09-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bfcb6630-9b31-4e63-b11f-7b0363be72b5"
+      ],
+      "retrievedAt": "2026-12-11T23:18:01.807Z"
+    },
+    "jamle-themamasthepapas": {
+      "status": "discography-review",
+      "mbid": "ff294730-0315-440d-a543-54005779c15b",
+      "aliases": [
+        "Mamas & Papas",
+        "Mamas & the Papas",
+        "Mamas and Papas",
+        "Mama’s and the Pappas",
+        "Mammas & Pappas",
+        "Mammas & the Pappas",
+        "The Mamas & Papas",
+        "The Mamas & Papas",
+        "The Mamas & the Papas",
+        "The Mamas and the Papas",
+        "The Mama’s & the Papa’s",
+        "The Mama’s and the Papa’s",
+        "The Momas and the Papas",
+        "ママス&パパス"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "folk pop",
+        "folk rock",
+        "pop",
+        "pop rock",
+        "psychedelic folk",
+        "psychedelic pop",
+        "rock",
+        "sunshine pop"
+      ],
+      "albums": [
+        {
+          "mbid": "3e7be980-0e67-3db1-95d4-676dd55e3fdc",
+          "title": "People Like Us",
+          "date": "1971"
+        },
+        {
+          "mbid": "49b01f52-3251-38df-98a6-42ce2c0e0166",
+          "title": "Deliver",
+          "date": "1967-03"
+        },
+        {
+          "mbid": "6399b0c8-a1a0-3674-92b5-585a574fdf20",
+          "title": "If You Can Believe Your Eyes and Ears",
+          "date": "1966-02-28"
+        },
+        {
+          "mbid": "ca4fe944-16d0-408b-9425-b6d747d3b142",
+          "title": "Greatest Hits: The Mamas & The Papas",
+          "date": null
+        },
+        {
+          "mbid": "db0ebb62-a1aa-34ae-a681-50635933e0c4",
+          "title": "The Papas & the Mamas",
+          "date": "1968"
+        },
+        {
+          "mbid": "e1c64272-f4ee-339e-8c4d-ed60ca101f64",
+          "title": "The Mamas & the Papas",
+          "date": "1966"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 1971,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ff294730-0315-440d-a543-54005779c15b"
+      ],
+      "retrievedAt": "2026-12-11T23:18:11.787Z"
+    },
+    "jamle-themarshalltuckerband": {
+      "status": "discography-review",
+      "mbid": "568045b3-c3cb-4100-9bc5-ef9cdcebe643",
+      "aliases": [
+        "Marshal Tucker Band",
+        "Marshall Tucker",
+        "Marshall Tucker Band",
+        "Marshall Tucker Band, The"
+      ],
+      "countryCode": "US",
+      "originArea": "Spartanburg",
+      "genreCandidates": [
+        "blues rock",
+        "country",
+        "country rock",
+        "pop rock",
+        "roots rock",
+        "soft rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0fb77a75-3d10-3af3-91c6-7aa11689d2e5",
+          "title": "Tenth",
+          "date": "1980"
+        },
+        {
+          "mbid": "1360e148-1509-335a-b065-f3b67a4bdc42",
+          "title": "Dedicated",
+          "date": "1981"
+        },
+        {
+          "mbid": "16e8de61-80f4-4dc8-a318-1c5c927e6bbd",
+          "title": "Greetings From South Carolina",
+          "date": "1983"
+        },
+        {
+          "mbid": "2fc1b956-f452-3eaa-a7b5-306c3f5d974f",
+          "title": "Marshall Tucker Band",
+          "date": "1973-04"
+        },
+        {
+          "mbid": "48d26c5b-e7d4-446d-89be-9e526bceeab2",
+          "title": "The Next Adventure",
+          "date": "2007"
+        },
+        {
+          "mbid": "4e73dd62-35d2-3c2a-9592-0f82f92848c7",
+          "title": "Beyond the Horizon",
+          "date": "2004-01-01"
+        },
+        {
+          "mbid": "6036723d-7da0-3dcf-84e4-8ace83757a93",
+          "title": "Carolina Dreams",
+          "date": "1977"
+        },
+        {
+          "mbid": "716f886a-3c80-3cfa-a37e-5f9b72177bc7",
+          "title": "Running Like the Wind",
+          "date": "1979"
+        },
+        {
+          "mbid": "78b3d3c5-0c41-38d2-9af3-9a647634f581",
+          "title": "Tuckerized",
+          "date": "1982"
+        },
+        {
+          "mbid": "83f80c9d-ef41-3b64-9efc-e5f8ad774fa8",
+          "title": "Walk Outside the Lines",
+          "date": "1993"
+        },
+        {
+          "mbid": "898f3617-dfb6-33cd-a5e4-c15a274eecc8",
+          "title": "Long Hard Ride",
+          "date": "1976"
+        },
+        {
+          "mbid": "8cba07b0-2079-3a8a-be12-e66043288a96",
+          "title": "Where We All Belong",
+          "date": "1974-11"
+        },
+        {
+          "mbid": "a37aeb36-ceaa-30d5-b0cc-8c564c4401f9",
+          "title": "Still Holdin' On",
+          "date": "1988"
+        },
+        {
+          "mbid": "a483dd44-dcd0-3b34-9628-6f8067fd08d8",
+          "title": "Still Smokin'",
+          "date": "1992"
+        },
+        {
+          "mbid": "afc15a08-b081-4235-8390-e435379f77db",
+          "title": "Just Us",
+          "date": "1983"
+        },
+        {
+          "mbid": "bcd24f79-8265-3e8f-8f81-b6d58a229098",
+          "title": "Searchin’ for a Rainbow",
+          "date": "1975-08-27"
+        },
+        {
+          "mbid": "ccece37d-7c78-356c-95c4-d0bc5917370b",
+          "title": "Southern Spirit",
+          "date": "1990"
+        },
+        {
+          "mbid": "d50f5d68-b8db-34ab-9e60-5cd805f592b0",
+          "title": "Together Forever",
+          "date": "1978"
+        },
+        {
+          "mbid": "dd879bba-93e5-3bc8-bd4e-b6ae772540b0",
+          "title": "Carolina Christmas",
+          "date": "2005-01-01"
+        },
+        {
+          "mbid": "dd882834-38ba-44ed-8822-683f9455981a",
+          "title": "Gospel",
+          "date": "1999"
+        },
+        {
+          "mbid": "df4e6906-165d-30c8-9bd4-62e690c1c827",
+          "title": "A New Life",
+          "date": "1974-02"
+        },
+        {
+          "mbid": "e7d2485b-10a4-3c57-8d9a-01487dce5f8b",
+          "title": "Face Down in the Blues",
+          "date": "1998"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1973,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/568045b3-c3cb-4100-9bc5-ef9cdcebe643"
+      ],
+      "retrievedAt": "2026-12-11T23:18:21.660Z"
+    },
+    "jamle-themonkees": {
+      "status": "discography-review",
+      "mbid": "b8549efe-f4fd-4dc0-8ef1-226e9c400233",
+      "aliases": [
+        "Monkee's",
+        "Monkees",
+        "Monkees The",
+        "Monkees, The",
+        "The Monkeys",
+        "モンキーズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "country pop",
+        "pop",
+        "pop rock",
+        "psychedelic pop",
+        "rock",
+        "sunshine pop"
+      ],
+      "albums": [
+        {
+          "mbid": "01b7e898-a3e2-33f5-bc93-a727eef214ed",
+          "title": "Pisces, Aquarius, Capricorn & Jones Ltd.",
+          "date": "1967-11"
+        },
+        {
+          "mbid": "23d90e71-c4e5-4bed-87df-514370ad62a0",
+          "title": "Good Times!",
+          "date": "2016-05-27"
+        },
+        {
+          "mbid": "38de71d1-5930-385d-846c-24be302b8700",
+          "title": "Changes",
+          "date": "1970-06"
+        },
+        {
+          "mbid": "40c50b44-e413-3dcf-aaab-0fd2b4e7e67f",
+          "title": "Pool It!",
+          "date": "1987-08-01"
+        },
+        {
+          "mbid": "48e8b712-4f5d-34e0-9492-22f936854662",
+          "title": "The Monkees",
+          "date": "1966-10-10"
+        },
+        {
+          "mbid": "60d3909e-2ef6-36fa-bf36-269c5ff82566",
+          "title": "More of the Monkees",
+          "date": "1967-01-10"
+        },
+        {
+          "mbid": "60ea3167-8594-3d42-9904-e48efaea09b3",
+          "title": "Headquarters",
+          "date": "1967-05-20"
+        },
+        {
+          "mbid": "689a9e25-bd07-3a14-821d-2fd4e125b824",
+          "title": "The Christmas Album",
+          "date": null
+        },
+        {
+          "mbid": "7ebb0336-328f-31d5-8480-a7b61b1a7728",
+          "title": "Instant Replay",
+          "date": "1969-02-15"
+        },
+        {
+          "mbid": "849bafda-45fd-3337-8ee3-25d997e87988",
+          "title": "The Monkees Present",
+          "date": "1969-10-11"
+        },
+        {
+          "mbid": "89bd3bbd-1f80-4334-af05-910f0867f0c7",
+          "title": "The Monkees Greatest Hits",
+          "date": null
+        },
+        {
+          "mbid": "939e48a3-ae5f-3858-aaf4-5fba042e42b4",
+          "title": "Justus",
+          "date": "1996-10-15"
+        },
+        {
+          "mbid": "9a033477-a323-40e5-8d8c-a438c04ae8bf",
+          "title": "Christmas Party",
+          "date": "2018-10-12"
+        },
+        {
+          "mbid": "b08179d6-0eca-3f51-9e09-b48ec5f867b4",
+          "title": "The Birds, The Bees, & The Monkees",
+          "date": "1968-04-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b8549efe-f4fd-4dc0-8ef1-226e9c400233"
+      ],
+      "retrievedAt": "2026-12-11T23:18:32.329Z"
+    },
+    "jamle-theneighbourhood": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "97b8d224-5660-419c-8dff-4b3bf0c33983",
+          "name": "The Neighbourhood",
+          "score": 100,
+          "disambiguation": "indie rock, avant‐garde, and alternative hip hop band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "53b06622-ec51-4924-a554-58b0affde6b5",
+          "name": "The Neighbourhood",
+          "score": 85,
+          "disambiguation": "80's UK P-Funk band formed by Tim Hutton",
+          "country": "GB",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thenotoriousbig": {
+      "status": "discography-review",
+      "mbid": "d5d97b2b-b83b-4976-814a-056d9076c8c3",
+      "aliases": [
+        "BIG",
+        "Biggie",
+        "Biggie Smalls",
+        "Biggie Smallz",
+        "Biggy Smalls",
+        "C. Wallace",
+        "Christopher George Latore Wallace",
+        "Christopher Wallace",
+        "Notorious B. I. G.",
+        "Notorious B.I.G",
+        "Notorious B.I.G.",
+        "Notorious BIG",
+        "Notorious BIG.",
+        "Notrious B.I.G",
+        "The Notorious B. I. G.",
+        "The Notorious B.I.G.",
+        "The Notorious BIG"
+      ],
+      "countryCode": "US",
+      "originArea": "Clinton Hill",
+      "genreCandidates": [
+        "boom bap",
+        "east coast hip hop",
+        "gangsta rap",
+        "hardcore hip hop",
+        "hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "132d78be-baa5-3301-aba5-933409e3f848",
+          "title": "Life After Death",
+          "date": "1997-03-25"
+        },
+        {
+          "mbid": "1f1501bf-03c2-4fa0-b790-ca5bfd8bdec1",
+          "title": "The King & I",
+          "date": "2017-05-19"
+        },
+        {
+          "mbid": "5afcfeac-118a-35e6-af0d-35ec9003354d",
+          "title": "Ready to Die",
+          "date": "1994-09-13"
+        },
+        {
+          "mbid": "6c52d03f-a43b-492c-a407-452e14be5139",
+          "title": "Duets: The Final Chapter",
+          "date": "2005-12-09"
+        },
+        {
+          "mbid": "c107f6cf-70a9-4a38-9254-e842c640529f",
+          "title": "East & West Coast Rival",
+          "date": "1996-07-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d5d97b2b-b83b-4976-814a-056d9076c8c3"
+      ],
+      "retrievedAt": "2026-12-11T23:18:40.303Z"
+    },
+    "jamle-theoffspring": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "23a03e33-a603-404e-bcbf-2c00159d7067",
+          "name": "The Offspring",
+          "score": 100,
+          "disambiguation": "American punk",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "fc96456a-daf8-45de-a6e5-ad322bc8851d",
+          "name": "The Offspring",
+          "score": 72,
+          "disambiguation": "religious group",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-theoutfield": {
+      "status": "discography-review",
+      "mbid": "5d400869-0471-42ee-afda-3addd73d0418",
+      "aliases": [
+        "Outfield"
+      ],
+      "countryCode": "GB",
+      "originArea": "Manchester",
+      "genreCandidates": [],
+      "albums": [
+        {
+          "mbid": "03c7c7b8-2504-4926-9f91-59db5004e84a",
+          "title": "Replay",
+          "date": "2011-06-28"
+        },
+        {
+          "mbid": "280bdce1-c68b-385e-8f61-6a7bae471b62",
+          "title": "Voices of Babylon",
+          "date": "1989-03-28"
+        },
+        {
+          "mbid": "3a7fbf65-81d5-3b8c-8523-dd68b9fc6183",
+          "title": "Rockeye",
+          "date": "1992"
+        },
+        {
+          "mbid": "8a89f059-2361-40b9-a422-80f42d163ace",
+          "title": "It Ain't Over",
+          "date": "1998-09"
+        },
+        {
+          "mbid": "8edffafe-1858-3151-81c5-3255574478b8",
+          "title": "Diamond Days",
+          "date": "1990-10-15"
+        },
+        {
+          "mbid": "92d76ab4-4a02-3ba5-927c-5c091ce0f190",
+          "title": "Bangin'",
+          "date": "1986"
+        },
+        {
+          "mbid": "c17e2d6f-dc52-4485-bbc0-b4bd0cf276de",
+          "title": "Any Time Now",
+          "date": "2006-03-21"
+        },
+        {
+          "mbid": "c83327fe-9c60-308e-9fb2-cf6defdbdbc3",
+          "title": "Extra Innings",
+          "date": "1999-07-27"
+        },
+        {
+          "mbid": "d709ecd1-0192-4bcc-83e5-3c4274594276",
+          "title": "Final Innings",
+          "date": "2021-02-08"
+        },
+        {
+          "mbid": "f7e3c21f-f0f5-3644-8c0c-1b564870e27b",
+          "title": "Play Deep",
+          "date": "1985-06-29"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5d400869-0471-42ee-afda-3addd73d0418"
+      ],
+      "retrievedAt": "2026-12-11T23:18:48.244Z"
+    },
+    "jamle-thepolice": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9e0e2b01-41db-4008-bd8b-988977d6019a",
+          "name": "The Police",
+          "score": 100,
+          "disambiguation": "British rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "699081c1-3c49-4a17-a3dd-b8af3b39d4e3",
+          "name": "The Police",
+          "score": 65,
+          "disambiguation": "Milwaukee post‐punk",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thepretenders": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "6cee8afb-132c-4b9f-9eb3-901b4c2d5ba2",
+          "name": "The Pretenders",
+          "score": 100,
+          "disambiguation": "1950s US doo wop group from Harlem, NY",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "75ffaf7d-46ee-4794-a405-9ec20c0c1696",
+          "name": "The Pretenders",
+          "score": 99,
+          "disambiguation": "US vocal group related to Joe Evans",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "689d639a-d6ad-48d9-845f-d987c2b44a0b",
+          "name": "The Pretenders",
+          "score": 95,
+          "disambiguation": "U.S. doo-wop group on Power-Martin label",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "b76d57c9-f369-4363-8c00-9434a1544015",
+          "name": "The Pretenders",
+          "score": 95,
+          "disambiguation": "US vocal group from Reading, PA.",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-theproclaimers": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "1303b976-b862-4f04-94fd-a8d444e06714",
+          "name": "The Proclaimers",
+          "score": 100,
+          "disambiguation": null,
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "5b4ab15b-c7d1-472d-b558-77a68087a356",
+          "name": "The Proclaimers",
+          "score": 76,
+          "disambiguation": "Christian rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "d7854063-2382-413a-a343-012772a81024",
+          "name": "The Proclaimers",
+          "score": 76,
+          "disambiguation": "Australian gospel group",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-theraconteurs": {
+      "status": "discography-review",
+      "mbid": "be407b02-f3e6-4ed5-9489-f8e5f0ab36dc",
+      "aliases": [
+        "The Raconteurs",
+        "The Saboteurs"
+      ],
+      "countryCode": "US",
+      "originArea": "Detroit",
+      "genreCandidates": [
+        "alternative pop",
+        "alternative rock",
+        "blues rock",
+        "garage rock",
+        "garage rock revival",
+        "indie rock",
+        "pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "16d852cc-b287-352a-bacd-1069e101fb2e",
+          "title": "Broken Boy Soldiers",
+          "date": "2006-05-10"
+        },
+        {
+          "mbid": "3d8c32dc-5962-3118-9c42-1f1a8d27434d",
+          "title": "Consolers of the Lonely",
+          "date": "2008-03-24"
+        },
+        {
+          "mbid": "ec9290a5-e64d-4afc-a70e-1815d30aea04",
+          "title": "Help Us Stranger",
+          "date": "2019-06-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/be407b02-f3e6-4ed5-9489-f8e5f0ab36dc"
+      ],
+      "retrievedAt": "2026-12-11T23:20:00.622Z"
+    },
+    "jamle-theredclaystrays": {
+      "status": "discography-review",
+      "mbid": "01930336-bcd2-42f8-8274-7ee6a75bcd0c",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Mobile",
+      "genreCandidates": [
+        "country",
+        "country rock"
+      ],
+      "albums": [
+        {
+          "mbid": "83513052-d6b0-431a-bb4d-588d406e0c68",
+          "title": "Moment of Truth",
+          "date": "2022-04-29"
+        },
+        {
+          "mbid": "d0f1c2ae-c000-47a4-9219-986d54e49bb4",
+          "title": "Made by These Moments",
+          "date": "2024-07-26"
+        },
+        {
+          "mbid": "e11a11d7-1da4-4b6d-9ccb-6a258dcdb401",
+          "title": "Grateful",
+          "date": "2026-06-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2022,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/01930336-bcd2-42f8-8274-7ee6a75bcd0c"
+      ],
+      "retrievedAt": "2026-12-11T23:20:03.930Z"
+    },
+    "jamle-thereplacements": {
+      "status": "discography-review",
+      "mbid": "dc0d05ce-2f47-4962-b4fa-8631a0a51987",
+      "aliases": [
+        "Replacements",
+        "Replacements, The"
+      ],
+      "countryCode": "US",
+      "originArea": "Minneapolis",
+      "genreCandidates": [
+        "alternative rock",
+        "christian hardcore",
+        "hardcore punk",
+        "jangle pop",
+        "power pop",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1f32e379-3abe-3168-bd71-81f673e9b490",
+          "title": "Hootenanny",
+          "date": "1983-04-29"
+        },
+        {
+          "mbid": "2b1f8fd1-9642-46b5-88e9-22e493ade522",
+          "title": "How Did the Vomit Get Up on the Ceiling?",
+          "date": null
+        },
+        {
+          "mbid": "2c644807-3b5d-39d4-8c65-dec603bf3f3a",
+          "title": "Let It Be",
+          "date": "1984-10-02"
+        },
+        {
+          "mbid": "5e0c5a54-ad16-3e90-8fc9-8b106a7d0793",
+          "title": "All Shook Down",
+          "date": "1990-09"
+        },
+        {
+          "mbid": "9321601e-8c4c-3ec4-a55b-6d6bc9b4f826",
+          "title": "Sorry Ma, Forgot to Take Out the Trash",
+          "date": "1981-08-25"
+        },
+        {
+          "mbid": "dbcd604c-4ecc-3d2b-95bf-8e137f1788de",
+          "title": "Don’t Tell a Soul",
+          "date": "1989-01-31"
+        },
+        {
+          "mbid": "dc5f823b-976f-3ef5-86a7-d443966d212b",
+          "title": "Pleased to Meet Me",
+          "date": "1987-06-17"
+        },
+        {
+          "mbid": "ecae37b3-42f2-396d-a2d6-b614c1c41da3",
+          "title": "Tim",
+          "date": "1985-07-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 1990,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/dc0d05ce-2f47-4962-b4fa-8631a0a51987"
+      ],
+      "retrievedAt": "2026-12-11T23:20:32.331Z"
+    },
+    "jamle-therollingstones": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b071f9fa-14b0-4217-8e97-eb41da73f598",
+          "name": "The Rolling Stones",
+          "score": 100,
+          "disambiguation": null,
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "b270ddf3-3c28-40d0-92de-76a331803649",
+          "name": "The Rolling Stones",
+          "score": 60,
+          "disambiguation": "Fake",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "96c9930e-cde8-4595-b8ae-894dc63e77b5",
+          "name": "The Rolling Stones",
+          "score": 60,
+          "disambiguation": "Ukrainian artist",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-theromantics": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f5e31fda-bbf5-4ab6-8194-bcc9209b53f8",
+          "name": "The Romantics",
+          "score": 100,
+          "disambiguation": "US new wave band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "763ddc5f-9c2d-43a3-8bd3-a8820200166b",
+          "name": "The Romantics",
+          "score": 82,
+          "disambiguation": "Belgian Rock & Roll band",
+          "country": "BE",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-therunaways": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "ded0d67a-eb71-4fe9-83c0-1d18b8ed497e",
+          "name": "The Runaways",
+          "score": 100,
+          "disambiguation": "US 1970s all girl rock group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "cc49eae8-9dc0-463d-af39-477c318da8c7",
+          "name": "The Runaways",
+          "score": 81,
+          "disambiguation": "60s garage rock band from San Antonio, TX",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "875bab1f-9aed-42ad-8764-82812bfa4207",
+          "name": "The Runaways",
+          "score": 81,
+          "disambiguation": "Dutch 60s (Nederbeat)",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "26bd83de-3f76-482c-8370-1345543f8fd7",
+          "name": "The Runaways",
+          "score": 80,
+          "disambiguation": "60's US garage rock band from Ogden, UT",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "b77fd504-3010-4771-902f-18b6a5ed0f67",
+          "name": "The Runaways",
+          "score": 80,
+          "disambiguation": "producers, worked with Leona Lewis and Natasha Bedingfield",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thescript": {
+      "status": "discography-review",
+      "mbid": "4c98aa1b-34eb-4336-987f-5e50aa059c00",
+      "aliases": [],
+      "countryCode": "IE",
+      "originArea": "Dublin",
+      "genreCandidates": [
+        "alternative rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "041cab75-7395-4bf5-9e69-66f62e5aa830",
+          "title": "Science & Faith",
+          "date": "2010-09-13"
+        },
+        {
+          "mbid": "5e084a94-8228-4a81-81b5-7579e03291e9",
+          "title": "No Sound Without Silence",
+          "date": "2014-09-12"
+        },
+        {
+          "mbid": "79ff9689-de0d-4cfc-a7e2-55107a8da0d5",
+          "title": "#3",
+          "date": "2012-09-07"
+        },
+        {
+          "mbid": "85cb0cce-3c22-37ae-a3d2-f0e9dc9630d2",
+          "title": "The Script",
+          "date": "2008-07-14"
+        },
+        {
+          "mbid": "9b8a7c1f-c6ab-4c3e-b1db-52b89a21d781",
+          "title": "Satellites",
+          "date": "2024-08-16"
+        },
+        {
+          "mbid": "9f0e2782-1ec8-4891-80ec-239b21073b9c",
+          "title": "Freedom Child",
+          "date": "2017-09-01"
+        },
+        {
+          "mbid": "9f1b5bf9-e9dd-4e7a-bee5-44d84292c113",
+          "title": "The User's Guide to Being Human",
+          "date": "2026-08-14"
+        },
+        {
+          "mbid": "f2a50b61-1566-4e5b-8cdf-625c2f032926",
+          "title": "Sunsets & Full Moons",
+          "date": "2019-11-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4c98aa1b-34eb-4336-987f-5e50aa059c00"
+      ],
+      "retrievedAt": "2026-12-11T23:20:59.280Z"
+    },
+    "jamle-theshins": {
+      "status": "discography-review",
+      "mbid": "6c8b9855-ba8b-48f9-ac1d-42167f7f7b18",
+      "aliases": [
+        "Shins"
+      ],
+      "countryCode": "US",
+      "originArea": "Albuquerque",
+      "genreCandidates": [
+        "folk pop",
+        "indie folk",
+        "indie pop",
+        "indie rock",
+        "psychedelic pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0197ed2f-6365-498c-944e-df2c3120d885",
+          "title": "Port of Morrow",
+          "date": "2012-03-15"
+        },
+        {
+          "mbid": "0f3ab0c9-c607-36a5-8102-b238eb08b357",
+          "title": "Wincing the Night Away",
+          "date": "2007-01-22"
+        },
+        {
+          "mbid": "970604f0-59e8-36d0-922f-0b7459192c9b",
+          "title": "Oh, Inverted World",
+          "date": "2001-06-19"
+        },
+        {
+          "mbid": "98d5933b-4b34-47ae-a5fc-d529ade910f4",
+          "title": "Fly Like a Home",
+          "date": "2013-10-27"
+        },
+        {
+          "mbid": "a18f9089-0e21-41c0-8039-f85a81abab19",
+          "title": "Heartworms",
+          "date": "2017-03-10"
+        },
+        {
+          "mbid": "d4194792-dc49-3065-acae-22c809379262",
+          "title": "Chutes Too Narrow",
+          "date": "2003-10-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6c8b9855-ba8b-48f9-ac1d-42167f7f7b18"
+      ],
+      "retrievedAt": "2026-12-11T23:21:14.355Z"
+    },
+    "jamle-thesmashingpumpkins": {
+      "status": "discography-review",
+      "mbid": "ba0d6274-db14-4ef5-b28d-657ebde1a396",
+      "aliases": [
+        "Smahing Pumpkins",
+        "Smashign Pumpkins",
+        "Smashing Pumkins",
+        "Smashing Pumpkins",
+        "The Smashing Pumpkinsgs"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "alternative rock",
+        "dream pop",
+        "grunge",
+        "neo-psychedelia",
+        "progressive rock",
+        "rock",
+        "shoegaze",
+        "symphonic rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "06d0aae6-a053-42d7-b19e-1d18ee06abce",
+          "title": "Billy Corgan Interview (February 2000): Machina / The Machines of God",
+          "date": "2000"
+        },
+        {
+          "mbid": "1af599c9-0b44-3a5a-a06b-39e8db6b2b4e",
+          "title": "Mellon Collie and the Infinite Sadness",
+          "date": "1995-10-23"
+        },
+        {
+          "mbid": "359699b3-8118-369e-9591-c96dcd07a853",
+          "title": "Adore",
+          "date": "1998-05-29"
+        },
+        {
+          "mbid": "454a5c90-e339-4553-b419-1c536db13ac0",
+          "title": "Monuments to an Elegy",
+          "date": "2014-12-05"
+        },
+        {
+          "mbid": "4ac82f0b-1532-3734-80d7-5c02265197aa",
+          "title": "Gish",
+          "date": "1991-05-28"
+        },
+        {
+          "mbid": "503b2e20-dd4f-4ed2-905f-e774493c1e4f",
+          "title": "SHINY AND OH SO BRIGHT, VOL. 1 / LP: NO PAST. NO FUTURE. NO SUN.",
+          "date": "2018-11-16"
+        },
+        {
+          "mbid": "58f7d043-4599-47ef-9392-fa61770625e1",
+          "title": "CYR",
+          "date": "2020-11-27"
+        },
+        {
+          "mbid": "59125e9d-bc80-40ea-bc24-8917935378f2",
+          "title": "Adoration",
+          "date": "1998"
+        },
+        {
+          "mbid": "5a81e54a-2a4b-4cc7-b7b8-6f88fa4b4e21",
+          "title": "ATUM: A Rock Opera in Three Acts",
+          "date": "2022-11-15"
+        },
+        {
+          "mbid": "5b28d0ff-5454-41b3-9422-4a10dc43a342",
+          "title": "MCIS Rough Mix",
+          "date": "1995-07-25"
+        },
+        {
+          "mbid": "5e42e29d-baf8-4045-8612-373ca2e687ce",
+          "title": "Zodeon at Crystal Hall",
+          "date": "2023"
+        },
+        {
+          "mbid": "67bc65ca-8551-485b-bb32-2ea0921c36aa",
+          "title": "Thru the Eyes of Ruby (live)",
+          "date": "2020-12-18"
+        },
+        {
+          "mbid": "69887178-3af9-3ecb-83e8-4dbcaaea739e",
+          "title": "Zeitgeist",
+          "date": "2007-07-06"
+        },
+        {
+          "mbid": "6dbb6eb0-63ba-4e25-9857-352f2b806983",
+          "title": "Aghori Mhori Mei",
+          "date": "2024-08-02"
+        },
+        {
+          "mbid": "75d81819-5735-4a84-9dba-9b94d9c0797e",
+          "title": "Oceania",
+          "date": "2012-06-18"
+        },
+        {
+          "mbid": "98cbc7a6-7229-3b64-b974-fc4cb2ff0505",
+          "title": "MACHINA/the machines of God",
+          "date": "1999-11"
+        },
+        {
+          "mbid": "9ea3b11b-ae3f-433d-bad1-60951a6f2fb3",
+          "title": "Retrospective",
+          "date": "1994"
+        },
+        {
+          "mbid": "a159e102-18bb-42ca-a59e-5f96a7eff241",
+          "title": "Siamese Dream",
+          "date": "1993-07-26"
+        },
+        {
+          "mbid": "a53cda43-385e-33eb-b8eb-069b6a27b0a1",
+          "title": "Pumpkin Seeds",
+          "date": "1994"
+        },
+        {
+          "mbid": "df461b5a-e517-42b8-956e-d3ceb9b3978d",
+          "title": "Gish Rough Mix",
+          "date": "1991-01"
+        },
+        {
+          "mbid": "e2025f2f-c64f-49f4-afd7-31a757931a71",
+          "title": "Machina II: The Final Album / Friends and Enemies of Modern Music",
+          "date": "2000"
+        },
+        {
+          "mbid": "ed878ec5-e4fb-4098-a5a2-1cd517539149",
+          "title": "Zeitgeist",
+          "date": null
+        },
+        {
+          "mbid": "f6675c5f-549d-34d8-bf24-9e9a3c86b418",
+          "title": "Machina II/the friends and enemies of modern music",
+          "date": "2000-09-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ba0d6274-db14-4ef5-b28d-657ebde1a396"
+      ],
+      "retrievedAt": "2026-12-11T23:21:39.846Z"
+    },
+    "jamle-thesmiths": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27",
+          "name": "The Smiths",
+          "score": 100,
+          "disambiguation": "1980s English rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "171d07e0-7138-4b61-84f9-cb1f64173832",
+          "name": "The Smiths",
+          "score": 67,
+          "disambiguation": "60's band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thesteeldrivers": {
+      "status": "discography-review",
+      "mbid": "d2ccb26b-b3ef-4e12-a336-f07c1bfa00ef",
+      "aliases": [
+        "The Steel Drivers"
+      ],
+      "countryCode": "US",
+      "originArea": "Nashville",
+      "genreCandidates": [
+        "americana",
+        "bluegrass"
+      ],
+      "albums": [
+        {
+          "mbid": "098a9b56-754e-3709-b388-dc49582fbc09",
+          "title": "The SteelDrivers",
+          "date": "2008-01-15"
+        },
+        {
+          "mbid": "0e4ae1ec-052d-4562-80ef-d05055c536b8",
+          "title": "Reckless",
+          "date": "2010-09-07"
+        },
+        {
+          "mbid": "0e9de14c-e259-4ab0-9381-396a5431b257",
+          "title": "Bad for You",
+          "date": "2020-02-07"
+        },
+        {
+          "mbid": "8fed0ec3-e3c4-41d2-9785-549764a6574c",
+          "title": "Tougher Than Nails",
+          "date": "2023-10-08"
+        },
+        {
+          "mbid": "95b3db0f-df60-4ee8-b9ce-9260e2a19b5c",
+          "title": "Outrun",
+          "date": "2025-05-23"
+        },
+        {
+          "mbid": "96116965-f3fe-4598-b5e0-cdd7fde5a56a",
+          "title": "The Muscle Shoals Recordings",
+          "date": "2015-06-15"
+        },
+        {
+          "mbid": "c2fe7a5e-bd8e-4fc8-b495-9abde083bd1d",
+          "title": "Hammer Down",
+          "date": "2013-02-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d2ccb26b-b3ef-4e12-a336-f07c1bfa00ef"
+      ],
+      "retrievedAt": "2026-12-11T23:22:11.338Z"
     }
   }
 }
