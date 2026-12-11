@@ -1,0 +1,56 @@
+name: Jamle bulk metadata candidates
+on:
+  push:
+    branches: [jamle-artist-database]
+    paths: ['.github/workflows/jamle-bulk-metadata.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: jamle-bulk-metadata
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/jamle-artist-database'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: jamle-artist-database
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore and inspect smoke candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f data/jamle/staging/musicbrainz-candidates.json ]; then
+            gh run download 48851604901 -n jamle-metadata-smoke -D data/jamle/staging
+          fi
+          node -e "const d=require('./data/jamle/staging/musicbrainz-candidates.json'); console.log(JSON.stringify(d,null,2).slice(0,16000)); if(Object.keys(d.records).length<5)process.exit(1)"
+      - name: Import in checkpointed batches
+        env:
+          JAMLE_MB_USER_AGENT: 'Jamle/0.1 (https://jamlaboratory.com)'
+          JAMLE_LIMIT: '25'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in $(seq 1 40); do
+            before=$(node -p "Object.keys(require('./data/jamle/staging/musicbrainz-candidates.json').records).length")
+            node scripts/jamle/enrich-musicbrainz.mjs
+            after=$(node -p "Object.keys(require('./data/jamle/staging/musicbrainz-candidates.json').records).length")
+            git add data/jamle/staging/musicbrainz-candidates.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Checkpoint MusicBrainz candidates: $after"
+              git push origin HEAD:jamle-artist-database
+            fi
+            echo "Candidate coverage: $after / 957"
+            if [ "$after" -ge 957 ] || [ "$after" -eq "$before" ]; then break; fi
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jamle-bulk-candidates
+          path: data/jamle/staging/musicbrainz-candidates.json
