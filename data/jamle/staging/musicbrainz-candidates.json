@@ -30534,6 +30534,2058 @@
         "https://musicbrainz.org/artist/f7441bc7-d7de-4813-a2fc-31a4033d396d"
       ],
       "retrievedAt": "2026-12-11T21:00:50.230Z"
+    },
+    "jamle-fuel": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "2a5a3b60-d468-4b62-a28f-9c410ad3f71d",
+          "name": "Fuel",
+          "score": 100,
+          "disambiguation": "American rock / post‐grunge band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "f3a278e2-0b20-4f99-8acd-0931df3cbffd",
+          "name": "Fuel",
+          "score": 87,
+          "disambiguation": "hardcore band from CA, USA",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "4177f0a2-a3a6-45d7-a15b-2e8a488f0ee8",
+          "name": "Fuel",
+          "score": 83,
+          "disambiguation": "Dimitrie Siliakus",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "28370d51-346f-4949-ae95-6eb0ee1f7935",
+          "name": "Füel",
+          "score": 83,
+          "disambiguation": "Spanish heavy metal band",
+          "country": "ES",
+          "type": "Group"
+        },
+        {
+          "mbid": "d264cf49-76f0-42fb-9bb1-9bdf15393ae5",
+          "name": "Fuel",
+          "score": 83,
+          "disambiguation": "UK indie band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "648895e7-cb2f-4bda-b762-0d331ecec07c",
+          "name": "Fuel",
+          "score": 83,
+          "disambiguation": "Japanese Metal band",
+          "country": "JP",
+          "type": null
+        },
+        {
+          "mbid": "c89b33f9-2482-40e9-92a9-362cf291517c",
+          "name": "Fuel",
+          "score": 82,
+          "disambiguation": "Also known as retro man",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "dddc13db-00b7-48ab-a5e6-79937d3dd4a3",
+          "name": "Fuel",
+          "score": 81,
+          "disambiguation": "French punk",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-future": {
+      "status": "discography-review",
+      "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+      "aliases": [
+        "Future",
+        "Meathead",
+        "N. Cash",
+        "Nayvadius Cash",
+        "Nayvadius D. Wilburn",
+        "Nayvadius DeMun Cash",
+        "Nayvadius Demun Wilburn",
+        "Nayvadius Wilburn",
+        "Nayvadius “Future” Cash"
+      ],
+      "countryCode": "US",
+      "originArea": "Atlanta",
+      "genreCandidates": [
+        "dirty south",
+        "hip hop",
+        "southern hip hop",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "00ee204f-a94a-4455-89c9-bd55f3642038",
+          "title": "DS3 : The Tape",
+          "date": "2015-11-20"
+        },
+        {
+          "mbid": "06fe5095-875d-4638-b2d8-393e5b00fec7",
+          "title": "High Off Life",
+          "date": "2020-05-14"
+        },
+        {
+          "mbid": "47b12b9a-5681-4c1b-b05c-a78230a563a7",
+          "title": "Hell and Angels",
+          "date": "2014-10-04"
+        },
+        {
+          "mbid": "503bb581-ecf1-4794-9746-aa896c3a89e3",
+          "title": "I NEVER LIKED YOU",
+          "date": "2022-04-26"
+        },
+        {
+          "mbid": "566b49e2-5642-4361-9e10-90456afa935a",
+          "title": "WE DON’T TRUST YOU",
+          "date": "2024-03-22"
+        },
+        {
+          "mbid": "82dad51c-9403-416f-9e2f-88482a5114b9",
+          "title": "EVOL",
+          "date": "2016-02-06"
+        },
+        {
+          "mbid": "8ec38ab1-27a9-481d-a55b-2684c5ef8352",
+          "title": "Pluto",
+          "date": "2012-04-12"
+        },
+        {
+          "mbid": "941fe22d-c95b-4eec-aebc-d58e0d37bbce",
+          "title": "First Class Flights",
+          "date": "2013-03-04"
+        },
+        {
+          "mbid": "98c84b94-3445-4dcc-ad01-9e5e3e1271e2",
+          "title": "FUTURE",
+          "date": "2017-02-17"
+        },
+        {
+          "mbid": "9ac43ae5-c0de-42f6-8365-b68de4966833",
+          "title": "DS2",
+          "date": "2015-07-17"
+        },
+        {
+          "mbid": "a8677ad1-9667-4370-bd4d-96b6889d8ed3",
+          "title": "The Wizrd",
+          "date": "2019-01-18"
+        },
+        {
+          "mbid": "aaaf76a4-f22e-49fe-9edb-0cd5ea8cc229",
+          "title": "Zone",
+          "date": "2017-02-10"
+        },
+        {
+          "mbid": "b0c04158-9592-4946-bdcf-9cfe4a41da8c",
+          "title": "The Real Me",
+          "date": "2026-07-09"
+        },
+        {
+          "mbid": "b0f2cc19-265d-4a6d-947f-93a4bc34e0df",
+          "title": "Mexican Lingo",
+          "date": "2013-10-11"
+        },
+        {
+          "mbid": "b2f230aa-5826-4e04-baaf-5a1ab8bcc999",
+          "title": "WE STILL DON’T TRUST YOU",
+          "date": "2024-04-12"
+        },
+        {
+          "mbid": "e49e28c6-e228-4c35-808c-bd977b268def",
+          "title": "Honest",
+          "date": "2014-04-18"
+        },
+        {
+          "mbid": "e9d946c0-2c1f-4de8-aa21-e9811f3d81c5",
+          "title": "Pluto × Baby Pluto",
+          "date": "2020-11-13"
+        },
+        {
+          "mbid": "ecd7a38f-4ffc-4489-903b-955fdd6dec0f",
+          "title": "HNDRXX",
+          "date": "2017-02-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 18,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/48262e82-db9f-4a92-b650-dfef979b73ec"
+      ],
+      "retrievedAt": "2026-12-11T21:01:11.420Z"
+    },
+    "jamle-genesis": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8e3fcd7d-bda1-4ca0-b987-b8528d2ee74e",
+          "name": "Genesis",
+          "score": 100,
+          "disambiguation": "English rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "8423f6c6-1df3-4ceb-84bc-5121797455db",
+          "name": "Génesis",
+          "score": 64,
+          "disambiguation": "Colombian rock band",
+          "country": "CO",
+          "type": "Group"
+        },
+        {
+          "mbid": "c5725831-2596-48f1-8f1c-ebe237362860",
+          "name": "Genesis",
+          "score": 64,
+          "disambiguation": "obscure American progressive rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9c694e7b-2d4f-42e5-9575-5629e8eea93e",
+          "name": "Genesis",
+          "score": 62,
+          "disambiguation": "Drum and Bugle Corps",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "60aa2510-4ab1-4e50-9267-30a15700dc1c",
+          "name": "Genesis",
+          "score": 62,
+          "disambiguation": "Christoforos Chatsidis",
+          "country": "GR",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-georgejones": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f2903be0-79a7-4334-8cc5-e45309482a97",
+          "name": "George Jones",
+          "score": 100,
+          "disambiguation": "US country music vocalist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "815a8b4a-c393-47ac-b6e3-b6109c018b97",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "jazz drummer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "56fe2f45-3e0d-4db1-8d05-ebbaadf50e84",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "executive director of Lake Country Playhouse",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "ea9fa193-be33-4376-9cda-6c7d7836d272",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "Square One",
+          "country": "BB",
+          "type": "Person"
+        },
+        {
+          "mbid": "e9b54b79-fff7-44f7-bab1-93b35df75ac3",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "UK trance producer",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "c0bbc776-44a8-44e9-b8c2-8b9dcc02f064",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "percussion",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "a817e871-f65a-45c9-af3c-84573e58da78",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "designer of the Anglo-concertina",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "9c33743a-8518-4888-a0c7-bce8b6e30127",
+          "name": "George Jones",
+          "score": 62,
+          "disambiguation": "Irish singer",
+          "country": "IE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-goodcharlotte": {
+      "status": "discography-review",
+      "mbid": "b267ca80-034e-4dc1-9ed4-ec45f1fed41d",
+      "aliases": [
+        "Good Charlotte",
+        "グッド・シャーロット"
+      ],
+      "countryCode": "US",
+      "originArea": "Waldorf",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "pop punk",
+        "pop rock",
+        "post-grunge",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0092c6e6-b767-4eed-a0ea-d6dc34803096",
+          "title": "Cardiology",
+          "date": "2010-10-27"
+        },
+        {
+          "mbid": "1c4862c3-3ef5-3386-bc46-285556e10482",
+          "title": "The Chronicles of Life and Death",
+          "date": "2004-09-28"
+        },
+        {
+          "mbid": "2270f687-b8c2-49af-bc05-f0d9e5e7a4f5",
+          "title": "Greetings From California",
+          "date": "2026-11-06"
+        },
+        {
+          "mbid": "2e7147ce-b6a7-4502-9354-a101e711d357",
+          "title": "Generation Rx",
+          "date": "2018-09-14"
+        },
+        {
+          "mbid": "55203952-2d93-31eb-af4d-f14c02fffe2b",
+          "title": "Good Charlotte",
+          "date": "2000-04-09"
+        },
+        {
+          "mbid": "7db449ef-0f09-4625-9abc-204a9eb7d6cf",
+          "title": "Motel Du Cap",
+          "date": "2025-08-08"
+        },
+        {
+          "mbid": "9662dfdf-ddd2-342c-aaff-2665b6e4d93f",
+          "title": "The Young and the Hopeless",
+          "date": "2002-10-01"
+        },
+        {
+          "mbid": "b6a5ff33-ae41-4953-8996-0d557b3a1636",
+          "title": "Youth Authority",
+          "date": "2016-07-15"
+        },
+        {
+          "mbid": "de240faa-69c7-32c2-b3ac-1d345a5db32b",
+          "title": "Good Morning Revival",
+          "date": "2007-03-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b267ca80-034e-4dc1-9ed4-ec45f1fed41d"
+      ],
+      "retrievedAt": "2026-12-11T21:01:42.053Z"
+    },
+    "jamle-grandfunkrailroad": {
+      "status": "discography-review",
+      "mbid": "103241b0-6adf-4b4f-9cff-5c87459f61a4",
+      "aliases": [
+        "GFR",
+        "Grand Funk",
+        "Grand Funk Railroad"
+      ],
+      "countryCode": "US",
+      "originArea": "Flint",
+      "genreCandidates": [
+        "blues rock",
+        "boogie rock",
+        "classic rock",
+        "hard rock",
+        "heavy psych",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0071962b-4dbd-39c2-a95f-a6ad763c446a",
+          "title": "Born to Die",
+          "date": "1976-01"
+        },
+        {
+          "mbid": "594d46a6-464f-3ebf-9c91-1d58c607c371",
+          "title": "All the Girls in the World Beware!!!",
+          "date": "1974"
+        },
+        {
+          "mbid": "8df10f49-e355-32fd-b36d-15c61c7eed7a",
+          "title": "On Time",
+          "date": "1969"
+        },
+        {
+          "mbid": "9a01d07e-8c87-3a6c-bc3d-576947e0379b",
+          "title": "What’s Funk?",
+          "date": "1983"
+        },
+        {
+          "mbid": "9b396d47-695b-3ff6-98c5-d7843ad66c87",
+          "title": "Phoenix",
+          "date": "1972-09"
+        },
+        {
+          "mbid": "9ba161d5-b554-30df-925a-1fef3ccfd1c4",
+          "title": "We’re an American Band",
+          "date": "1973"
+        },
+        {
+          "mbid": "af1e5a33-4b25-30e1-af65-03ea42890090",
+          "title": "Grand Funk",
+          "date": "1969-12"
+        },
+        {
+          "mbid": "ccf60b32-82a7-37cc-b4cb-33d34fc5c7c9",
+          "title": "E Pluribus Funk",
+          "date": "1971"
+        },
+        {
+          "mbid": "cf2e8f09-09e3-3677-a227-455218309059",
+          "title": "Survival",
+          "date": "1971-04"
+        },
+        {
+          "mbid": "e47ad618-bfaf-3865-8c1b-9909c2011b91",
+          "title": "Shinin’ On",
+          "date": "1974-03"
+        },
+        {
+          "mbid": "ea94ba90-411a-3067-a406-3deab2fe7f45",
+          "title": "Grand Funk Lives",
+          "date": "1981"
+        },
+        {
+          "mbid": "f2439e3d-f554-33b1-8da1-93d7c772cfd7",
+          "title": "Good Singin’ Good Playin’",
+          "date": "1976-08"
+        },
+        {
+          "mbid": "f53df5ab-437f-31d5-bdd8-fc36adb9659e",
+          "title": "Closer to Home",
+          "date": "1970-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 1983,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/103241b0-6adf-4b4f-9cff-5c87459f61a4"
+      ],
+      "retrievedAt": "2026-12-11T21:01:58.150Z"
+    },
+    "jamle-gratefuldead": {
+      "status": "discography-review",
+      "mbid": "6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6",
+      "aliases": [
+        "Greatful Dead",
+        "Greatfull Dead",
+        "The Grateful Dead"
+      ],
+      "countryCode": "US",
+      "originArea": "Palo Alto",
+      "genreCandidates": [
+        "blues rock",
+        "classic rock",
+        "country rock",
+        "folk rock",
+        "jam band",
+        "psychedelic rock",
+        "rock",
+        "roots rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0750c8a7-1fe0-3e32-b303-29bf483dbb43",
+          "title": "Terrapin Station",
+          "date": "1977-07-27"
+        },
+        {
+          "mbid": "1b46008b-8e86-33a0-b47d-18bd3ebd23b8",
+          "title": "Blues for Allah",
+          "date": "1975-09-01"
+        },
+        {
+          "mbid": "1d272cb1-f8ba-3e65-93ec-cefbbdad5514",
+          "title": "The Grateful Dead",
+          "date": "1967-03-17"
+        },
+        {
+          "mbid": "4994cbe4-228f-3f20-b519-8957d4c19ee4",
+          "title": "From the Mars Hotel",
+          "date": "1974-06-27"
+        },
+        {
+          "mbid": "504b1280-f13d-3e59-85f7-c49ff43d7de5",
+          "title": "Aoxomoxoa",
+          "date": "1969-06-20"
+        },
+        {
+          "mbid": "6cd576c6-ab98-35fc-8bc0-4dd2b845c1be",
+          "title": "Wake of the Flood",
+          "date": "1973-11-15"
+        },
+        {
+          "mbid": "6fdb82d8-9aee-35ed-8092-8434866bab7f",
+          "title": "Workingman’s Dead",
+          "date": "1970-06-14"
+        },
+        {
+          "mbid": "8746cc0f-cf83-3878-b7c0-89913edc5210",
+          "title": "Shakedown Street",
+          "date": "1978-11-15"
+        },
+        {
+          "mbid": "8c81e42e-9022-3f66-b224-cfe564a79160",
+          "title": "Built to Last",
+          "date": "1989-10-31"
+        },
+        {
+          "mbid": "94e4d9a1-d6c0-3c16-8f35-820ca6780e4e",
+          "title": "In the Dark",
+          "date": "1987-07-10"
+        },
+        {
+          "mbid": "994c2c59-d32f-304e-8f53-bda17a254f52",
+          "title": "American Beauty",
+          "date": "1970-11-01"
+        },
+        {
+          "mbid": "dfa266ba-e606-3abd-ab29-4086634a7566",
+          "title": "Go to Heaven",
+          "date": "1980-04-28"
+        },
+        {
+          "mbid": "f15fe3a0-7771-3119-83ce-d79ca19b9be6",
+          "title": "Anthem of the Sun",
+          "date": "1968-07-18"
+        },
+        {
+          "mbid": "1811056e-11f6-4358-80f8-39e358c41230",
+          "title": "1985‐09‐07 – Red Rocks Amphitheatre",
+          "date": "1998-09-07"
+        },
+        {
+          "mbid": "83d86d88-ecc7-4d78-96f2-199c1ae7b291",
+          "title": "To The Sky: Jerry Garcia’s Final Show",
+          "date": "1995"
+        },
+        {
+          "mbid": "a9e6a671-08f6-49ad-9fb8-2505b7ba76b5",
+          "title": "Mason’s Children",
+          "date": null
+        },
+        {
+          "mbid": "b7b00041-894e-4002-a73d-d6400cd7ab31",
+          "title": "50 Shades of Black & White With a Touch of Grey (Volume 2)",
+          "date": "2017"
+        },
+        {
+          "mbid": "c9cd9987-ddcc-4df7-9065-6827b7272497",
+          "title": "Standing on the Corner",
+          "date": "1966"
+        },
+        {
+          "mbid": "cd39a3aa-52a0-4364-8a50-49817ceca229",
+          "title": "Pirates of the Deep South",
+          "date": "2018"
+        },
+        {
+          "mbid": "db80a13a-c1ee-4d75-9edb-3aae0c136521",
+          "title": "Playin’ Acoustic",
+          "date": "1994"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6"
+      ],
+      "retrievedAt": "2026-12-11T21:02:42.262Z"
+    },
+    "jamle-greenday": {
+      "status": "discography-review",
+      "mbid": "084308bd-1654-436f-ba03-df6697104e19",
+      "aliases": [
+        "Greenday",
+        "グリーン・デイ"
+      ],
+      "countryCode": "US",
+      "originArea": "Berkeley",
+      "genreCandidates": [
+        "alternative rock",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "power pop",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "061f572e-7660-3c6b-b4cd-cf66d46da93c",
+          "title": "Insomniac",
+          "date": "1995-10-06"
+        },
+        {
+          "mbid": "07176400-dcc4-4e7d-a72a-2dfda6073ce2",
+          "title": "¡Dos!",
+          "date": "2012-11-09"
+        },
+        {
+          "mbid": "314cffd4-daa5-3337-85e5-e54165a96113",
+          "title": "Dookie",
+          "date": "1994-01-28"
+        },
+        {
+          "mbid": "37608ff2-3168-3e7c-a77e-04a4b7300c1b",
+          "title": "21st Century Breakdown",
+          "date": "2009-04"
+        },
+        {
+          "mbid": "4853b957-05f2-457b-ba47-18b2565abc69",
+          "title": "¡Tré!",
+          "date": "2012-12-04"
+        },
+        {
+          "mbid": "492ea613-a3cf-4c45-8b09-b8ce79943024",
+          "title": "Father of All Motherfuckers",
+          "date": "2020-02-07"
+        },
+        {
+          "mbid": "4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
+          "title": "nimrod.",
+          "date": "1997-10-10"
+        },
+        {
+          "mbid": "6721d62d-8d2d-4747-8548-308ecc4b914b",
+          "title": "Revolution Radio",
+          "date": "2016-10-07"
+        },
+        {
+          "mbid": "6a0f0991-7af2-4dec-b623-6672051be668",
+          "title": "¡Uno!",
+          "date": "2012-09-21"
+        },
+        {
+          "mbid": "a0603694-2422-3a40-b946-d0bcea5e8254",
+          "title": "Kerplunk!",
+          "date": "1991-12-17"
+        },
+        {
+          "mbid": "c1417e42-7eac-4817-bb1e-dba7a7ba044e",
+          "title": "Saviors",
+          "date": "2024-01-19"
+        },
+        {
+          "mbid": "c1604b20-37b8-3fc7-8726-73f41090b8e2",
+          "title": "Warning:",
+          "date": "2000-09-20"
+        },
+        {
+          "mbid": "de9bf827-a9b0-348b-a7c9-556c03c3fb07",
+          "title": "American Idiot",
+          "date": "2004-09-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/084308bd-1654-436f-ba03-df6697104e19"
+      ],
+      "retrievedAt": "2026-12-11T21:03:02.587Z"
+    },
+    "jamle-gretavanfleet": {
+      "status": "discography-review",
+      "mbid": "0be22557-d8c7-4706-a531-625c4c570162",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Frankenmuth",
+      "genreCandidates": [
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "4e554943-96d5-423c-88ac-8d4ae03ce014",
+          "title": "Palace for the People",
+          "date": "2026-10-09"
+        },
+        {
+          "mbid": "7b2b6b9b-5469-4953-8206-4f2af64db840",
+          "title": "The Battle at Garden’s Gate",
+          "date": "2021-04-16"
+        },
+        {
+          "mbid": "b65d1b6b-0704-490e-b371-3601ca522476",
+          "title": "Anthem of the Peaceful Army",
+          "date": "2018-10-19"
+        },
+        {
+          "mbid": "d91c6221-bc76-4197-8971-b466f800d36a",
+          "title": "Starcatcher",
+          "date": "2023-07-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0be22557-d8c7-4706-a531-625c4c570162"
+      ],
+      "retrievedAt": "2026-12-11T21:03:12.501Z"
+    },
+    "jamle-gunsnroses": {
+      "status": "discography-review",
+      "mbid": "eeb1195b-f213-4ce1-b28c-8565211f8e43",
+      "aliases": [
+        "GNR",
+        "Gn'R",
+        "Guns & Roses",
+        "Guns 'N Roses",
+        "Guns 'N' Roses",
+        "Guns -N- Roses",
+        "Guns N Roses",
+        "Guns N'Roses",
+        "Guns N´ Roses",
+        "Guns and Roses",
+        "Guns'N Roses",
+        "Guns'N'Roses",
+        "Guns´n Roses",
+        "guns 'n' roses",
+        "ガンズ・アンド・ローゼズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "aor",
+        "arena rock",
+        "art rock",
+        "glam metal",
+        "hard rock",
+        "heavy metal",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "51154a20-df0a-3f71-8b06-aa647114e961",
+          "title": "In the Studio",
+          "date": null
+        },
+        {
+          "mbid": "617c9f00-9488-3a70-a994-9de312541617",
+          "title": "Use Your Illusion II",
+          "date": "1991-09-17"
+        },
+        {
+          "mbid": "642b183a-3e59-3cb9-9187-aeeefa0d8818",
+          "title": "Use Your Illusion I",
+          "date": "1991-09-16"
+        },
+        {
+          "mbid": "79319ad2-7c8c-4fc6-86f6-9dc5277a1fb0",
+          "title": "The Great Lost Album",
+          "date": "2024"
+        },
+        {
+          "mbid": "7aeeca51-66fa-4123-9579-122f03ae229b",
+          "title": "Marquee 1987",
+          "date": null
+        },
+        {
+          "mbid": "7ef05688-558a-36a6-97a8-ff4e6174aae6",
+          "title": "“The Spaghetti Incident?”",
+          "date": "1993-11-21"
+        },
+        {
+          "mbid": "a0b94d0a-210b-4b15-bd1d-93be2196c14a",
+          "title": "Appetite for Destruction",
+          "date": "1987-07-21"
+        },
+        {
+          "mbid": "b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c",
+          "title": "G N’ R Lies",
+          "date": "1988-11-29"
+        },
+        {
+          "mbid": "cdfb0664-26b5-3475-88f5-dd6ccd4d74ce",
+          "title": "Chinese Democracy",
+          "date": "2008-06-18"
+        },
+        {
+          "mbid": "e6bc85c2-e3a0-4287-b1aa-14b8eb030feb",
+          "title": "Le Beau Geste",
+          "date": "1992"
+        },
+        {
+          "mbid": "f6f652d6-a54f-4f2e-a313-bb615bf1cf9b",
+          "title": "Paradise City",
+          "date": "1993"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1987,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/eeb1195b-f213-4ce1-b28c-8565211f8e43"
+      ],
+      "retrievedAt": "2026-12-11T21:03:25.022Z"
+    },
+    "jamle-gwenstefani": {
+      "status": "discography-review",
+      "mbid": "2e41ae9c-afd2-4f20-8f1e-17281ce9b472",
+      "aliases": [
+        "Gwen Renée Stefani",
+        "Gwen Stefani",
+        "Gwen Stephani"
+      ],
+      "countryCode": "US",
+      "originArea": "Fullerton",
+      "genreCandidates": [
+        "alternative pop",
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "electronic",
+        "electropop",
+        "pop",
+        "pop rap",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "3873f5a4-e3e2-3e88-ae7e-c2ea5de1a5ba",
+          "title": "Love. Angel. Music. Baby.",
+          "date": "2004-11-22"
+        },
+        {
+          "mbid": "8da9fce5-ea5e-4981-b7f4-4497a573a5b3",
+          "title": "This Is What the Truth Feels Like",
+          "date": "2016-03-18"
+        },
+        {
+          "mbid": "90a9bc4f-1871-4024-a914-1a10fdc3a478",
+          "title": "You Make It Feel Like Christmas",
+          "date": "2017-10-06"
+        },
+        {
+          "mbid": "c57427e3-215b-4c46-a2d0-f8d4a3be2a32",
+          "title": "Bouquet",
+          "date": "2024-11-15"
+        },
+        {
+          "mbid": "e73243e2-8929-371a-ad65-7c7d0f1fad7e",
+          "title": "The Sweet Escape",
+          "date": "2006-12-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2e41ae9c-afd2-4f20-8f1e-17281ce9b472"
+      ],
+      "retrievedAt": "2026-12-11T21:03:31.612Z"
+    },
+    "jamle-her": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "93998e01-ff53-4af7-ba2a-5674adcdf21e",
+          "name": "H.E.R.",
+          "score": 100,
+          "disambiguation": "US R&B artist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "85002755-85e7-484e-a831-dc47c27af2b3",
+          "name": "Her",
+          "score": 91,
+          "disambiguation": "French band",
+          "country": "FR",
+          "type": "Group"
+        },
+        {
+          "mbid": "aa547a6d-5fed-47cf-83af-64d6387167d1",
+          "name": "HER",
+          "score": 90,
+          "disambiguation": "US Artist now Solo from HER & Kings County",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-halestorm": {
+      "status": "discography-review",
+      "mbid": "eaed2193-e026-493b-ac57-113360407b06",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Red Lion",
+      "genreCandidates": [
+        "alternative rock",
+        "country rock",
+        "hard rock",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "9d771ab6-d0b4-4102-b647-3965c7d78c4c",
+          "title": "The Strange Case of…",
+          "date": "2012-04-10"
+        },
+        {
+          "mbid": "c119e7c7-c889-4e38-bd14-7c2a91790fdd",
+          "title": "Vicious",
+          "date": "2018-07-27"
+        },
+        {
+          "mbid": "cd533dde-ba4b-49a5-8b5b-171a5a56b9e5",
+          "title": "Everest",
+          "date": "2025-08-08"
+        },
+        {
+          "mbid": "d3025eb5-28a6-3771-851d-2820993657bf",
+          "title": "Halestorm",
+          "date": "2009-02-25"
+        },
+        {
+          "mbid": "ef9aec95-a02f-4cc9-8f88-3f2ede7c2b05",
+          "title": "Into the Wild Life",
+          "date": "2015-04-07"
+        },
+        {
+          "mbid": "f1a9c150-c2a4-4d48-9084-cd5c8e731388",
+          "title": "Back From the Dead",
+          "date": "2022-05-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/eaed2193-e026-493b-ac57-113360407b06"
+      ],
+      "retrievedAt": "2026-12-11T21:03:39.558Z"
+    },
+    "jamle-halloates": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-halsey": {
+      "status": "discography-review",
+      "mbid": "3377f3bb-60fc-4403-aea9-7e800612e060",
+      "aliases": [
+        "Ashley Nicolette Frangipane"
+      ],
+      "countryCode": "US",
+      "originArea": "Washington",
+      "genreCandidates": [
+        "alternative pop",
+        "alternative r&b",
+        "alternative rock",
+        "art pop",
+        "contemporary r&b",
+        "country",
+        "dance",
+        "electropop",
+        "hip hop",
+        "indie pop",
+        "pop",
+        "pop rock",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "50e1fb42-ac14-4487-a58d-ed5c847f701d",
+          "title": "Manic",
+          "date": "2020-01-17"
+        },
+        {
+          "mbid": "57573f0e-a349-4335-858e-a17b9ea933d2",
+          "title": "The Great Impersonator",
+          "date": "2024-10-25"
+        },
+        {
+          "mbid": "69eb9696-35c8-4463-aff5-952526213ce8",
+          "title": "hopeless fountain kingdom",
+          "date": "2017-06-02"
+        },
+        {
+          "mbid": "798e5814-9f96-46b2-a72a-408d67267661",
+          "title": "If I Can’t Have Love, I Want Power",
+          "date": "2021-08-27"
+        },
+        {
+          "mbid": "ac12d35d-8f26-4e4a-83b4-f089d5a07b13",
+          "title": "BADLANDS",
+          "date": "2015-08-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3377f3bb-60fc-4403-aea9-7e800612e060"
+      ],
+      "retrievedAt": "2026-12-11T21:03:50.673Z"
+    },
+    "jamle-hankwilliams": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "906bddec-bc73-49f8-ac1e-eaee691c6cf9",
+          "name": "Hank Williams",
+          "score": 100,
+          "disambiguation": "country music legend",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "83c84c73-84fa-4668-a75a-7aced8ca34ec",
+          "name": "Hank Williams",
+          "score": 67,
+          "disambiguation": "mastering",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-hankwilliamsjr": {
+      "status": "discography-review",
+      "mbid": "1d8010a0-b642-4c8f-9c8d-8dc66b7bb81a",
+      "aliases": [
+        "Bocephus",
+        "HWJr",
+        "Hank Jr.",
+        "Hank Williams Jnr.",
+        "Hank Williams Jr",
+        "Hank Williams Jr.",
+        "Hank Williams Junior",
+        "Hank Williams, Jnr.",
+        "Williams Jr, Hank"
+      ],
+      "countryCode": "US",
+      "originArea": "Shreveport",
+      "genreCandidates": [
+        "country",
+        "outlaw country",
+        "rock",
+        "singer-songwriter",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "014b763c-3e2a-3589-9a33-c91273f742ca",
+          "title": "aka Wham Bam Sam",
+          "date": "1996"
+        },
+        {
+          "mbid": "0587cdcf-ae7e-3c74-bb3d-37adaed8689e",
+          "title": "Wild Streak",
+          "date": "1988"
+        },
+        {
+          "mbid": "060db262-dda9-4531-bb93-b605397147db",
+          "title": "Send Me Some Lovin' and Whole Lotta Lovin'",
+          "date": null
+        },
+        {
+          "mbid": "0be35da4-1859-4646-a929-9debaab34aca",
+          "title": "Luke The Drifter, Jr. Vol. 2",
+          "date": "1969"
+        },
+        {
+          "mbid": "0fb6abdc-c144-4f3d-9875-2b840c832493",
+          "title": "Sunday Morning",
+          "date": "1969-04-01"
+        },
+        {
+          "mbid": "15753377-32c7-3bf2-8e3d-3fda2e1ba3b8",
+          "title": "Hog Wild",
+          "date": "1995"
+        },
+        {
+          "mbid": "1adf819e-d2e3-42e7-990f-3f6af82c4ceb",
+          "title": "Again",
+          "date": "1966"
+        },
+        {
+          "mbid": "28803fff-e771-3bae-ada7-97b374398078",
+          "title": "Eleven Roses",
+          "date": "1972"
+        },
+        {
+          "mbid": "2ba82359-cb46-326b-9a87-46855e2334b0",
+          "title": "High Notes",
+          "date": "1982"
+        },
+        {
+          "mbid": "340b8779-26f8-3b1f-8589-ffb5361f1345",
+          "title": "Whiskey Bent and Hell Bound",
+          "date": "1979-10"
+        },
+        {
+          "mbid": "3adc0021-589f-4da1-8d50-daca92830394",
+          "title": "I've Got a Right to Cry/They All Used to Belong to Me",
+          "date": "1971"
+        },
+        {
+          "mbid": "3beb15d9-624a-48d4-83e4-6815f81bd305",
+          "title": "127 Rose Avenue",
+          "date": "2009-06-16"
+        },
+        {
+          "mbid": "3d968331-3269-4299-b48b-0a97f8a9cf07",
+          "title": "Singing My Songs (Johny Cash)",
+          "date": "1970"
+        },
+        {
+          "mbid": "3f6df3e8-8ae1-4c51-a514-0893d1e2531a",
+          "title": "Luke the Drifter, Jr.",
+          "date": "1968"
+        },
+        {
+          "mbid": "40c008d4-df62-3753-b33b-df36a4c8cbde",
+          "title": "Stormy",
+          "date": "1999"
+        },
+        {
+          "mbid": "45008cd3-ecfb-3b74-ba4f-41d663357255",
+          "title": "Maverick",
+          "date": "1991"
+        },
+        {
+          "mbid": "46c351e5-0f7b-3e5e-b4f2-224dc037c9ac",
+          "title": "The Pressure Is On",
+          "date": "1981-08"
+        },
+        {
+          "mbid": "4acf910b-74f4-38d4-8b62-bdba15a08904",
+          "title": "Born to Boogie",
+          "date": "1987"
+        },
+        {
+          "mbid": "4fed0a03-b9d6-4a76-801f-9f93cc33729d",
+          "title": "Luke the Drifter, Jr.",
+          "date": "1970"
+        },
+        {
+          "mbid": "55620234-5bb5-432b-9ed8-798af71aba8c",
+          "title": "My Own Way",
+          "date": "1967"
+        },
+        {
+          "mbid": "55bfa70a-f221-4f2e-bdb2-770e7df93005",
+          "title": "Old School New Rules",
+          "date": "2012-07-10"
+        },
+        {
+          "mbid": "59636aec-c4e6-325e-83f2-9ac2af01fe2f",
+          "title": "Pure Hank",
+          "date": "1991"
+        },
+        {
+          "mbid": "5b0cb441-a76a-35be-a91b-0d3d61a03d1b",
+          "title": "The New South",
+          "date": "1977"
+        },
+        {
+          "mbid": "5df0cafb-e591-39b9-acaf-df1b20fac268",
+          "title": "Habits Old and New",
+          "date": "1980"
+        },
+        {
+          "mbid": "6fb4728a-0078-35ae-8809-24edc07bef03",
+          "title": "Strong Stuff",
+          "date": "1983"
+        },
+        {
+          "mbid": "6fc640ef-93e5-4ab7-b890-a83bc7e59451",
+          "title": "Removing the Shadow",
+          "date": "1970"
+        },
+        {
+          "mbid": "71b29579-4dc1-3d00-8e28-070f87fd1e45",
+          "title": "Major Moves",
+          "date": "1984"
+        },
+        {
+          "mbid": "71dac858-64a6-47df-8094-90813e66c730",
+          "title": "All for the Love of Sunshine",
+          "date": "1970"
+        },
+        {
+          "mbid": "72314677-b1ae-3a12-a51b-93180759af68",
+          "title": "Lone Wolf",
+          "date": "1990"
+        },
+        {
+          "mbid": "77f1ee60-4191-33ed-a983-2ba8885539d3",
+          "title": "I'm One of You",
+          "date": "2003-11-18"
+        },
+        {
+          "mbid": "7cd88daa-f9d9-4d5a-8bfd-2a4ab72dbaa7",
+          "title": "Sweet Dreams",
+          "date": "1971"
+        },
+        {
+          "mbid": "7f136acc-16ba-4b4a-95ac-422fa626f1aa",
+          "title": "Blues My Name",
+          "date": "1966-03"
+        },
+        {
+          "mbid": "92c107c3-15d2-300e-9109-89a488dc90b6",
+          "title": "Sing Great Country Favorites",
+          "date": "1964"
+        },
+        {
+          "mbid": "98e45fda-a975-46dc-94da-bd21e7f400c2",
+          "title": "Living Proof",
+          "date": "1974"
+        },
+        {
+          "mbid": "a7672f29-91f8-3900-b205-eaa4a0fb8dcf",
+          "title": "One Night Stands",
+          "date": "1977"
+        },
+        {
+          "mbid": "abc31514-031e-4431-a982-549c13c73bff",
+          "title": "My Songs",
+          "date": "1967"
+        },
+        {
+          "mbid": "acde83f1-4519-4873-a1b5-c31f2a5296b8",
+          "title": "It’s About Time",
+          "date": "2016-01-15"
+        },
+        {
+          "mbid": "b0ecb969-84de-4932-82ae-7cee9ef804df",
+          "title": "After You / Pride's Not Hard To Swallow",
+          "date": "1973"
+        },
+        {
+          "mbid": "b596de6a-66fa-4e70-81a7-4257bddcfe9e",
+          "title": "Rich White Honky Blues",
+          "date": "2022-06-17"
+        },
+        {
+          "mbid": "bd71ffd3-87fd-3ed7-9eea-ef82460fa431",
+          "title": "Hank Williams, Jr. and Friends",
+          "date": "1975-12"
+        },
+        {
+          "mbid": "c1b2ad14-e50a-4543-bcb0-d216e98fdb33",
+          "title": "Ballads of the Hills and Plains",
+          "date": "1965-09"
+        },
+        {
+          "mbid": "c5642097-654b-3a32-bdc0-5f726ae8daed",
+          "title": "Rowdy",
+          "date": "1981"
+        },
+        {
+          "mbid": "cc18c2de-de44-3373-8ffd-8e9230bb249e",
+          "title": "Man of Steel",
+          "date": "1983"
+        },
+        {
+          "mbid": "d2800f45-55ba-494a-ac30-1f59ca170ddf",
+          "title": "The Last Love Song",
+          "date": "1974"
+        },
+        {
+          "mbid": "d5954c68-1495-4f4e-9344-9c6a7341caee",
+          "title": "Songs My Father Left Me",
+          "date": "1969"
+        },
+        {
+          "mbid": "d595ed91-beac-3d1b-93be-e1ac21e14244",
+          "title": "Almeria Club",
+          "date": "2002"
+        },
+        {
+          "mbid": "d63fdea3-1943-3b38-91dd-9f2d030c9328",
+          "title": "Out of Left Field",
+          "date": "1993"
+        },
+        {
+          "mbid": "d682a88c-080e-4321-af2d-fb8ae069002a",
+          "title": "Montana Café",
+          "date": "1986"
+        },
+        {
+          "mbid": "df32e560-dadd-4300-9d9e-7b6f8f0035d6",
+          "title": "Country Shadows",
+          "date": "1966"
+        },
+        {
+          "mbid": "e09933fc-7476-3a1a-bf55-915b3c220040",
+          "title": "America (The Way I See It)",
+          "date": "1990-10"
+        },
+        {
+          "mbid": "e3f46c85-fde0-40b0-ba01-a2a927c1e1f4",
+          "title": "Hank Williams Jr. Sings the Songs of Hank Williams",
+          "date": "1964"
+        },
+        {
+          "mbid": "eb541945-dbb4-424a-a6e4-8e7a912db2b8",
+          "title": "Bocephus",
+          "date": "1975"
+        },
+        {
+          "mbid": "effb59d2-ec81-33d6-a416-6fa210c678c3",
+          "title": "Five‐O",
+          "date": "1985"
+        },
+        {
+          "mbid": "f7ff9456-c8c0-49c6-abbb-77fd0625a564",
+          "title": "Just Pickin'... No Singin'",
+          "date": "1973"
+        },
+        {
+          "mbid": "fc0af492-a3e4-38d4-b513-573e22ffe3a8",
+          "title": "Family Tradition",
+          "date": "1979-04-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 55,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1d8010a0-b642-4c8f-9c8d-8dc66b7bb81a"
+      ],
+      "retrievedAt": "2026-12-11T21:04:01.881Z"
+    },
+    "jamle-hanson": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "3c0a0074-4f26-4d3b-b723-a66bf6cc3753",
+          "name": "Hanson",
+          "score": 100,
+          "disambiguation": "American pop group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "bc8365e3-1764-44c7-9427-3487716e5faf",
+          "name": "Hanson",
+          "score": 77,
+          "disambiguation": "also known as Junior Marvin's Hanson",
+          "country": "GB",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-hardy": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f4fe9be1-8e34-47c8-bf16-33d1a94a235b",
+          "name": "HARDY",
+          "score": 86,
+          "disambiguation": "country artist Michael Hardy",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "20f108c5-5014-48ef-bacd-4544ea1a696b",
+          "name": "Hardy",
+          "score": 77,
+          "disambiguation": "Frank Wedler",
+          "country": "DE",
+          "type": "Person"
+        },
+        {
+          "mbid": "ee1f663e-09ea-41b5-93d5-82639d083d1f",
+          "name": "Hardy",
+          "score": 74,
+          "disambiguation": "Russian Heavy Metal from Rostov-on-Don",
+          "country": "RU",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-harrystyles": {
+      "status": "discography-review",
+      "mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+      "aliases": [
+        "Harry Edward Styles",
+        "Harry Styles"
+      ],
+      "countryCode": "GB",
+      "originArea": "Redditch",
+      "genreCandidates": [
+        "folk",
+        "funk",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock",
+        "soft rock",
+        "soul",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "05e6b686-b590-472a-9924-e623b223cb6d",
+          "title": "Harry Styles",
+          "date": "2017-05-12"
+        },
+        {
+          "mbid": "8676b232-108c-4229-be09-f1b09b0ec5f6",
+          "title": "Kiss All the Time. Disco, Occasionally.",
+          "date": "2026-03-06"
+        },
+        {
+          "mbid": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+          "title": "Fine Line",
+          "date": "2019-12-13"
+        },
+        {
+          "mbid": "d712ba0e-25fa-4c03-aecd-ec0c100deba5",
+          "title": "Harry’s House",
+          "date": "2022-04-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7eb1ce54-a355-41f9-8d68-e018b096d427"
+      ],
+      "retrievedAt": "2026-12-11T21:05:24.792Z"
+    },
+    "jamle-heart": {
+      "status": "discography-review",
+      "mbid": "bdbd48f5-abf3-4a4f-9a21-4551dbc3fde9",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "aor",
+        "arena rock",
+        "classic rock",
+        "folk rock",
+        "hard rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "soft rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "08d2cf66-bb2d-3fe0-8d3e-ef7ec23a89ad",
+          "title": "Passionworks",
+          "date": "1983-08-20"
+        },
+        {
+          "mbid": "1ba6bf7e-b8b6-40a8-8767-d79f9c9a9f52",
+          "title": "Fanatic",
+          "date": "2012-09-28"
+        },
+        {
+          "mbid": "1bfd8ea4-0310-3bc5-876e-7bba6e23c6b6",
+          "title": "Heart",
+          "date": "1985-06"
+        },
+        {
+          "mbid": "28c5dc3d-0b3d-35ca-98cf-93368a5b5254",
+          "title": "Bébé le Strange",
+          "date": "1980-02-14"
+        },
+        {
+          "mbid": "2ece6f20-db6e-39b3-a370-28e6011cddcf",
+          "title": "Little Queen",
+          "date": "1977-05-15"
+        },
+        {
+          "mbid": "3375278e-6a10-3fbb-b65a-61514a027fc2",
+          "title": "Dog & Butterfly",
+          "date": "1978-10-07"
+        },
+        {
+          "mbid": "38176158-9ff5-4a99-922a-bdcb4c247f45",
+          "title": "Red Velvet Car",
+          "date": "2010-08-27"
+        },
+        {
+          "mbid": "5ff6db60-4236-3ce2-8a4d-0a3ffa14aeec",
+          "title": "Desire Walks On",
+          "date": "1993-10-30"
+        },
+        {
+          "mbid": "640f35ed-4b28-431a-a231-c6aaa3e46d99",
+          "title": "Beautiful Broken",
+          "date": "2016-07-08"
+        },
+        {
+          "mbid": "65ebadae-3fcc-32c2-a161-a2cd53854c9b",
+          "title": "Dreamboat Annie",
+          "date": "1975-09"
+        },
+        {
+          "mbid": "71c51c27-5cd2-3d6a-b7fa-06ddbab07c5f",
+          "title": "Private Audition",
+          "date": "1982-05-14"
+        },
+        {
+          "mbid": "757326ba-cf6e-3a69-a780-1067d0a9cd9d",
+          "title": "Jupiters Darling",
+          "date": "2004-06-22"
+        },
+        {
+          "mbid": "786fa740-433b-3cbc-8eba-3975772347a8",
+          "title": "Magazine",
+          "date": "1977-04-19"
+        },
+        {
+          "mbid": "c2e6f148-1299-3eca-8e7f-b0986b327ab4",
+          "title": "Brigade",
+          "date": "1990-03-26"
+        },
+        {
+          "mbid": "c3cb483f-b0b6-3e3e-9c23-2a773b4a665f",
+          "title": "Bad Animals",
+          "date": "1987-06-05"
+        },
+        {
+          "mbid": "ee106094-fb6d-4158-aa8b-543f57823506",
+          "title": "High Times & Other Delights (1978 Radio Broadcast)",
+          "date": "2014"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1975,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bdbd48f5-abf3-4a4f-9a21-4551dbc3fde9"
+      ],
+      "retrievedAt": "2026-12-11T21:05:34.762Z"
+    },
+    "jamle-herbiehancock": {
+      "status": "discography-review",
+      "mbid": "27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+      "aliases": [
+        "\"Mwandishi\" Herbie Hancock",
+        "H. Hancock",
+        "Hancock",
+        "Herbert Hancock",
+        "Herbert Jeffrey Hancock",
+        "Herbie Hancock",
+        "ハービー・ハンコック"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "classical",
+        "electro",
+        "funk",
+        "hard bop",
+        "jazz",
+        "jazz fusion",
+        "jazz-funk",
+        "modal jazz",
+        "post-bop",
+        "soul jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "056a9f39-b5a6-338f-946f-4cc4e22ce1e7",
+          "title": "River: The Joni Letters",
+          "date": "2007-09-19"
+        },
+        {
+          "mbid": "074888c4-8d51-327b-a61c-46916453046a",
+          "title": "Speak Like a Child",
+          "date": "1968"
+        },
+        {
+          "mbid": "0c0141a1-eaa4-3545-b38b-972f356aa24c",
+          "title": "Third Plane",
+          "date": "1978"
+        },
+        {
+          "mbid": "0d464085-92cc-3b16-8afa-b539ad4be577",
+          "title": "Nightwind",
+          "date": "1987"
+        },
+        {
+          "mbid": "0d5158e8-f43f-3dff-b632-d5cf81bd49a3",
+          "title": "Man-Child",
+          "date": "1975"
+        },
+        {
+          "mbid": "0f15c626-02d1-488f-a3a3-8c0be840dfe0",
+          "title": "Watermelon Man (Tokyo 2005)",
+          "date": "2008"
+        },
+        {
+          "mbid": "19c93342-8698-348a-bd0e-2d6dfc0c91d4",
+          "title": "Village Life",
+          "date": "1985"
+        },
+        {
+          "mbid": "267be0c0-47b5-38f1-871e-64a6c53b8307",
+          "title": "Monster",
+          "date": "1980"
+        },
+        {
+          "mbid": "2a63fca7-5894-4fe3-9c98-9011ea8541b9",
+          "title": "Nightlife Late Night",
+          "date": "2000"
+        },
+        {
+          "mbid": "322f18bb-5491-38e9-9044-c0a468651eec",
+          "title": "Head Hunters",
+          "date": "1973-10-13"
+        },
+        {
+          "mbid": "46715221-4c9a-3f7d-bdc5-d2d15ee0845b",
+          "title": "The New Standard",
+          "date": "1996-03-05"
+        },
+        {
+          "mbid": "4942f382-8e44-3d31-9b50-07fb940598ea",
+          "title": "Gershwin’s World",
+          "date": "1998-10-19"
+        },
+        {
+          "mbid": "53b9138c-757b-3106-b924-223aa774148f",
+          "title": "Fat Albert Rotunda",
+          "date": "1969"
+        },
+        {
+          "mbid": "56859652-9ec0-312f-bc84-2e2f15fcf39e",
+          "title": "Dis Is da Drum",
+          "date": "1994"
+        },
+        {
+          "mbid": "57b856a7-e33c-35f3-8268-a7fb318e98b0",
+          "title": "Sextant",
+          "date": "1973"
+        },
+        {
+          "mbid": "64b4db0f-3305-3696-bf30-ed0e2841b061",
+          "title": "Future 2 Future",
+          "date": "2001-09-18"
+        },
+        {
+          "mbid": "6794c9f7-f8f9-330c-9940-f3b1115093ba",
+          "title": "Lite Me Up",
+          "date": "1982-04-22"
+        },
+        {
+          "mbid": "6827887f-d53d-3c73-b63f-155379cc005c",
+          "title": "Mwandishi",
+          "date": "1971"
+        },
+        {
+          "mbid": "6b984369-6e16-3600-9f75-b0f1e6f8d8c0",
+          "title": "Possibilities",
+          "date": "2005-08-30"
+        },
+        {
+          "mbid": "6bdc4f71-b003-344b-bdb6-f915f4a9c9b2",
+          "title": "Magic Windows",
+          "date": "1981-07"
+        },
+        {
+          "mbid": "7111ef27-de81-378b-8f37-2215601f6e2f",
+          "title": "The Prisoner",
+          "date": "1969"
+        },
+        {
+          "mbid": "77e1397d-f0d2-349c-a711-438dfe7bdae0",
+          "title": "Feets Don’t Fail Me Now",
+          "date": "1979"
+        },
+        {
+          "mbid": "78b1e062-09c0-3e30-9f31-9b9261085480",
+          "title": "A Tribute to Miles",
+          "date": "1994-03-18"
+        },
+        {
+          "mbid": "7db2f449-f18f-38d2-bb8b-560f96ae838f",
+          "title": "Out of This World",
+          "date": "1991"
+        },
+        {
+          "mbid": "7f86ad0f-d1d0-3732-a395-4e2e648e1262",
+          "title": "Future Shock",
+          "date": "1983-08"
+        },
+        {
+          "mbid": "929696e9-fff3-3720-8736-0a4af7ab5ef6",
+          "title": "1+1",
+          "date": "1997-07-01"
+        },
+        {
+          "mbid": "98362b78-8037-37f4-87dc-ea90a26fb31c",
+          "title": "Sound-System",
+          "date": "1984-11-01"
+        },
+        {
+          "mbid": "9df09ba5-e7d9-334c-8c26-fef56a88d67a",
+          "title": "Empyrean Isles",
+          "date": "1964"
+        },
+        {
+          "mbid": "a14af19b-b7b8-3ebf-9aa6-9a6b340fc723",
+          "title": "Mr. Hands",
+          "date": "1980"
+        },
+        {
+          "mbid": "aa29d999-eeb5-32d2-ba55-decd632ab624",
+          "title": "Inventions & Dimensions",
+          "date": "1964"
+        },
+        {
+          "mbid": "b481d115-5b42-316b-a525-c669c762c73b",
+          "title": "Takin’ Off",
+          "date": "1962"
+        },
+        {
+          "mbid": "b7afc7b8-e9be-3287-8f64-62e211f64981",
+          "title": "Crossings",
+          "date": "1972"
+        },
+        {
+          "mbid": "c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea",
+          "title": "Maiden Voyage",
+          "date": "1965-05-17"
+        },
+        {
+          "mbid": "c906d249-478b-4cac-90ea-54cad607cf26",
+          "title": "Butterfly",
+          "date": "1979"
+        },
+        {
+          "mbid": "c9ef901d-b50a-3c41-8086-f070a89243f5",
+          "title": "My Point of View",
+          "date": "1963"
+        },
+        {
+          "mbid": "cce25f29-82e2-36dd-88d6-28f4bc167a9d",
+          "title": "Perfect Machine",
+          "date": "1988-05-17"
+        },
+        {
+          "mbid": "ce7d7974-1f6b-3a44-9431-5e0520f9fa63",
+          "title": "Jammin’ With Herbie",
+          "date": "1970"
+        },
+        {
+          "mbid": "d0c56122-96c9-4ca1-8427-e2119fab3753",
+          "title": "Late Night Jazz Favorites",
+          "date": "2008-05-13"
+        },
+        {
+          "mbid": "e4bd9276-84c9-3c90-8c90-7797f487fc8d",
+          "title": "Thrust",
+          "date": "1974-09-06"
+        },
+        {
+          "mbid": "e5504c7a-09ae-339f-a737-8b4d91bdacf9",
+          "title": "Secrets",
+          "date": "1976"
+        },
+        {
+          "mbid": "e5613b69-080a-307d-b91a-3ab1a96abc6c",
+          "title": "The Piano",
+          "date": "1979"
+        },
+        {
+          "mbid": "ec22f3cd-61ec-3e07-bbcc-4f56a6ac269c",
+          "title": "Quartet",
+          "date": "1982"
+        },
+        {
+          "mbid": "f443880d-1a4c-3410-ba69-2e8df98ac1de",
+          "title": "Directstep",
+          "date": "1979-01-21"
+        },
+        {
+          "mbid": "f64336b7-a5f0-3068-a6dd-d8bc7d914622",
+          "title": "Dedication",
+          "date": "1974-09-21"
+        },
+        {
+          "mbid": "f6bcf178-f71c-4e87-8a5b-960908a7aeef",
+          "title": "The Imagine Project",
+          "date": "2010-06-21"
+        },
+        {
+          "mbid": "ff70f2eb-72a3-36e3-98c0-cfcbdf10f949",
+          "title": "Sunlight",
+          "date": "1978"
+        },
+        {
+          "mbid": "504782f4-f131-42d3-ab85-4d170e71a67f",
+          "title": "Baraka",
+          "date": null
+        },
+        {
+          "mbid": "fb13dba5-a0d1-4d5d-b7ec-14c17cd25cab",
+          "title": "Live at Club Jazzin' 2005, Tokyo",
+          "date": "2005"
+        }
+      ],
+      "studioAlbumCountCandidate": 48,
+      "debutYearCandidate": 1962,
+      "latestYearCandidate": 2010,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/27613b78-1b9d-4ec3-9db5-fa0743465fdd"
+      ],
+      "retrievedAt": "2026-12-11T21:05:45.837Z"
+    },
+    "jamle-highlysuspect": {
+      "status": "discography-review",
+      "mbid": "afd55c72-d123-4237-9818-fa3ce634b3dd",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Massachusetts",
+      "genreCandidates": [
+        "alternative rock",
+        "blues rock",
+        "garage rock",
+        "hard rock",
+        "rock",
+        "stoner rock"
+      ],
+      "albums": [
+        {
+          "mbid": "17ee0dc6-9a49-49a4-8468-9b93021ad8dc",
+          "title": "MCID",
+          "date": "2019-11-01"
+        },
+        {
+          "mbid": "7f92331d-7447-4867-8766-a91ebcade956",
+          "title": "Mister Asylum",
+          "date": "2015-07-14"
+        },
+        {
+          "mbid": "9445447f-2d98-4573-9566-03dff1eb652f",
+          "title": "The Midnight Demon Club",
+          "date": "2022-09-09"
+        },
+        {
+          "mbid": "a4866c1a-2c89-4ee2-b94b-5161af35816e",
+          "title": "Highly Suspect",
+          "date": "2011"
+        },
+        {
+          "mbid": "a4f4d5a4-292b-494c-b3bb-674ade240866",
+          "title": "The Boy Who Died Wolf",
+          "date": "2016-11-18"
+        },
+        {
+          "mbid": "bfb98387-5f17-4286-bcec-0414cc2e663f",
+          "title": "As Above, So Below",
+          "date": "2024-07-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/afd55c72-d123-4237-9818-fa3ce634b3dd"
+      ],
+      "retrievedAt": "2026-12-11T21:05:55.756Z"
+    },
+    "jamle-hilaryduff": {
+      "status": "discography-review",
+      "mbid": "bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+      "aliases": [
+        "Hilary Erhard Duff",
+        "Hillary Duff"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0519b71e-ab1c-448b-8bb9-65cae07222f9",
+          "title": "Breathe In. Breathe Out.",
+          "date": "2015-06-12"
+        },
+        {
+          "mbid": "11e98a72-192f-4409-aab8-76c44b080039",
+          "title": "luck… or something",
+          "date": "2026-02-20"
+        },
+        {
+          "mbid": "5cee8bc6-63dc-4d98-b733-54de454fe26a",
+          "title": "This Heart",
+          "date": "2014-10-18"
+        },
+        {
+          "mbid": "5f7dd21e-bce8-3e48-b882-0283a9405d29",
+          "title": "Santa Claus Lane",
+          "date": "2002-10-15"
+        },
+        {
+          "mbid": "7b593c09-37f2-39e5-8e1f-21c6b11c884b",
+          "title": "Metamorphosis",
+          "date": "2003-06-20"
+        },
+        {
+          "mbid": "d761f704-0fbb-3f61-98f9-50db389723ac",
+          "title": "Hilary Duff",
+          "date": "2004-09-15"
+        },
+        {
+          "mbid": "fde4efc7-7093-3c69-9ca9-3349a3c7ecd9",
+          "title": "Dignity",
+          "date": "2007-03-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb"
+      ],
+      "retrievedAt": "2026-12-11T21:06:08.833Z"
+    },
+    "jamle-hoobastank": {
+      "status": "discography-review",
+      "mbid": "2fa0d3ac-b64c-401a-b0a1-4915ba6cc157",
+      "aliases": [
+        "Hoobustank",
+        "Hooßastank"
+      ],
+      "countryCode": "US",
+      "originArea": "Agoura Hills",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "j-rock",
+        "nu metal",
+        "pop",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "189eefea-4b1b-38a8-a19f-051e9854c1c1",
+          "title": "Hoobastank",
+          "date": "2001-11-20"
+        },
+        {
+          "mbid": "208a6d91-4179-3914-bbc3-9f6c9c518dda",
+          "title": "Every Man for Himself",
+          "date": "2006-05-03"
+        },
+        {
+          "mbid": "3e81da78-1c64-3b71-9ab4-b3a0542eb446",
+          "title": "They Sure Don't Make Basketball Shorts Like They Used To",
+          "date": "1998"
+        },
+        {
+          "mbid": "4e0dc779-8371-4ec9-b619-3b074939fd3c",
+          "title": "Forward",
+          "date": "2000"
+        },
+        {
+          "mbid": "65e8be7b-5d04-4723-bedc-0359fa14f04a",
+          "title": "Fight or Flight",
+          "date": "2012-09-11"
+        },
+        {
+          "mbid": "a15cf3f5-5ca1-39dc-9d1d-7c3aefc530bd",
+          "title": "The Reason",
+          "date": "2003-12-03"
+        },
+        {
+          "mbid": "ab65bc76-4ff3-3c6b-933e-0f68bd1ceaf3",
+          "title": "For(n)ever",
+          "date": "2001-01-27"
+        },
+        {
+          "mbid": "ce376c2c-ec2d-48c2-8efb-a32134b1cff7",
+          "title": "Push Pull",
+          "date": "2018-05-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2fa0d3ac-b64c-401a-b0a1-4915ba6cc157"
+      ],
+      "retrievedAt": "2026-12-11T21:06:18.799Z"
     }
   }
 }
