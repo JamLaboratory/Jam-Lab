@@ -78670,6 +78670,3159 @@
         "https://musicbrainz.org/artist/5dedf5cf-a598-4408-9556-3bf3f149f3ba"
       ],
       "retrievedAt": "2026-12-11T23:47:01.954Z"
+    },
+    "jamle-toto": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "aab5c954-cabe-432e-899e-1c4f99757327",
+          "name": "Toto",
+          "score": 100,
+          "disambiguation": "US rock group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "7afeaec7-baee-41c7-b42e-71f42b77a9df",
+          "name": "Totò",
+          "score": 66,
+          "disambiguation": "Italian comedian Antonio De Curtis",
+          "country": "IT",
+          "type": "Person"
+        },
+        {
+          "mbid": "85931540-d20c-49bd-ba40-8b843f2a8b01",
+          "name": "TOTO",
+          "score": 66,
+          "disambiguation": "addiction featuring",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "0dd7fc06-7c97-477d-8974-e4d3fba62f06",
+          "name": "Toto",
+          "score": 66,
+          "disambiguation": "DJ",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-train": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bfd5aec5-62a2-4560-a316-7c46c17babda",
+          "name": "Train",
+          "score": 100,
+          "disambiguation": "US pop rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "f059707f-b164-4447-b5e1-6fe97d45d721",
+          "name": "Train",
+          "score": 74,
+          "disambiguation": "60s US psychedelic rock band",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-villagepeople": {
+      "status": "discography-review",
+      "mbid": "f19d3d49-be22-4ca6-9903-64d86984fbf2",
+      "aliases": [
+        "The Village People"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "dance",
+        "disco",
+        "electronic",
+        "funk",
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "10e58c28-4a2c-375f-b719-bf68a62670d8",
+          "title": "Macho Man",
+          "date": "1978-02-24"
+        },
+        {
+          "mbid": "598ddee4-bd79-4a79-bcd7-b3759b2a91e4",
+          "title": "Cruisin’",
+          "date": "1978-09-25"
+        },
+        {
+          "mbid": "66e74b8a-2d3d-343e-812e-d78d3191d28f",
+          "title": "Village People",
+          "date": "1977-07-18"
+        },
+        {
+          "mbid": "92494821-c38b-3b09-b8b9-174ce823d36b",
+          "title": "Go West",
+          "date": "1979-03-26"
+        },
+        {
+          "mbid": "bedaa964-dedb-4057-9129-10027f24f3f8",
+          "title": "Sex Over the Phone",
+          "date": "1985"
+        },
+        {
+          "mbid": "c45ab3e1-08f3-4543-92e6-4dcf07179bc2",
+          "title": "Fox on the Box",
+          "date": "1982"
+        },
+        {
+          "mbid": "f809acd3-bd4d-3b1b-853b-03452e81f35f",
+          "title": "Renaissance",
+          "date": "1981"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 1985,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f19d3d49-be22-4ca6-9903-64d86984fbf2"
+      ],
+      "retrievedAt": "2026-12-11T23:47:12.005Z"
+    },
+    "jamle-vincegill": {
+      "status": "discography-review",
+      "mbid": "ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+      "aliases": [
+        "Gill Vince",
+        "Vince Gil",
+        "Vincent Grant Gill",
+        "e Gill"
+      ],
+      "countryCode": "US",
+      "originArea": "Norman",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "bluegrass",
+        "contemporary country",
+        "country",
+        "country pop",
+        "progressive bluegrass",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0e33baa1-dd7b-31b9-a876-7ec382833ac8",
+          "title": "The Key",
+          "date": "1998-08-11"
+        },
+        {
+          "mbid": "13c95852-669b-4fa1-8737-cb4cf7e2d350",
+          "title": "Guitar Slinger",
+          "date": "2011-10-24"
+        },
+        {
+          "mbid": "1cdef43f-18d5-3c77-90d2-f840654959ac",
+          "title": "When I Call Your Name",
+          "date": "1989-11-14"
+        },
+        {
+          "mbid": "1ec1d438-4621-3769-8ab4-2d5590fbd44a",
+          "title": "Next Big Thing",
+          "date": "2003"
+        },
+        {
+          "mbid": "277b5281-7cec-3a73-99f3-6335b8087bcc",
+          "title": "'Tis the Season",
+          "date": "2000"
+        },
+        {
+          "mbid": "2bd0c745-0074-472c-9926-085057389220",
+          "title": "50 Years From Home: Marty and Me",
+          "date": "2026-10-16"
+        },
+        {
+          "mbid": "30e8a7e7-dce0-4292-a176-23deea845f16",
+          "title": "When I Think of Christmas",
+          "date": "2024-07-25"
+        },
+        {
+          "mbid": "3eb30479-71bf-3b04-b0da-43ffc75379c9",
+          "title": "High Lonesome Sound",
+          "date": "1996-05-28"
+        },
+        {
+          "mbid": "40e2c01f-b9e4-3d1a-a9f5-0b0fe7194bac",
+          "title": "I Still Believe in You",
+          "date": "1992-09-01"
+        },
+        {
+          "mbid": "43df210c-d6e2-4f86-b0f4-0ceec79ddff5",
+          "title": "50 Years From Home: Down at the Borderline",
+          "date": "2026-02-13"
+        },
+        {
+          "mbid": "4d931e2e-648d-48e4-a4f4-6501d8417125",
+          "title": "50 Years From Home: Stillwater Night",
+          "date": "2026-09-04"
+        },
+        {
+          "mbid": "4f3da476-056b-49b9-a611-288322df4e08",
+          "title": "50 Years From Home: A Mother's Prayer",
+          "date": "2026-06-12"
+        },
+        {
+          "mbid": "5ee7734b-74b9-32c3-82a6-7472f815e624",
+          "title": "Pocket Full of Gold",
+          "date": "1991-03-05"
+        },
+        {
+          "mbid": "6448b226-5fa7-3a69-aa5d-92deb810c8da",
+          "title": "Breath of Heaven: A Christmas Collection",
+          "date": "1998"
+        },
+        {
+          "mbid": "64900a12-b372-4fb9-9c08-5a7bb4960cd5",
+          "title": "Okie",
+          "date": "2019-08-23"
+        },
+        {
+          "mbid": "70b1c7f1-eaf5-40af-aaf1-20eeb93e45b4",
+          "title": "Sweet Memories: The Music of Ray Price & The Cherokee Cowboys",
+          "date": "2023-08-04"
+        },
+        {
+          "mbid": "85504894-887f-492e-977a-94c22f2b6dba",
+          "title": "50 Years From Home: I Gave You Everything I Had",
+          "date": "2025-10-17"
+        },
+        {
+          "mbid": "87c6d024-4a3b-4b20-aff9-8ed82fef872c",
+          "title": "50 Years From Home: 50 Years From Home",
+          "date": "2026-12-11"
+        },
+        {
+          "mbid": "931d7220-fedc-4f78-8da2-93f0e261b3ca",
+          "title": "Pickin' on Vince Gill: A Bluegrass Tribute",
+          "date": "2004-10-05"
+        },
+        {
+          "mbid": "a1a32d8b-bab8-33c4-9ff4-6213905267f4",
+          "title": "These Days",
+          "date": "2006-10-07"
+        },
+        {
+          "mbid": "b0959ec4-a9a3-4dd9-877d-1eb76900174c",
+          "title": "50 Years From Home: Lonely’s What I Do",
+          "date": "2026-03-13"
+        },
+        {
+          "mbid": "b3f4be7e-b3f3-4f02-9579-65cd83052cca",
+          "title": "50 Years From Home: Eighteen Summers",
+          "date": "2026-08-04"
+        },
+        {
+          "mbid": "c1b3c272-8592-3227-a5bb-ef564ad5fdf0",
+          "title": "Let’s Make Sure We Kiss Goodbye",
+          "date": "2000"
+        },
+        {
+          "mbid": "c79a7342-cad4-4681-b474-81f67a275a95",
+          "title": "Bakersfield",
+          "date": "2013-07-30"
+        },
+        {
+          "mbid": "cb6fa30b-ea88-4102-bf7a-605de0555cfb",
+          "title": "50 Years From Home: End of the Night",
+          "date": "2026-04-10"
+        },
+        {
+          "mbid": "d597ee19-d27c-3889-afb6-7748bddccb56",
+          "title": "The Way Back Home",
+          "date": "1987"
+        },
+        {
+          "mbid": "d61725ce-b337-4f6b-9ac0-1971485d9d98",
+          "title": "Down to My Last Bad Habit",
+          "date": "2016-02-12"
+        },
+        {
+          "mbid": "d7a0327e-2ae9-4c64-ac04-2b9d6ecec4cd",
+          "title": "50 Years From Home: Nobody Held Her Like Me",
+          "date": "2026-05-08"
+        },
+        {
+          "mbid": "dcaa2403-32ba-3f5a-944a-e9432698a8c0",
+          "title": "When Love Finds You",
+          "date": "1994-06-07"
+        },
+        {
+          "mbid": "de3cee0f-bb9b-4673-80ed-5c7dac103887",
+          "title": "50 Years From Home: Brown’s Diner Bar",
+          "date": "2026-01-09"
+        },
+        {
+          "mbid": "e52191cb-4774-4142-8a1e-7a65d6ebefe5",
+          "title": "Let There Be Peace on Earth",
+          "date": "1993"
+        },
+        {
+          "mbid": "ff6945aa-2812-389a-b390-16ce53afbf1a",
+          "title": "The Things That Matter",
+          "date": "1985"
+        }
+      ],
+      "studioAlbumCountCandidate": 32,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3"
+      ],
+      "retrievedAt": "2026-12-11T23:47:21.926Z"
+    },
+    "jamle-ween": {
+      "status": "discography-review",
+      "mbid": "c0eee88b-47f2-4cd2-ac48-a045e902a432",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "New Hope",
+      "genreCandidates": [
+        "alternative rock",
+        "art rock",
+        "comedy",
+        "comedy rock",
+        "experimental",
+        "experimental rock",
+        "funk rock",
+        "hardcore punk",
+        "lo-fi",
+        "neo-psychedelia",
+        "noise rock",
+        "pop rock",
+        "psychedelic rock",
+        "rock",
+        "slacker rock"
+      ],
+      "albums": [
+        {
+          "mbid": "12cbf0d5-ed80-3ddf-adba-8395811a3860",
+          "title": "Pure Guava",
+          "date": "1992-11-10"
+        },
+        {
+          "mbid": "13ef838b-14d6-4318-9b69-d6f091169f47",
+          "title": "Fred and Edgar",
+          "date": "1986"
+        },
+        {
+          "mbid": "4c4f5703-996e-380c-912c-75815859296e",
+          "title": "Erica Peterson’s Flaming Crib Death",
+          "date": "1986"
+        },
+        {
+          "mbid": "53b1e528-4360-3c28-a55c-4263a1ef58c3",
+          "title": "Chocolate and Cheese",
+          "date": "1994-09-27"
+        },
+        {
+          "mbid": "84c24e26-f800-30de-a9df-24b9c3227c26",
+          "title": "The Pod",
+          "date": "1991-09-20"
+        },
+        {
+          "mbid": "a078c388-e048-3768-bd4b-6ce24575dbb4",
+          "title": "White Pepper",
+          "date": "1999"
+        },
+        {
+          "mbid": "c68a633d-ea8c-35af-834d-8e835deb7ac2",
+          "title": "The Mollusk",
+          "date": "1997-06-25"
+        },
+        {
+          "mbid": "cff21e34-3078-383f-ab4c-40f78bc2fb0a",
+          "title": "Ween II (Axis: Bold as Boognish)",
+          "date": "1988"
+        },
+        {
+          "mbid": "d13ce7dc-6c4f-3c0a-9bba-d7e70ae412de",
+          "title": "La Cucaracha",
+          "date": "2007-10-22"
+        },
+        {
+          "mbid": "d51d3947-55f5-3672-8d30-23755dda3cdf",
+          "title": "Quebec",
+          "date": "2003-08-05"
+        },
+        {
+          "mbid": "d6d2ee0d-791d-3270-a7d1-a49d7b3e8ebc",
+          "title": "12 Golden Country Greats",
+          "date": "1996-07-16"
+        },
+        {
+          "mbid": "ed4e6bd8-3251-4a89-844b-380d7a7e6a97",
+          "title": "We Broke Up",
+          "date": "1986"
+        },
+        {
+          "mbid": "f0249c77-9ea0-357e-9fab-97072161eb2f",
+          "title": "The Crucial Squeegie Lip",
+          "date": "1987"
+        },
+        {
+          "mbid": "f65e2443-6b24-31ac-9add-4fcf3274d4f4",
+          "title": "God Ween Satan: The Oneness",
+          "date": "1990-11-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c0eee88b-47f2-4cd2-ac48-a045e902a432"
+      ],
+      "retrievedAt": "2026-12-11T23:47:42.352Z"
+    },
+    "jamle-whitneyhouston": {
+      "status": "discography-review",
+      "mbid": "0307edfc-437c-4b48-8700-80680e66a228",
+      "aliases": [
+        "Whitney Elizabeth Houston",
+        "ホイットニー・ヒューストン"
+      ],
+      "countryCode": "US",
+      "originArea": "Newark",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "disco",
+        "easy listening",
+        "pop",
+        "pop soul",
+        "quiet storm",
+        "r&b",
+        "soul",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "120bcbcc-4142-4dac-a901-be45563d12d0",
+          "title": "惠特妮·休斯顿纪念特辑（访华纪念版）",
+          "date": "2004"
+        },
+        {
+          "mbid": "131d12c0-e720-31df-a2f9-d9abd868ceaf",
+          "title": "Whitney Houston",
+          "date": "1985-12"
+        },
+        {
+          "mbid": "1bfa1b3f-28a8-488a-ae8f-321c69fa63b7",
+          "title": "I Look to You",
+          "date": "2009-08-28"
+        },
+        {
+          "mbid": "258cba81-d796-3294-90b1-918df42cacc3",
+          "title": "One Wish: The Holiday Album",
+          "date": "2003-11-18"
+        },
+        {
+          "mbid": "2dc208b0-cd05-3002-bc4b-c6926b0259ea",
+          "title": "I’m Your Baby Tonight",
+          "date": "1990-10-12"
+        },
+        {
+          "mbid": "38adb269-822e-393e-9cf2-aac5950b235d",
+          "title": "Just Whitney...",
+          "date": "2002-12-10"
+        },
+        {
+          "mbid": "4f5bfc50-7a41-385e-9961-3db0feaec430",
+          "title": "Whitney",
+          "date": "1987-06-01"
+        },
+        {
+          "mbid": "5c246f3c-46cb-3218-a8c4-ac98cbf9326d",
+          "title": "My Love Is Your Love",
+          "date": "1998-11-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0307edfc-437c-4b48-8700-80680e66a228"
+      ],
+      "retrievedAt": "2026-12-11T23:47:52.316Z"
+    },
+    "jamle-wilco": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
+          "name": "Wilco",
+          "score": 100,
+          "disambiguation": "American alternative rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "dc2f78a9-434d-46de-b687-711adec77b72",
+          "name": "Wilco",
+          "score": 63,
+          "disambiguation": "credited on an Autechre remix",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-william": {
+      "status": "discography-review",
+      "mbid": "d574c9bd-46f6-440a-8d6a-8412a283eeb1",
+      "aliases": [
+        "W. Adam",
+        "W. Adams",
+        "WILLONEX",
+        "WILLONEX from the A.T.B.A.N. Klann",
+        "Wil.i.am",
+        "Will 1 X",
+        "Will 1X",
+        "Will Adams",
+        "Will I am",
+        "Will.I.Am (from black eyed peas)",
+        "William Adams",
+        "William James Adams, Jr.",
+        "Zuper Blahq",
+        "[[[Zuper Blahq]]]",
+        "will.i.am",
+        "will.i.am of The Black Eyed Peas",
+        "will.iam",
+        "willonex"
+      ],
+      "countryCode": "US",
+      "originArea": "Boyle Heights",
+      "genreCandidates": [
+        "hip hop",
+        "pop rap"
+      ],
+      "albums": [
+        {
+          "mbid": "4d4b8c35-aa70-34fc-b586-5c936d13e9f7",
+          "title": "Must B 21",
+          "date": "2003-09-23"
+        },
+        {
+          "mbid": "73f0ebd8-9791-369c-9dcd-813318e5cb6e",
+          "title": "Songs About Girls",
+          "date": "2007-09-19"
+        },
+        {
+          "mbid": "9dc491dc-96ae-4aa3-ae5d-1cd695496fae",
+          "title": "#willpower",
+          "date": "2013-01-01"
+        },
+        {
+          "mbid": "d06f7fe1-7315-3f57-bae6-a8f62f100a99",
+          "title": "Lost Change",
+          "date": "2001-09-25"
+        },
+        {
+          "mbid": "d7f23880-e5c9-4361-828f-26def6f69283",
+          "title": "Songs About Girls",
+          "date": "2007-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d574c9bd-46f6-440a-8d6a-8412a283eeb1"
+      ],
+      "retrievedAt": "2026-12-11T23:48:03.390Z"
+    },
+    "jamle-willienelson": {
+      "status": "discography-review",
+      "mbid": "668fd73c-bf54-4310-a139-305517f05311",
+      "aliases": [
+        "Willie Hugh Nelson",
+        "Willy Nelson"
+      ],
+      "countryCode": "US",
+      "originArea": "Abbott",
+      "genreCandidates": [
+        "americana",
+        "blues",
+        "classic country",
+        "country",
+        "country pop",
+        "easy listening",
+        "folk",
+        "outlaw country",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "086be46a-5687-3f0f-8e1b-225a3379834f",
+          "title": "Hill Country Christmas",
+          "date": "1997-10-14"
+        },
+        {
+          "mbid": "0b40a6dc-7ea7-3d6b-97f6-3329d2096969",
+          "title": "Me & Paul",
+          "date": "1985"
+        },
+        {
+          "mbid": "0d482df5-7218-3df5-878d-084568859350",
+          "title": "The Great Divide",
+          "date": "2002-01-15"
+        },
+        {
+          "mbid": "0fbbaed1-759c-43ec-adcb-ede7e4b62958",
+          "title": "Country Music",
+          "date": "2010-04-13"
+        },
+        {
+          "mbid": "103d1440-bbd2-36da-a58b-333662c3e419",
+          "title": "Spirit",
+          "date": "1996-06-04"
+        },
+        {
+          "mbid": "110167d4-8608-3801-b971-c680e972c5df",
+          "title": "Night Life",
+          "date": "1984"
+        },
+        {
+          "mbid": "156d40bf-c98a-3144-8925-ecfb7d4cf9df",
+          "title": "What a Wonderful World",
+          "date": "1988"
+        },
+        {
+          "mbid": "1632585e-6dce-4b53-8140-20ce83f09bee",
+          "title": "American Classic",
+          "date": "2009-08-24"
+        },
+        {
+          "mbid": "196bb5cd-d3bf-3da8-9a6c-25c6212bda05",
+          "title": "Stardust",
+          "date": "1978-04"
+        },
+        {
+          "mbid": "19b8811a-0576-31f4-9db7-51cc57a1a191",
+          "title": "Healing Hands of Time",
+          "date": "1994-11-10"
+        },
+        {
+          "mbid": "1c51a54c-5e24-4e12-9f1a-4586ccf45c2a",
+          "title": "Covered by Willie",
+          "date": "2006-02-01"
+        },
+        {
+          "mbid": "1fb94f27-e319-4366-9b58-25d4d98a35c7",
+          "title": "Family Bible",
+          "date": "1980"
+        },
+        {
+          "mbid": "248a0cd0-3e53-328f-ab56-380db3f0687f",
+          "title": "A Horse Called Music",
+          "date": "1989"
+        },
+        {
+          "mbid": "25f46b25-fc84-3779-89e4-ba335f45208e",
+          "title": "Teatro",
+          "date": "1998-09-01"
+        },
+        {
+          "mbid": "272a8f0f-ebfa-3cdd-8691-a15bd7d1f789",
+          "title": "Honky Tonk Heroes",
+          "date": "2000-02-15"
+        },
+        {
+          "mbid": "27c6da07-1e1f-3860-ac58-e6d1893908d0",
+          "title": "The Winning Hand",
+          "date": "1982-11-01"
+        },
+        {
+          "mbid": "2b13d14a-4e87-40f1-afb7-7b547d55c9c4",
+          "title": "To All the Girls…",
+          "date": "2013-10-11"
+        },
+        {
+          "mbid": "2c3c5923-f710-45ee-81e7-9bdf175340a6",
+          "title": "Building Heartaches",
+          "date": "1998"
+        },
+        {
+          "mbid": "2db5577b-e07e-3a18-8bd8-f91c9fd1a1a0",
+          "title": "Six Hours at Pedernales",
+          "date": "1995"
+        },
+        {
+          "mbid": "31402c4d-4e55-32b9-aa75-958c2ce38e8b",
+          "title": "It Always Will Be",
+          "date": "2004-10-26"
+        },
+        {
+          "mbid": "33abe130-d1b5-47a0-8742-879f3cfeff51",
+          "title": "Laying My Burdens Down",
+          "date": "1970"
+        },
+        {
+          "mbid": "34ed9cd1-79aa-37d6-9bbe-7e0a8afb3f75",
+          "title": "Shotgun Willie",
+          "date": "1973-07-11"
+        },
+        {
+          "mbid": "362145cb-0de8-3a3e-8653-e26f8f25d25c",
+          "title": "Phases and Stages",
+          "date": "1974-03"
+        },
+        {
+          "mbid": "37045e73-d1fc-4d21-9fb5-2ab4e9815d84",
+          "title": "It’s Magic",
+          "date": "2007-10-09"
+        },
+        {
+          "mbid": "404196b2-53fc-36d7-9c28-85ff2f148cc4",
+          "title": "Always on My Mind",
+          "date": "1982"
+        },
+        {
+          "mbid": "40e08fb4-2fd8-415b-a4d6-6524f01d588d",
+          "title": "Memories of Hank Williams Sr.",
+          "date": "2000"
+        },
+        {
+          "mbid": "4249a80f-45fc-3b8b-a7d6-c6449a88d387",
+          "title": "Pretty Paper",
+          "date": "1979"
+        },
+        {
+          "mbid": "46e49196-e2f8-30e5-a57e-6f60fbc8032e",
+          "title": "Somewhere Over the Rainbow",
+          "date": "1981"
+        },
+        {
+          "mbid": "4767abfa-a770-4266-bca6-d075e48cefbd",
+          "title": "The Eyes of Texas",
+          "date": "2002"
+        },
+        {
+          "mbid": "4b6df2c4-bf99-4ee2-8bf3-105308a26acc",
+          "title": "Willie & Friends",
+          "date": "1995"
+        },
+        {
+          "mbid": "4dda59bb-8556-4072-a678-d32c5cb6213c",
+          "title": "Island in the Sea",
+          "date": "1987"
+        },
+        {
+          "mbid": "4ddd34d4-b7d3-4d48-b985-4a6dd681d9e0",
+          "title": "Gospel: Old Time Religion",
+          "date": "1992"
+        },
+        {
+          "mbid": "5634b086-8b86-36ab-a7c8-35b4136a3f51",
+          "title": "Good Times",
+          "date": "1968-10"
+        },
+        {
+          "mbid": "6069a413-4053-3417-80e5-cf0c2863f684",
+          "title": "Country Favorites Willie Nelson Style",
+          "date": "1966"
+        },
+        {
+          "mbid": "61f2e4a6-242a-4994-a6e4-92c14b5f0e3a",
+          "title": "Willie Nelson and Family",
+          "date": "1971"
+        },
+        {
+          "mbid": "653aed6d-94da-4cb9-aef0-380d1782bd87",
+          "title": "Brand on My Heart",
+          "date": "1985"
+        },
+        {
+          "mbid": "6551245e-c6a2-36d8-ada2-e9588094cec9",
+          "title": "San Antonio Rose",
+          "date": "1980"
+        },
+        {
+          "mbid": "68220879-b946-3b3a-8bb9-c10f4a24a4f6",
+          "title": "Seashores of Old Mexico",
+          "date": "1987"
+        },
+        {
+          "mbid": "73c6172d-3c3c-4c4d-9f50-a7e9daa0fd7b",
+          "title": "Funny How Time Slips Away",
+          "date": "1985"
+        },
+        {
+          "mbid": "74e8d1ff-a19c-44a4-991a-5806c4ee21a9",
+          "title": "Willie Nelson Christmas",
+          "date": "2000"
+        },
+        {
+          "mbid": "78191ce8-4507-39de-bd5a-2bfaba0a0d02",
+          "title": "Rainbow Connection",
+          "date": "2001-06-12"
+        },
+        {
+          "mbid": "7819301d-2565-49fd-b3be-e7986ac74b53",
+          "title": "Remember Me, Volume 1",
+          "date": "2011-11-22"
+        },
+        {
+          "mbid": "783a13fa-4bd8-3310-bd74-ddca9c373dbe",
+          "title": "…and Then I Wrote",
+          "date": "1962-09"
+        },
+        {
+          "mbid": "7f415332-6bdc-3dfd-8997-c28e898f301f",
+          "title": "You Don’t Know Me: The Songs of Cindy Walker",
+          "date": "2006-03-14"
+        },
+        {
+          "mbid": "80a3ee0c-50a3-3c94-a477-251deeb89c9d",
+          "title": "The Party’s Over and Other Great Willie Nelson Songs",
+          "date": "1967"
+        },
+        {
+          "mbid": "80d215a8-8b18-490a-937d-5347c0469faa",
+          "title": "Danny Davis & Willie Nelson With The Nashville Brass",
+          "date": "1980"
+        },
+        {
+          "mbid": "83de2168-f02d-48a6-b288-f82036a0d6b9",
+          "title": "Augusta",
+          "date": "1995-12-12"
+        },
+        {
+          "mbid": "83e85d02-8154-4614-b2ff-7219c5dcad6a",
+          "title": "Angel Eyes",
+          "date": "1984"
+        },
+        {
+          "mbid": "86a52490-f8a1-3f8d-837b-fcdb96f9de16",
+          "title": "The Troublemaker",
+          "date": "1976"
+        },
+        {
+          "mbid": "8e18479c-1fbc-3651-b2a4-7c2772a297b4",
+          "title": "City of New Orleans",
+          "date": "1984"
+        },
+        {
+          "mbid": "944b2688-ab41-4a01-bcb7-b8995912e887",
+          "title": "Christmas With Willie Nelson",
+          "date": "2012-09-04"
+        },
+        {
+          "mbid": "95127920-191d-3127-aa82-7ce40055c88e",
+          "title": "Just One Love",
+          "date": "1995-07-04"
+        },
+        {
+          "mbid": "9bf669ad-5197-3819-94ef-dbcaf5734f2c",
+          "title": "Tougher Than Leather",
+          "date": "1983-02"
+        },
+        {
+          "mbid": "9c4f49f4-9409-31b9-8cc3-2aabf0c360ca",
+          "title": "Picture in a Frame",
+          "date": "2004-04-27"
+        },
+        {
+          "mbid": "9e46a810-c2fa-3805-b489-f82a6e972419",
+          "title": "Nacogdoches",
+          "date": "2004-04-29"
+        },
+        {
+          "mbid": "9fa835f0-8919-34aa-92b7-aaba78804ea7",
+          "title": "Pancho & Lefty",
+          "date": "1982"
+        },
+        {
+          "mbid": "a8428ed1-103c-4bcc-b01f-8fd79ef4eb36",
+          "title": "Together Again",
+          "date": "1982-02-25"
+        },
+        {
+          "mbid": "a9391bb1-a232-370e-9897-d95aa3673085",
+          "title": "Here’s Willie Nelson",
+          "date": "1963"
+        },
+        {
+          "mbid": "ab7fff74-00f4-3430-9f96-014602e4cba1",
+          "title": "Across the Borderline",
+          "date": "1993-03-19"
+        },
+        {
+          "mbid": "ade006d8-0f9a-3600-986e-4c97dd7a51a1",
+          "title": "The Sound in Your Mind",
+          "date": "1976"
+        },
+        {
+          "mbid": "b05664cc-f2ca-41e9-9e83-466429a22777",
+          "title": "Let’s Face the Music and Dance",
+          "date": "2013-04-12"
+        },
+        {
+          "mbid": "b064dc5b-49d1-3e31-9ea8-0496a33ee08b",
+          "title": "Country Willie: His Own Songs",
+          "date": "1965"
+        },
+        {
+          "mbid": "b2589158-adfd-3eff-b90e-75a72b8b867b",
+          "title": "In the Jailhouse Now",
+          "date": "1982"
+        },
+        {
+          "mbid": "b51ba291-2490-3132-a85d-2094de795b63",
+          "title": "Red Headed Stranger",
+          "date": "1975-05"
+        },
+        {
+          "mbid": "b5fa89f0-0b69-40d3-b628-3f7e3df38950",
+          "title": "His 28 Greatest Hits",
+          "date": "1988"
+        },
+        {
+          "mbid": "ba7c66a3-5450-448a-9edc-22fd3ef57468",
+          "title": "The Willie Way",
+          "date": "1972"
+        },
+        {
+          "mbid": "bc4cda2b-7f18-4cfd-96f1-738f38607a54",
+          "title": "My Own Peculiar Way",
+          "date": "1969"
+        },
+        {
+          "mbid": "bcbdd8a2-2870-474e-9f70-33c6c104f8d4",
+          "title": "Old Friends",
+          "date": "1982"
+        },
+        {
+          "mbid": "c01a42b4-b5fb-4fb7-8188-43fa58aad677",
+          "title": "Make Way for Willie Nelson",
+          "date": "1967-05-01"
+        },
+        {
+          "mbid": "c5c80e59-72d0-3ec7-98f9-7f8e4b622036",
+          "title": "Moonlight Becomes You",
+          "date": "1993"
+        },
+        {
+          "mbid": "cbbb0f8f-ec23-3606-bc13-fc4c37354422",
+          "title": "Run That by Me One More Time",
+          "date": "2003-07-01"
+        },
+        {
+          "mbid": "ceb01864-b4d7-3214-a5ad-6a069b00880f",
+          "title": "Sings Kristofferson",
+          "date": "1979"
+        },
+        {
+          "mbid": "cf9e1f40-c912-3672-b5f2-b994e5a416dc",
+          "title": "Partners",
+          "date": "1987-03-21"
+        },
+        {
+          "mbid": "d028687e-20f0-44ae-9306-ebfe48da6b2a",
+          "title": "Love And Pain",
+          "date": "1984"
+        },
+        {
+          "mbid": "d1579c3c-83ef-4b63-b352-7084a90398b6",
+          "title": "One Step Beyond",
+          "date": "1999"
+        },
+        {
+          "mbid": "d41aac7a-dfb7-37aa-8002-4c4c8dc1ffd4",
+          "title": "Willie and the Wheel",
+          "date": "2009-02-03"
+        },
+        {
+          "mbid": "d4cbd883-dd3c-3f57-9a6c-fa37f13fefcc",
+          "title": "Me and the Drummer",
+          "date": "2000-06-06"
+        },
+        {
+          "mbid": "d4cd3f29-5e73-3b6c-87d4-dedf3b551ce2",
+          "title": "Songbird",
+          "date": "2006-10-31"
+        },
+        {
+          "mbid": "d4e3daf8-66be-467c-9c2d-b983373dbaef",
+          "title": "Who Do I Know in Dallas",
+          "date": "2007-07-10"
+        },
+        {
+          "mbid": "d61b153e-ab1b-4e0b-b347-17693af781c4",
+          "title": "Memories of Hank Williams Sr. Volume 2",
+          "date": "2000"
+        },
+        {
+          "mbid": "d6d0450d-f28f-3df5-9f00-5f4606f5e93a",
+          "title": "Born for Trouble",
+          "date": "1990"
+        },
+        {
+          "mbid": "dbb41f9a-7784-4f0f-8697-d7d3e7a29975",
+          "title": "To Lefty From Willie",
+          "date": "1977"
+        },
+        {
+          "mbid": "dbb54d5e-a621-36be-bf70-15018a48dc86",
+          "title": "Texas in My Soul",
+          "date": "1968"
+        },
+        {
+          "mbid": "dd8ecccb-5b74-3495-9820-2c86ef667f4f",
+          "title": "Moment of Forever",
+          "date": "2008-01-29"
+        },
+        {
+          "mbid": "e1116cd1-b2f7-34c0-a494-2275ad865385",
+          "title": "Christmas With Willie Nelson",
+          "date": "1994"
+        },
+        {
+          "mbid": "e4fa7720-a1e7-4ed7-85af-011cdb7d8cc3",
+          "title": "The Hungry Years",
+          "date": "1991"
+        },
+        {
+          "mbid": "e724f6d3-2f58-3f94-b93f-0b856ed3bb3b",
+          "title": "Who’ll Buy My Memories? The IRS Tapes",
+          "date": "1991"
+        },
+        {
+          "mbid": "e84c7955-20e9-3148-957a-eee16777eea4",
+          "title": "Yesterday’s Wine",
+          "date": "1971"
+        },
+        {
+          "mbid": "e907119e-6ed2-3e28-a112-d477db496793",
+          "title": "On the Road Again",
+          "date": "1989"
+        },
+        {
+          "mbid": "e9a0a6f3-c6e8-3eb4-89ba-cb868348c5bb",
+          "title": "One for the Road",
+          "date": "1979"
+        },
+        {
+          "mbid": "ecb46a71-05ff-3134-af7a-440fe0ae3a78",
+          "title": "Both Sides Now",
+          "date": "1970-03"
+        },
+        {
+          "mbid": "ef338a5c-3436-34f4-885f-2cd688089d56",
+          "title": "Countryman",
+          "date": "2005-07-12"
+        },
+        {
+          "mbid": "f028fdec-865f-3842-a9e2-109c919bed35",
+          "title": "Night and Day",
+          "date": "1999-07-13"
+        },
+        {
+          "mbid": "f5563f75-d4fe-42a9-9649-7462641a2ce6",
+          "title": "Heroes",
+          "date": "2012-05-11"
+        },
+        {
+          "mbid": "f56aa417-5fde-3336-9de1-4a56ddf09b37",
+          "title": "How Great Thou Art",
+          "date": "1996-07-09"
+        },
+        {
+          "mbid": "f8c012c8-6a3c-440f-bb7f-6e374b8dfddf",
+          "title": "The Words Don’t Fit the Picture",
+          "date": "1972"
+        },
+        {
+          "mbid": "f98a2539-a50d-39fd-a01e-3d8c69f06c66",
+          "title": "Without a Song",
+          "date": "1983"
+        },
+        {
+          "mbid": "fa52199b-4c1b-3cf9-9448-d4655832a67e",
+          "title": "Last of the Breed",
+          "date": "2007-03-20"
+        },
+        {
+          "mbid": "fc49f76a-f54d-3b04-b7db-f4c5f769f636",
+          "title": "The Promiseland",
+          "date": "1986"
+        },
+        {
+          "mbid": "fef9c612-97d7-30a9-acca-b4ab3594f633",
+          "title": "Milk Cow Blues",
+          "date": "2000-09-19"
+        },
+        {
+          "mbid": "087244b7-3da9-40e9-82fa-5f493d0c213f",
+          "title": "Sings Willie Nelson",
+          "date": null
+        },
+        {
+          "mbid": "089b7eb9-3dff-4e6a-9301-60c5349ea3a3",
+          "title": "Ultimate Legends",
+          "date": null
+        },
+        {
+          "mbid": "0beaa379-4ef7-43e7-b625-22ffad1b5d32",
+          "title": "Workin’ Man: Willie Sings Merle",
+          "date": "2025-11-07"
+        },
+        {
+          "mbid": "12fa53d2-c81e-4074-aa71-d8f3f87d694e",
+          "title": "Peace Works",
+          "date": "2014"
+        },
+        {
+          "mbid": "1cefe06d-935a-4546-aa11-b44ca31dc5dc",
+          "title": "The Border",
+          "date": "2024-05-31"
+        },
+        {
+          "mbid": "2ed1dc6e-2694-4822-b7c2-aa52f43707bc",
+          "title": "A Beautiful Time",
+          "date": "2022-04-29"
+        },
+        {
+          "mbid": "373bba07-2b9f-4bee-8fae-a2fe88e1afbc",
+          "title": "I Don’t Know a Thing About Love: The Songs of Harlan Howard",
+          "date": "2023-03-03"
+        },
+        {
+          "mbid": "3f2a67be-d5ca-4821-bc47-05b55d16ba84",
+          "title": "That’s Life",
+          "date": "2021-02-26"
+        },
+        {
+          "mbid": "4ac39047-a0f2-4c84-9967-a4be33a976cf",
+          "title": "Bluegrass",
+          "date": "2023-09-15"
+        },
+        {
+          "mbid": "51d90029-0cfe-4f19-aa9c-a874ed94744a",
+          "title": "Willie’s Stash, Volume 1: December Day",
+          "date": "2014-11-28"
+        },
+        {
+          "mbid": "5fb062b5-bf14-4d80-94e4-b40c18197c74",
+          "title": "My Way",
+          "date": "2018-09-14"
+        },
+        {
+          "mbid": "6551f37b-737b-41a5-aa79-a2af18e860d9",
+          "title": "Last Leaf on the Tree",
+          "date": "2024-11-01"
+        },
+        {
+          "mbid": "6788a1a6-8a86-41b7-a096-afb97034beb3",
+          "title": "Band of Brothers",
+          "date": "2014-06-13"
+        },
+        {
+          "mbid": "6af71ec3-6368-416e-90cf-427c1b085f5d",
+          "title": "Original Outlaw",
+          "date": null
+        },
+        {
+          "mbid": "6f9fcd86-5bf2-4baf-86a3-5919cab38e9b",
+          "title": "The Willie Nelson Family",
+          "date": "2021-11-19"
+        },
+        {
+          "mbid": "7bff71a3-10b0-44e9-84ef-9113d12aec6a",
+          "title": "First Rose of Spring",
+          "date": "2020-04-24"
+        },
+        {
+          "mbid": "941240f6-3f16-4b55-846c-254411062640",
+          "title": "Summertime: Willie Nelson Sings Gershwin",
+          "date": "2016-02-26"
+        },
+        {
+          "mbid": "bf9b8288-03c2-46ba-8ef6-6d78e6b9eaef",
+          "title": "Oh What a Beautiful World",
+          "date": "2025-04-25"
+        },
+        {
+          "mbid": "c8780127-e489-4620-a7a0-7eed34f3ba58",
+          "title": "Outlaw Country Christmas",
+          "date": "2014-11-19"
+        },
+        {
+          "mbid": "cc2531a7-5a86-42c5-9f8c-2dc14452e091",
+          "title": "Dream Chaser",
+          "date": "2026-05-29"
+        },
+        {
+          "mbid": "d3e5b241-534a-4a84-ad6b-d741a33407c4",
+          "title": "Last Man Standing",
+          "date": "2018-04-27"
+        },
+        {
+          "mbid": "d80e51a2-601a-4a97-b5f1-8b486971183f",
+          "title": "God’s Problem Child",
+          "date": "2017-04-28"
+        },
+        {
+          "mbid": "e1f45c6b-39ea-483e-8c37-7953ff95f633",
+          "title": "The Angels Sing Merry Christmas",
+          "date": "2016"
+        },
+        {
+          "mbid": "e5efe3d3-dbb7-44c1-ba14-b6e0a5b0ed14",
+          "title": "Django and Jimmie",
+          "date": "2015-06-01"
+        },
+        {
+          "mbid": "f1da7ffa-d451-4f42-bb9c-3dcddc2b38a1",
+          "title": "For the Good Times: A Tribute to Ray Price",
+          "date": "2016-09-16"
+        },
+        {
+          "mbid": "f3a45f40-58b1-497e-a17e-90ea52831de3",
+          "title": "Country Roots",
+          "date": null
+        },
+        {
+          "mbid": "f7b921df-d8db-4482-968b-f264c41e4250",
+          "title": "Ride Me Back Home",
+          "date": "2019-06-21"
+        },
+        {
+          "mbid": "0cc623a0-f01c-4ce2-a1cf-3130130ff130",
+          "title": "Things To Remember",
+          "date": "2000"
+        },
+        {
+          "mbid": "5a85b7c3-9264-44c9-8c46-ed4e5996d966",
+          "title": "Riding the Northeast Trail",
+          "date": "2017-07-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 129,
+      "debutYearCandidate": 1962,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/668fd73c-bf54-4310-a139-305517f05311"
+      ],
+      "retrievedAt": "2026-12-11T23:48:18.116Z"
+    },
+    "jamle-wolfmother": {
+      "status": "discography-review",
+      "mbid": "f0c8f75f-8736-4b1d-b312-9349fcff321d",
+      "aliases": [
+        "Wolf Mother"
+      ],
+      "countryCode": "AU",
+      "originArea": "Sydney",
+      "genreCandidates": [
+        "alternative rock",
+        "blues rock",
+        "hard rock",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "4c02c36c-b8e8-43d5-901f-e02538596175",
+          "title": "New Crown",
+          "date": "2014-03-23"
+        },
+        {
+          "mbid": "6a2c2615-d3f4-41aa-bc95-033925572a96",
+          "title": "Victorious",
+          "date": "2016-02-16"
+        },
+        {
+          "mbid": "8cf5be40-5505-486e-b29e-df97a3658a01",
+          "title": "Rock Out",
+          "date": "2021-11-12"
+        },
+        {
+          "mbid": "9e1fe0be-79b9-4c0d-aced-be301e1a9563",
+          "title": "Rock’n’Roll Baby",
+          "date": "2019-12-29"
+        },
+        {
+          "mbid": "b9b3ba85-22ad-457a-b157-c3cd3d91f244",
+          "title": "Cosmic Egg",
+          "date": "2009-10-16"
+        },
+        {
+          "mbid": "bad80049-06eb-35f0-a109-f640ebd0a550",
+          "title": "Wolfmother",
+          "date": "2005-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f0c8f75f-8736-4b1d-b312-9349fcff321d"
+      ],
+      "retrievedAt": "2026-12-11T23:49:07.381Z"
+    },
+    "jamle-wutangclan": {
+      "status": "discography-review",
+      "mbid": "0febdcf7-4e1f-4661-9493-b40427de2c13",
+      "aliases": [
+        "The Wu-Tang Clan",
+        "Wu Tang",
+        "Wu Tang Clan",
+        "Wu-Tang",
+        "WuTang Clan"
+      ],
+      "countryCode": "US",
+      "originArea": "Staten Island",
+      "genreCandidates": [
+        "boom bap",
+        "east coast hip hop",
+        "hardcore hip hop",
+        "hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "02eee499-5f91-45af-8407-095371bc3682",
+          "title": "Wu-Tang Meets The Indie Culture Instrumentals",
+          "date": "2009-04-14"
+        },
+        {
+          "mbid": "0733c172-d022-4488-ab38-6e08a6234b9d",
+          "title": "Wu Tang Vs. Shaolin Masters",
+          "date": "2011-05-17"
+        },
+        {
+          "mbid": "1d113af3-765f-4b30-8034-5fbb5e0385f7",
+          "title": "A Better Tomorrow",
+          "date": "2014-12-02"
+        },
+        {
+          "mbid": "3f70cafa-1563-485d-8ad1-5a301d66d873",
+          "title": "Dragon's Breath",
+          "date": "2026-08-07"
+        },
+        {
+          "mbid": "42cc14d2-c555-4b5a-b0f3-f941a8bf48cb",
+          "title": "Once Upon a Time in Shaolin…",
+          "date": "2015-11-25"
+        },
+        {
+          "mbid": "610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
+          "title": "Enter the Wu‐Tang (36 Chambers)",
+          "date": "1993-11-09"
+        },
+        {
+          "mbid": "726c0621-d687-4136-8294-1aeed20c4e34",
+          "title": "Legendary Weapons (Instrumental Version)",
+          "date": "2011-08-02"
+        },
+        {
+          "mbid": "9c175231-56c2-35f1-a8f0-6059ad587d59",
+          "title": "Wu‐Tang Forever",
+          "date": "1997-05-26"
+        },
+        {
+          "mbid": "aaad19d5-ec41-4700-bc7f-cb0d5a2d338e",
+          "title": "Wu-Block",
+          "date": "2012"
+        },
+        {
+          "mbid": "b873b4dd-f84a-3d60-989d-6a8f43238c97",
+          "title": "Iron Flag",
+          "date": "2001-12-17"
+        },
+        {
+          "mbid": "b88f6bdc-0bee-3767-b57f-cbf85c28da68",
+          "title": "The W",
+          "date": "2000-11-20"
+        },
+        {
+          "mbid": "be15bf39-b441-491e-86eb-485d6169b093",
+          "title": "Black Samson: The Saga Continues",
+          "date": "2026-11-06"
+        },
+        {
+          "mbid": "d60b14ff-73f9-3bb5-a333-c5aebea1481c",
+          "title": "8 Diagrams",
+          "date": "2007-12-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0febdcf7-4e1f-4661-9493-b40427de2c13"
+      ],
+      "retrievedAt": "2026-12-11T23:49:14.111Z"
+    },
+    "jamle-wyattflores": {
+      "status": "discography-review",
+      "mbid": "4ae67eb7-c01c-4d71-b995-21b093fcb888",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Stillwater",
+      "genreCandidates": [
+        "country",
+        "red dirt"
+      ],
+      "albums": [
+        {
+          "mbid": "a090ac12-f614-450f-8032-9a69d94143e9",
+          "title": "Welcome to the Plains",
+          "date": "2024-10-18"
+        },
+        {
+          "mbid": "f2f72562-26e3-4145-93fc-2f9dee7c7c9f",
+          "title": "Scared of Heights",
+          "date": "2026-07-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2024,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4ae67eb7-c01c-4d71-b995-21b093fcb888"
+      ],
+      "retrievedAt": "2026-12-11T23:49:24.541Z"
+    },
+    "jamle-wyntonmarsalis": {
+      "status": "discography-review",
+      "mbid": "0d74dcc7-5684-4695-830f-a9846aad8ba9",
+      "aliases": [
+        "Marsalis, Wynton",
+        "Skain",
+        "W. Marsalis",
+        "Wynton Marsallis",
+        "ウィントン・マルサリス",
+        "マルサリス"
+      ],
+      "countryCode": "US",
+      "originArea": "New Orleans",
+      "genreCandidates": [
+        "blues",
+        "dixieland",
+        "hard bop",
+        "jazz",
+        "modern classical",
+        "post-bop",
+        "swing",
+        "third stream"
+      ],
+      "albums": [
+        {
+          "mbid": "014488f8-9cc3-3c69-934f-190f6ce32b96",
+          "title": "Sweet Release & Ghost Story",
+          "date": "1999-08-10"
+        },
+        {
+          "mbid": "01c23393-72a4-3083-98a3-0303c1901dbb",
+          "title": "Baroque Music for Trumpets",
+          "date": "1984"
+        },
+        {
+          "mbid": "02468c35-d252-3184-b5cb-c04010eec468",
+          "title": "Hot House Flowers",
+          "date": "1984"
+        },
+        {
+          "mbid": "0316dbe4-da6c-4d22-873f-75c87671798a",
+          "title": "Christmas Jazz Jam",
+          "date": "2009"
+        },
+        {
+          "mbid": "052ef8a9-55c1-4814-a619-c9ff3d451be2",
+          "title": "Jody",
+          "date": "1999"
+        },
+        {
+          "mbid": "0565b79b-7dd1-31ac-831c-681c9e661881",
+          "title": "Standard Time, Volume 5: The Midnight Blues",
+          "date": "1998-04-28"
+        },
+        {
+          "mbid": "0b68f425-b39b-45c2-a1fd-9040df1686f7",
+          "title": "The Ever Fonky Lowdown",
+          "date": "2020-08-21"
+        },
+        {
+          "mbid": "0bf7d375-b4b4-4787-a041-1fc6e8ba971a",
+          "title": "Big Band Holidays",
+          "date": "2015"
+        },
+        {
+          "mbid": "0c8bb733-e008-374c-aa87-eb150ac8e7ce",
+          "title": "Crescent City Christmas Card",
+          "date": "1989-10-03"
+        },
+        {
+          "mbid": "0f27aa8f-53eb-4d0e-a806-dc4e7ed6aed6",
+          "title": "The Jazz Masters - 100 Años De Swing",
+          "date": "1996"
+        },
+        {
+          "mbid": "126a238a-ca62-4fc9-add7-509113747056",
+          "title": "American Tapestry",
+          "date": "2026-02-13"
+        },
+        {
+          "mbid": "14fbe514-d2c9-38fc-8725-47b405489b8a",
+          "title": "All Rise",
+          "date": "2002"
+        },
+        {
+          "mbid": "1bbba97a-e548-3aa5-b109-e6cc8d2195a6",
+          "title": "Reeltime",
+          "date": "1999"
+        },
+        {
+          "mbid": "1d780fcc-e5f6-49da-b7fe-4c0115d259db",
+          "title": "Together Again: Live in Concert",
+          "date": "2013"
+        },
+        {
+          "mbid": "1df657b5-4f4e-4319-9f69-c9bcffc12b82",
+          "title": "Freedom, Justice, and Hope",
+          "date": null
+        },
+        {
+          "mbid": "2aa0d7ac-248a-44c2-83d3-08f0ea35a93a",
+          "title": "Congo Square",
+          "date": "2008"
+        },
+        {
+          "mbid": "2d357973-1e60-3590-af0f-cbe323e83b99",
+          "title": "Gypsy",
+          "date": "1993"
+        },
+        {
+          "mbid": "310758c7-4c87-488f-9359-037ed4c9f187",
+          "title": "Jazz for Kids",
+          "date": "2019-10-18"
+        },
+        {
+          "mbid": "39ffcf6f-986c-4200-b11a-f5e8a9bea529",
+          "title": "The Abyssinian Mass",
+          "date": "2016-03-18"
+        },
+        {
+          "mbid": "3a690138-6d02-339b-9eda-cee75394b73e",
+          "title": "The Majesty of the Blues",
+          "date": "1989"
+        },
+        {
+          "mbid": "40119f37-d199-4bf5-9762-2a2695ce2efc",
+          "title": "Essentially Ellington: The JLCO Recordings, 1999-2025",
+          "date": "2025-04-30"
+        },
+        {
+          "mbid": "453c2503-ebd0-322a-99f7-83b70d98ebf2",
+          "title": "A Fiddler's Tale",
+          "date": "1999"
+        },
+        {
+          "mbid": "455a71e9-919a-3616-81fe-a6125dd17f21",
+          "title": "Standard Time, Volume 6: Mr. Jelly Lord",
+          "date": "1999-09-07"
+        },
+        {
+          "mbid": "4647456c-5a9a-3c30-84ac-6aa5b7f7b8c6",
+          "title": "Jump Start and Jazz",
+          "date": "1997"
+        },
+        {
+          "mbid": "4aa5bb4e-ad14-4550-94e8-d3d26776a909",
+          "title": "Blues Symphony",
+          "date": "2021-05-21"
+        },
+        {
+          "mbid": "50978b16-4f40-42f0-8ae8-b87ea235bcd2",
+          "title": "Vitoria Suite",
+          "date": "2010-07-23"
+        },
+        {
+          "mbid": "522f7dec-9e74-4423-a051-072c114e3c55",
+          "title": "Rock Chalk Suite",
+          "date": "2020-03-20"
+        },
+        {
+          "mbid": "61163c1f-74b7-42c1-aef3-e0f392d3313a",
+          "title": "Essentially Ellington 2026",
+          "date": "2025-09-29"
+        },
+        {
+          "mbid": "627035a2-fd2b-35f2-a577-141f049a4fa5",
+          "title": "The London Concert",
+          "date": "1994"
+        },
+        {
+          "mbid": "62a5bc6a-035a-3340-aa55-6c29f4822e7b",
+          "title": "From the Plantation to the Penitentiary",
+          "date": "2007-03-06"
+        },
+        {
+          "mbid": "68fdb4b7-821e-3267-a3e8-5a5bcb8a6a84",
+          "title": "Joe Cool's Blues",
+          "date": "1995"
+        },
+        {
+          "mbid": "6f97e5a6-dfd0-33ef-94e5-8c8410860bac",
+          "title": "Take the A Train",
+          "date": "2007"
+        },
+        {
+          "mbid": "709f774c-56e1-477f-a589-951b00113e99",
+          "title": "Swing Symphony",
+          "date": "2019-07-01"
+        },
+        {
+          "mbid": "71418322-4326-33c8-a52b-98afc61bc5a9",
+          "title": "He and She",
+          "date": "2009-03-24"
+        },
+        {
+          "mbid": "71dae516-ab50-3891-bb28-a81d8a83988c",
+          "title": "Standard Time, Vol. 3: The Resolution of Romance",
+          "date": "1990-05-15"
+        },
+        {
+          "mbid": "73944f00-0258-3bf0-8b20-b6c12511c820",
+          "title": "At the Octoroon Balls",
+          "date": "1999-06-15"
+        },
+        {
+          "mbid": "73dd5450-75bc-34db-a04c-c6581497ee91",
+          "title": "In Gabriel’s Garden",
+          "date": "1996-05-14"
+        },
+        {
+          "mbid": "7741930a-65a8-44a6-aff6-5226a97b8fb1",
+          "title": "Violin Concerto / Fiddle Dance Suite",
+          "date": "2019-06-21"
+        },
+        {
+          "mbid": "79f1e8e2-ccfe-42be-96e2-22b284cb1413",
+          "title": "Plays the Music of Duke Ellington",
+          "date": "2004"
+        },
+        {
+          "mbid": "7bb4ca19-6d8f-47c5-bcdf-6c7a2b12b9de",
+          "title": "The Democracy! Suite",
+          "date": "2021-01-15"
+        },
+        {
+          "mbid": "7d3ef530-9a4d-4413-a7f3-5a52fae2fff2",
+          "title": "A Swingin’ Sesame Street Celebration",
+          "date": "2020-10-30"
+        },
+        {
+          "mbid": "7fac7d5d-e911-49f6-9d70-f5f4869efba3",
+          "title": "Big Band Holidays III",
+          "date": "2023-12-08"
+        },
+        {
+          "mbid": "8441968a-d224-45aa-8899-f7a9dab53d12",
+          "title": "Stravinsky: The Soldier's Tale / Marsalis: Meeelaan",
+          "date": "2007-08-20"
+        },
+        {
+          "mbid": "85092f5e-3cd2-3ad1-b856-bbd76651bcba",
+          "title": "J Mood",
+          "date": "1986"
+        },
+        {
+          "mbid": "884438c3-021a-4d46-9369-1fd218bfb7d2",
+          "title": "Black, Brown and Beige",
+          "date": "2020-03-06"
+        },
+        {
+          "mbid": "891a03b3-4f56-3056-afda-ee15d0febb30",
+          "title": "Resolution to Swing",
+          "date": "1993"
+        },
+        {
+          "mbid": "8a9e7303-75bf-3efa-bc01-1168b277d53a",
+          "title": "Wynton",
+          "date": "1999"
+        },
+        {
+          "mbid": "8ae1b4df-2cca-3639-afe6-9862d03af6da",
+          "title": "Think of One",
+          "date": "1983"
+        },
+        {
+          "mbid": "8e189c8c-3265-3184-a7c6-387d69855a75",
+          "title": "Baroque Duet",
+          "date": "1992"
+        },
+        {
+          "mbid": "91fb509b-7b2a-354c-8922-6776bf9c37cd",
+          "title": "A Love Supreme",
+          "date": "2005-01-11"
+        },
+        {
+          "mbid": "99825a26-be43-3ebe-a257-4d41b3e23053",
+          "title": "In Full Swing",
+          "date": "2003-01-14"
+        },
+        {
+          "mbid": "9a32e6b8-19ad-4c73-9d27-c2795d414dab",
+          "title": "The Fifties: A Prism",
+          "date": "2020-05-01"
+        },
+        {
+          "mbid": "a0fbee01-9c45-4335-9f84-fc664feaf128",
+          "title": "The Spiritual Side of Wynton Marsalis",
+          "date": "2013-10-22"
+        },
+        {
+          "mbid": "a2c5e257-c60c-323e-a145-853c7ec73bae",
+          "title": "Trumpet Concertos",
+          "date": "1983"
+        },
+        {
+          "mbid": "b149bea6-c63a-4198-9778-747210937450",
+          "title": "The Shanghai Suite",
+          "date": null
+        },
+        {
+          "mbid": "b4171fae-8178-4b39-8d9e-90f57d668ebb",
+          "title": "The Wonderful Word of Louis Armstrong",
+          "date": "2026-04-24"
+        },
+        {
+          "mbid": "b5dfd3b1-2c14-36f9-82c1-66e7e7441665",
+          "title": "Black Codes (From the Underground)",
+          "date": "1985"
+        },
+        {
+          "mbid": "b794790b-1aa6-3b59-be8c-4cdb20513cb9",
+          "title": "Wynton Marsalis",
+          "date": "1982"
+        },
+        {
+          "mbid": "b84fd8d4-00ae-49f3-a6c7-1cb15546efa4",
+          "title": "Symphony no. 4 \"The Jungle\"",
+          "date": "2023-05-26"
+        },
+        {
+          "mbid": "baff26ba-7308-466c-b0c7-b10c61839b31",
+          "title": "Carnaval",
+          "date": "1987-03-17"
+        },
+        {
+          "mbid": "c0d3fd00-5ff9-4cd8-bf04-d174bec2eed8",
+          "title": "Let Freedom Swing",
+          "date": "2026-03-27"
+        },
+        {
+          "mbid": "c4472c57-9664-34f5-b02a-bd16e3517b44",
+          "title": "Big Train",
+          "date": "1999-07-13"
+        },
+        {
+          "mbid": "cabc83b8-0839-4d85-acb6-aedf75d3a077",
+          "title": "Blakey's Theme",
+          "date": "2001-03-12"
+        },
+        {
+          "mbid": "cc6d7611-b9dc-47a2-809d-d099fe09793b",
+          "title": "Symphony No.4",
+          "date": "2023-05-26"
+        },
+        {
+          "mbid": "cccd5404-33fd-408c-87d1-cc38297f2e82",
+          "title": "Blues Symphony",
+          "date": "2025-02-27"
+        },
+        {
+          "mbid": "d0721220-4a1a-4ad4-ae1c-bb84f9f02361",
+          "title": "On the Twentieth Century",
+          "date": "1993"
+        },
+        {
+          "mbid": "d46d4015-ab6c-3b37-9429-8e0da5df1848",
+          "title": "Thick in the South: Soul Gestures In Southern Blue, Volume 1",
+          "date": "1991-07-30"
+        },
+        {
+          "mbid": "da2e2839-bce3-3bf0-b7b9-79cddfb83730",
+          "title": "Uptown Ruler: Soul Gestures in Southern Blue, Volume 2",
+          "date": "1991-07-30"
+        },
+        {
+          "mbid": "de23205d-b558-415c-b4be-38b66d1aaa8a",
+          "title": "Listen to the Storyteller: A Trio of Musical Tales from Around the World",
+          "date": "1999-09-07"
+        },
+        {
+          "mbid": "de9bc2ca-3285-345a-a919-eea72815aa0a",
+          "title": "Blood on the Fields",
+          "date": "1997-06-17"
+        },
+        {
+          "mbid": "e48ab710-5126-3b24-85aa-370e4df0bd19",
+          "title": "Levee Low Moan: Soul Gestures in Southern Blue, Volume 3",
+          "date": "1991-07-30"
+        },
+        {
+          "mbid": "e5749e3b-5306-4538-bbdc-60d70d2b5910",
+          "title": "The All American Hero",
+          "date": "1985"
+        },
+        {
+          "mbid": "e87eeb53-1134-41f7-a525-aed2f2844f31",
+          "title": "Wynton Marsalis Plays Handel, Purcell, Torelli, Fasch, and Molter",
+          "date": null
+        },
+        {
+          "mbid": "ea0a4098-0454-4f5f-ac04-d4fe1466fcf4",
+          "title": "The Music of America",
+          "date": "2012-01-24"
+        },
+        {
+          "mbid": "eb4023cd-d25b-33e0-a8cc-bb1cd5d0714c",
+          "title": "Standard Time, Volume 4: Marsalis Plays Monk",
+          "date": "1999-05-18"
+        },
+        {
+          "mbid": "ee5f3bb0-e1ec-3055-8108-d6b87a1f8384",
+          "title": "Trumpet Concertos",
+          "date": "2001"
+        },
+        {
+          "mbid": "efcc12a9-3e6a-4d6b-92ac-ce37d829d5ba",
+          "title": "Inferno",
+          "date": "2020-01-17"
+        },
+        {
+          "mbid": "f0d86148-2613-4adc-9619-13fefefa3b72",
+          "title": "Plays Louis Armstrong's - Hot Fives - Hot Sevens",
+          "date": "2023-08-04"
+        },
+        {
+          "mbid": "f2427193-b934-38e4-9dda-a04046632950",
+          "title": "Marsalis Standard Time, Vol. 1",
+          "date": "1987-07-07"
+        },
+        {
+          "mbid": "f3ae9145-8a22-3d68-bf04-6c54b911a1ad",
+          "title": "Standard Time, Volume 2: Intimacy Calling",
+          "date": "1991-03-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 80,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0d74dcc7-5684-4695-830f-a9846aad8ba9"
+      ],
+      "retrievedAt": "2026-12-11T23:49:44.633Z"
+    },
+    "jamle-xxxtentacion": {
+      "status": "discography-review",
+      "mbid": "61af87f4-16ee-4431-8504-cc06187079fb",
+      "aliases": [
+        "Jah",
+        "Jahseh Dwayne Ricardo Onfroy",
+        "MAKE OUT HILL",
+        "Triple X",
+        "X",
+        "XXX",
+        "XXXテンタシオン",
+        "Yung Dagger Dick",
+        "fuckjahseh",
+        "heroinfather",
+        "lildickgirl666",
+        "ジャセー・ドウェイン・リカルド・オンフロイ"
+      ],
+      "countryCode": "US",
+      "originArea": "Plantation",
+      "genreCandidates": [
+        "alternative rock",
+        "cloud rap",
+        "electronic",
+        "emo",
+        "emo rap",
+        "hip hop",
+        "horrorcore",
+        "indie rock",
+        "metal",
+        "nu metal",
+        "rock",
+        "trap",
+        "trap metal"
+      ],
+      "albums": [
+        {
+          "mbid": "311ae629-ee9e-443e-9c38-d7a5c97679d5",
+          "title": "?",
+          "date": "2018-03-16"
+        },
+        {
+          "mbid": "4609ccc4-45e4-49b9-9a1e-a98962a5a923",
+          "title": "17",
+          "date": "2017-08-25"
+        },
+        {
+          "mbid": "4ae116e7-24bb-4ce8-84fc-d7a23be25f4b",
+          "title": "Bad Vibes Forever",
+          "date": "2019-12-06"
+        },
+        {
+          "mbid": "7bc37d64-765c-4bd9-bc0a-cd568efd98bd",
+          "title": "SKINS",
+          "date": "2018-12-06"
+        },
+        {
+          "mbid": "d442918a-f13d-4757-a1c5-f86900d0ddf1",
+          "title": "/r/XXXTENTACION PRESENTS: XXXTRA RARE TRACKS, VOLUME ONE",
+          "date": "2017-07-04"
+        },
+        {
+          "mbid": "fb6108b8-c70d-4490-b3bd-890808dd8547",
+          "title": "XXXTENTACION Presents: Members Only, Vol. 4",
+          "date": "2019-01-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/61af87f4-16ee-4431-8504-cc06187079fb"
+      ],
+      "retrievedAt": "2026-12-11T23:49:54.380Z"
+    },
+    "jamle-yellowcard": {
+      "status": "discography-review",
+      "mbid": "3630fff3-52fc-4e97-ab01-d68fd88e4135",
+      "aliases": [
+        "Yellow Card"
+      ],
+      "countryCode": "US",
+      "originArea": "Jacksonville",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "melodic hardcore",
+        "pop punk",
+        "punk",
+        "punk rock",
+        "rock",
+        "skate punk"
+      ],
+      "albums": [
+        {
+          "mbid": "151e5f6e-98b8-3c29-8530-f7624a10e2e1",
+          "title": "Midget Tossing",
+          "date": "1997-04-01"
+        },
+        {
+          "mbid": "44df6977-48ec-3a91-aa3b-62eb282be39e",
+          "title": "Lights and Sounds",
+          "date": "2006-01-18"
+        },
+        {
+          "mbid": "4b06049d-fd55-4f84-9f4b-5c9203f08ca0",
+          "title": "Southern Air",
+          "date": "2012-08-14"
+        },
+        {
+          "mbid": "53cabc71-181e-4c94-b297-ae3770612059",
+          "title": "Lift a Sail",
+          "date": "2014-10-07"
+        },
+        {
+          "mbid": "6168bff2-634d-37c1-b23f-3d19a42f7713",
+          "title": "One for the Kids",
+          "date": "2001-04-03"
+        },
+        {
+          "mbid": "7a78cfc6-076b-37d9-8221-8782650e55d9",
+          "title": "Ocean Avenue",
+          "date": "2003-07-10"
+        },
+        {
+          "mbid": "7e3f23cb-522d-41dd-958c-8e6a8373c2ee",
+          "title": "When You’re Through Thinking, Say Yes",
+          "date": "2011-03-22"
+        },
+        {
+          "mbid": "8eb6bf8e-c467-3288-b73c-bbd2ac018d1c",
+          "title": "Where We Stand",
+          "date": "1999"
+        },
+        {
+          "mbid": "8f4bd506-dc59-4699-9c44-f958d6414e31",
+          "title": "Yellowcard",
+          "date": "2016-09-30"
+        },
+        {
+          "mbid": "9ac3254d-1013-316d-a316-5a4d1a4886f9",
+          "title": "Paper Walls",
+          "date": "2007-07-16"
+        },
+        {
+          "mbid": "df68c3be-19f9-498d-bd0f-a7a3f9c2d09b",
+          "title": "Better Days",
+          "date": "2025-10-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3630fff3-52fc-4e97-ab01-d68fd88e4135"
+      ],
+      "retrievedAt": "2026-12-11T23:50:00.073Z"
+    },
+    "jamle-yes": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c1d4f2ba-cf39-460c-9528-6b827d3417a1",
+          "name": "Yes",
+          "score": 100,
+          "disambiguation": "British progressive rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "4d4f2317-d0d9-4b8a-8d6f-a8562ef31f01",
+          "name": "Yes*",
+          "score": 64,
+          "disambiguation": "Montreal rapper, formerly known as Yes McCan",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-yoyoma": {
+      "status": "discography-review",
+      "mbid": "62fe877d-b7a5-43e8-952e-2610d7614bff",
+      "aliases": [
+        "Mǎ Yǒuyǒu",
+        "Yo Yo Ma",
+        "Yo-Yo Ma",
+        "YoYo Ma",
+        "Yoyoma",
+        "マ",
+        "ヨーヨー・マ",
+        "馬友友",
+        "马友友"
+      ],
+      "countryCode": "FR",
+      "originArea": "Paris",
+      "genreCandidates": [
+        "classical"
+      ],
+      "albums": [
+        {
+          "mbid": "01e23da3-2cba-3a44-b7fc-3f8d4a3f2056",
+          "title": "The 6 Unaccompanied Cello Suites",
+          "date": "1985"
+        },
+        {
+          "mbid": "02e10e41-465d-4311-bc3a-e8c1146b16ce",
+          "title": "Brahms - Double Concerto / Berg - Chamber Concerto",
+          "date": "1990"
+        },
+        {
+          "mbid": "058e0ab4-ded8-452b-a1a2-223b047dab51",
+          "title": "Enchantment",
+          "date": "2004-12-29"
+        },
+        {
+          "mbid": "0665491d-680c-32a8-9d3b-785079622b85",
+          "title": "Quintets",
+          "date": "1993"
+        },
+        {
+          "mbid": "0ae21eb5-ac2c-374d-a489-95eb95332edc",
+          "title": "Trio, op. 67 / Sonata for Cello and Piano",
+          "date": "1988"
+        },
+        {
+          "mbid": "0b071963-d16a-313f-84d1-24431d7165fa",
+          "title": "Soul of the Tango: The Music of Astor Piazzolla",
+          "date": "1997-10-02"
+        },
+        {
+          "mbid": "0e5a0ecb-6f07-47b2-9f5e-7acf20defc12",
+          "title": "Sextets opp. 18 & 36",
+          "date": "1992"
+        },
+        {
+          "mbid": "0ff097e6-d53c-4cbd-a3e1-e18e0a163727",
+          "title": "Anything Goes: Stéphane Grappelli & Yo‐Yo Ma play (mostly) Cole Porter",
+          "date": "1989"
+        },
+        {
+          "mbid": "11211fdc-f334-4f87-9347-2fdca6780585",
+          "title": "Piano Trio, opp. 49 & 66",
+          "date": "2010-03-19"
+        },
+        {
+          "mbid": "114441de-95d0-30c8-a4c9-86d9f07c98ae",
+          "title": "Concertos From the New World",
+          "date": "1995-12-05"
+        },
+        {
+          "mbid": "12086ecd-9771-4d13-8882-76d0b58a3d3f",
+          "title": "Carnaval des animaux / Variations sur un theme de Beethoven / Polonaise",
+          "date": "1990"
+        },
+        {
+          "mbid": "133724fe-9bf8-4e2f-ba1f-99b04c5055e2",
+          "title": "Elgar: Cello Concerto, op. 85 / Walton: Cello Concerto",
+          "date": "1985"
+        },
+        {
+          "mbid": "16c40109-806a-3c80-a54f-9bd27e289879",
+          "title": "Japanese Melodies",
+          "date": "1985-06-25"
+        },
+        {
+          "mbid": "16efefaf-3adf-33f3-9952-aae7bd428610",
+          "title": "Suite for Cello & Jazz Piano Trio",
+          "date": "1994"
+        },
+        {
+          "mbid": "17d55694-059a-38f8-92ed-4faf87afc2dd",
+          "title": "\"Trout\" Quintet / \"Arpeggione\" Sonata",
+          "date": "1996-01-23"
+        },
+        {
+          "mbid": "199454f5-2492-4a19-9cd1-8808deca82c1",
+          "title": "Sonatas for Cello and Piano",
+          "date": "1985"
+        },
+        {
+          "mbid": "1ad3095a-09b1-3b02-9593-92e0f93b283c",
+          "title": "Hush",
+          "date": "1991-08-28"
+        },
+        {
+          "mbid": "23e63214-7899-32cc-b9db-3c4af5b0c15d",
+          "title": "Sonata for Cello & Piano",
+          "date": "1989"
+        },
+        {
+          "mbid": "2428d2ab-1731-4c8e-adb1-7afc439490e6",
+          "title": "The Goat Rodeo Sessions",
+          "date": "2011-10-01"
+        },
+        {
+          "mbid": "3678c6fd-33d9-3ecc-9795-7a2d72fe3874",
+          "title": "Appalachian Journey",
+          "date": "2000-03-21"
+        },
+        {
+          "mbid": "3825ae3d-e3ad-3a44-86b1-43c0b3345991",
+          "title": "Sonatas for Cello and Piano, opp. 38, 99 and 108",
+          "date": "1992-10-06"
+        },
+        {
+          "mbid": "3b7d9576-a5e5-3311-ac04-e34e072a48a4",
+          "title": "Schubert: Quartet No. 15, D. 887 / Mozart: Adagio & Fugue, K. 546",
+          "date": "1987"
+        },
+        {
+          "mbid": "41b218b0-9dc8-30da-82e2-2b8554d07bfe",
+          "title": "Beethoven: Triple Concerto, Egmont, Coriolan, Fidelio",
+          "date": "1980"
+        },
+        {
+          "mbid": "41ef638e-86d6-3a22-ba30-a8dd46f74c39",
+          "title": "Songs of Joy & Peace",
+          "date": "2008-10-14"
+        },
+        {
+          "mbid": "4296742f-bac7-4a94-a432-dd6677097c5a",
+          "title": "Cello Suites Nos. 2, 3 & 4",
+          "date": "2005"
+        },
+        {
+          "mbid": "457774b9-4850-48e8-afd7-64eaf45a7022",
+          "title": "Sonatas Nos. 1 & 2",
+          "date": "1982"
+        },
+        {
+          "mbid": "4868b652-75dc-49cc-8b1e-7c140b335600",
+          "title": "From Ordinary Things",
+          "date": "1997-02-25"
+        },
+        {
+          "mbid": "4a16c575-a0a4-34ac-8cf4-83ab2b50375a",
+          "title": "Strauss: Don Quixote / Schoenberg: Concerto",
+          "date": "1985"
+        },
+        {
+          "mbid": "4c0468c9-6200-3b4a-8b99-fe113c0c8054",
+          "title": "The Piano Quartets",
+          "date": "1982"
+        },
+        {
+          "mbid": "4c21037d-f7f7-44d4-937d-ccb2bff41519",
+          "title": "The Unaccompanied Cello Suites no. 1 & no. 2",
+          "date": "1984"
+        },
+        {
+          "mbid": "4d48e5cd-35b2-3aeb-8001-fa0cb3037797",
+          "title": "Piano Quartet / Romantic Pieces / Sonatina",
+          "date": "2000"
+        },
+        {
+          "mbid": "4de60502-8527-32e8-a1d8-d265bc39e844",
+          "title": "Phantasmagoria",
+          "date": "2000"
+        },
+        {
+          "mbid": "4f47efd7-630d-4d7d-8a28-86db7cad59f4",
+          "title": "Symphony No.5 / Variations on a Rococo Theme for Cello and Orchestra",
+          "date": "2001"
+        },
+        {
+          "mbid": "51ba2391-e70c-37d7-9d60-7440f0ddbe4c",
+          "title": "Cello Sonatas Nos. 3, 5",
+          "date": "1987"
+        },
+        {
+          "mbid": "536b2b12-0325-473a-a846-e46b3c4cb58f",
+          "title": "Klavierkonzert / Tripelkonzert",
+          "date": "1991-09-30"
+        },
+        {
+          "mbid": "55abff2e-2a10-33f0-b7c0-52019c0d9920",
+          "title": "Carnival of the Animals / Organ Symphony",
+          "date": "1991"
+        },
+        {
+          "mbid": "60dd7198-8d8d-363d-aba5-b729bb95d5e2",
+          "title": "The Concertos",
+          "date": "1997"
+        },
+        {
+          "mbid": "61d49a14-af98-4bdd-8a71-b97cae0b83e9",
+          "title": "Yo-Yo Ma Premieres Cello Concertos",
+          "date": "1996"
+        },
+        {
+          "mbid": "66f6cb26-e8ec-4ea2-8fac-e1eb8be45d08",
+          "title": "The Unaccompanied Cello Suites no. 3 & no. 6",
+          "date": "1984"
+        },
+        {
+          "mbid": "67473585-30de-4379-9621-8b35cf12c5e1",
+          "title": "Concerti Per Violoncello",
+          "date": "2002"
+        },
+        {
+          "mbid": "6a378738-6845-4636-9914-367328896820",
+          "title": "Cello Concertos in C major and D major",
+          "date": "1993"
+        },
+        {
+          "mbid": "6f22186c-ad69-3785-a553-d30bf5e8024e",
+          "title": "Fire Water Paper: A Vietnam Oratorio",
+          "date": "1996-03-19"
+        },
+        {
+          "mbid": "6f6178e5-97d4-3626-8897-c24dbcdbf780",
+          "title": "Obrigado Brazil",
+          "date": "2003-07-29"
+        },
+        {
+          "mbid": "72348748-d8ef-46c4-b3b1-47762ded6444",
+          "title": "Sonatas for Viola da Gamba & Harpsichord",
+          "date": "1983"
+        },
+        {
+          "mbid": "7329fcbb-1255-39bb-8a55-bd8e46a1f024",
+          "title": "Piano Trios",
+          "date": "1988"
+        },
+        {
+          "mbid": "74342b19-358b-3eba-842e-3f86d3e6bfac",
+          "title": "Cello Suites nos. 1, 5 & 6",
+          "date": "2002-08-27"
+        },
+        {
+          "mbid": "74734677-cab6-385b-ba7c-2b79fd25857e",
+          "title": "Adagio & Fugue, KV 546 / Divertimento, KV 563",
+          "date": "2001-02-26"
+        },
+        {
+          "mbid": "7532091e-b96c-38fb-86cb-ef0c285feec5",
+          "title": "Yo-Yo Ma Plays Bach",
+          "date": "2001"
+        },
+        {
+          "mbid": "77bc3c1f-32db-39e5-8bbb-0a9f8fb42d90",
+          "title": "Simply Baroque",
+          "date": "1999-02-09"
+        },
+        {
+          "mbid": "7c164f93-ee23-4e21-bd90-281e031a8768",
+          "title": "Concertos",
+          "date": "2002-06-11"
+        },
+        {
+          "mbid": "80e9d43d-747d-3142-9e06-60f4147474f4",
+          "title": "Appalachia Waltz",
+          "date": "1996-09-24"
+        },
+        {
+          "mbid": "829472f3-6a20-30ad-9300-975db533f8cd",
+          "title": "The Protecting Veil / Wake Up... And Die",
+          "date": "1998"
+        },
+        {
+          "mbid": "833c4308-212c-4159-be7f-a11911f5e88c",
+          "title": "Don Quixote / Sonata for Cello and Piano",
+          "date": "2005"
+        },
+        {
+          "mbid": "874549e3-708e-426d-b5c1-0064f303c8d5",
+          "title": "Tripelkonzert / Ouvertüren: Egmont / Coriolan / Fidelio",
+          "date": "1985-05-06"
+        },
+        {
+          "mbid": "8854ec28-a882-3864-ad44-90d3dfa56883",
+          "title": "Quintet, op. 163, D. 956",
+          "date": "1985-01"
+        },
+        {
+          "mbid": "8b14db0f-5435-3aa6-a9e2-cb8a1f8ddf7b",
+          "title": "Cello Sonatas",
+          "date": "1991-12-05"
+        },
+        {
+          "mbid": "904f500b-0e4b-3e76-b0c2-4173f39dd115",
+          "title": "Silk Road Journeys: Beyond the Horizon",
+          "date": "2004-12-29"
+        },
+        {
+          "mbid": "98ad1a56-00cd-48b4-a4c4-8bda7d69b048",
+          "title": "Piano Concerto no. 2 / Cello Sonata, op. 78",
+          "date": "1999"
+        },
+        {
+          "mbid": "992e7fc9-2434-476f-a01c-5e52b83be352",
+          "title": "Beethoven Folk Songs",
+          "date": "2008-03-12"
+        },
+        {
+          "mbid": "9b4825d5-1254-3402-95b8-583baef44627",
+          "title": "Piano Quartets, opp. 15 & 45",
+          "date": "1992"
+        },
+        {
+          "mbid": "9e25335a-347b-4a19-b4fd-618b0a124f05",
+          "title": "Music for Strings and Piano Left Hand",
+          "date": "1998-05-19"
+        },
+        {
+          "mbid": "9e284446-cc8f-3ef0-94e2-0c2cb71f4e40",
+          "title": "Kreisler - Paganini",
+          "date": "1982"
+        },
+        {
+          "mbid": "a08074b8-a502-48ef-9400-c944f3764c51",
+          "title": "Boccherini: Concerto For Violoncello & Orchestra / J.C. Bach: Symphony Concertante / Grand Overture",
+          "date": "1987-08-18"
+        },
+        {
+          "mbid": "a0be00a4-54ab-47bd-a2b4-d15f4701fb72",
+          "title": "Piano Quartets",
+          "date": "1994-06-14"
+        },
+        {
+          "mbid": "a180ea68-bdb6-4cbc-bf69-e175399e9246",
+          "title": "Tripelkonzert / Overtüren: Leonore III / Die Ruinen von Athen",
+          "date": "1995"
+        },
+        {
+          "mbid": "aa558410-62e7-3e37-8b5e-e68838e08e8a",
+          "title": "The Piano Quartets",
+          "date": "2004-02-24"
+        },
+        {
+          "mbid": "ada79692-7485-4d15-ac9a-0bba1b2fe21c",
+          "title": "The Unaccompanied Cello Suites no. 4 & no. 5",
+          "date": "1984"
+        },
+        {
+          "mbid": "b067f9f3-9a52-3e0c-99df-fa052c3478f7",
+          "title": "Cello Concerto No. 1 / Piano Concerto No. 2 / Violin Concerto No. 3",
+          "date": "1995"
+        },
+        {
+          "mbid": "b19a3860-706d-401e-8873-5e57b3f3fb74",
+          "title": "新·丝路传奇",
+          "date": "2005"
+        },
+        {
+          "mbid": "b2010ec6-0269-3b4e-8721-0a6d24388a20",
+          "title": "Vivaldi’s Cello",
+          "date": "2004-03-30"
+        },
+        {
+          "mbid": "b298a7ae-7485-3d1a-aac5-443bec9bb9c6",
+          "title": "Barber: Cello Concerto / Britten: Symphony for Cello and Orchestra",
+          "date": "1989"
+        },
+        {
+          "mbid": "b6889aa0-6bb1-3a6f-8c14-537803aa8306",
+          "title": "Made in America",
+          "date": "1993-08-10"
+        },
+        {
+          "mbid": "b84f0d91-e7a6-420f-94ed-03ed265d002f",
+          "title": "Cello Concertos",
+          "date": "1983-08-16"
+        },
+        {
+          "mbid": "bbefd88a-dc67-4e82-a526-b4e658af9ae8",
+          "title": "Cello Concertos / Rococo Variations",
+          "date": "2010"
+        },
+        {
+          "mbid": "be519594-a435-4572-8e25-71f8bc550a0a",
+          "title": "Paris: La Belle Époque",
+          "date": "2003-03-11"
+        },
+        {
+          "mbid": "bf38bacd-726e-3684-991e-828e5977895e",
+          "title": "Cello Concerto / Dumky Trio",
+          "date": "2002-05-07"
+        },
+        {
+          "mbid": "c756fe19-b1d0-3883-bd32-cf0bf471dd86",
+          "title": "New Impossibilities",
+          "date": "2007-06-02"
+        },
+        {
+          "mbid": "c8151e5d-9868-3c4b-acfd-aba69eb01f12",
+          "title": "The New York Album",
+          "date": "1994-09-20"
+        },
+        {
+          "mbid": "c9809882-cd92-32a8-b292-5808573198e1",
+          "title": "Divertimento K.563 in E-flat major",
+          "date": "1985"
+        },
+        {
+          "mbid": "cfdb2054-88b6-356a-a0e1-f10753a93975",
+          "title": "Yo-Yo Ma Plays the Music of John Williams",
+          "date": "2002-02-19"
+        },
+        {
+          "mbid": "d069a640-836f-3203-ab13-5751a4aa8fcd",
+          "title": "Double Concerto / Piano Quartet, op. 60",
+          "date": "1988"
+        },
+        {
+          "mbid": "d2843098-3ffc-47eb-b42f-069123554281",
+          "title": "Sonata no. 4, op. 102, no. 1",
+          "date": "1986"
+        },
+        {
+          "mbid": "d3d8dcd7-f889-3d75-b85f-7ddbc099405a",
+          "title": "Trios for Piano, Clarinet, Cello",
+          "date": "2004-07-27"
+        },
+        {
+          "mbid": "d4446081-8d70-48a1-9f03-5d02e3b55ba7",
+          "title": "Yo-Yo Ma plays Shostakovich",
+          "date": "2005"
+        },
+        {
+          "mbid": "d5be773f-2754-3643-abf6-48487b23fe83",
+          "title": "King Gesar",
+          "date": "1996-10-01"
+        },
+        {
+          "mbid": "d79c0227-aa20-3621-8cc6-7bbc9f343453",
+          "title": "Yo-Yo Ma Plays Ennio Morricone",
+          "date": "2004-09-28"
+        },
+        {
+          "mbid": "d85d3d94-bc98-4b48-bbd4-f38967c17fa6",
+          "title": "Serenade no. 10, K. 361 / Sonata for Bassoon & Cello, K. 292",
+          "date": "1991-01-07"
+        },
+        {
+          "mbid": "d95ca0d1-69e0-4b69-be6c-04f7cd8dc5cd",
+          "title": "Yo-Yo Ma Plays Schubert",
+          "date": "2003"
+        },
+        {
+          "mbid": "d9bc38e2-e959-4ae4-a12b-8eb81dff1c91",
+          "title": "Chilling Cello",
+          "date": "2010"
+        },
+        {
+          "mbid": "dd32a391-3e06-344a-9f11-fb146efdb078",
+          "title": "Silk Road Journeys: When Strangers Meet",
+          "date": "2001"
+        },
+        {
+          "mbid": "e1da004c-f859-3931-b57f-65347aad1e6c",
+          "title": "Verklärte Nacht, op. 4 / Trio, op. 45",
+          "date": "1993-01-12"
+        },
+        {
+          "mbid": "e2c76b8a-cdd0-325b-a0b7-a3c1aaa25071",
+          "title": "Cello Concerto Op. 104",
+          "date": "1986-09-23"
+        },
+        {
+          "mbid": "e34ec7d5-9f5a-311b-8273-c30d6d0cd0f5",
+          "title": "Polonaise Brillante For Cello & Piano / Cello Sonata / Piano Trio / Polonaise Brillante For Piano",
+          "date": "1994-09-20"
+        },
+        {
+          "mbid": "e654e562-21c0-3c45-b316-2a98705c1edd",
+          "title": "Symphony 1997:Heaven Earth Mankind",
+          "date": "1997-07-05"
+        },
+        {
+          "mbid": "ee3835c7-1b7f-34f9-b56e-bbd04997d038",
+          "title": "Cello Concerto / Fantasiestücke / Adagio & Allegro / 5 Stücke im Volkston",
+          "date": "2004-08-10"
+        },
+        {
+          "mbid": "f00f22f4-2f43-4950-b3f8-40ce196b258e",
+          "title": "New Impossibilities",
+          "date": "2007"
+        },
+        {
+          "mbid": "f26660c1-3a0d-347f-9527-7f93f934907a",
+          "title": "Simply Baroque II",
+          "date": "2000-08-15"
+        },
+        {
+          "mbid": "f51b7574-64b3-3a44-82bb-07cd431531ac",
+          "title": "Prokofiev: Sinfonia Concertante / Tchaikovsky: Variations on a Rococo Theme / Andante Cantabile",
+          "date": "1992-09"
+        },
+        {
+          "mbid": "fb9bd79c-fd37-340f-b675-034d8d85abce",
+          "title": "Don Quixote / Die Liebe der Danae",
+          "date": "1990-01-11"
+        },
+        {
+          "mbid": "fea5aabb-1c3b-4371-8438-a8e96e40d7be",
+          "title": "Traditions and Transformations: Sounds of Silk Road Chicago",
+          "date": "2008-02-12"
+        },
+        {
+          "mbid": "0baf723b-52a9-40d3-aac3-c0c703848657",
+          "title": "Notes for the Future",
+          "date": "2021-09-10"
+        },
+        {
+          "mbid": "0d35cd90-2fef-422e-b7e0-67e26c37c9ce",
+          "title": "Songs of Comfort & Hope",
+          "date": "2020-12-11"
+        },
+        {
+          "mbid": "14396938-4153-498b-930d-64c472a831c8",
+          "title": "Beethoven for Three: Symphony no. 6 “Pastorale” and op. 1, no. 3",
+          "date": "2022-11-11"
+        },
+        {
+          "mbid": "33e470a9-8b3f-4a45-98a0-3a432076e970",
+          "title": "The Piano Trios",
+          "date": "2017-09-15"
+        },
+        {
+          "mbid": "374b1f32-f270-493f-90dc-8fba5eac860c",
+          "title": "Azul",
+          "date": "2017-03-30"
+        },
+        {
+          "mbid": "3da43637-48dd-41da-90b8-e997f7a76e27",
+          "title": "John Williams: A Gathering of Friends",
+          "date": "2022-05-20"
+        },
+        {
+          "mbid": "44b099fb-aa10-459a-a118-2c006cef5657",
+          "title": "The Sound of Yo‐Yo Ma",
+          "date": "2015-08-21"
+        },
+        {
+          "mbid": "49cd2161-8b9c-4186-a071-4c8736f36632",
+          "title": "Bach Trios",
+          "date": "2017-04-07"
+        },
+        {
+          "mbid": "4aba8568-8345-49ad-a20b-f5e693a34517",
+          "title": "Nature at Play: J.S. Bach's Cello Suite No. 1 (Live from the Great Smoky Mountains)",
+          "date": "2023-09-06"
+        },
+        {
+          "mbid": "53fb70fb-502d-4ee7-a54c-cd999b50d5bb",
+          "title": "Schumann Cello Concerto",
+          "date": null
+        },
+        {
+          "mbid": "60279ab3-797b-44cc-8f16-e7b41a8b7f0f",
+          "title": "Songs From the Arc of Life",
+          "date": "2015-09-18"
+        },
+        {
+          "mbid": "6530246b-9638-380d-b4ad-6e263223b13e",
+          "title": "Shostakovich: Cello Concerto No. 1 / Kabalevsky: Cello Concerto No. 1",
+          "date": null
+        },
+        {
+          "mbid": "7e41dfd1-08d8-4243-a934-f70d5d4536fe",
+          "title": "Cello Concerto",
+          "date": "2019-03-08"
+        },
+        {
+          "mbid": "8ad16cb4-b608-4987-b933-1dd934bde430",
+          "title": "Beethoven for Three: Symphony no. 4 and op. 97 “Archduke”",
+          "date": "2024-03-15"
+        },
+        {
+          "mbid": "9b72e302-a388-4f4a-b3f4-ed14577ae8e9",
+          "title": "Our Common Nature",
+          "date": "2025-10-08"
+        },
+        {
+          "mbid": "9e467994-942e-47db-8b77-6dfecc6a5755",
+          "title": "The 6 Unaccompanied Cello Suites",
+          "date": "2023"
+        },
+        {
+          "mbid": "a2ac155a-f422-4a68-95e3-bf0071a69d31",
+          "title": "Merci",
+          "date": "2024-10-25"
+        },
+        {
+          "mbid": "a659da12-a064-4882-bb2a-47b68b0a7323",
+          "title": "Sing Me Home",
+          "date": "2016-04-16"
+        },
+        {
+          "mbid": "a9dbbf01-8bfe-443e-9a30-b20a600c922d",
+          "title": "Not Our First Goat Rodeo",
+          "date": "2020-05-01"
+        },
+        {
+          "mbid": "b6965952-173f-4db1-ade9-7f973d194617",
+          "title": "Shorthand",
+          "date": "2024-08-23"
+        },
+        {
+          "mbid": "b84c1b1e-90f3-44c8-8622-0212bd575e9d",
+          "title": "The Cello Concertos",
+          "date": "2025-04-25"
+        },
+        {
+          "mbid": "be74630d-e579-4bfb-bce2-db310b197e29",
+          "title": "A Playlist Without Borders",
+          "date": "2013-09-23"
+        },
+        {
+          "mbid": "c64f80a1-6608-446b-be57-0ddf02e19c53",
+          "title": "Beethoven for Three: Symphonies nos. 2 and 5",
+          "date": "2022-01-21"
+        },
+        {
+          "mbid": "db384d94-65e8-46d8-9282-3ee2d7d61ef0",
+          "title": "Tan Dun",
+          "date": null
+        },
+        {
+          "mbid": "e22f9600-c71d-43c9-b160-7ab5a1c9a773",
+          "title": "Uneven Sky",
+          "date": "2019-03-15"
+        },
+        {
+          "mbid": "e2b4d441-2a47-4752-9ced-6a53f83e01e1",
+          "title": "Six Evolutions: Bach Cello Suites",
+          "date": "2018-08-17"
+        },
+        {
+          "mbid": "e7e0abdb-4aba-457b-ad8f-97f736a7c72d",
+          "title": "Beethoven for Three: Symphony no. 1 / op. 70, no. 1 “Ghost” / op. 11 “Gassenhauer”",
+          "date": "2025-08-22"
+        },
+        {
+          "mbid": "eefb6957-71b9-4852-8aa4-5e153ee22530",
+          "title": "Strauss",
+          "date": "2022-05-01"
+        },
+        {
+          "mbid": "f4cb4a79-560a-378b-a279-4e795da1dad1",
+          "title": "Unaccompanied Cello Suites No. 1, 3 & 5",
+          "date": null
+        },
+        {
+          "mbid": "fae1af5e-fb80-427d-b86e-75a3a35aa68c",
+          "title": "Beethoven for Three: Symphony no. 3 “Eroica” / Leonore Overture no. 3",
+          "date": "2026-08-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 130,
+      "debutYearCandidate": 1980,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/62fe877d-b7a5-43e8-952e-2610d7614bff"
+      ],
+      "retrievedAt": "2026-12-11T23:50:12.962Z"
+    },
+    "jamle-youngthegiant": {
+      "status": "discography-review",
+      "mbid": "7fe96b15-5608-430e-ad25-77a01353c5d9",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Irvine",
+      "genreCandidates": [
+        "alternative rock",
+        "indie pop",
+        "indie rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0a57ce2e-9c35-4466-8917-9a47fd762210",
+          "title": "Mind Over Matter",
+          "date": "2014-01-21"
+        },
+        {
+          "mbid": "0b904cf1-fdd6-4b77-a461-d08adea79fb8",
+          "title": "American Bollywood",
+          "date": "2022-11-16"
+        },
+        {
+          "mbid": "38b92b79-fc00-4084-8f96-6218f1f322bf",
+          "title": "Victory Garden",
+          "date": "2026-04-24"
+        },
+        {
+          "mbid": "ac1046bb-b0e0-4339-9bee-75d01201991a",
+          "title": "Mirror Master",
+          "date": "2018-10-12"
+        },
+        {
+          "mbid": "d83c538b-fb29-49d4-8f37-f13a7c40dcbb",
+          "title": "Home of the Strange",
+          "date": "2016-08-12"
+        },
+        {
+          "mbid": "e6636bee-0c8d-422f-8926-1b6e4f2591bd",
+          "title": "Young the Giant",
+          "date": "2010-10-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7fe96b15-5608-430e-ad25-77a01353c5d9"
+      ],
+      "retrievedAt": "2026-12-11T23:50:21.707Z"
+    },
+    "jamle-youngthug": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+          "name": "Young Thug",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1a9cc1a5-51f1-4deb-91fe-da866f6cc6ce",
+          "name": "Young Thug",
+          "score": 78,
+          "disambiguation": "French rapper",
+          "country": "FR",
+          "type": "Person"
+        },
+        {
+          "mbid": "ad129e5d-5777-4dc3-8fb9-2945a8af849a",
+          "name": "Young T.H.U.G.",
+          "score": 76,
+          "disambiguation": null,
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-zacbrownband": {
+      "status": "discography-review",
+      "mbid": "507226f4-0842-4f43-950e-81a7017230ec",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Dahlonega",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0abd41cc-8d0d-428d-9be1-e76bf77af7e5",
+          "title": "Uncaged",
+          "date": "2012-07-03"
+        },
+        {
+          "mbid": "1823c4e1-52a1-40d2-b276-5439bc34dbcc",
+          "title": "You Get What You Give",
+          "date": "2010-09-20"
+        },
+        {
+          "mbid": "2a6a7731-e832-38f5-8ed6-a821c9581755",
+          "title": "The Foundation",
+          "date": "2008-11-17"
+        },
+        {
+          "mbid": "6b91acdc-3699-42ee-b1fd-fdc0c1cef857",
+          "title": "The Owl",
+          "date": "2019-09-20"
+        },
+        {
+          "mbid": "75fbf65d-bd2d-3353-b6e4-1bd20b493ba4",
+          "title": "Home Grown",
+          "date": "2005-12-16"
+        },
+        {
+          "mbid": "8ac14d5d-0335-48c8-82a3-cd8941b7ad00",
+          "title": "The Comeback",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "906e10be-f1c9-4d6a-8e17-059aca2dc1ce",
+          "title": "Welcome Home",
+          "date": "2017-05-12"
+        },
+        {
+          "mbid": "b83d4d25-65d3-4e86-bcb0-2e7d58271794",
+          "title": "Love & Fear",
+          "date": "2025-12-05"
+        },
+        {
+          "mbid": "d915ef00-7ef6-4fbf-a9b3-9e7ffbfd9dfa",
+          "title": "Jekyll + Hyde",
+          "date": "2015-04-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/507226f4-0842-4f43-950e-81a7017230ec"
+      ],
+      "retrievedAt": "2026-12-11T23:50:54.355Z"
+    },
+    "jamle-zachbryan": {
+      "status": "discography-review",
+      "mbid": "51e90731-08c0-4f60-89b6-5b78e5844de8",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Okinawa",
+      "genreCandidates": [
+        "alternative country",
+        "americana",
+        "country",
+        "country rock",
+        "folk",
+        "indie folk",
+        "red dirt",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "03e6145b-89d2-47ae-a64b-e4ef877d0177",
+          "title": "Summertime Blues",
+          "date": "2026-09-25"
+        },
+        {
+          "mbid": "4feeb990-b122-4300-96e9-e8193f33c351",
+          "title": "Zach Bryan",
+          "date": "2023-08-25"
+        },
+        {
+          "mbid": "7f1f0e41-2831-4902-8c60-8c705b1b3bf3",
+          "title": "American Heartbreak",
+          "date": "2022-05-20"
+        },
+        {
+          "mbid": "84fd33ce-5719-4082-9756-dec4b38a48b4",
+          "title": "With Heaven on Top",
+          "date": "2026-01-09"
+        },
+        {
+          "mbid": "b81e26a6-e8d8-4e40-bcd0-d8a08ac43c5a",
+          "title": "The Great American Bar Scene",
+          "date": "2024-07-04"
+        },
+        {
+          "mbid": "bbb58b2e-4dbf-414b-8ef5-39ad8eb74d88",
+          "title": "Elisabeth",
+          "date": "2020-05-08"
+        },
+        {
+          "mbid": "d1b3ee9d-d954-4cc5-986c-fa533b382486",
+          "title": "DeAnn",
+          "date": "2019-08-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2019,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/51e90731-08c0-4f60-89b6-5b78e5844de8"
+      ],
+      "retrievedAt": "2026-12-11T23:51:00.223Z"
+    },
+    "jamle-zaralarsson": {
+      "status": "discography-review",
+      "mbid": "134e6410-6954-45d1-bd4a-0f2d2ad5471d",
+      "aliases": [
+        "Zara Maria Larsson"
+      ],
+      "countryCode": "SE",
+      "originArea": "Solna municipality",
+      "genreCandidates": [
+        "alternative pop",
+        "ballad",
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "disco",
+        "electronic",
+        "electropop",
+        "hip hop",
+        "indie pop",
+        "pop",
+        "rock",
+        "soul",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "087e883f-cdd9-4c26-8840-246d0b4565f1",
+          "title": "Poster Girl",
+          "date": "2021-03-04"
+        },
+        {
+          "mbid": "74fc6864-aa6c-4307-a024-5c48e2aa68f0",
+          "title": "Die for you",
+          "date": "2020-01-01"
+        },
+        {
+          "mbid": "9fbed96a-d7e9-46f9-8f5f-a9bc7797a04f",
+          "title": "So Good",
+          "date": "2017-03-17"
+        },
+        {
+          "mbid": "a5904f46-814a-42b7-9fe4-1acbac9eefbe",
+          "title": "VENUS",
+          "date": "2024-02-09"
+        },
+        {
+          "mbid": "b0a5ba2c-9ba8-49c3-93d7-46b522d4fdba",
+          "title": "Midnight Sun",
+          "date": "2025-09-26"
+        },
+        {
+          "mbid": "b984cd2e-a1b6-4efa-91bc-0137fbbede48",
+          "title": "1",
+          "date": "2014-10-01"
+        },
+        {
+          "mbid": "fe180d6c-f876-4463-a933-bcb7d8dcae55",
+          "title": "Dancing Is Dreaming With Your Feet",
+          "date": "2024-09-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/134e6410-6954-45d1-bd4a-0f2d2ad5471d"
+      ],
+      "retrievedAt": "2026-12-11T23:51:12.390Z"
+    },
+    "jamle-zayn": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7",
+          "name": "ZAYN",
+          "score": 100,
+          "disambiguation": "British singer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "bdb2d778-96f3-43f0-9d1b-6a7c726aaae4",
+          "name": "ZAYN",
+          "score": 81,
+          "disambiguation": "Croatian metal band",
+          "country": "HR",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-zedd": {
+      "status": "discography-review",
+      "mbid": "56c4b861-0922-4c3a-a9b9-3bfcb00f8274",
+      "aliases": [
+        "Anton Igorevich Zaslavski",
+        "Анто́н И́горевич Засла́вский",
+        "Антон Игоревич Заславский",
+        "ゼッド"
+      ],
+      "countryCode": "DE",
+      "originArea": "Saratov",
+      "genreCandidates": [
+        "bass house",
+        "club",
+        "complextro",
+        "dance",
+        "dance-pop",
+        "deep house",
+        "dubstep",
+        "edm",
+        "electro house",
+        "electronic",
+        "electropop",
+        "festival progressive house",
+        "future bass",
+        "house",
+        "pop",
+        "progressive house"
+      ],
+      "albums": [
+        {
+          "mbid": "17f4867d-1716-4b90-b0ab-aa947bd5118f",
+          "title": "True Colors",
+          "date": "2015-05-15"
+        },
+        {
+          "mbid": "5126b6eb-5132-4c69-bc4d-8927a74d78f3",
+          "title": "Clarity",
+          "date": "2012-10-02"
+        },
+        {
+          "mbid": "d7367f12-e0d9-4dfa-8daa-84483a7faac2",
+          "title": "Telos",
+          "date": "2024-08-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/56c4b861-0922-4c3a-a9b9-3bfcb00f8274"
+      ],
+      "retrievedAt": "2026-12-11T23:51:20.289Z"
+    },
+    "jamle-ziggymarley": {
+      "status": "discography-review",
+      "mbid": "7c09d8af-895a-4337-bb46-b4b6dcabff10",
+      "aliases": [
+        "David \"Ziggy\" Marley",
+        "David Marley",
+        "David Nesta Marley",
+        "Ziggy Marley"
+      ],
+      "countryCode": "JM",
+      "originArea": "Kingston",
+      "genreCandidates": [
+        "reggae"
+      ],
+      "albums": [
+        {
+          "mbid": "17eae408-ac57-41a7-a743-07b3eeb5bc1f",
+          "title": "Fly Rasta",
+          "date": "2014-04-14"
+        },
+        {
+          "mbid": "2506a7bd-f768-3e3f-a85d-6657ec9e3d73",
+          "title": "Love Is My Religion",
+          "date": "2006-02-07"
+        },
+        {
+          "mbid": "27bba289-f343-38ba-8b3a-3f5efef2c0d9",
+          "title": "Dragonfly",
+          "date": "2003-04-15"
+        },
+        {
+          "mbid": "501e0fc2-61c0-4d18-9361-83eac8c7cc47",
+          "title": "Ziggy Marley",
+          "date": "2016-05-20"
+        },
+        {
+          "mbid": "539978bc-c73a-4ef5-a59b-6a227778c758",
+          "title": "Brightside",
+          "date": "2026-04-18"
+        },
+        {
+          "mbid": "92357c73-04e9-3cad-a655-c52c842bf332",
+          "title": "Family Time",
+          "date": "2009-05-05"
+        },
+        {
+          "mbid": "bd9c52d4-65a2-41a6-8563-69ae19722596",
+          "title": "Wild and Free",
+          "date": "2011-06-14"
+        },
+        {
+          "mbid": "f007c932-c1de-4f6e-9a7c-8177e4913eba",
+          "title": "More Family Time",
+          "date": "2020-09-18"
+        },
+        {
+          "mbid": "f6a97236-35af-4ed5-bc9c-818d385ec558",
+          "title": "Rebellion Rises",
+          "date": "2018-05-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7c09d8af-895a-4337-bb46-b4b6dcabff10"
+      ],
+      "retrievedAt": "2026-12-11T23:51:23.995Z"
     }
   }
 }
