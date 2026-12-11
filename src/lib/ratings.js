@@ -76,7 +76,7 @@ export const ratingScale = [
   },
   {
     "min": 2.5,
-    "label": "Bad, Could Be Worse",
+    "label": "Dreadful",
     "color": "#A96655"
   },
   {
