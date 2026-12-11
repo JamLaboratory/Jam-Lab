@@ -3922,6 +3922,2316 @@
         "https://musicbrainz.org/artist/5bac9b4f-2f1c-4d39-8d11-231d5b6650ce"
       ],
       "retrievedAt": "2026-12-11T19:35:52.821Z"
+    },
+    "jamle-alltimelow": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "62162215-b023-4f0e-84bd-1e9412d5b32c",
+          "name": "All Time Low",
+          "score": 100,
+          "disambiguation": "pop punk from Maryland",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "89fa1615-11b5-444f-b378-6f9b61b944a8",
+          "name": "All Time Low",
+          "score": 79,
+          "disambiguation": "Midwestern indie rock",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-arcticmonkeys": {
+      "status": "discography-review",
+      "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+      "aliases": [
+        "Artic Monkeys",
+        "The Arctic Monkeys"
+      ],
+      "countryCode": "GB",
+      "originArea": "High Green",
+      "genreCandidates": [
+        "alternative rock",
+        "art rock",
+        "baroque pop",
+        "dance",
+        "electronica",
+        "garage rock",
+        "garage rock revival",
+        "house",
+        "indie rock",
+        "neo-psychedelia",
+        "pop",
+        "post-punk revival",
+        "psychedelic pop",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "23b7e9e9-8820-4a49-b44f-a7a60e0a7e81",
+          "title": "Humbug",
+          "date": "2009-08-19"
+        },
+        {
+          "mbid": "249d7049-7d56-497b-abfe-464e3c535daf",
+          "title": "The Car",
+          "date": "2022-10-21"
+        },
+        {
+          "mbid": "6c9c4985-3628-3070-b956-b538f30c9bea",
+          "title": "Whatever People Say I Am, That’s What I’m Not",
+          "date": "2005"
+        },
+        {
+          "mbid": "97ee3a0f-183b-4830-aa5c-45507a084d37",
+          "title": "Tranquility Base Hotel & Casino",
+          "date": "2018-05-11"
+        },
+        {
+          "mbid": "a348ba2f-f8b3-4686-b928-e63d8d94d543",
+          "title": "AM",
+          "date": "2013-01-01"
+        },
+        {
+          "mbid": "f113fa38-7908-3ec9-8145-d2455e78a8b2",
+          "title": "Favourite Worst Nightmare",
+          "date": "2007-04-18"
+        },
+        {
+          "mbid": "ffdc0fd3-e726-4e98-af19-d3274ede2311",
+          "title": "Suck It and See",
+          "date": "2011-06-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
+      ],
+      "retrievedAt": "2026-12-11T19:36:07.829Z"
+    },
+    "jamle-avengedsevenfold": {
+      "status": "discography-review",
+      "mbid": "24e1b53c-3085-4581-8472-0b0088d2508c",
+      "aliases": [
+        "A7X",
+        "Avenge Sevenfold",
+        "Avenged Sevenfold",
+        "STATICA",
+        "Statica"
+      ],
+      "countryCode": "US",
+      "originArea": "Huntington Beach",
+      "genreCandidates": [
+        "alternative metal",
+        "avant-garde metal",
+        "hard rock",
+        "heavy metal",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "180560ee-2d9d-33cf-8de7-cdaaba610739",
+          "title": "City of Evil",
+          "date": "2005-06-06"
+        },
+        {
+          "mbid": "1c7120ae-32b6-3693-8974-599977b01601",
+          "title": "Waking the Fallen",
+          "date": "2003-08-26"
+        },
+        {
+          "mbid": "46303229-3ef4-480d-b648-a78e1c64c911",
+          "title": "Hail to the King",
+          "date": "2013-08-23"
+        },
+        {
+          "mbid": "58f07d9f-6d2a-459b-b641-1558ad74eef8",
+          "title": "All Excess",
+          "date": "2007"
+        },
+        {
+          "mbid": "6f7e9796-bec7-4b79-aa6a-27db027f5c57",
+          "title": "The Stage",
+          "date": "2016-10-28"
+        },
+        {
+          "mbid": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+          "title": "Avenged Sevenfold",
+          "date": "2007-10-26"
+        },
+        {
+          "mbid": "9d642393-0005-3e89-b3d4-35d89c2f6ad6",
+          "title": "Sounding the Seventh Trumpet",
+          "date": "2001-07-24"
+        },
+        {
+          "mbid": "b0fabeaa-856c-464a-b926-ae6e18e1ff95",
+          "title": "Life Is But a Dream…",
+          "date": "2023-06-02"
+        },
+        {
+          "mbid": "d79c12ee-2c6e-4efe-bbf2-118595ce99d0",
+          "title": "Demo",
+          "date": "2000"
+        },
+        {
+          "mbid": "fe4373ed-5e89-46b3-b4c0-31433ce217df",
+          "title": "Nightmare",
+          "date": "2010-07-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/24e1b53c-3085-4581-8472-0b0088d2508c"
+      ],
+      "retrievedAt": "2026-12-11T19:36:20.861Z"
+    },
+    "jamle-avicii": {
+      "status": "discography-review",
+      "mbid": "c85cfd6b-b1e9-4a50-bd55-eb725f04f7d5",
+      "aliases": [
+        "Avicci"
+      ],
+      "countryCode": "SE",
+      "originArea": "Stockholm",
+      "genreCandidates": [
+        "afro house",
+        "amapiano",
+        "club",
+        "dance",
+        "dance-pop",
+        "edm",
+        "electro house",
+        "electronic",
+        "electronica",
+        "electropop",
+        "festival progressive house",
+        "funky house",
+        "house",
+        "pop",
+        "progressive house",
+        "tech house",
+        "trance",
+        "tropical house"
+      ],
+      "albums": [
+        {
+          "mbid": "61180839-f4a7-407f-b86f-24c48eef4066",
+          "title": "True",
+          "date": "2013-09-13"
+        },
+        {
+          "mbid": "74d25ab8-22c5-4c4d-989d-9b7d37abbe9f",
+          "title": "Stories",
+          "date": "2015-05-13"
+        },
+        {
+          "mbid": "c4a0cc2b-99b6-4299-b35c-92868ba6f570",
+          "title": "TIM",
+          "date": "2019-06-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c85cfd6b-b1e9-4a50-bd55-eb725f04f7d5"
+      ],
+      "retrievedAt": "2026-12-11T19:36:30.780Z"
+    },
+    "jamle-avrillavigne": {
+      "status": "discography-review",
+      "mbid": "0103c1cc-4a09-4a5d-a344-56ad99a77193",
+      "aliases": [
+        "Avril Lavigne",
+        "Avril Lavine",
+        "Avril Lavinge",
+        "Avril Ramona Lavigne",
+        "Avril Ramona Lavigne Kroeger",
+        "Avril Ramona Lavigne Whibley",
+        "アヴリル・ラヴィーン",
+        "艾薇儿"
+      ],
+      "countryCode": "CA",
+      "originArea": "Belleville",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative pop",
+        "alternative rock",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "post-grunge",
+        "rock",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0837aca2-319e-3f2f-a2d3-c525802068d6",
+          "title": "Let Go",
+          "date": "2002-06-04"
+        },
+        {
+          "mbid": "4ddf87cb-29c0-42ef-bb64-c57d617a8b4a",
+          "title": "Goodbye Lullaby",
+          "date": "2011-03-02"
+        },
+        {
+          "mbid": "61456a94-ba4c-3377-b2b9-0d2513e2ba37",
+          "title": "The Best Damn Thing",
+          "date": "2007-04-13"
+        },
+        {
+          "mbid": "b0b44108-b4d7-363a-9417-bfaaf0ce9f3f",
+          "title": "Under My Skin",
+          "date": "2004-05-12"
+        },
+        {
+          "mbid": "bcab1857-06d4-4bf9-bf32-ee1bb718f36b",
+          "title": "Head Above Water",
+          "date": "2019-02-15"
+        },
+        {
+          "mbid": "f0ebdcd4-e99e-4172-a5ad-24ce7f58adcf",
+          "title": "Love Sux",
+          "date": "2022-02-25"
+        },
+        {
+          "mbid": "f8c7022d-2cb2-4e19-bd46-b0e9460347a5",
+          "title": "Avril Lavigne",
+          "date": "2013-11-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0103c1cc-4a09-4a5d-a344-56ad99a77193"
+      ],
+      "retrievedAt": "2026-12-11T19:36:41.014Z"
+    },
+    "jamle-awolnation": {
+      "status": "discography-review",
+      "mbid": "77b29df2-056e-409e-a1b2-5e2bbfe421c4",
+      "aliases": [
+        "エイウォルネイション"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0adb07b1-40b0-4576-8471-a1631b6e9526",
+          "title": "The Phantom Five",
+          "date": "2024-08-30"
+        },
+        {
+          "mbid": "17304562-853d-40c1-8a8e-00949f01e237",
+          "title": "My Echo, My Shadow, My Covers & Me",
+          "date": "2022-05-05"
+        },
+        {
+          "mbid": "2b1cf78a-3292-41cd-ac5f-76bc0c5384a9",
+          "title": "Here Come the Runts",
+          "date": "2018-02-02"
+        },
+        {
+          "mbid": "329c5b62-9e8f-4dc3-9714-dea6fd8b6975",
+          "title": "Run",
+          "date": "2015-03-17"
+        },
+        {
+          "mbid": "47bbac51-0fe3-4364-b51a-d7d5cf326096",
+          "title": "Megalithic Symphony",
+          "date": "2011-03-15"
+        },
+        {
+          "mbid": "db67b138-4e43-4bf8-9d0c-67e4b94c20b8",
+          "title": "Angel Miners & The Lightning Riders",
+          "date": "2020-04-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/77b29df2-056e-409e-a1b2-5e2bbfe421c4"
+      ],
+      "retrievedAt": "2026-12-11T19:36:50.610Z"
+    },
+    "jamle-bbking": {
+      "status": "discography-review",
+      "mbid": "dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "aliases": [
+        "B B King",
+        "B. B. King",
+        "B.B. King & Ensemble",
+        "B.B. King & Friends",
+        "B.B. King Medley",
+        "B.B. King and Friends",
+        "B.B.King",
+        "BB King",
+        "BB King and Friends",
+        "BB. King & Friends",
+        "Riley B. King"
+      ],
+      "countryCode": "US",
+      "originArea": "Berclair",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "classic blues",
+        "classic rock",
+        "electric blues",
+        "jazz",
+        "rock",
+        "soul",
+        "soul blues"
+      ],
+      "albums": [
+        {
+          "mbid": "07f2d7e5-3a62-3fe7-995e-399f6f7d3b07",
+          "title": "There Is Always One More Time",
+          "date": "1991-10-01"
+        },
+        {
+          "mbid": "0c782ad4-20ea-3697-8a2a-d6bf8365e79d",
+          "title": "Blues ’n’ Jazz",
+          "date": "1983"
+        },
+        {
+          "mbid": "0d7df01c-3b3b-3b8f-867f-5a242b057510",
+          "title": "Six Silver Strings",
+          "date": "1985"
+        },
+        {
+          "mbid": "1205dd7c-c111-30d3-b138-caed6343d5ca",
+          "title": "Singin’ the Blues",
+          "date": "1957"
+        },
+        {
+          "mbid": "1c712d66-5529-32c0-81d7-9a4b2a17c036",
+          "title": "Makin’ Love Is Good for You",
+          "date": "2000-04-25"
+        },
+        {
+          "mbid": "20954f2d-4eef-3a9a-b86e-7aef14f2248e",
+          "title": "Take It Home",
+          "date": "1979"
+        },
+        {
+          "mbid": "20ed9bbd-05c4-3e1d-931f-e49d9aa3ab80",
+          "title": "King of the Blues: 1989",
+          "date": "1988"
+        },
+        {
+          "mbid": "2525159e-646a-3ce4-8807-4caba396c86e",
+          "title": "Friends",
+          "date": "1974"
+        },
+        {
+          "mbid": "2bf728b7-ea04-4279-a62e-7be106bf7fcf",
+          "title": "Blues on Top of Blues",
+          "date": "1968"
+        },
+        {
+          "mbid": "30cb3e58-162e-3939-bea1-fa01e2f18efb",
+          "title": "Completely Well",
+          "date": "1969-12"
+        },
+        {
+          "mbid": "30fa8a07-f102-41c5-819a-9410e4689679",
+          "title": "Blues in My Heart",
+          "date": "1963"
+        },
+        {
+          "mbid": "3429ab19-a807-3776-8080-2a51ccd20bbd",
+          "title": "Blues Summit",
+          "date": "1993-06-22"
+        },
+        {
+          "mbid": "374ee207-7712-4ee2-8593-f5db5d89e78e",
+          "title": "Love Me Tender",
+          "date": "1982"
+        },
+        {
+          "mbid": "3ae20701-0798-3196-a3b3-fc5a02fe3e53",
+          "title": "The Blues",
+          "date": "1958"
+        },
+        {
+          "mbid": "3d6bdfe8-fad4-3ab3-a21e-5f2175ce879b",
+          "title": "The Soul of B.B. King",
+          "date": "1963"
+        },
+        {
+          "mbid": "45c1efd3-f82c-37c2-a169-07901d91e7e4",
+          "title": "B.B. King in London",
+          "date": "1971"
+        },
+        {
+          "mbid": "5557b747-82c7-4952-b8d0-bd21a3e9d291",
+          "title": "B.B. King",
+          "date": "2000"
+        },
+        {
+          "mbid": "5a4f074f-2ed7-3e1b-b450-3ebfe25b6709",
+          "title": "Blues on the Bayou",
+          "date": "1998-10-20"
+        },
+        {
+          "mbid": "5ac06d89-e48b-37e8-b04d-f548a4c1bebc",
+          "title": "Guess Who",
+          "date": "1972"
+        },
+        {
+          "mbid": "5b1baedd-e3af-476f-baea-df486c980b17",
+          "title": "King of the Blues",
+          "date": "1960"
+        },
+        {
+          "mbid": "5fee9c91-5f52-43fd-944d-c9d9ff79fcad",
+          "title": "To Know You Is to Love You",
+          "date": "1973"
+        },
+        {
+          "mbid": "68e8d834-a5b7-3105-8fb4-40273d47b5a3",
+          "title": "Reflections",
+          "date": "2003-06-10"
+        },
+        {
+          "mbid": "6a86ef97-b745-30c4-bd11-a09d288aba67",
+          "title": "Midnight Believer",
+          "date": "1978-02-16"
+        },
+        {
+          "mbid": "6d0948e0-34c3-3f9e-815d-7bb7837808a1",
+          "title": "My Kind of Blues",
+          "date": "1961"
+        },
+        {
+          "mbid": "6e985e02-a57d-3fdd-baf5-b4e3e58e48c1",
+          "title": "Lucille",
+          "date": "1968"
+        },
+        {
+          "mbid": "74e0a85f-51ab-380e-9dff-17486c5790e2",
+          "title": "A Christmas Celebration of Hope",
+          "date": "2001-11-06"
+        },
+        {
+          "mbid": "866529e9-0ca2-35fa-8c6f-65ec1424ff0e",
+          "title": "Riding With the King",
+          "date": "2000-06-07"
+        },
+        {
+          "mbid": "8d729d2e-77a2-35a0-885a-596d47cfd8bf",
+          "title": "Deuces Wild",
+          "date": "1997-11-04"
+        },
+        {
+          "mbid": "8ed23c3f-0145-3477-8efe-e07517c42ad0",
+          "title": "More B. B. King",
+          "date": "1961-11"
+        },
+        {
+          "mbid": "a0d17a0b-6ad5-46f5-8ec7-6b8a611bc0bf",
+          "title": "His Best – The Electric B.B. King",
+          "date": "1968"
+        },
+        {
+          "mbid": "a27053ec-9d35-46e7-921d-fe5936ecb6b7",
+          "title": "King Size",
+          "date": "1977"
+        },
+        {
+          "mbid": "a5576d94-df54-32d1-b0a5-4ae230c75c20",
+          "title": "Heart to Heart",
+          "date": "1994"
+        },
+        {
+          "mbid": "a96a8598-dc47-3634-8954-7392221e2428",
+          "title": "There Must Be a Better World Somewhere",
+          "date": "1981"
+        },
+        {
+          "mbid": "b02b5ce7-e990-433c-bfdd-df400582f420",
+          "title": "Compositions of Duke Ellington and Others",
+          "date": "1960"
+        },
+        {
+          "mbid": "c4132d80-bfb0-4172-8308-49f560320ea6",
+          "title": "Greatest Hits Live",
+          "date": "2003-07-22"
+        },
+        {
+          "mbid": "c9a98028-1023-3a1b-bd97-10c8f2ac8b92",
+          "title": "One Kind Favor",
+          "date": "2008-08-26"
+        },
+        {
+          "mbid": "cc6ad0d2-dcbe-47a7-b885-fa4d7817a5fd",
+          "title": "Mr. Blues",
+          "date": "1963"
+        },
+        {
+          "mbid": "d6c097b1-3061-3f6a-9c1a-1cd0798210e2",
+          "title": "Indianola Mississippi Seeds",
+          "date": "1970"
+        },
+        {
+          "mbid": "dff3259a-81fc-3bca-86d9-2291942d3826",
+          "title": "B.B. King Sings Spirituals",
+          "date": "1959"
+        },
+        {
+          "mbid": "e2c41706-77ee-4693-8865-23edfaeb6efd",
+          "title": "Bad Case of Love",
+          "date": "2005-01-01"
+        },
+        {
+          "mbid": "e6fd2fb1-f0bd-3959-923f-9c0b3f1b0364",
+          "title": "Let the Good Times Roll: The Music of Louis Jordan",
+          "date": "1999-10-05"
+        },
+        {
+          "mbid": "e9ce30a0-3db4-3942-b205-1d2cea850c3e",
+          "title": "Live & Well",
+          "date": "1969"
+        },
+        {
+          "mbid": "ec58aefc-eb23-4468-b541-0717888e0f1b",
+          "title": "Fillemore East NYC June 19,1971",
+          "date": "2008"
+        },
+        {
+          "mbid": "ee856d4b-bbc4-3bb6-8c16-397cf4fea00a",
+          "title": "80",
+          "date": "2005-09-13"
+        },
+        {
+          "mbid": "f59be4cd-3222-442f-a1f9-914169d813db",
+          "title": "Easy Listening Blues",
+          "date": "1962"
+        },
+        {
+          "mbid": "ffa4449f-a349-4b9c-b5f5-5c13e77393cc",
+          "title": "L.A. Midnight",
+          "date": "1972"
+        },
+        {
+          "mbid": "000f88c9-6c3d-4c3f-86af-f892f4289d62",
+          "title": "Let The Good Times Roll In Berlin",
+          "date": "2025"
+        },
+        {
+          "mbid": "f264ff51-f1ac-4149-8b04-3a181e5653e8",
+          "title": "Twist With B.B. King",
+          "date": "2006"
+        }
+      ],
+      "studioAlbumCountCandidate": 48,
+      "debutYearCandidate": 1957,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3"
+      ],
+      "retrievedAt": "2026-12-11T19:37:10.577Z"
+    },
+    "jamle-bob": {
+      "status": "discography-review",
+      "mbid": "94c338ff-1985-4429-9dc8-997b61bb5932",
+      "aliases": [
+        "B. Simmons Jr.",
+        "B.o.B.",
+        "B.oB",
+        "BoB",
+        "Bobby Ray Simmons, Jr."
+      ],
+      "countryCode": "US",
+      "originArea": "Winston-Salem",
+      "genreCandidates": [
+        "alternative hip hop",
+        "alternative rock",
+        "conscious hip hop",
+        "contemporary r&b",
+        "dirty south",
+        "future bass",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "pop rock",
+        "r&b",
+        "southern hip hop",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "16ecb26e-8ed0-4ee5-8dc8-e6fc63c5328b",
+          "title": "A Town Full Of Nowhere",
+          "date": "2023-04-14"
+        },
+        {
+          "mbid": "2cff8fca-26bf-483a-836a-af625364630e",
+          "title": "Lost Tapes",
+          "date": "2021-02-18"
+        },
+        {
+          "mbid": "30b6e904-8820-4097-9e97-d67c8ada68da",
+          "title": "Anti-Matter",
+          "date": "2022-10-24"
+        },
+        {
+          "mbid": "5f70eff9-0faf-4df4-a6a5-e843fec74cea",
+          "title": "Strange Clouds",
+          "date": "2012-04-27"
+        },
+        {
+          "mbid": "6297dce7-d41c-465a-a677-93ca9000babd",
+          "title": "Space Time",
+          "date": "2024-08-16"
+        },
+        {
+          "mbid": "6658ab38-d1da-4b06-b39f-07adfb8fc479",
+          "title": "NAGA",
+          "date": "2018-07-05"
+        },
+        {
+          "mbid": "948e0b80-5bd4-4905-bd9b-04a9e79fb8b7",
+          "title": "Ether",
+          "date": "2017-05-12"
+        },
+        {
+          "mbid": "a5198a85-1a4f-4596-bca3-d0497b6a512b",
+          "title": "Somnia",
+          "date": "2020-09-11"
+        },
+        {
+          "mbid": "a7b94901-96ba-4b17-a832-c921e3f19c12",
+          "title": "Underground Luxury",
+          "date": "2013-12-16"
+        },
+        {
+          "mbid": "b58a011e-7754-4d3f-8cd2-1d3c25fe4952",
+          "title": "Better Than Drugs",
+          "date": "2022-07-08"
+        },
+        {
+          "mbid": "dbdf37e5-1ff5-499c-8481-c3628004b4d3",
+          "title": "B.o.B. Vs. Bobby Ray",
+          "date": "2009"
+        },
+        {
+          "mbid": "dfbdd9d6-7b21-4161-bbe2-daf3a9abff8f",
+          "title": "Neon Lightz",
+          "date": "2023-03-31"
+        },
+        {
+          "mbid": "dfc3df85-c536-45e5-95a2-b423ee92a103",
+          "title": "B.o.B Presents: The Adventures of Bobby Ray",
+          "date": "2010-04-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/94c338ff-1985-4429-9dc8-997b61bb5932"
+      ],
+      "retrievedAt": "2026-12-11T19:37:26.516Z"
+    },
+    "jamle-bachmanturneroverdrive": {
+      "status": "discography-review",
+      "mbid": "7a3b3f80-04b8-4968-b432-fbcd3f350716",
+      "aliases": [
+        "B.T.O.",
+        "BTO",
+        "Bachman - Turner - Overdrive",
+        "Bachman - Turner Overdrive",
+        "Bachman -Turner Overdrive",
+        "Bachman Turner Overdrive",
+        "Bachmann Turner Overdrive",
+        "Bachmann-Turner Overdrive"
+      ],
+      "countryCode": "CA",
+      "originArea": "Winnipeg",
+      "genreCandidates": [
+        "aor",
+        "boogie rock",
+        "classic rock",
+        "hard rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03e7c359-4762-3738-bfad-2ca43e539938",
+          "title": "Not Fragile",
+          "date": "1974-08"
+        },
+        {
+          "mbid": "0406ae09-4f08-4daf-84e7-161df3a5c3e0",
+          "title": "BTO",
+          "date": "1984"
+        },
+        {
+          "mbid": "1051db29-fb04-389d-9a07-73059a908860",
+          "title": "Freeways",
+          "date": "1977"
+        },
+        {
+          "mbid": "19c3537c-8fa3-3b66-8bf9-2dc95e7e5af1",
+          "title": "Bachman-Turner Overdrive",
+          "date": "1973-05-17"
+        },
+        {
+          "mbid": "1b5c091b-7b52-38cb-b733-da93552262ad",
+          "title": "Head On",
+          "date": "1975"
+        },
+        {
+          "mbid": "2632e08a-aaa7-3c4b-8f70-3f1dcf8019ec",
+          "title": "Street Action",
+          "date": "1978-02"
+        },
+        {
+          "mbid": "2985923f-2122-3e46-b85a-7b49786c56e1",
+          "title": "Rock & Roll Nights",
+          "date": "1979-03"
+        },
+        {
+          "mbid": "5f922323-8b7a-35d3-b334-616a1f44eede",
+          "title": "Trial by Fire: Greatest and Latest",
+          "date": "1996"
+        },
+        {
+          "mbid": "af538762-521d-350d-ab93-81cb785e2ef7",
+          "title": "Bachman-Turner Overdrive II",
+          "date": "1973-12"
+        },
+        {
+          "mbid": "f5580486-9649-354a-b4d0-399d776db865",
+          "title": "Four Wheel Drive",
+          "date": "1975-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1973,
+      "latestYearCandidate": 1996,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7a3b3f80-04b8-4968-b432-fbcd3f350716"
+      ],
+      "retrievedAt": "2026-12-11T19:37:44.037Z"
+    },
+    "jamle-backstreetboys": {
+      "status": "discography-review",
+      "mbid": "2f569e60-0a1b-4fb9-95a4-3dc1525d1aad",
+      "aliases": [
+        "Bachstreet Boys",
+        "Back Street Boys",
+        "Backstret Boys",
+        "Bckstreet Boys",
+        "Bsb",
+        "The Backstreet Boys",
+        "backtreet boy",
+        "バックストリート・ボーイズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Orlando",
+      "genreCandidates": [
+        "dance-pop",
+        "electropop",
+        "pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "03658184-999b-40b1-8945-dec89db671e9",
+          "title": "A Very Backstreet Christmas",
+          "date": "2022-10-14"
+        },
+        {
+          "mbid": "49bff8cd-6950-45ca-8b4a-2ea41839bd78",
+          "title": "In a World Like This",
+          "date": "2013-07-30"
+        },
+        {
+          "mbid": "4c137629-3890-3e9a-a533-72c237036c37",
+          "title": "Black & Blue",
+          "date": "2000-11-05"
+        },
+        {
+          "mbid": "5885c635-43f1-484d-81b3-c38724f2a4d5",
+          "title": "DNA",
+          "date": "2019-01-25"
+        },
+        {
+          "mbid": "5a3db490-b0bb-44a2-8c73-7f18bead30ad",
+          "title": "Promo CD",
+          "date": "1999"
+        },
+        {
+          "mbid": "92ca640f-9098-3d39-a348-9f1f307c4043",
+          "title": "Backstreet’s Back",
+          "date": "1997-08-11"
+        },
+        {
+          "mbid": "93eb3d8d-12f5-353e-adc8-51a30234231c",
+          "title": "Backstreet Boys",
+          "date": "1996-05-06"
+        },
+        {
+          "mbid": "94ae06f7-c2eb-3d14-9fc2-e0f897b7d59a",
+          "title": "Unbreakable",
+          "date": "2007-10-24"
+        },
+        {
+          "mbid": "95808557-f73e-41a8-b006-eef83bbb19f9",
+          "title": "This Is Us",
+          "date": "2009-09-30"
+        },
+        {
+          "mbid": "a8fb6ac6-a659-320f-8736-87b52ad65e3a",
+          "title": "Millennium",
+          "date": "1999-04-28"
+        },
+        {
+          "mbid": "acbabee9-5c0e-3dc6-837c-7ed7d63d02f7",
+          "title": "Never Gone",
+          "date": "2005-06-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2f569e60-0a1b-4fb9-95a4-3dc1525d1aad"
+      ],
+      "retrievedAt": "2026-12-11T19:37:52.950Z"
+    },
+    "jamle-badbunny": {
+      "status": "discography-review",
+      "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+      "aliases": [
+        "Benito Antonio Martínez Ocasio"
+      ],
+      "countryCode": "PR",
+      "originArea": "San Juan",
+      "genreCandidates": [
+        "hip hop",
+        "latin",
+        "reggaeton",
+        "trap latino"
+      ],
+      "albums": [
+        {
+          "mbid": "1591a80c-7aae-426e-8ec7-164f24ac3e1f",
+          "title": "LAS QUE NO IBAN A SALIR",
+          "date": "2020-05-10"
+        },
+        {
+          "mbid": "4b550700-6912-4f3b-a804-bac8da786629",
+          "title": "EL ÚLTIMO TOUR DEL MUNDO",
+          "date": "2020-11-27"
+        },
+        {
+          "mbid": "4bf41242-0a5f-46a4-b676-93b081c88f71",
+          "title": "nadie sabe lo que va a pasar mañana",
+          "date": "2023-10-13"
+        },
+        {
+          "mbid": "54976c04-e3f9-4eac-a8b2-b88d87d7f0e6",
+          "title": "OASIS",
+          "date": "2019-06-28"
+        },
+        {
+          "mbid": "68f8c63d-3e54-4f26-8ce3-41a7bc1ca7fd",
+          "title": "X 100PRE",
+          "date": "2018-12-24"
+        },
+        {
+          "mbid": "b3073a10-2d7c-484c-b387-e49ae629da3d",
+          "title": "DeBÍ TiRAR MáS FOToS",
+          "date": "2025-01-05"
+        },
+        {
+          "mbid": "e20e0bc0-4660-461b-8ac7-14ad2459cda6",
+          "title": "YHLQMDLG",
+          "date": "2020-02-29"
+        },
+        {
+          "mbid": "e992b449-141b-4aea-b07b-9b2a478a8570",
+          "title": "Un verano sin ti",
+          "date": "2022-05-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/89aa5ecb-59ad-46f5-b3eb-2d424e941f19"
+      ],
+      "retrievedAt": "2026-12-11T19:38:02.870Z"
+    },
+    "jamle-badcompany": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "0053dbd9-bfbc-4e38-9f08-66a27d914c38",
+          "name": "Bad Company",
+          "score": 100,
+          "disambiguation": "British blues-rock supergroup",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "4eeb93d8-c33e-430f-b487-63fdda202efb",
+          "name": "Bad Company",
+          "score": 74,
+          "disambiguation": "rap/hip-hop artist",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-badomens": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "eecada09-acfc-472d-ae55-e9e5a43f12d8",
+          "name": "Bad Omens",
+          "score": 100,
+          "disambiguation": "metalcore/post-metal",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "8834d8b5-72a4-4a6e-9d35-3a041b8579fa",
+          "name": "Bad Omens",
+          "score": 87,
+          "disambiguation": "60s garage rock band from Minnesota",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-badreligion": {
+      "status": "discography-review",
+      "mbid": "149e6720-4e4a-41a4-afca-6d29083fc091",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "hardcore punk",
+        "melodic hardcore",
+        "punk",
+        "punk rock",
+        "rock",
+        "skate punk"
+      ],
+      "albums": [
+        {
+          "mbid": "0152245f-5bc3-3971-a571-d6e773fb0bf2",
+          "title": "New Maps of Hell",
+          "date": "2007-07-04"
+        },
+        {
+          "mbid": "17576d27-a0ea-3f37-8ef8-9a88f66c1e10",
+          "title": "No Control",
+          "date": "1989-07-15"
+        },
+        {
+          "mbid": "1c60c365-76fe-3323-ad79-7413f53caaac",
+          "title": "Into the Unknown",
+          "date": "1983"
+        },
+        {
+          "mbid": "3e38adc0-bb7d-39d1-a811-7ce6db5d869d",
+          "title": "Recipe for Hate",
+          "date": "1993-06-04"
+        },
+        {
+          "mbid": "43a29e0b-1eea-38b4-a9b5-68adcf141573",
+          "title": "How Could Hell Be Any Worse?",
+          "date": "1982-01-12"
+        },
+        {
+          "mbid": "5e344f80-fcf7-4bb3-b8ff-d3ba6e867578",
+          "title": "Age of Unreason",
+          "date": "2019-05-03"
+        },
+        {
+          "mbid": "6415981c-4a20-3035-8817-7bf5a5398035",
+          "title": "Stranger Than Fiction",
+          "date": "1994-08-26"
+        },
+        {
+          "mbid": "65710bf2-af41-3bfb-b78a-2c1effeb9afc",
+          "title": "The Process of Belief",
+          "date": "2002-01-21"
+        },
+        {
+          "mbid": "67ba7dda-893f-32ed-930c-f8ff5f5df18a",
+          "title": "Suffer",
+          "date": "1988-11-01"
+        },
+        {
+          "mbid": "76a692ee-0cfd-3346-b497-f182eb0e0833",
+          "title": "The Gray Race",
+          "date": "1996-02-22"
+        },
+        {
+          "mbid": "7899cb09-a886-4296-8b18-888e5607b269",
+          "title": "True North",
+          "date": "2013-01-18"
+        },
+        {
+          "mbid": "b098e8a5-f4a3-444b-b8cd-e5b0410b7188",
+          "title": "The Empire Strikes First",
+          "date": "2004-06-02"
+        },
+        {
+          "mbid": "d56c7a34-8f01-3639-89ec-0f2bdaecc1d4",
+          "title": "No Substance",
+          "date": "1998-05-08"
+        },
+        {
+          "mbid": "d7d4ff5d-9d0f-3436-b9f2-126864c07833",
+          "title": "Generator",
+          "date": "1992-03-12"
+        },
+        {
+          "mbid": "f4a766e7-cecd-353a-a213-adb7fd2b2da0",
+          "title": "Against the Grain",
+          "date": "1990-11-23"
+        },
+        {
+          "mbid": "f97500ad-be25-3629-bc79-f725ecbbf259",
+          "title": "The New America",
+          "date": "2000-05-09"
+        },
+        {
+          "mbid": "fff99720-f40d-4a56-bd24-b938a56d3571",
+          "title": "The Dissent of Man",
+          "date": "2010-09-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 17,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/149e6720-4e4a-41a4-afca-6d29083fc091"
+      ],
+      "retrievedAt": "2026-12-11T19:38:24.495Z"
+    },
+    "jamle-baileyzimmerman": {
+      "status": "discography-review",
+      "mbid": "20543896-ec2c-48c4-b6b2-507c6cbe9918",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": null,
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop"
+      ],
+      "albums": [
+        {
+          "mbid": "5687075c-bab2-4e39-90fc-88cd057aa44c",
+          "title": "Different Night Same Rodeo",
+          "date": "2025-08-08"
+        },
+        {
+          "mbid": "bc91595c-f5e8-4f83-8835-e460eaa3f0c6",
+          "title": "Religiously. The Album.",
+          "date": "2023-05-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2023,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/20543896-ec2c-48c4-b6b2-507c6cbe9918"
+      ],
+      "retrievedAt": "2026-12-11T19:38:40.562Z"
+    },
+    "jamle-barbrastreisand": {
+      "status": "discography-review",
+      "mbid": "56cd15a1-0d74-438b-8244-c96ffe1cae03",
+      "aliases": [
+        "B. Streizande",
+        "Barbara Joan Streisand",
+        "Barbara Streisand",
+        "Barbara Striesand",
+        "Streisand Barbra",
+        "バーブラ・ストライサンド",
+        "芭芭拉史翠珊"
+      ],
+      "countryCode": "US",
+      "originArea": "Brooklyn",
+      "genreCandidates": [
+        "ballad",
+        "disco",
+        "easy listening",
+        "jazz",
+        "pop",
+        "soft rock",
+        "traditional pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0c8e179d-ed98-3ddc-bbd0-a0c83b7a3a0c",
+          "title": "The Broadway Album",
+          "date": "1985-11-04"
+        },
+        {
+          "mbid": "0ec5d9f9-1af8-3747-8503-f9376a43d380",
+          "title": "The Way We Were",
+          "date": "1974-01"
+        },
+        {
+          "mbid": "1f1ec6fb-1fd2-4187-b4f0-4544f2f4b34e",
+          "title": "Filipino Babe",
+          "date": "2022-12-30"
+        },
+        {
+          "mbid": "28798adf-74d4-32df-aeee-46a8da1928ce",
+          "title": "My Name Is Barbra",
+          "date": "1965-05"
+        },
+        {
+          "mbid": "39813aec-d108-38eb-a745-a4e84c56bd32",
+          "title": "Guilty Pleasures",
+          "date": "2005-09-08"
+        },
+        {
+          "mbid": "4741d96c-fc2f-3c39-a952-2e04e7bfb99f",
+          "title": "Emotion",
+          "date": "1984-10"
+        },
+        {
+          "mbid": "4cc266aa-4c78-358b-a59a-5a6119aabab4",
+          "title": "The Third Album",
+          "date": "1964-02"
+        },
+        {
+          "mbid": "51d03098-60f8-3f88-925d-4974c3ebfbe0",
+          "title": "A Christmas Album",
+          "date": "1967-10"
+        },
+        {
+          "mbid": "53dc97d1-07b4-3e13-97a8-fc78aacaec1f",
+          "title": "My Name Is Barbra, Two…",
+          "date": "1965-10"
+        },
+        {
+          "mbid": "57aa20c9-f4e4-302c-868e-e46b448383ca",
+          "title": "Barbra Joan Streisand",
+          "date": "1971-08"
+        },
+        {
+          "mbid": "59ed7229-f80b-378c-aa4a-af0d181bd74d",
+          "title": "Simply Streisand",
+          "date": "1967-10"
+        },
+        {
+          "mbid": "5b388752-7ec5-3b41-88d2-1c51cf891703",
+          "title": "Christmas Memories",
+          "date": "2001-10-30"
+        },
+        {
+          "mbid": "60d0803e-0b5c-3fd3-9ebb-0a876f5a6bf7",
+          "title": "The Barbra Streisand Album",
+          "date": "1963-02-25"
+        },
+        {
+          "mbid": "6d498c92-0a1f-3680-97cd-23ac2464c75a",
+          "title": "People",
+          "date": "1964-09"
+        },
+        {
+          "mbid": "6da02a76-0390-3c4d-9a2a-110184cb550f",
+          "title": "Back to Broadway",
+          "date": "1993-06-25"
+        },
+        {
+          "mbid": "72bddf40-508f-3571-bed0-3c9185507230",
+          "title": "Barbra Streisand … and Other Musical Instruments",
+          "date": "1973-11-02"
+        },
+        {
+          "mbid": "736b6569-ecd0-3493-94a6-29fa13a2a8bd",
+          "title": "Lazy Afternoon",
+          "date": "1975-10-14"
+        },
+        {
+          "mbid": "760535f8-8ca2-355b-a5dd-296dacb66f25",
+          "title": "Songbird",
+          "date": "1978-05"
+        },
+        {
+          "mbid": "7ef0faf7-fb2f-433d-9695-63b6f0c95410",
+          "title": "What Matters Most: Barbra Streisand Sings the Lyrics of Alan and Marilyn Bergman",
+          "date": "2011-08-19"
+        },
+        {
+          "mbid": "8226cb19-2438-344b-992c-89de3d1bfb58",
+          "title": "Stoney End",
+          "date": "1971-02"
+        },
+        {
+          "mbid": "8b1c3501-9871-3335-8592-f19347538d7f",
+          "title": "Higher Ground",
+          "date": "1997-11-10"
+        },
+        {
+          "mbid": "8cc5d9c0-32cc-395d-8ffd-1e3ad043aa8d",
+          "title": "Classical Barbra",
+          "date": "1976-02"
+        },
+        {
+          "mbid": "90076842-b52d-44aa-9d9f-9f2db11557f9",
+          "title": "Partners",
+          "date": "2014-09-12"
+        },
+        {
+          "mbid": "990ee257-d314-350f-8a4f-c0628f59a57f",
+          "title": "Wet",
+          "date": "1979-10-19"
+        },
+        {
+          "mbid": "a3d19156-2ff6-4255-8d38-a0cea78abba4",
+          "title": "Walls",
+          "date": "2018-11-02"
+        },
+        {
+          "mbid": "a79cfc45-1fae-3910-9da7-1a9607a9807d",
+          "title": "A Love Like Ours",
+          "date": "1999-09-21"
+        },
+        {
+          "mbid": "a8c7d6ad-c8a5-343e-bfbc-d54718857450",
+          "title": "Till I Loved You",
+          "date": "1988-10-25"
+        },
+        {
+          "mbid": "b2747d27-baa6-3f72-a772-435d80ed2392",
+          "title": "The Second Barbra Streisand Album",
+          "date": "1963-08"
+        },
+        {
+          "mbid": "b6f0f345-2a3a-3062-9b4d-fbd0e26f80a9",
+          "title": "Streisand Superman",
+          "date": "1977-06"
+        },
+        {
+          "mbid": "b85898bd-1d20-35e4-9739-c85f534ab101",
+          "title": "What About Today?",
+          "date": "1969-07"
+        },
+        {
+          "mbid": "b8de4a19-8a1d-3732-9507-18555a39969c",
+          "title": "The Movie Album",
+          "date": "2003-10-14"
+        },
+        {
+          "mbid": "c526ca3e-64d9-3063-821f-63b69ecc8fb5",
+          "title": "ButterFly",
+          "date": "1974-10"
+        },
+        {
+          "mbid": "c67ff108-1cac-3e32-af8e-a4a19b4b3859",
+          "title": "Guilty",
+          "date": "1980-09-23"
+        },
+        {
+          "mbid": "c7d6a38c-2c1c-4007-ad5c-295af3ab02bb",
+          "title": "Encore: Movie Partners Sing Broadway",
+          "date": "2016-08-26"
+        },
+        {
+          "mbid": "d3d97948-0e4e-44d1-aa1b-679774fd50a3",
+          "title": "The Secret of Life: Partners, Volume 2",
+          "date": "2025-06-27"
+        },
+        {
+          "mbid": "f8ff236e-be5d-45b7-8f6e-3e537ab99bcc",
+          "title": "Greatest Hits",
+          "date": "1993"
+        },
+        {
+          "mbid": "f933471e-8e5b-4cdd-9575-d60969295d50",
+          "title": "The Event of the Decade - A Retrospective",
+          "date": "1994"
+        },
+        {
+          "mbid": "fb1897a6-e853-4085-b783-62c96cbb6257",
+          "title": "Love Is the Answer",
+          "date": "2009-09-24"
+        },
+        {
+          "mbid": "fb198b59-a26e-325f-8520-49238a12b5ee",
+          "title": "Color Me Barbra",
+          "date": "1966-03"
+        },
+        {
+          "mbid": "fdfccc44-b71b-383f-b5ae-631223891511",
+          "title": "Je m’appelle Barbra",
+          "date": "1966-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 40,
+      "debutYearCandidate": 1963,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/56cd15a1-0d74-438b-8244-c96ffe1cae03"
+      ],
+      "retrievedAt": "2026-12-11T19:38:50.523Z"
+    },
+    "jamle-barenakedladies": {
+      "status": "discography-review",
+      "mbid": "86e736b4-93e2-40ff-9e1c-fb7c63fef5f6",
+      "aliases": [
+        "BNL",
+        "Bare Naked Ladies"
+      ],
+      "countryCode": "CA",
+      "originArea": "Toronto",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative rock",
+        "comedy rock",
+        "folk pop",
+        "folk rock",
+        "geek rock",
+        "jangle pop",
+        "jazz pop",
+        "pop rock",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0fae9366-fe5b-4d25-8442-c4ee91805d1e",
+          "title": "All in Good Time",
+          "date": "2010-03-23"
+        },
+        {
+          "mbid": "19a5a0ec-5461-43e5-a5c8-13982f73cf38",
+          "title": "Grinning Streak",
+          "date": "2013-06-04"
+        },
+        {
+          "mbid": "1f770a8c-7594-4b12-b09b-928e5d64bb57",
+          "title": "Ladies and Gentlemen: Barenaked Ladies and the Persuasions",
+          "date": "2017-04-14"
+        },
+        {
+          "mbid": "23c76b7d-ed34-3c75-8828-fb84d3fb84c5",
+          "title": "Born on a Pirate Ship",
+          "date": "1996-03-19"
+        },
+        {
+          "mbid": "33fbb538-ec59-4f09-ad5a-7eab0831a72b",
+          "title": "Live Buffalo 12-31-99 New Year's Eve",
+          "date": "1999-12-31"
+        },
+        {
+          "mbid": "35f71b1f-693f-3af4-9a96-d5c81149941c",
+          "title": "Maybe You Should Drive",
+          "date": "1994-08-12"
+        },
+        {
+          "mbid": "48981955-4c0d-3ade-b11c-d2e5f29ed981",
+          "title": "Stunt",
+          "date": "1998-07-07"
+        },
+        {
+          "mbid": "65a3e19a-84e2-3e55-a262-3572395336a5",
+          "title": "Maroon",
+          "date": "2000-09-12"
+        },
+        {
+          "mbid": "6b2e3496-ba54-32aa-b03f-a84ad0fec77d",
+          "title": "Barenaked for the Holidays",
+          "date": "2004-10-05"
+        },
+        {
+          "mbid": "6e36db18-ed74-3422-b564-946cb34db79b",
+          "title": "Gordon",
+          "date": "1992-07-28"
+        },
+        {
+          "mbid": "8eb9e32d-f574-3dfa-8a59-378183f9404b",
+          "title": "Barenaked Ladies Are Men",
+          "date": "2007-02-06"
+        },
+        {
+          "mbid": "906432a0-b12c-3d79-940b-04ec2ed56193",
+          "title": "Everything to Everyone",
+          "date": "2003-10-21"
+        },
+        {
+          "mbid": "a2af1e16-8c1b-4779-97d8-0b78d50f4da1",
+          "title": "Silverball",
+          "date": "2015-06-02"
+        },
+        {
+          "mbid": "ac98cb02-8f12-4d6f-b5b4-48148f49b51f",
+          "title": "Detour de Force",
+          "date": "2021-07-16"
+        },
+        {
+          "mbid": "b124cc27-2443-4455-9273-13f0a657b50c",
+          "title": "Fake Nudes",
+          "date": "2017-11-17"
+        },
+        {
+          "mbid": "cd42b186-8f7e-3145-8627-62ef14735c88",
+          "title": "10 X 5",
+          "date": "1994"
+        },
+        {
+          "mbid": "e008dd35-8458-3ccc-8a9e-7e3c6cb19d62",
+          "title": "Barenaked Ladies Are Me",
+          "date": "2006-09-08"
+        },
+        {
+          "mbid": "f52b1c02-3f5e-3d05-886d-25df6508414e",
+          "title": "Snacktime!",
+          "date": "2008-05-06"
+        },
+        {
+          "mbid": "f77d6a90-8121-48cc-b2bc-9fdb35060c34",
+          "title": "In Flight",
+          "date": "2023-09-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/86e736b4-93e2-40ff-9e1c-fb7c63fef5f6"
+      ],
+      "retrievedAt": "2026-12-11T19:39:06.595Z"
+    },
+    "jamle-barrymanilow": {
+      "status": "discography-review",
+      "mbid": "7bb60591-46f3-4147-b692-1814a87e832e",
+      "aliases": [
+        "Barry Alan Pincus",
+        "Barry Manillow",
+        "バリー・マニロウ",
+        "巴瑞曼尼洛"
+      ],
+      "countryCode": "US",
+      "originArea": "Brooklyn",
+      "genreCandidates": [
+        "disco",
+        "easy listening",
+        "jazz",
+        "pop",
+        "pop rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "00552ab8-a6cf-4d27-9fab-d422cd193b20",
+          "title": "Night Songs",
+          "date": "2014-03-25"
+        },
+        {
+          "mbid": "06952304-990a-3843-a725-4d47dd395644",
+          "title": "Because It’s Christmas",
+          "date": "1990-09-25"
+        },
+        {
+          "mbid": "07c85734-ac5f-43db-aa4a-3c2b1292106e",
+          "title": "15 Minutes: FAME… Can You Take It?",
+          "date": "2011-06-14"
+        },
+        {
+          "mbid": "08d21c9f-ce9f-3b46-a563-d82aa62dab55",
+          "title": "Singin’ With the Big Bands",
+          "date": "1994-10-11"
+        },
+        {
+          "mbid": "0ddbf11a-71a4-45c2-b95a-c0e479c304ce",
+          "title": "2:00 AM Paradise Café",
+          "date": "1984-11-15"
+        },
+        {
+          "mbid": "14189014-a4a6-39a2-82c4-63a21f3126fc",
+          "title": "A Christmas Gift of Love",
+          "date": "2002-11-12"
+        },
+        {
+          "mbid": "15f1a157-32ae-4b83-8618-053a672fffce",
+          "title": "Night Songs II",
+          "date": "2020-02-14"
+        },
+        {
+          "mbid": "187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a",
+          "title": "Tryin’ to Get the Feeling",
+          "date": "1975-10-01"
+        },
+        {
+          "mbid": "1d05aaf3-78db-3761-a287-1630410fc81a",
+          "title": "In the Swing of Christmas",
+          "date": "2007-11-26"
+        },
+        {
+          "mbid": "2298929c-0646-3028-9c21-be4c1d5a17f1",
+          "title": "Barry",
+          "date": "1980-11-19"
+        },
+        {
+          "mbid": "2377b06e-9dbe-3ece-901b-6e07cc4bc774",
+          "title": "Scores: Songs From Copacabana and Harmony",
+          "date": "2004-09-28"
+        },
+        {
+          "mbid": "3001df74-5dcb-3716-888c-bd1410c1d539",
+          "title": "The Greatest Songs of the Eighties",
+          "date": "2008-11-21"
+        },
+        {
+          "mbid": "4a8510d9-8019-38ae-a163-ce2345132a45",
+          "title": "If I Should Love Again",
+          "date": "1981-09"
+        },
+        {
+          "mbid": "5391d365-b61f-3770-87c7-cfffa4e3434a",
+          "title": "Barry Manilow",
+          "date": "1973-07-07"
+        },
+        {
+          "mbid": "5b49ccfd-ef80-356d-bfc3-eea231aa69b9",
+          "title": "Barry Manilow",
+          "date": "1989-05-02"
+        },
+        {
+          "mbid": "7081e80f-f5da-3b8f-bc70-5e9664c378bf",
+          "title": "Manilow Sings Sinatra",
+          "date": "1998-11-10"
+        },
+        {
+          "mbid": "73eddd0a-5f26-4e65-bbec-ef1bc0d58766",
+          "title": "My Dream Duets",
+          "date": "2014-10-17"
+        },
+        {
+          "mbid": "766d0431-94d5-33c0-a4c2-891d50d9d75f",
+          "title": "Showstoppers",
+          "date": "1991-09-24"
+        },
+        {
+          "mbid": "7a6a4853-4d88-4699-ac7c-5944568908ad",
+          "title": "The Greatest Songs of the Sixties",
+          "date": "2006-09-08"
+        },
+        {
+          "mbid": "82c18dbe-1520-460e-b00c-ba931100d286",
+          "title": "This Is My Town: Songs of New York",
+          "date": "2017-04-21"
+        },
+        {
+          "mbid": "b2eafe62-622b-3f7e-ad13-2a8478aa6f65",
+          "title": "The Greatest Songs of the Fifties",
+          "date": "2006-01-31"
+        },
+        {
+          "mbid": "b59e0200-6b6b-3139-89fa-a89bfc738b20",
+          "title": "Here Comes the Night",
+          "date": "1982-11"
+        },
+        {
+          "mbid": "ba016cef-0aea-4fde-bdfa-6174c339b8c8",
+          "title": "Manilow",
+          "date": "1985-11"
+        },
+        {
+          "mbid": "be9f7ce1-0655-4f2b-889f-42acd8c0ffdf",
+          "title": "The Greatest Love Songs of All Time",
+          "date": "2010-01-22"
+        },
+        {
+          "mbid": "c08d1a91-40dd-3531-b209-4d1cf6cc64ae",
+          "title": "One Voice",
+          "date": "1979-09-25"
+        },
+        {
+          "mbid": "d0251bcf-883f-47ff-aa7b-d8dfe07a87d0",
+          "title": "What a Time",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "d347f6a5-b40e-3230-944e-5061854041ed",
+          "title": "Here at the Mayflower",
+          "date": "2001-11-13"
+        },
+        {
+          "mbid": "d6b17f11-335c-32c9-84b7-b4b060bd758e",
+          "title": "This One’s for You",
+          "date": "1976-08"
+        },
+        {
+          "mbid": "e0bbf4f6-9344-372e-b2aa-60b7b2fecbe2",
+          "title": "Even Now",
+          "date": "1978-02"
+        },
+        {
+          "mbid": "e1d5327f-2e4d-37f9-a473-7230eeed2938",
+          "title": "The Greatest Songs of the Seventies",
+          "date": "2007-09-07"
+        },
+        {
+          "mbid": "e36bc5d9-646f-3b86-8f8d-a30dbc04ae43",
+          "title": "Summer of ’78",
+          "date": "1996-11-19"
+        },
+        {
+          "mbid": "e5c38621-0f22-3750-a40b-b6223bc5f481",
+          "title": "Swing Street",
+          "date": "1987"
+        },
+        {
+          "mbid": "f61390fe-7187-3323-928c-9c8f689074d5",
+          "title": "Barry Manilow II",
+          "date": "1974-10-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 33,
+      "debutYearCandidate": 1973,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7bb60591-46f3-4147-b692-1814a87e832e"
+      ],
+      "retrievedAt": "2026-12-11T19:39:22.656Z"
+    },
+    "jamle-barrywhite": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b904d624-9e05-4398-8f4f-88fbcf022f79",
+          "name": "Barry White",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "7177789b-fbd8-4bff-8f5b-83c1f225faa2",
+          "name": "Barry White",
+          "score": 69,
+          "disambiguation": "hairstylist, make-up and grooming stylist",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "981928a0-4950-4427-b8ff-d6297628fad1",
+          "name": "Barry White",
+          "score": 69,
+          "disambiguation": "Gay Men's Chorus of Washington DC and Potomac Fever",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-basement": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a8c7ff7a-ebc0-42c7-8828-475decf0ccdd",
+          "name": "Basement",
+          "score": 86,
+          "disambiguation": "English pop punk band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "6c52ea3b-18db-4499-9864-8498bf0963c4",
+          "name": "Basement",
+          "score": 77,
+          "disambiguation": "lo‐fi beatmaker",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "850a90fe-ea6a-4527-be57-5f440c88c1ef",
+          "name": "Basement",
+          "score": 76,
+          "disambiguation": "French noise rock band",
+          "country": "FR",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-beartooth": {
+      "status": "discography-review",
+      "mbid": "98a1e0ab-35fa-40dd-b62c-9fda46fdb061",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Columbus",
+      "genreCandidates": [
+        "alternative metal",
+        "hardcore punk",
+        "melodic hardcore",
+        "metal",
+        "metalcore",
+        "pop punk",
+        "post-hardcore"
+      ],
+      "albums": [
+        {
+          "mbid": "114affde-341e-4c9c-a283-1a5a5e608bc8",
+          "title": "Disgusting",
+          "date": "2014-06-09"
+        },
+        {
+          "mbid": "22af114d-2e4e-4a64-80f4-a8df629e7250",
+          "title": "Pure Ecstasy",
+          "date": "2026-08-28"
+        },
+        {
+          "mbid": "ad5b0c45-7f0d-43e2-8dff-f14a5b9cbabd",
+          "title": "Below",
+          "date": "2021-06-25"
+        },
+        {
+          "mbid": "dc9bd926-2c25-4ae8-8841-0a72d5fc727b",
+          "title": "Disease",
+          "date": "2018-09-28"
+        },
+        {
+          "mbid": "eccce911-95a2-4f75-a970-f8a32447eb3d",
+          "title": "Aggressive",
+          "date": "2016-06-03"
+        },
+        {
+          "mbid": "f4497d72-9e1b-4e8c-b435-cb685892c4ba",
+          "title": "The Surface",
+          "date": "2023-10-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/98a1e0ab-35fa-40dd-b62c-9fda46fdb061"
+      ],
+      "retrievedAt": "2026-12-11T19:39:34.964Z"
+    },
+    "jamle-beastieboys": {
+      "status": "discography-review",
+      "mbid": "9beb62b2-88db-4cea-801e-162cd344ee53",
+      "aliases": [
+        "Beastie Boys - Sabotage",
+        "Beastie Boys, The",
+        "Beastie Boys-01",
+        "Beastie Boys-11",
+        "Beasty Boys",
+        "The Beastie Boys",
+        "The Beasty Boys"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "alternative hip hop",
+        "alternative rock",
+        "east coast hip hop",
+        "experimental hip hop",
+        "funk",
+        "hardcore hip hop",
+        "hardcore punk",
+        "hip hop",
+        "rap rock",
+        "rapcore",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1134696c-1078-3c38-bcaa-4ee7c320670a",
+          "title": "Ill Communication",
+          "date": "1994-05-18"
+        },
+        {
+          "mbid": "1f660e76-b300-4084-aeb5-04b5a8dee845",
+          "title": "Hot Sauce Committee, Part Two",
+          "date": "2011-04-27"
+        },
+        {
+          "mbid": "57f5e7c8-2a6e-34a0-b4cd-0e77695bc36f",
+          "title": "Licensed to Ill",
+          "date": "1986-11-15"
+        },
+        {
+          "mbid": "96c996ab-2a78-3abd-8974-c96b5724ae28",
+          "title": "Hello Nasty",
+          "date": "1998-06-29"
+        },
+        {
+          "mbid": "b0935b00-1380-3777-b79d-bd49ef5fb9c0",
+          "title": "Check Your Head",
+          "date": "1992-04-21"
+        },
+        {
+          "mbid": "b534aa01-d621-31ba-9278-38a500e3cdca",
+          "title": "Paul’s Boutique",
+          "date": "1989-07-25"
+        },
+        {
+          "mbid": "d323b0b3-4dc9-4e44-b8d4-6b7851ad31d4",
+          "title": "Hello Nasty: Instrumentals",
+          "date": "2003"
+        },
+        {
+          "mbid": "e24fee15-4e30-35ec-b68b-9fd861dceb41",
+          "title": "The Mix‐Up",
+          "date": "2007-06-22"
+        },
+        {
+          "mbid": "e675dd51-6b3e-3bf5-ad30-5a26f9724714",
+          "title": "To the 5 Boroughs",
+          "date": "2004-06-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9beb62b2-88db-4cea-801e-162cd344ee53"
+      ],
+      "retrievedAt": "2026-12-11T19:39:38.616Z"
+    },
+    "jamle-beck": {
+      "status": "discography-review",
+      "mbid": "309c62ba-7a22-4277-9f67-4a162526d18a",
+      "aliases": [
+        "Beck David Hansen",
+        "Beck Hansen",
+        "Bek David Campbell",
+        "Bjeck",
+        "Mr. Hansen"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative dance",
+        "alternative rock",
+        "anti-folk",
+        "chamber folk",
+        "electronic",
+        "experimental hip hop",
+        "folk rock",
+        "indie rock",
+        "noise rock",
+        "pop",
+        "psychedelic pop",
+        "rock",
+        "singer-songwriter",
+        "slacker rock",
+        "trip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "00a9ccbf-341b-3b58-8865-7fc7fc9a64d9",
+          "title": "Mutations",
+          "date": "1998-11-02"
+        },
+        {
+          "mbid": "0a982c29-037d-3036-af72-8b2614764f00",
+          "title": "Modern Guilt",
+          "date": "2008-07-05"
+        },
+        {
+          "mbid": "4c5cd9dc-31b5-32b1-bd11-57081e83f8bb",
+          "title": "Midnite Vultures",
+          "date": "1999-11-20"
+        },
+        {
+          "mbid": "4f331fd2-a997-3be6-bde5-025b5770576c",
+          "title": "Stereopathetic Soulmanure",
+          "date": "1994-02-22"
+        },
+        {
+          "mbid": "4f8bb33f-9e2d-34dc-8852-5d591cc104d8",
+          "title": "Mellow Gold",
+          "date": "1994-03-01"
+        },
+        {
+          "mbid": "50752b33-e0e7-4a02-b5bb-9820fbdd928b",
+          "title": "Tower Theatre",
+          "date": null
+        },
+        {
+          "mbid": "5f84e8b9-b8e5-3fbf-b514-0192a62d88b6",
+          "title": "Sea Change",
+          "date": "2002-09-21"
+        },
+        {
+          "mbid": "67ad5df9-bd8c-45d9-aa1b-14a3ff2cb2ee",
+          "title": "Hyperspace",
+          "date": "2019-11-22"
+        },
+        {
+          "mbid": "6acbfd58-e2cd-4649-86a4-e16ff067fbb4",
+          "title": "Bek's a Loser",
+          "date": "1991"
+        },
+        {
+          "mbid": "6b5ad150-d51b-4642-bcd0-467c0d5dcf02",
+          "title": "Them Changes",
+          "date": "2003"
+        },
+        {
+          "mbid": "6c932902-3b24-36b6-8b25-91a29d527d2d",
+          "title": "One Foot in the Grave",
+          "date": "1994-06-27"
+        },
+        {
+          "mbid": "7b6f66a9-4fae-3425-9773-6a577fa23519",
+          "title": "Golden Feelings",
+          "date": "1993"
+        },
+        {
+          "mbid": "84d67365-a2ca-4580-a239-9446231f27a0",
+          "title": "Colors",
+          "date": "2017-10-13"
+        },
+        {
+          "mbid": "a7b8cb2a-405e-34b6-ac81-93fdbbfc1c74",
+          "title": "Buck Fuck Iowa",
+          "date": "1992"
+        },
+        {
+          "mbid": "b4db5830-02ce-3a8a-945d-cb270227b35d",
+          "title": "Don’t Get Bent Out of Shape",
+          "date": "1992"
+        },
+        {
+          "mbid": "b7a47bec-2385-3a47-874b-2dbaf01f88f0",
+          "title": "Golden Leftovers",
+          "date": "1993"
+        },
+        {
+          "mbid": "bc4e1c5e-1fea-468d-b0ac-78b1c7f415f4",
+          "title": "Morning Phase",
+          "date": "2014-02-21"
+        },
+        {
+          "mbid": "cae645e3-675a-4a07-82e3-9336d70fd57d",
+          "title": "Ride Lonesome",
+          "date": "2026-09-18"
+        },
+        {
+          "mbid": "cdef958e-b7b7-336b-8192-7c7824d56b34",
+          "title": "Metal Demos",
+          "date": "1992"
+        },
+        {
+          "mbid": "dce5fb18-24d8-386d-b5db-8c52c4c73c82",
+          "title": "The Information",
+          "date": "2006-10-02"
+        },
+        {
+          "mbid": "df0bfd42-78a9-40c3-a45f-a12e10d446f8",
+          "title": "Odelay",
+          "date": "1996-06-17"
+        },
+        {
+          "mbid": "e49e2f8a-94c0-3dcf-8ce6-9bc52a1a7867",
+          "title": "Guero",
+          "date": "2005-03-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/309c62ba-7a22-4277-9f67-4a162526d18a"
+      ],
+      "retrievedAt": "2026-12-11T19:40:45.132Z"
+    },
+    "jamle-beegees": {
+      "status": "discography-review",
+      "mbid": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+      "aliases": [
+        "Bee Gees, The",
+        "BeeGees",
+        "The Bee Gees",
+        "Би Джиз"
+      ],
+      "countryCode": "GB",
+      "originArea": "Redcliffe",
+      "genreCandidates": [
+        "baroque pop",
+        "blue-eyed soul",
+        "classic rock",
+        "dance",
+        "disco",
+        "pop",
+        "pop rock",
+        "psychedelic pop",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0c9a7f8b-6f72-48b3-9e12-6d8063727f0f",
+          "title": "Spicks and Specks",
+          "date": "1966-11"
+        },
+        {
+          "mbid": "10b80712-c069-3365-ad14-f31773883de2",
+          "title": "Idea",
+          "date": "1968-09"
+        },
+        {
+          "mbid": "1eeb9586-7c42-3de7-b367-2552b42de905",
+          "title": "Bee Gees’ 1st",
+          "date": "1967-07"
+        },
+        {
+          "mbid": "323a4658-b187-31f5-85e8-b3cb46635686",
+          "title": "One",
+          "date": "1989-04-17"
+        },
+        {
+          "mbid": "376fb539-0d88-39d0-9061-e7c0b4198f8a",
+          "title": "Still Waters",
+          "date": "1997-03-10"
+        },
+        {
+          "mbid": "3954b512-9751-3a2e-90a0-7399d4683096",
+          "title": "Mr. Natural",
+          "date": "1974-05"
+        },
+        {
+          "mbid": "3b820c20-b37d-3136-bbf6-80ecceed804b",
+          "title": "To Whom It May Concern",
+          "date": "1972"
+        },
+        {
+          "mbid": "433dbc2c-16ec-3b99-9c49-d89bf01491b7",
+          "title": "The Bee Gees Sing and Play 14 Barry Gibb Songs",
+          "date": "1965"
+        },
+        {
+          "mbid": "44634de0-0340-33de-ab01-30ace098332d",
+          "title": "High Civilization",
+          "date": "1991-03-25"
+        },
+        {
+          "mbid": "4d9d85b2-ebf8-3693-9f8f-fc6b701b5926",
+          "title": "Spirits Having Flown",
+          "date": "1979-02"
+        },
+        {
+          "mbid": "4f13c261-a8b1-3137-8c3f-b58b418e5935",
+          "title": "Horizontal",
+          "date": "1968-01"
+        },
+        {
+          "mbid": "5f65c0ab-5a0b-382a-a0cb-885bf4a5e9fb",
+          "title": "Children of the World",
+          "date": "1976"
+        },
+        {
+          "mbid": "718c4574-eafe-3692-b1f0-44a004c492b1",
+          "title": "Main Course",
+          "date": "1975-06"
+        },
+        {
+          "mbid": "a78d6432-8e7c-39cb-98be-45a447094ddf",
+          "title": "Living Eyes",
+          "date": "1981-10"
+        },
+        {
+          "mbid": "b926b337-c2e1-3198-abeb-9a484b78cec9",
+          "title": "Odessa",
+          "date": "1969-02"
+        },
+        {
+          "mbid": "d637a5ff-dafd-334f-9f5d-19f03b60a798",
+          "title": "This Is Where I Came In",
+          "date": "2001-04-02"
+        },
+        {
+          "mbid": "dd60ed86-173d-3cb9-935b-0e0f3beb3d86",
+          "title": "Life in a Tin Can",
+          "date": "1973-01"
+        },
+        {
+          "mbid": "e28de7a2-21bd-3a72-bfa1-caa338fbadcf",
+          "title": "Cucumber Castle",
+          "date": "1970-04-01"
+        },
+        {
+          "mbid": "e2ed4dcc-c00a-32a3-bcb3-45c2f71bd0fd",
+          "title": "2 Years On",
+          "date": "1970"
+        },
+        {
+          "mbid": "e837e98f-a7d5-3e93-8bd6-401ed82f5604",
+          "title": "Size Isn’t Everything",
+          "date": "1993-09-13"
+        },
+        {
+          "mbid": "eb453cb9-6643-318d-a578-8216980ee70a",
+          "title": "E·S·P",
+          "date": "1987-09-01"
+        },
+        {
+          "mbid": "fe30770e-d417-3629-97ee-77d229c2d32f",
+          "title": "Trafalgar",
+          "date": "1971-09"
+        },
+        {
+          "mbid": "30292462-8a9e-419e-bf21-edf7866a142c",
+          "title": "Melody",
+          "date": "1971"
+        },
+        {
+          "mbid": "87985446-3128-43cf-a634-c9e761a664db",
+          "title": "Gibb Treasures",
+          "date": null
+        },
+        {
+          "mbid": "bdd0568e-09bd-3383-8f55-fac8aefa4fd5",
+          "title": "A Kick in the Head Is Worth Eight in the Pants",
+          "date": null
+        },
+        {
+          "mbid": "e47f81dd-4514-4812-a08c-8c1c99bbe795",
+          "title": "Heartbreaker Demos",
+          "date": "2005"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1965,
+      "latestYearCandidate": 2005,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810"
+      ],
+      "retrievedAt": "2026-12-11T19:41:04.789Z"
+    },
+    "jamle-behemoth": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "69632f9c-31eb-43d5-a864-e73ac72efc66",
+          "name": "Behemoth",
+          "score": 100,
+          "disambiguation": "Polish metal band",
+          "country": "PL",
+          "type": "Group"
+        },
+        {
+          "mbid": "da332959-6a2b-4662-990f-ef253865e979",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Swedish black/death metal band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "af3b867b-7d82-4b5c-b346-ccf2e4661a56",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Centipede Farm artist",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "16565235-7e66-48ae-95d9-ecfa6fc5779b",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "techno DJ",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "9f877f3a-e408-4aad-853c-5addeb0a6a14",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Swedish heavy metal band",
+          "country": "SE",
+          "type": "Group"
+        },
+        {
+          "mbid": "217c1e3a-3f99-48ca-a691-60dd893d4ec0",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "has song “Suckers Never Play Me”",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "32eeced3-b639-488a-8765-2cc66ad1955a",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "stoner rock",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "fbb0a8a1-08fe-410c-854b-d1c9e2717af9",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Niko Thomasson, Finnish black metal musician & vocalist",
+          "country": "FI",
+          "type": "Person"
+        },
+        {
+          "mbid": "96619e09-117b-4b15-b362-032b38134605",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Brazilian guitarist in Mystifier",
+          "country": "BR",
+          "type": "Person"
+        },
+        {
+          "mbid": "f7cfa887-8b04-4e37-a333-c0e29268486d",
+          "name": "Behemoth",
+          "score": 71,
+          "disambiguation": "Swedish heavy metal band from Sundsvall, now “Deathwings”",
+          "country": null,
+          "type": "Group"
+        }
+      ]
     }
   }
 }
