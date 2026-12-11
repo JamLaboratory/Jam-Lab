@@ -18300,6 +18300,2691 @@
         "https://musicbrainz.org/artist/21e3292e-dac8-4609-b57d-402f926aa41f"
       ],
       "retrievedAt": "2026-12-11T20:22:49.920Z"
+    },
+    "jamle-christinaaguilera": {
+      "status": "discography-review",
+      "mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
+      "aliases": [
+        "Chistina Aguilera",
+        "Christiana Aguilera",
+        "Christina Aguillera",
+        "Christina Aguliera",
+        "Christina Aquilera",
+        "Christina Augilera",
+        "Christina Auguilera",
+        "Christina María Aguilera",
+        "Christine Aguilera",
+        "Chrsitna Aguilera",
+        "Cristina Aguilera",
+        "X-Tina",
+        "Xtina",
+        "クリスティーナ・アギレラ"
+      ],
+      "countryCode": "US",
+      "originArea": "Staten Island",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "electropop",
+        "pop",
+        "rock",
+        "soul",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "46feff2b-8218-3432-8a01-a6082b4c93d4",
+          "title": "Stripped",
+          "date": "2002-10-25"
+        },
+        {
+          "mbid": "5411a175-1255-41e4-91ce-2fd986922d88",
+          "title": "Lotus",
+          "date": "2012-11-09"
+        },
+        {
+          "mbid": "67b3b1a3-c9db-4d62-9b96-6d082cff5597",
+          "title": "Bob & Jack Meeting CD",
+          "date": "1999-02-02"
+        },
+        {
+          "mbid": "6f47450a-6f77-3af2-80bb-4e7012c07180",
+          "title": "Christina Aguilera",
+          "date": "1999-08-24"
+        },
+        {
+          "mbid": "909875a2-dced-346f-a341-b0c3bbd4b8b7",
+          "title": "Back to Basics",
+          "date": "2006-08-14"
+        },
+        {
+          "mbid": "a35ef910-51f5-4522-9ce9-5edd892c5ff0",
+          "title": "AGUILERA",
+          "date": "2022-05-31"
+        },
+        {
+          "mbid": "afcef097-8d53-354c-b219-8f9f3d40d9e8",
+          "title": "Mi reflejo",
+          "date": "2000-09-12"
+        },
+        {
+          "mbid": "cf34e95a-d427-4b1f-8bba-9ad75c691bfa",
+          "title": "Bionic",
+          "date": "2010-06-04"
+        },
+        {
+          "mbid": "dfa10ede-dfd6-3210-a0dd-949319a7fb94",
+          "title": "My Kind of Christmas",
+          "date": "2000-10-24"
+        },
+        {
+          "mbid": "ee416692-795b-420f-b07a-5d54679f052c",
+          "title": "Liberation",
+          "date": "2018-06-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b202beb7-99bd-47e7-8b72-195c8d72ebdd"
+      ],
+      "retrievedAt": "2026-12-11T20:22:57.077Z"
+    },
+    "jamle-davebrubeck": {
+      "status": "discography-review",
+      "mbid": "de0222a6-e1c4-403d-8b01-3f66d505061b",
+      "aliases": [
+        "BRUBECK DAVID W",
+        "Brubeck, Dave",
+        "D. Brubeck",
+        "Dave Bruback",
+        "Dave Brubeck",
+        "Dave Bruebeck",
+        "David Brubeck",
+        "David Warren Brubeck",
+        "David Warren “Dave” Brubeck",
+        "デイヴ・ブルーベック"
+      ],
+      "countryCode": "US",
+      "originArea": "Concord",
+      "genreCandidates": [
+        "classical",
+        "cool jazz",
+        "jazz",
+        "third stream"
+      ],
+      "albums": [
+        {
+          "mbid": "0027a7c3-84a7-3d60-a1f8-e85bb75d9928",
+          "title": "Just You, Just Me",
+          "date": "1994-09-27"
+        },
+        {
+          "mbid": "02474bed-6ffd-4771-98e5-86d8e27ef804",
+          "title": "Lullabies",
+          "date": "2020-09-25"
+        },
+        {
+          "mbid": "12f6850b-f640-4630-8f03-3d859b891623",
+          "title": "Classics from the Master Tape C",
+          "date": "2022-05-02"
+        },
+        {
+          "mbid": "162240d3-25a7-3f56-a57a-bafdfc4ac044",
+          "title": "In Their Own Sweet Way",
+          "date": "1997"
+        },
+        {
+          "mbid": "242077f0-5487-313f-8887-8ef3f991e20a",
+          "title": "Plays and Plays and Plays",
+          "date": "1992-06-22"
+        },
+        {
+          "mbid": "2666e0ed-0642-4511-bd58-e56bfa0a4cff",
+          "title": "Blue Rondo",
+          "date": "1997"
+        },
+        {
+          "mbid": "280a4972-daa8-3148-9354-51d3ef869b0b",
+          "title": "Indian Summer",
+          "date": "2007-08-07"
+        },
+        {
+          "mbid": "3109f5b1-70dc-4cec-8b78-48f2cfd95353",
+          "title": "Jazz Manifesto: Time Out / Gone with the Wind",
+          "date": "2010"
+        },
+        {
+          "mbid": "31950c25-cb72-47ed-9051-3db539e49d5f",
+          "title": "The Light in the Wilderness",
+          "date": "1968"
+        },
+        {
+          "mbid": "377c7fae-6003-4546-bf20-ea454a8606f1",
+          "title": "New World Quartets",
+          "date": "2014"
+        },
+        {
+          "mbid": "3d36484f-8c36-4462-a3fe-63969f56736c",
+          "title": "Take Five",
+          "date": "2009-02-18"
+        },
+        {
+          "mbid": "475daebe-c3f0-4439-a47d-2bf452d608bc",
+          "title": "Out of Nowhere",
+          "date": "2007"
+        },
+        {
+          "mbid": "491bcc84-0449-4f40-ba93-3cc7eeed82bc",
+          "title": "Take Five",
+          "date": "1994"
+        },
+        {
+          "mbid": "57a56141-c3af-4857-a41e-8dc3f38dbb44",
+          "title": "Re-Union",
+          "date": "1994"
+        },
+        {
+          "mbid": "60c66918-152b-4aaf-a564-376bfca57661",
+          "title": "Songs",
+          "date": "2005-03"
+        },
+        {
+          "mbid": "61e62b09-a89a-40a0-be9b-ff5cb35cfe9a",
+          "title": "Les Boys",
+          "date": "2018-02-23"
+        },
+        {
+          "mbid": "6b1e4d96-73ad-3c3b-85a6-f7495723cd46",
+          "title": "Private Brubeck Remembers",
+          "date": "2004-05-25"
+        },
+        {
+          "mbid": "7c09d604-0378-4f58-97b7-e96bd1073776",
+          "title": "Truth Is Fallen",
+          "date": "1972"
+        },
+        {
+          "mbid": "7edfb8c4-63bf-42d8-93e7-88eeb1491564",
+          "title": "Two Generations of Brubeck",
+          "date": "1973"
+        },
+        {
+          "mbid": "837c1a4b-6b9d-3ed8-a574-bf8bb5fc8bc4",
+          "title": "Young Lions & Old Tigers",
+          "date": "1995"
+        },
+        {
+          "mbid": "9043e375-73dc-396e-b98f-7698c4d79138",
+          "title": "1975: The Duets",
+          "date": "1976"
+        },
+        {
+          "mbid": "956afa3e-d3ad-3e09-8b90-15f3b401ce48",
+          "title": "Quiet as the Moon",
+          "date": "1991"
+        },
+        {
+          "mbid": "a3ff64d4-2096-4988-b849-d3e76c1f236b",
+          "title": "Brother, the Great Spirit Made Us All",
+          "date": "1974"
+        },
+        {
+          "mbid": "a56f4e56-0e18-4a79-bc8c-9401a4fbc941",
+          "title": "Brubeck In Chattanooga",
+          "date": "2002"
+        },
+        {
+          "mbid": "ab1e9644-daf0-3f54-8cda-74710a401402",
+          "title": "Once When I Was Very Young",
+          "date": "1991"
+        },
+        {
+          "mbid": "ad31f21c-eeb1-34cf-af8a-67a21a76c907",
+          "title": "Brubeck Plays Brubeck",
+          "date": "1956"
+        },
+        {
+          "mbid": "b133d011-729d-4ec7-894b-dca94bc929ae",
+          "title": "I'm in a Dancing Mood",
+          "date": "2000"
+        },
+        {
+          "mbid": "b13daff9-fe1e-377d-84e8-b04135048872",
+          "title": "Dave Brubeck Plays Standards",
+          "date": "1998"
+        },
+        {
+          "mbid": "b2979614-18da-4d88-85ce-81bac9aaa18d",
+          "title": "Chromatic Fantasy Sonata / Rising Sun / The Salmon Strikes",
+          "date": "2004-02"
+        },
+        {
+          "mbid": "b33bc805-0b8e-43f7-a7a2-6af1f9a22151",
+          "title": "Classical Brubeck",
+          "date": "2003-08-26"
+        },
+        {
+          "mbid": "b4286894-c2bb-3da5-b308-643fc4e1a58a",
+          "title": "Time In",
+          "date": "1966"
+        },
+        {
+          "mbid": "c1d4a9c0-055d-3082-b154-fb8353a1ac92",
+          "title": "Brubeck à la mode",
+          "date": "1960"
+        },
+        {
+          "mbid": "c87a1fd6-b79b-4c42-b3d6-c21bc1253f6d",
+          "title": "Take Five (The Essential Dave Brubeck)",
+          "date": "2010-06-30"
+        },
+        {
+          "mbid": "c945fb10-b316-313a-a3fd-bcc5f53a4f23",
+          "title": "Brubeck: Chromatic Fantasy / Stravinsky: Concertino / Weill: String Quartet no. 1, op. 8",
+          "date": "1997-08-01"
+        },
+        {
+          "mbid": "cc39c7ee-aaac-3b99-be3c-1bf39b19c509",
+          "title": "Summit Sessions",
+          "date": "1971"
+        },
+        {
+          "mbid": "d77f4e10-3b98-4295-9606-6f55429800c1",
+          "title": "Into the Light: Symphonic Expressions of the Spirit",
+          "date": "1997-08-01"
+        },
+        {
+          "mbid": "d9b6855e-ea99-4146-8677-bc743ab6fc2c",
+          "title": "I Giganti Del Jazz Vol. 40",
+          "date": "1981"
+        },
+        {
+          "mbid": "da446e5c-a246-4a6b-8308-349efe461adc",
+          "title": "Nocturnes",
+          "date": "2006-08"
+        },
+        {
+          "mbid": "e1f696f0-e815-324c-8d6e-3039ac49dd32",
+          "title": "A Dave Brubeck Christmas",
+          "date": "1996-09-17"
+        },
+        {
+          "mbid": "e432956a-189c-4cdc-86d9-a5fa3fe3320d",
+          "title": "To Hope! A Celebration",
+          "date": "1996"
+        },
+        {
+          "mbid": "f17ff2c7-a4f3-3a3c-b174-afcc326752f6",
+          "title": "One Alone: Solo Piano",
+          "date": "2000-08-22"
+        },
+        {
+          "mbid": "f187cf2e-b916-4e21-81cb-d15714965a4f",
+          "title": "The Gates of Justice",
+          "date": "1970-08"
+        },
+        {
+          "mbid": "f1c92953-9713-49f3-8581-bca9147283ef",
+          "title": "The Quartet",
+          "date": "1989"
+        },
+        {
+          "mbid": "f8c2f3bd-9d27-3d51-a7f8-444da0264a61",
+          "title": "Trio Brubeck",
+          "date": "1993-06-08"
+        },
+        {
+          "mbid": "fa4ff603-f3e0-3bd6-b343-9771f141b2eb",
+          "title": "All the Things We Are",
+          "date": "1976"
+        },
+        {
+          "mbid": "fa7c6265-322a-400c-9117-4f1aaf68700c",
+          "title": "La fiesta de la posada",
+          "date": "1979"
+        }
+      ],
+      "studioAlbumCountCandidate": 46,
+      "debutYearCandidate": 1956,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/de0222a6-e1c4-403d-8b01-3f66d505061b"
+      ],
+      "retrievedAt": "2026-12-11T20:23:57.486Z"
+    },
+    "jamle-davidbowie": {
+      "status": "discography-review",
+      "mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
+      "aliases": [
+        "Bowie",
+        "David Jones",
+        "David Robert Jones",
+        "Davie Bowie",
+        "Davis Bowie",
+        "Davy Jones",
+        "Harry the Butcher",
+        "The Thin White Duke",
+        "Ziggy Stardust",
+        "Дэвид Боуи",
+        "デビッド・ボウイ",
+        "デヴィッド・ボウイ",
+        "ボウイ",
+        "데이비드 보위"
+      ],
+      "countryCode": "GB",
+      "originArea": "Brixton",
+      "genreCandidates": [
+        "alternative rock",
+        "art pop",
+        "art rock",
+        "classic rock",
+        "glam rock",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "002ea22f-70c6-3bba-830e-4e0af067993c",
+          "title": "David Bowie Narrates Prokofiev’s Peter and the Wolf",
+          "date": "1978"
+        },
+        {
+          "mbid": "0dc4835d-b21a-3612-bac6-ab1e782a1396",
+          "title": "Diamond Dogs",
+          "date": "1974-05-24"
+        },
+        {
+          "mbid": "0f9d1be4-e975-39e9-a5ee-867c87824f42",
+          "title": "Reality",
+          "date": "2003-09-15"
+        },
+        {
+          "mbid": "1f5ef8d3-10ca-30eb-b41e-85b16987d412",
+          "title": "“Heroes”",
+          "date": "1977-10-14"
+        },
+        {
+          "mbid": "1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
+          "title": "★",
+          "date": "2016-01-08"
+        },
+        {
+          "mbid": "2536a41d-fde9-35d5-a6c6-cd4d94ffd916",
+          "title": "The Man Who Sold the World",
+          "date": "1970-11-04"
+        },
+        {
+          "mbid": "28f8a0f8-0eb9-35a2-b6cd-d5be21e4428c",
+          "title": "Never Let Me Down",
+          "date": "1987-04-18"
+        },
+        {
+          "mbid": "2d0af79a-cb12-32e3-9cae-21696b910d53",
+          "title": "Tonight",
+          "date": "1984-09-01"
+        },
+        {
+          "mbid": "2e12918c-4973-3537-b9ab-e4723ae1ae1d",
+          "title": "David Bowie",
+          "date": "1969-11-04"
+        },
+        {
+          "mbid": "50f8710f-3ae6-319b-85a7-afe783f13449",
+          "title": "Aladdin Sane",
+          "date": "1973-04-19"
+        },
+        {
+          "mbid": "5db40351-97ed-36a8-88e2-a21a2603cae1",
+          "title": "David Bowie",
+          "date": "1967-06"
+        },
+        {
+          "mbid": "686cdbd1-b400-32d8-8cb8-9317a2e41a58",
+          "title": "Station to Station",
+          "date": "1976-01-23"
+        },
+        {
+          "mbid": "6c9ae3dd-32ad-472c-96be-69d0a3536261",
+          "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+          "date": "1972-06-06"
+        },
+        {
+          "mbid": "743b0b2e-a23a-3182-950e-232f8cb0dfb7",
+          "title": "Hunky Dory",
+          "date": "1971-12-17"
+        },
+        {
+          "mbid": "75c2bddf-1799-3eda-b6b3-a0cf5189d8ed",
+          "title": "Let’s Dance",
+          "date": "1983-03"
+        },
+        {
+          "mbid": "82b80cde-d17b-419d-8018-231135bf8148",
+          "title": "ChangesNowBowie",
+          "date": "2020-04-17"
+        },
+        {
+          "mbid": "84cf1d46-2e8c-430e-8361-f04ebf87f20d",
+          "title": "Toy",
+          "date": "2011-03-20"
+        },
+        {
+          "mbid": "8b7bd1c2-be07-3083-989a-714f219f1ff8",
+          "title": "Pin Ups",
+          "date": "1973-10-19"
+        },
+        {
+          "mbid": "8c2a0eae-1359-3577-9127-e3d862acc2a2",
+          "title": "Young Americans",
+          "date": "1975-03-07"
+        },
+        {
+          "mbid": "9a723e6e-2ede-371b-88bf-396cc362d77b",
+          "title": "Earthling",
+          "date": "1997-02-01"
+        },
+        {
+          "mbid": "bb13cb45-254c-3a61-89a5-15d22a97e6d6",
+          "title": "Scary Monsters… and Super Creeps",
+          "date": "1980-09-12"
+        },
+        {
+          "mbid": "c20be759-d767-4a7c-96c5-7a870ebc3a30",
+          "title": "The Next Day",
+          "date": "2013-03-08"
+        },
+        {
+          "mbid": "d6dd84a2-1a62-378c-b6c9-86a8b2211634",
+          "title": "Lodger",
+          "date": "1979-05-18"
+        },
+        {
+          "mbid": "e8a94ea7-8466-389e-830a-d356801ca68c",
+          "title": "‘hours…’",
+          "date": "1999-10-05"
+        },
+        {
+          "mbid": "f05647bf-86a7-3e6e-872a-20eb465be0a5",
+          "title": "1.Outside: The Nathan Adler Diaries: A Hyper Cycle",
+          "date": "1995-09-23"
+        },
+        {
+          "mbid": "f5cc15ea-67a8-3c6b-9887-d45ae13a3156",
+          "title": "Black Tie White Noise",
+          "date": "1993-04-05"
+        },
+        {
+          "mbid": "f6a51281-56c4-3538-b915-65a9d4eb29b5",
+          "title": "Low",
+          "date": "1977-01-14"
+        },
+        {
+          "mbid": "fed49206-4869-307d-9bfa-08109424cb73",
+          "title": "Heathen",
+          "date": "2002-06-05"
+        },
+        {
+          "mbid": "01e86b48-d96a-4ef1-83d9-573d29432ee4",
+          "title": "From Station To Station Vol.1 - Tv Killer Star",
+          "date": null
+        },
+        {
+          "mbid": "398ad483-0bfd-40fe-8548-bf8fb63f0ffd",
+          "title": "Denver 2004 (A Reality Tour)",
+          "date": null
+        },
+        {
+          "mbid": "568534d9-4453-4763-ba65-6a88750f3d58",
+          "title": "The 1980 Floorshow Rehearsals – Recorded 1973",
+          "date": "2025"
+        },
+        {
+          "mbid": "58661aa8-94e0-4f64-88d1-26edc221998b",
+          "title": "The 1980 Floorshow - The Complete 1973 Broadcast",
+          "date": "2017"
+        },
+        {
+          "mbid": "9d7792b8-3304-476c-a51d-8aa6c26b0829",
+          "title": "The Leon Suites",
+          "date": "1994"
+        },
+        {
+          "mbid": "d67ceebf-97d6-45a3-9bea-df35f7c7194e",
+          "title": "Sound + Vision Tour Rehearsals 1990",
+          "date": "2013"
+        },
+        {
+          "mbid": "efd99a90-b9b2-4c64-84b1-a6f58521fb78",
+          "title": "Sound And Vision 1990 World Tour",
+          "date": "2018"
+        }
+      ],
+      "studioAlbumCountCandidate": 35,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5441c29d-3602-4898-b1a1-b77fa23b8e50"
+      ],
+      "retrievedAt": "2026-12-11T20:24:39.820Z"
+    },
+    "jamle-davidgilmour": {
+      "status": "discography-review",
+      "mbid": "1dce970e-34bc-48b2-ab51-48d87544a4c2",
+      "aliases": [
+        "D. Gilmour",
+        "Dave Gilmour",
+        "David Gilmore",
+        "David Jon Gilmour",
+        "Gilmour",
+        "デヴィッド・ギルモア",
+        "데이비드 길모어"
+      ],
+      "countryCode": "GB",
+      "originArea": "Cambridge",
+      "genreCandidates": [
+        "ambient dub",
+        "art rock",
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "progressive rock",
+        "psychedelic rock",
+        "rock",
+        "singer-songwriter",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "02050e51-32a2-4fb2-a2ac-90a4f1e8b585",
+          "title": "Metallic Spheres",
+          "date": "2010-10-08"
+        },
+        {
+          "mbid": "16807a6d-89ae-47bf-93f0-cb39cd36a135",
+          "title": "Luck and Strange",
+          "date": "2024-09-06"
+        },
+        {
+          "mbid": "8a9b75f8-9730-3726-91fb-46283039da1d",
+          "title": "About Face",
+          "date": "1984-03-05"
+        },
+        {
+          "mbid": "95950776-0eb8-3672-a503-e2181b1773be",
+          "title": "David Gilmour",
+          "date": "1978-05-25"
+        },
+        {
+          "mbid": "ba6fabec-b71a-3eec-93e5-acf4db197f50",
+          "title": "On an Island",
+          "date": "2006-03-06"
+        },
+        {
+          "mbid": "df89fe0d-439a-49b7-ba87-b38d6c652002",
+          "title": "Rattle That Lock",
+          "date": "2015-09-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1978,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1dce970e-34bc-48b2-ab51-48d87544a4c2"
+      ],
+      "retrievedAt": "2026-12-11T20:24:50.090Z"
+    },
+    "jamle-davidguetta": {
+      "status": "discography-review",
+      "mbid": "302bd7b9-d012-4360-897a-93b00c855680",
+      "aliases": [
+        "David Ghetta",
+        "David Guette",
+        "Davie Guetta",
+        "Pierre David Guetta",
+        "デヴィッド・ゲッタ"
+      ],
+      "countryCode": "FR",
+      "originArea": "Paris",
+      "genreCandidates": [
+        "club",
+        "dance",
+        "dance-pop",
+        "electro",
+        "electro house",
+        "electroclash",
+        "electronic",
+        "electropop",
+        "festival progressive house",
+        "french house",
+        "future rave",
+        "house",
+        "pop",
+        "progressive house",
+        "tech house",
+        "techno"
+      ],
+      "albums": [
+        {
+          "mbid": "1fd6e5d5-564c-4924-ae01-b4677c50d866",
+          "title": "One Love",
+          "date": "2009-08-21"
+        },
+        {
+          "mbid": "57115279-ee5f-4f7e-a484-148f55fa09ad",
+          "title": "Listen",
+          "date": "2014-11-21"
+        },
+        {
+          "mbid": "71afa9d6-3d3f-4ec5-b765-ac80bdae378e",
+          "title": "7",
+          "date": "2018-09-13"
+        },
+        {
+          "mbid": "a2709bdb-e16e-4f71-b1aa-cc68119fb782",
+          "title": "Nothing but the Beat",
+          "date": "2011-08-24"
+        },
+        {
+          "mbid": "acc73398-4cf6-3603-a329-b518cada9f7f",
+          "title": "Just a Little More Love",
+          "date": "2002-05-20"
+        },
+        {
+          "mbid": "b441552e-08db-3c00-b04c-f518db8bc619",
+          "title": "Pop Life",
+          "date": "2007-06-15"
+        },
+        {
+          "mbid": "dbe0abc5-07dc-371c-a2d4-b360b6a6d32a",
+          "title": "Guetta Blaster",
+          "date": "2004-06-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/302bd7b9-d012-4360-897a-93b00c855680"
+      ],
+      "retrievedAt": "2026-12-11T20:24:53.346Z"
+    },
+    "jamle-davidleeroth": {
+      "status": "discography-review",
+      "mbid": "802d37d5-0aaa-492e-b366-99f75e5a196f",
+      "aliases": [
+        "DLR Band",
+        "DLR Band (David Lee Roth)",
+        "David Lee Rith",
+        "Roth, David Lee",
+        "デヴィッド・リー・ロス"
+      ],
+      "countryCode": "US",
+      "originArea": "Bloomington",
+      "genreCandidates": [
+        "classic rock",
+        "glam metal",
+        "glam rock",
+        "hard rock",
+        "heavy metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "12eae008-20ae-3b0d-a613-ddadc6618a58",
+          "title": "Skyscraper",
+          "date": "1988-01-26"
+        },
+        {
+          "mbid": "2a7fc870-6167-338a-8925-9b9838eb3b74",
+          "title": "Eat 'Em and Smile Demos",
+          "date": null
+        },
+        {
+          "mbid": "808192ad-959f-3660-91a1-e77e2efa69fd",
+          "title": "Eat ’Em and Smile",
+          "date": "1986-07-07"
+        },
+        {
+          "mbid": "bd8d52a4-1495-3d69-a7ae-5e0d3f29eefb",
+          "title": "A Little Ain’t Enough",
+          "date": "1991-01-15"
+        },
+        {
+          "mbid": "d5520261-1dd3-3f03-bb98-d6ebfe281447",
+          "title": "Diamond Dave",
+          "date": "2003-07-08"
+        },
+        {
+          "mbid": "e0e07c23-9401-3432-8db4-d0da2e93ccda",
+          "title": "Your Filthy Little Mouth",
+          "date": "1994-03-08"
+        },
+        {
+          "mbid": "e7615799-2d8d-4bce-b58e-05026dc8b754",
+          "title": "She's My Machine",
+          "date": "1994-01-01"
+        },
+        {
+          "mbid": "f74c72dd-ddc5-4ad6-a780-df5a7347bf37",
+          "title": "David Lee Roth – KLSX FM Broadcast House Of Blues West Hollywood CA 29th June 1994 Part One.",
+          "date": "2020-12-17"
+        },
+        {
+          "mbid": "f866b65e-ba58-47b6-8c97-956ed4cb41de",
+          "title": "David Lee Roth – KLSX FM Broadcast House Of Blues West Hollywood CA 26th June 1994 Part Three.",
+          "date": "2020-12-17"
+        },
+        {
+          "mbid": "fcb905af-f599-410f-945c-39c90b2a495f",
+          "title": "Sonrisa salvaje",
+          "date": "1986"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/802d37d5-0aaa-492e-b366-99f75e5a196f"
+      ],
+      "retrievedAt": "2026-12-11T20:25:21.696Z"
+    },
+    "jamle-deadmau5": {
+      "status": "discography-review",
+      "mbid": "4a00ec9d-c635-463a-8cd4-eb61725f0c60",
+      "aliases": [
+        "Dead Mouse",
+        "Deadmau",
+        "Deadmau 5",
+        "Deadmaus",
+        "Deadmouse",
+        "Deadmru5",
+        "deadmau5",
+        "デッドマウス"
+      ],
+      "countryCode": "CA",
+      "originArea": "Niagara Falls",
+      "genreCandidates": [
+        "bass house",
+        "breakbeat",
+        "club",
+        "complextro",
+        "dance",
+        "deep house",
+        "drum and bass",
+        "dubstep",
+        "edm",
+        "electro",
+        "electro house",
+        "electronic",
+        "electronica",
+        "future bass",
+        "house",
+        "idm",
+        "melodic house",
+        "melodic techno",
+        "orchestral",
+        "pop",
+        "progressive house",
+        "progressive trance",
+        "tech house",
+        "techno",
+        "trance",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "178227be-ce9a-4b71-b2a6-9f0630054b93",
+          "title": "Avaritia",
+          "date": "2014"
+        },
+        {
+          "mbid": "2b7a31fa-6b40-4056-884c-679faffa9271",
+          "title": "W:/2016ALBUM/",
+          "date": "2016-12-02"
+        },
+        {
+          "mbid": "346f75a9-a5db-4bb2-a46a-56156c2a6847",
+          "title": "Infra Turbo Pigcart Racer",
+          "date": "2014"
+        },
+        {
+          "mbid": "5e6e08c0-fd41-46f4-8c43-768b57214804",
+          "title": "> album title goes here <",
+          "date": "2012-09-21"
+        },
+        {
+          "mbid": "632e6cd0-6070-4846-b22e-70dc39326a21",
+          "title": "while(1<2)",
+          "date": "2014-06-17"
+        },
+        {
+          "mbid": "638a007a-8423-40d6-a97c-f819d320d33c",
+          "title": "for lack of a better name",
+          "date": "2009-09-22"
+        },
+        {
+          "mbid": "740896a0-766f-3c58-8564-3b99557f4a11",
+          "title": "Vexillology",
+          "date": "2006-11-06"
+        },
+        {
+          "mbid": "789de362-1b8e-4906-b88c-18c50c4abb70",
+          "title": "where’s the drop?",
+          "date": "2018-03-30"
+        },
+        {
+          "mbid": "8b1dfa6e-09cd-43f8-8a7f-f65774f73f86",
+          "title": "Deadmau5 E.P",
+          "date": "2007"
+        },
+        {
+          "mbid": "9b3f72de-8b54-36e6-bdd0-0bcfee97ac9a",
+          "title": "Get Scraped",
+          "date": "2005-03-12"
+        },
+        {
+          "mbid": "aa7ffa90-2581-4941-ac54-8f5abfd6cbc2",
+          "title": "4×4=12",
+          "date": "2010-03"
+        },
+        {
+          "mbid": "af7658f3-36b4-345f-b053-caa9b7bf91cd",
+          "title": "Random Album Title",
+          "date": "2008-09-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4a00ec9d-c635-463a-8cd4-eb61725f0c60"
+      ],
+      "retrievedAt": "2026-12-11T20:25:31.634Z"
+    },
+    "jamle-deanmartin": {
+      "status": "discography-review",
+      "mbid": "5e6c760b-42e0-4df4-a221-0269355da00a",
+      "aliases": [
+        "Dino Crocetti",
+        "Dino Paul Crocetti",
+        "Martin Dean",
+        "Martin, Dean",
+        "ディーン・マーティン"
+      ],
+      "countryCode": "US",
+      "originArea": "Steubenville",
+      "genreCandidates": [
+        "big band",
+        "christmas music",
+        "country pop",
+        "easy listening",
+        "pop",
+        "traditional pop",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "14854d99-60b4-47ca-aec2-50b4fe404bd7",
+          "title": "You’re the Best Thing That Ever Happened to Me",
+          "date": "1973"
+        },
+        {
+          "mbid": "14b1e8c3-6b82-4bc5-8ef5-2765b480d084",
+          "title": "You Were Made for Love",
+          "date": "1971"
+        },
+        {
+          "mbid": "18651742-fdea-4e9f-a88c-c2b2afde970c",
+          "title": "The Door Is Still Open to My Heart",
+          "date": "1964-10-03"
+        },
+        {
+          "mbid": "19279d00-468d-41f8-ac51-65804314a091",
+          "title": "Somewhere There’s a Someone",
+          "date": "1966-03-08"
+        },
+        {
+          "mbid": "1a9763d9-90a7-4a97-84e5-086e4904dc49",
+          "title": "Dream With Dean: The Intimate Dean Martin",
+          "date": "1964"
+        },
+        {
+          "mbid": "2215588a-1c08-41d9-a0bf-fcbff0ae96bb",
+          "title": "Dino: Like Never Before",
+          "date": "1967-08-07"
+        },
+        {
+          "mbid": "3e67686d-bcc1-4b42-b308-d3b444206cbd",
+          "title": "As Matt Helm Sings Songs From “The Silencers”",
+          "date": "1966-03"
+        },
+        {
+          "mbid": "49859d0e-ea26-3bd8-a2be-8235abc1ce40",
+          "title": "The Dean Martin TV Show + The Silencers",
+          "date": "2002-04-09"
+        },
+        {
+          "mbid": "4ddc6b58-b8a6-4a02-a091-d5b5a839aa3f",
+          "title": "(Remember Me) I’m the One That Loves You",
+          "date": "1965-08-02"
+        },
+        {
+          "mbid": "58c020fa-3d06-4ae3-b8ba-b813ccee7f0d",
+          "title": "Dino",
+          "date": "1972"
+        },
+        {
+          "mbid": "5ded77ae-9d16-3549-b2ab-0771d7ab891c",
+          "title": "This Time I’m Swingin’! / Pretty Baby",
+          "date": "1996"
+        },
+        {
+          "mbid": "5ea16539-ba20-4310-a986-88b41ef1ed93",
+          "title": "Relaxin’",
+          "date": "1966-03-07"
+        },
+        {
+          "mbid": "616a826c-b816-3b8d-bc5e-6c564de5c9b6",
+          "title": "Cha cha de amor",
+          "date": "1962-04"
+        },
+        {
+          "mbid": "6a640bb6-20bd-486f-869c-02c511285043",
+          "title": "Only for Ever",
+          "date": "1969"
+        },
+        {
+          "mbid": "6b15d9f9-f853-4343-a392-5cb26c7b8a7b",
+          "title": "I Can’t Give You Anything but Love",
+          "date": "1968"
+        },
+        {
+          "mbid": "6eea328c-fbfe-46c9-8b2d-1ee6b33e0026",
+          "title": "Houston",
+          "date": "1965"
+        },
+        {
+          "mbid": "71347da5-d080-41c3-8916-a6da38f7d297",
+          "title": "The Hit Sound of Dean Martin",
+          "date": "1966"
+        },
+        {
+          "mbid": "750f7661-58c6-4327-8ac3-bcc2510ba9c5",
+          "title": "Dean “Tex” Martin Rides Again",
+          "date": "1963-06-10"
+        },
+        {
+          "mbid": "79d06b5d-253f-4118-b347-b0e1d90cfa7b",
+          "title": "Deluxe",
+          "date": "1967"
+        },
+        {
+          "mbid": "7a3f701e-0aa5-4230-b92f-8596b924d351",
+          "title": "The Dean Martin Christmas Album",
+          "date": "1966-10-11"
+        },
+        {
+          "mbid": "7c7e5418-a687-4af1-9801-8f8af78d542d",
+          "title": "Dean Martin Hits Again",
+          "date": "1965"
+        },
+        {
+          "mbid": "7fd8e1ac-7464-437d-bd2e-7a9b79a37f29",
+          "title": "The Dean Martin TV Show",
+          "date": "1966-11-07"
+        },
+        {
+          "mbid": "85a7c01d-38e6-44cf-b4ad-0b85e6be895b",
+          "title": "Welcome to My World",
+          "date": "1967"
+        },
+        {
+          "mbid": "8694a173-f7d7-4c64-a93e-056640dd54ba",
+          "title": "French Style",
+          "date": "1962"
+        },
+        {
+          "mbid": "8be5a50f-90ed-3a18-93a7-746f5dda34ad",
+          "title": "Sleep Warm",
+          "date": "1959"
+        },
+        {
+          "mbid": "90f26edb-0d10-441e-8169-8ecca2f4ec34",
+          "title": "You Can’t Love ’Em All",
+          "date": "1967"
+        },
+        {
+          "mbid": "a10bf455-55f5-389c-a194-e4fbb19216f5",
+          "title": "Dino Latino",
+          "date": "1962"
+        },
+        {
+          "mbid": "a5fd9381-7b45-3a73-b802-29e067b1ed29",
+          "title": "This Time I’m Swingin’!",
+          "date": "1960-10-03"
+        },
+        {
+          "mbid": "ab47e641-0827-41f9-8ccd-a18c4e810248",
+          "title": "I Take a Lot of Pride in What I Am",
+          "date": "1969"
+        },
+        {
+          "mbid": "b33e4377-fb6b-42bb-80d3-779fe811cceb",
+          "title": "The Nashville Sessions",
+          "date": "1983"
+        },
+        {
+          "mbid": "b4deca76-42bf-40ed-a638-823785d0be3a",
+          "title": "Dean Martin Sings",
+          "date": "1955"
+        },
+        {
+          "mbid": "bdbd444a-b8ac-4765-99d7-369e7e5e6b9f",
+          "title": "My Woman, My Woman, My Wife",
+          "date": "1971"
+        },
+        {
+          "mbid": "cc00f318-6b70-49c1-90d6-eb71e6a7871a",
+          "title": "Once in a While",
+          "date": "1978"
+        },
+        {
+          "mbid": "d350a6b2-80ee-4894-928f-c66603b7e6d2",
+          "title": "Pretty Baby",
+          "date": "1957"
+        },
+        {
+          "mbid": "d9ec03b8-b9db-3f30-8b95-787eade2a7da",
+          "title": "Swingin’ Down Yonder",
+          "date": "1955-08-01"
+        },
+        {
+          "mbid": "dc491330-0365-4ae5-8c7a-3db498e46d76",
+          "title": "Happiness Is Dean Martin",
+          "date": "1967"
+        },
+        {
+          "mbid": "df5a97b2-8a92-4484-ba54-6a42a0a527ed",
+          "title": "For the Good Times",
+          "date": "1971"
+        },
+        {
+          "mbid": "e3c63c83-c4d7-42a2-b1a8-d174904fd741",
+          "title": "Country Style",
+          "date": "1963-01-14"
+        },
+        {
+          "mbid": "e4e74204-ff9b-3136-9284-1c138613c355",
+          "title": "A Winter Romance",
+          "date": "1959-11-16"
+        },
+        {
+          "mbid": "f3ba3956-982d-354a-a434-586650459166",
+          "title": "Dino: Italian Love Songs",
+          "date": "1962-02-05"
+        },
+        {
+          "mbid": "f67e11e0-ddef-47ea-81a6-e2aacb585bed",
+          "title": "Sittin’ on Top of the World",
+          "date": "1973-05-29"
+        },
+        {
+          "mbid": "fb28897a-f7b9-41e7-bddc-15738bef2992",
+          "title": "Everybody Loves Somebody",
+          "date": "1964-08-04"
+        },
+        {
+          "mbid": "fee214d7-6774-4d9e-a89a-555559fbb68b",
+          "title": "Happy In Love",
+          "date": "1966"
+        },
+        {
+          "mbid": "feec8fe1-2f35-4458-a393-cfb886d5e887",
+          "title": "Gentle on My Mind",
+          "date": "1968-11-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 44,
+      "debutYearCandidate": 1955,
+      "latestYearCandidate": 2002,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5e6c760b-42e0-4df4-a221-0269355da00a"
+      ],
+      "retrievedAt": "2026-12-11T20:25:57.583Z"
+    },
+    "jamle-death": {
+      "status": "discography-review",
+      "mbid": "dbb3b771-ae77-4381-b61c-758b5b7898ec",
+      "aliases": [
+        "Mantas"
+      ],
+      "countryCode": "US",
+      "originArea": "Altamonte Springs",
+      "genreCandidates": [
+        "death metal",
+        "metal",
+        "progressive metal",
+        "technical death metal"
+      ],
+      "albums": [
+        {
+          "mbid": "0cd38da9-90a9-3e0b-bef6-e70036c8a619",
+          "title": "The Sound of Perseverance",
+          "date": "1998-09-15"
+        },
+        {
+          "mbid": "4b2378ca-9617-3b4a-bac3-dcc23a0467bf",
+          "title": "Scream Bloody Gore",
+          "date": "1987-05-25"
+        },
+        {
+          "mbid": "6346903b-4480-3b0f-adef-90fe0b338509",
+          "title": "Human",
+          "date": "1991-10-22"
+        },
+        {
+          "mbid": "94554b6c-2d9e-3174-89f0-94aec0b285e9",
+          "title": "Individual Thought Patterns",
+          "date": "1993-06-22"
+        },
+        {
+          "mbid": "bd675025-abcb-3536-9e19-ba3204c0183d",
+          "title": "Symbolic",
+          "date": "1995-03-21"
+        },
+        {
+          "mbid": "e4f11dc7-ed0c-4fb2-bdf7-b1a6240bd167",
+          "title": "Leprosy",
+          "date": "1988-11-16"
+        },
+        {
+          "mbid": "ecc036f3-d7c6-3594-a19f-e6ca76c15f29",
+          "title": "Spiritual Healing",
+          "date": "1990-02-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1987,
+      "latestYearCandidate": 1998,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/dbb3b771-ae77-4381-b61c-758b5b7898ec"
+      ],
+      "retrievedAt": "2026-12-11T20:26:13.982Z"
+    },
+    "jamle-deathcabforcutie": {
+      "status": "discography-review",
+      "mbid": "0039c7ae-e1a7-4a7d-9b49-0cbc716821a6",
+      "aliases": [
+        "DCFC",
+        "Death Cab 4 Cutie",
+        "Deathcab for Cutie"
+      ],
+      "countryCode": "US",
+      "originArea": "Bellingham",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "indie folk",
+        "indie pop",
+        "indie rock",
+        "midwest emo"
+      ],
+      "albums": [
+        {
+          "mbid": "554b417d-8885-41e6-86c7-ae935e62d571",
+          "title": "I Built You a Tower",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "8550ef0e-bd51-359f-a7a4-9911654c29f1",
+          "title": "Something About Airplanes",
+          "date": "1998-08-18"
+        },
+        {
+          "mbid": "8b9d6185-ec7b-472e-84f1-19aaf50ed39c",
+          "title": "Asphalt Meadows",
+          "date": "2022-09-16"
+        },
+        {
+          "mbid": "9b95d445-2293-366e-8e45-6fde0aa4f1d2",
+          "title": "Narrow Stairs",
+          "date": "2008-05-13"
+        },
+        {
+          "mbid": "bc7630eb-521a-3312-a281-adfb8c5aac7d",
+          "title": "Plans",
+          "date": "2005-08-29"
+        },
+        {
+          "mbid": "bf65bba2-5f96-4bd1-bf01-665d2f0b2d3a",
+          "title": "Asphalt Meadows (Acoustic)",
+          "date": "2023-03-10"
+        },
+        {
+          "mbid": "c4c7eec6-e04f-4c59-879b-4105a4ad3ecd",
+          "title": "Codes and Keys",
+          "date": "2011-05-27"
+        },
+        {
+          "mbid": "c6910f50-32d6-4ccf-b403-e7d2dc318884",
+          "title": "Kintsugi",
+          "date": "2015-03-27"
+        },
+        {
+          "mbid": "e33e26a4-1d27-428f-ba12-1c970cf860fb",
+          "title": "Thank You for Today",
+          "date": "2018-08-17"
+        },
+        {
+          "mbid": "f48c46e8-8178-3e74-b60f-72b677ebcb96",
+          "title": "Transatlanticism",
+          "date": "2003-09-01"
+        },
+        {
+          "mbid": "f9e32a65-82f2-373d-91ce-1b3ae1181625",
+          "title": "We Have the Facts and We’re Voting Yes",
+          "date": "2000-03-21"
+        },
+        {
+          "mbid": "ff5098ec-9410-3fbf-8191-2e74deda082e",
+          "title": "The Photo Album",
+          "date": "2001-09-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0039c7ae-e1a7-4a7d-9b49-0cbc716821a6"
+      ],
+      "retrievedAt": "2026-12-11T20:26:29.933Z"
+    },
+    "jamle-deeppurple": {
+      "status": "discography-review",
+      "mbid": "79491354-3d83-40e3-9d8e-7592d58d790a",
+      "aliases": [
+        "DP",
+        "Dee Purple",
+        "Deep Purpel",
+        "Deep Purple and The Royal Philharmonic Orchestra",
+        "Dep Purpel",
+        "Dep Purple",
+        "Depp Purple",
+        "Dick Pimple",
+        "Paice, Blackmore, Gillan, Glover, Lord",
+        "Purple",
+        "ジープパープル",
+        "ジープ・パープル",
+        "ディープパープル",
+        "ディープ・パープル",
+        "深い紫"
+      ],
+      "countryCode": "GB",
+      "originArea": "Hertford",
+      "genreCandidates": [
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "progressive rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "01f46d72-4a95-4dd8-b8f0-41b59b2a1939",
+          "title": "Infinite",
+          "date": "2017-04-07"
+        },
+        {
+          "mbid": "09e40d7f-d1ee-42b1-85fd-5a852dd21c08",
+          "title": "Turning to Crime",
+          "date": "2021-11-26"
+        },
+        {
+          "mbid": "2b19b441-703c-4af1-8b05-fbfaaf79a41a",
+          "title": "=1",
+          "date": "2024-07-16"
+        },
+        {
+          "mbid": "3627b95b-c892-3c42-bbf6-d203ef6ffe6b",
+          "title": "The House of Blue Light",
+          "date": "1987-01-25"
+        },
+        {
+          "mbid": "3a2bbe30-d2c7-367b-9326-f0082adad661",
+          "title": "The Book of Taliesyn",
+          "date": "1968-10"
+        },
+        {
+          "mbid": "41a276ce-ea2b-377c-9ad8-0ef0bfd1f5c2",
+          "title": "Perfect Strangers",
+          "date": "1984-11-12"
+        },
+        {
+          "mbid": "47b949bf-dc12-3b49-9f31-f1176577d7d1",
+          "title": "Rapture of the Deep",
+          "date": "2005-10-21"
+        },
+        {
+          "mbid": "4859ab03-71a1-3217-93ec-df15dca6e2e3",
+          "title": "The Battle Rages On…",
+          "date": "1993-07-27"
+        },
+        {
+          "mbid": "83afd89b-8746-4ff5-b1f4-aa64863de85e",
+          "title": "Now What?!",
+          "date": "2013-04-26"
+        },
+        {
+          "mbid": "95d17f98-dfe2-36c4-b950-fcdc1bdbc279",
+          "title": "Stormbringer",
+          "date": "1974-11"
+        },
+        {
+          "mbid": "b2c0f9df-aaed-3ed2-af0c-1dd53ea02498",
+          "title": "Bananas",
+          "date": "2003-08-22"
+        },
+        {
+          "mbid": "b9547871-240a-3ca4-97d7-9f2dfffe471c",
+          "title": "Fireball",
+          "date": "1971-08"
+        },
+        {
+          "mbid": "bacc3ccf-32aa-3103-b50c-4edaa35e6fb6",
+          "title": "Deep Purple",
+          "date": "1969-06-21"
+        },
+        {
+          "mbid": "bdb083d6-be5e-32b3-97df-3d899a8ff858",
+          "title": "Shades of Deep Purple",
+          "date": "1968-07-17"
+        },
+        {
+          "mbid": "ca8b119f-376c-3e8c-840a-4a9e572dfa25",
+          "title": "Abandon",
+          "date": "1998-05-13"
+        },
+        {
+          "mbid": "d00243c5-adcf-3018-9aa7-1957d7a5a774",
+          "title": "Machine Head",
+          "date": "1972-03-25"
+        },
+        {
+          "mbid": "d12f085d-7861-36cd-a2fb-55a18ddc6e56",
+          "title": "Come Taste the Band",
+          "date": "1975-10"
+        },
+        {
+          "mbid": "dd3a44e9-8dc3-4803-8392-62452672fabe",
+          "title": "Whoosh!",
+          "date": "2020-06-12"
+        },
+        {
+          "mbid": "e67fe079-daef-490b-9f2d-fbc4b68e4466",
+          "title": "SPLAT!",
+          "date": "2026-07-03"
+        },
+        {
+          "mbid": "e8459360-b0d1-331e-a1e7-9717c962d29f",
+          "title": "Burn",
+          "date": "1974-02-15"
+        },
+        {
+          "mbid": "ebdb53c3-fbae-34b1-81cb-f825c9a56822",
+          "title": "Deep Purple in Rock",
+          "date": "1970-06-03"
+        },
+        {
+          "mbid": "ed6487db-873e-317b-9a72-6085b53ea966",
+          "title": "Purpendicular",
+          "date": "1996-02-21"
+        },
+        {
+          "mbid": "edba2b6f-8f50-3bc9-b2ac-1df8bdb51daa",
+          "title": "Who Do We Think We Are",
+          "date": "1973-01-26"
+        },
+        {
+          "mbid": "f00f78f4-f04c-3e38-9797-892c047f3a0a",
+          "title": "Slaves and Masters",
+          "date": "1990-10-05"
+        },
+        {
+          "mbid": "d69e5ab6-a884-4c5b-9cbe-31f8b2d15411",
+          "title": "The Colour Purple",
+          "date": "1987"
+        }
+      ],
+      "studioAlbumCountCandidate": 25,
+      "debutYearCandidate": 1968,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/79491354-3d83-40e3-9d8e-7592d58d790a"
+      ],
+      "retrievedAt": "2026-12-11T20:26:47.638Z"
+    },
+    "jamle-defleppard": {
+      "status": "discography-review",
+      "mbid": "7249b899-8db8-43e7-9e6e-22f1e736024e",
+      "aliases": [
+        "Def Leopard",
+        "Def Lepard",
+        "デフ・レパード"
+      ],
+      "countryCode": "GB",
+      "originArea": "Sheffield",
+      "genreCandidates": [
+        "alternative rock",
+        "aor",
+        "classic rock",
+        "glam",
+        "glam metal",
+        "glam rock",
+        "hard rock",
+        "heavy metal",
+        "nwobhm",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "12fa3845-7c62-36e5-a8da-8be137155a72",
+          "title": "Hysteria",
+          "date": "1987-08-03"
+        },
+        {
+          "mbid": "233dec0f-611d-36c6-8675-90fb53707adb",
+          "title": "X",
+          "date": "2002-07-24"
+        },
+        {
+          "mbid": "23434a86-e665-3722-8dae-214f0fb97f3a",
+          "title": "On Through the Night",
+          "date": "1980-03-14"
+        },
+        {
+          "mbid": "2dca8523-24e2-3a51-8bb4-038e979e689b",
+          "title": "Euphoria",
+          "date": "1999-06-08"
+        },
+        {
+          "mbid": "3ef1f2b2-4ff0-482d-8b42-c2c2ea6b144d",
+          "title": "Def Leppard",
+          "date": "2015-10-30"
+        },
+        {
+          "mbid": "419fa215-3740-3b1c-aa04-a209eab30789",
+          "title": "High ’n’ Dry",
+          "date": "1981-07-11"
+        },
+        {
+          "mbid": "5826c723-c45c-3640-80d6-ea176f45159b",
+          "title": "Yeah!",
+          "date": "2006-05-22"
+        },
+        {
+          "mbid": "5b930454-b937-3d49-b26c-e82c4eded9bc",
+          "title": "Adrenalize",
+          "date": "1992-03-23"
+        },
+        {
+          "mbid": "7e4ae23f-0e18-4102-8d14-56b23f617573",
+          "title": "Diamond Star Halos",
+          "date": "2022-05-27"
+        },
+        {
+          "mbid": "9e27118c-894b-4f77-bf08-d4844a9a22f7",
+          "title": "Retromania",
+          "date": "2010"
+        },
+        {
+          "mbid": "a433bc4d-b82a-4a14-863b-346f31b4be19",
+          "title": "Yeah! Unfinished and Unreleased",
+          "date": "2005"
+        },
+        {
+          "mbid": "d58266a8-e00c-3a64-b7e1-549e28f772ee",
+          "title": "Slang",
+          "date": "1996-05-10"
+        },
+        {
+          "mbid": "d77df681-b779-3d6d-b66a-3bfd15985e3e",
+          "title": "Pyromania",
+          "date": "1983-01-20"
+        },
+        {
+          "mbid": "f8494f1a-caf3-37bd-9e36-05028306bfff",
+          "title": "Songs From the Sparkle Lounge",
+          "date": "2008-04-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1980,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7249b899-8db8-43e7-9e6e-22f1e736024e"
+      ],
+      "retrievedAt": "2026-12-11T20:27:15.939Z"
+    },
+    "jamle-deftones": {
+      "status": "discography-review",
+      "mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
+      "aliases": [
+        "Def Tones",
+        "The Deftones",
+        "デフトーンズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Sacramento",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "heavy metal",
+        "metal",
+        "nu metal",
+        "shoegaze"
+      ],
+      "albums": [
+        {
+          "mbid": "0b4ea447-444c-34ba-ba87-96496f2e15b8",
+          "title": "Adrenaline",
+          "date": "1995-10-02"
+        },
+        {
+          "mbid": "4c0a6c9b-090b-4159-a359-a328d94c50d3",
+          "title": "Gore",
+          "date": "2016-04-08"
+        },
+        {
+          "mbid": "5e9a3ca5-82ce-47da-9409-83f6f953b4a2",
+          "title": "private music",
+          "date": "2025-08-22"
+        },
+        {
+          "mbid": "6f935b80-160f-3787-97d6-a4ce342cf8c5",
+          "title": "Around the Fur",
+          "date": "1997-07-31"
+        },
+        {
+          "mbid": "82be2ea8-9c50-3024-a1be-cf35c2e5fd69",
+          "title": "Saturday Night Wrist",
+          "date": "2006-10-25"
+        },
+        {
+          "mbid": "87338b87-34e2-4f11-8e2e-600636b6dbcb",
+          "title": "Koi no Yokan",
+          "date": "2012-11-12"
+        },
+        {
+          "mbid": "a7d33e96-8e09-3aff-8629-44812a1b8489",
+          "title": "White Pony",
+          "date": "2000-04-27"
+        },
+        {
+          "mbid": "cc2075d9-3f46-4d74-82a9-31492bf2a7e4",
+          "title": "Ohms",
+          "date": "2020-09-25"
+        },
+        {
+          "mbid": "f21cec66-4e3a-42fc-b7e4-59b17bed0cca",
+          "title": "Diamond Eyes",
+          "date": "2010-04-23"
+        },
+        {
+          "mbid": "f423c6e6-410c-3b43-94ec-8f7a2c02f052",
+          "title": "Deftones",
+          "date": "2003-05-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1995,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7527f6c2-d762-4b88-b5e2-9244f1e34c46"
+      ],
+      "retrievedAt": "2026-12-11T20:27:19.552Z"
+    },
+    "jamle-demilovato": {
+      "status": "discography-review",
+      "mbid": "faf4cefb-036c-4c88-b93a-5b03dd0a0e6b",
+      "aliases": [
+        "Demetria Devonne Lovato",
+        "Demitria Lovato"
+      ],
+      "countryCode": "US",
+      "originArea": "Albuquerque",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "electropop",
+        "pop",
+        "pop rock",
+        "rock",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0951cb3a-ca42-32d8-9ac2-648abb608636",
+          "title": "Don’t Forget",
+          "date": "2008-09-23"
+        },
+        {
+          "mbid": "0df19e51-b297-4721-96b6-43d6874755b9",
+          "title": "Confident",
+          "date": "2015-10-16"
+        },
+        {
+          "mbid": "1c43f3cb-e590-47e3-a974-b6e92145ef1c",
+          "title": "Unbroken",
+          "date": "2011-09-19"
+        },
+        {
+          "mbid": "3f5ac466-62df-44bd-9c50-c41b5f6c03f1",
+          "title": "Here We Go Again",
+          "date": "2009-07-21"
+        },
+        {
+          "mbid": "467b4946-5057-4d0a-8e5a-cb01a6131a39",
+          "title": "Tell Me You Love Me",
+          "date": "2017-08-25"
+        },
+        {
+          "mbid": "7f997aeb-dbc4-43be-836e-e10dad97783e",
+          "title": "It’s Not That Deep",
+          "date": "2025-10-24"
+        },
+        {
+          "mbid": "a0b61c75-910f-4dcf-8a42-0db7567253b9",
+          "title": "Demi",
+          "date": "2013-05-10"
+        },
+        {
+          "mbid": "c5fb38f1-b27b-412f-9393-9037cf4e47d0",
+          "title": "HOLY FVCK",
+          "date": "2022-08-19"
+        },
+        {
+          "mbid": "efb55508-af6b-416f-b8f4-5962f85ac4d3",
+          "title": "Dancing With the Devil…The Art of Starting Over",
+          "date": "2021-04-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/faf4cefb-036c-4c88-b93a-5b03dd0a0e6b"
+      ],
+      "retrievedAt": "2026-12-11T20:27:47.698Z"
+    },
+    "jamle-depechemode": {
+      "status": "discography-review",
+      "mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
+      "aliases": [
+        "DM",
+        "デペッシュ・モード"
+      ],
+      "countryCode": "GB",
+      "originArea": "Basildon",
+      "genreCandidates": [
+        "alternative dance",
+        "alternative rock",
+        "dark wave",
+        "electronic",
+        "electronic rock",
+        "electronica",
+        "gothic",
+        "industrial",
+        "new romantic",
+        "new wave",
+        "post-punk",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0214b97e-30de-3c7f-8a00-d2a402e8902d",
+          "title": "A Broken Frame",
+          "date": "1982-09-27"
+        },
+        {
+          "mbid": "19ce0c0c-d7c1-4760-bb66-8f4f37b96385",
+          "title": "Spirit",
+          "date": "2017-03-17"
+        },
+        {
+          "mbid": "27727210-39da-369c-b717-53dac0597946",
+          "title": "Playing the Angel",
+          "date": "2005-10-11"
+        },
+        {
+          "mbid": "5db2f1f0-ae05-4de2-930d-b0d3cea31d15",
+          "title": "Memento Mori",
+          "date": "2023-03-24"
+        },
+        {
+          "mbid": "71f1482e-e63f-3b2c-811b-939f62708f2a",
+          "title": "Violator",
+          "date": "1990-02-05"
+        },
+        {
+          "mbid": "7a0e0366-91f4-3444-b45a-83b158004165",
+          "title": "Speak & Spell",
+          "date": "1981-10-05"
+        },
+        {
+          "mbid": "9106c01e-b3f3-3c4b-bf18-b058a5819605",
+          "title": "Sounds of the Universe",
+          "date": "2009-04-17"
+        },
+        {
+          "mbid": "97822855-3e00-30a9-8d7a-bd0802c961e7",
+          "title": "Exciter",
+          "date": "2001-05-10"
+        },
+        {
+          "mbid": "a40c7843-979b-38a6-926a-efa31476c51c",
+          "title": "Ultra",
+          "date": "1997-04-10"
+        },
+        {
+          "mbid": "b3100982-db15-3a4b-a3ed-363c91cb40de",
+          "title": "Some Great Reward",
+          "date": "1984-09-24"
+        },
+        {
+          "mbid": "b5d1452c-fd48-4313-a5b2-a4a287c54140",
+          "title": "Delta Machine",
+          "date": "2013-03-22"
+        },
+        {
+          "mbid": "b9c6879f-3a34-3aa0-a68f-73ced2608f7a",
+          "title": "Black Celebration",
+          "date": "1986-03-17"
+        },
+        {
+          "mbid": "e171597d-e6d5-36c8-8d0e-63daf79796b8",
+          "title": "Songs of Faith and Devotion",
+          "date": "1993-03-22"
+        },
+        {
+          "mbid": "e59021bd-1710-3c13-9449-b78560039592",
+          "title": "Music for the Masses",
+          "date": "1987-09-28"
+        },
+        {
+          "mbid": "f8d0b912-ac57-3365-a2bb-89de094bb3db",
+          "title": "Construction Time Again",
+          "date": "1983-08-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8538e728-ca0b-4321-b7e5-cff6565dd4c0"
+      ],
+      "retrievedAt": "2026-12-11T20:28:19.298Z"
+    },
+    "jamle-desiigner": {
+      "status": "discography-review",
+      "mbid": "05b75ee5-98cd-430e-b1ec-ec0f61fdabda",
+      "aliases": [
+        "Sidney Royel Selby III"
+      ],
+      "countryCode": "US",
+      "originArea": "Brooklyn",
+      "genreCandidates": [
+        "east coast hip hop",
+        "hip hop",
+        "pop rap",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "38072552-2725-4ba6-aa9c-976861d42a58",
+          "title": "Fuck G.O.O.D.",
+          "date": "2019"
+        },
+        {
+          "mbid": "8f0c9dc3-9eab-4076-8df2-1416b69d8990",
+          "title": "ii",
+          "date": "2025-08-01"
+        },
+        {
+          "mbid": "8f8d4daa-f3e3-494c-b1f1-c42a42278f1b",
+          "title": "Rebirth",
+          "date": "2024-11-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2019,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/05b75ee5-98cd-430e-b1ec-ec0f61fdabda"
+      ],
+      "retrievedAt": "2026-12-11T20:28:29.247Z"
+    },
+    "jamle-destinyschild": {
+      "status": "discography-review",
+      "mbid": "a796b92e-c137-4895-9c89-10f900617a4f",
+      "aliases": [
+        "Destinys Child",
+        "Destiny´s Child",
+        "Destiny’s Child",
+        "Girl's Tyme",
+        "Girls Tyme",
+        "デスティニーズ・チャイルド"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "christmas music",
+        "contemporary r&b",
+        "dance-pop",
+        "pop",
+        "pop soul",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "5f159cdf-c62d-3311-80e5-7d3857a1e09e",
+          "title": "Destiny Fulfilled",
+          "date": "2004-11-10"
+        },
+        {
+          "mbid": "7bfda0d3-5747-3f7c-a60f-065b6ea29db1",
+          "title": "The Writing’s on the Wall",
+          "date": "1999-07-14"
+        },
+        {
+          "mbid": "9def6672-e304-36f1-9d32-59ab846d1da8",
+          "title": "Survivor",
+          "date": "2001-04-25"
+        },
+        {
+          "mbid": "bbb5e304-c03f-3d07-afb2-d41c54594343",
+          "title": "8 Days of Christmas",
+          "date": "2001-10-23"
+        },
+        {
+          "mbid": "dfddb911-4ca8-385b-9143-bb4b4c6575a8",
+          "title": "Destiny’s Child",
+          "date": "1997"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2004,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a796b92e-c137-4895-9c89-10f900617a4f"
+      ],
+      "retrievedAt": "2026-12-11T20:28:39.130Z"
+    },
+    "jamle-devintownsend": {
+      "status": "discography-review",
+      "mbid": "93e8c41e-8e4f-4d08-bbf5-bc1a903b2423",
+      "aliases": [
+        "Big Mac Daddy and a Side of Fries",
+        "Devon Townsend",
+        "Dr. Skinny",
+        "Lord Stenchlor",
+        "Ocean Machine",
+        "데빈 타운센드"
+      ],
+      "countryCode": "CA",
+      "originArea": "New Westminster",
+      "genreCandidates": [
+        "ambient",
+        "metal",
+        "progressive",
+        "progressive metal",
+        "progressive rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1e7f3e84-474a-3851-8ba0-105ca22d5d19",
+          "title": "Ocean Machine: Biomech",
+          "date": "1997-07-21"
+        },
+        {
+          "mbid": "2be05549-ab98-38d3-a364-2118ebf7fa28",
+          "title": "Infinity",
+          "date": "1998-10-21"
+        },
+        {
+          "mbid": "56e0dd6f-1e18-479c-a591-4466f6c48466",
+          "title": "Lightwork",
+          "date": "2022-11-04"
+        },
+        {
+          "mbid": "5da8857b-0cb5-3e45-84d2-be68a9554fbf",
+          "title": "Devlab",
+          "date": "2004-12-04"
+        },
+        {
+          "mbid": "785d92fa-d1e8-363e-a65c-b2b922d6c2d1",
+          "title": "The Hummer",
+          "date": "2006-03-19"
+        },
+        {
+          "mbid": "7c870369-f3b4-404e-b5b9-0fcde00f61b3",
+          "title": "The Puzzle",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "a6b38bb5-56a6-302e-8688-e9d07f593fd0",
+          "title": "Ziltoid the Omniscient",
+          "date": "2007-05-18"
+        },
+        {
+          "mbid": "b98e5031-cf0c-4f1e-829e-e9b455d951d5",
+          "title": "PowerNerd",
+          "date": "2024-08-23"
+        },
+        {
+          "mbid": "d408e36a-7328-40eb-b373-eaa5caa98651",
+          "title": "The Moth",
+          "date": "2026-05-29"
+        },
+        {
+          "mbid": "d8c46e09-12ba-39e1-a98a-2b83279c2fa8",
+          "title": "Physicist",
+          "date": "2000-06"
+        },
+        {
+          "mbid": "de08cca0-fe80-492e-907c-e3cea7faaa05",
+          "title": "Empath",
+          "date": "2019-03-29"
+        },
+        {
+          "mbid": "de57c0b6-df76-45be-b168-86085c3cb684",
+          "title": "Snuggles",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "df95b547-7548-4091-8e77-28bdb4ffc4cf",
+          "title": "Z²",
+          "date": "2014-10-24"
+        },
+        {
+          "mbid": "fc580032-973b-3e15-a612-ff95f5c37f47",
+          "title": "Terria",
+          "date": "2001-08-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/93e8c41e-8e4f-4d08-bbf5-bc1a903b2423"
+      ],
+      "retrievedAt": "2026-12-11T20:28:45.967Z"
+    },
+    "jamle-diamondrio": {
+      "status": "discography-review",
+      "mbid": "d1da3f8d-3b16-468f-a1b2-9a8d9b138bc6",
+      "aliases": [
+        "Diamond Rio",
+        "Grizzly River Boys",
+        "Tennessee River Boys"
+      ],
+      "countryCode": "US",
+      "originArea": "Nashville",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country gospel",
+        "country pop"
+      ],
+      "albums": [
+        {
+          "mbid": "1ed94d27-6701-39de-a68f-f6c4c2517421",
+          "title": "One More Day",
+          "date": "2001-02-06"
+        },
+        {
+          "mbid": "44564780-2383-4916-8259-90ace6fae62b",
+          "title": "I Made It",
+          "date": "2015-09-18"
+        },
+        {
+          "mbid": "4fe7730e-7199-3c1c-b9ce-d36510d2d2ce",
+          "title": "IV",
+          "date": "1996-02-27"
+        },
+        {
+          "mbid": "755375e0-10fd-344a-8953-d5838c06a622",
+          "title": "Diamond Rio",
+          "date": "1991-05-28"
+        },
+        {
+          "mbid": "b2bf8626-a807-3ff8-b1a3-f9c1b997c7bd",
+          "title": "Unbelievable",
+          "date": "1998-07-28"
+        },
+        {
+          "mbid": "c8e12c3d-269c-4661-9e26-a30339746536",
+          "title": "The Reason",
+          "date": "2009-09-22"
+        },
+        {
+          "mbid": "d0b73e97-1f34-3fc3-aa77-3eb604a65525",
+          "title": "A Diamond Rio Christmas",
+          "date": "2007-08-26"
+        },
+        {
+          "mbid": "e5032b0f-5f92-3bd0-81e2-d0377729f1c8",
+          "title": "Completely",
+          "date": "2002-08-20"
+        },
+        {
+          "mbid": "e80dc09c-dd2f-3198-a503-673bf8166a84",
+          "title": "Close to the Edge",
+          "date": "1992-10-27"
+        },
+        {
+          "mbid": "fe4e93f2-a4db-32b7-a2c8-fb4a02d4964c",
+          "title": "Love a Little Stronger",
+          "date": "1994-07-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d1da3f8d-3b16-468f-a1b2-9a8d9b138bc6"
+      ],
+      "retrievedAt": "2026-12-11T20:29:02.088Z"
+    },
+    "jamle-dianaross": {
+      "status": "discography-review",
+      "mbid": "60d41417-feda-4734-bbbf-7dcc30e08a83",
+      "aliases": [
+        "Diana Ernestine Earle Ross",
+        "Diane Earle",
+        "Dianna Ross",
+        "ダイアナ・ロス"
+      ],
+      "countryCode": "US",
+      "originArea": "Detroit",
+      "genreCandidates": [
+        "contemporary r&b",
+        "disco",
+        "jazz",
+        "motown",
+        "pop",
+        "pop soul",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "01591d78-3ba9-31a2-88d7-1f994be5e945",
+          "title": "Diana Ross",
+          "date": "1976-02-10"
+        },
+        {
+          "mbid": "123f0cff-ed00-3ef8-848f-2467721db23e",
+          "title": "Workin' Overtime",
+          "date": "1989-05-24"
+        },
+        {
+          "mbid": "126ba4c0-1f61-3784-b585-6d82ac8cc4c5",
+          "title": "Ross",
+          "date": "1983"
+        },
+        {
+          "mbid": "17200734-65d1-3b24-b0ea-e9d58b968df6",
+          "title": "Ross",
+          "date": "1978"
+        },
+        {
+          "mbid": "19552a86-d8a9-471a-83cd-700752b1edf2",
+          "title": "Diana Ross Sings Songs From The Wiz",
+          "date": "2015-11-27"
+        },
+        {
+          "mbid": "28dd8c9a-308d-3323-bf0f-9f878ba26457",
+          "title": "Every Day Is a New Day",
+          "date": "1999-05-04"
+        },
+        {
+          "mbid": "33c4cc0f-e462-34c8-a4ea-ac1f1e202de7",
+          "title": "Blue",
+          "date": "2006-06-20"
+        },
+        {
+          "mbid": "3be50c72-45f6-4839-9591-9667ce31b1be",
+          "title": "Thank You",
+          "date": "2021-11-05"
+        },
+        {
+          "mbid": "4605c28b-0d34-3088-8ba5-cfcd5bfd69f7",
+          "title": "Baby It’s Me",
+          "date": "1977-11"
+        },
+        {
+          "mbid": "69a5701a-50ed-3f64-887a-13de1a21f8e9",
+          "title": "The Force Behind the Power",
+          "date": "1991-07-18"
+        },
+        {
+          "mbid": "71336450-5cab-34a9-9aee-151005655fd7",
+          "title": "Touch Me in the Morning",
+          "date": "1973-06-22"
+        },
+        {
+          "mbid": "83b6aec1-45c8-3619-9a2b-16337b906fda",
+          "title": "Last Time I Saw Him",
+          "date": "1973-12-06"
+        },
+        {
+          "mbid": "85acdb79-10db-3647-9b45-f2b701f40a1e",
+          "title": "Eaten Alive",
+          "date": "1985-08-23"
+        },
+        {
+          "mbid": "8fc2b2d5-a945-39c6-aa85-a89ebb064059",
+          "title": "Diana & Marvin",
+          "date": "1973-10-26"
+        },
+        {
+          "mbid": "97b1e11e-7eb8-3afa-bac0-31260cd0fe51",
+          "title": "The Boss",
+          "date": "1979-05-22"
+        },
+        {
+          "mbid": "a40f17a3-f480-376a-8848-4c67a633052d",
+          "title": "Everything Is Everything",
+          "date": "1970-11-03"
+        },
+        {
+          "mbid": "a8e94d24-fde5-3fc9-a105-37fe9891962c",
+          "title": "Take Me Higher",
+          "date": "1995-09-05"
+        },
+        {
+          "mbid": "a923ba65-33aa-32d3-905c-05a671ef61a7",
+          "title": "I Love You",
+          "date": "2006-10-02"
+        },
+        {
+          "mbid": "ae02b3bb-1bf7-3b77-a993-9315373a546a",
+          "title": "A Very Special Season",
+          "date": "1994-11-14"
+        },
+        {
+          "mbid": "b07b9a8e-b5f9-3f00-9bf3-d4a08d14682e",
+          "title": "Silk Electric",
+          "date": "1982-09-10"
+        },
+        {
+          "mbid": "da2ece8e-2659-3977-8910-136eac509416",
+          "title": "Red Hot Rhythm and Blues",
+          "date": "1987-06-09"
+        },
+        {
+          "mbid": "de1e5699-ec18-345d-807f-a1fecf1f46bd",
+          "title": "Why Do Fools Fall in Love",
+          "date": "1981"
+        },
+        {
+          "mbid": "f4ca8a1d-80ac-3bd8-8b4f-edfe68d0adb5",
+          "title": "Surrender",
+          "date": "1971-07-12"
+        },
+        {
+          "mbid": "f55bc969-83eb-37f9-a781-959ac2416f80",
+          "title": "Swept Away",
+          "date": "1984-08"
+        },
+        {
+          "mbid": "f58a6d13-51b3-3219-be3e-94b8aefc1202",
+          "title": "Diana Ross",
+          "date": "1970-05"
+        },
+        {
+          "mbid": "fd07981b-fe56-3218-8df6-bcbe6992c96e",
+          "title": "Diana",
+          "date": "1980-05-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/60d41417-feda-4734-bbbf-7dcc30e08a83"
+      ],
+      "retrievedAt": "2026-12-11T20:29:09.868Z"
+    },
+    "jamle-dierksbentley": {
+      "status": "discography-review",
+      "mbid": "6bd7faa9-601f-44db-a2a6-239209f83156",
+      "aliases": [
+        "Dierks Bently"
+      ],
+      "countryCode": "US",
+      "originArea": "Phoenix",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop"
+      ],
+      "albums": [
+        {
+          "mbid": "08d55e75-b6e9-4e4e-93d4-dcf97985dd84",
+          "title": "Home",
+          "date": "2012-02-03"
+        },
+        {
+          "mbid": "15de306b-312e-3c74-b072-858b6908b308",
+          "title": "Feel That Fire",
+          "date": "2009-02-03"
+        },
+        {
+          "mbid": "5eaec819-5b24-401c-bf48-93487a85a841",
+          "title": "Gravel & Gold",
+          "date": "2023-02-24"
+        },
+        {
+          "mbid": "6b5585cd-bc2e-4979-bf2d-ce21cc30a30b",
+          "title": "The Mountain",
+          "date": "2018-06-08"
+        },
+        {
+          "mbid": "720a2234-52b8-4d47-a511-5dd235ac6f17",
+          "title": "Black",
+          "date": "2016-05-27"
+        },
+        {
+          "mbid": "77171c9e-4be5-36ed-a403-b65c1856fa1c",
+          "title": "Don't Leave Me In Love",
+          "date": "2001"
+        },
+        {
+          "mbid": "a0ebe45d-e161-3f6d-b0c9-12a9fa107331",
+          "title": "Dierks Bentley",
+          "date": "2003-08-19"
+        },
+        {
+          "mbid": "adde7a3c-c75a-4662-96b9-988266e6dead",
+          "title": "Up on the Ridge",
+          "date": "2010-06-08"
+        },
+        {
+          "mbid": "ba58a377-6aab-446f-bad2-763f4d58027f",
+          "title": "Broken Branches",
+          "date": "2025-06-13"
+        },
+        {
+          "mbid": "c0d16da7-ed6e-4839-9795-6bb2fba5f997",
+          "title": "Riser",
+          "date": "2014-02-25"
+        },
+        {
+          "mbid": "c8baeb39-c330-3e4c-b363-c14aa1af4ca4",
+          "title": "Modern Day Drifter",
+          "date": "2005-05-10"
+        },
+        {
+          "mbid": "e564e79f-5b21-3598-8db9-80b5c894cb64",
+          "title": "Long Trip Alone",
+          "date": "2006-10-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6bd7faa9-601f-44db-a2a6-239209f83156"
+      ],
+      "retrievedAt": "2026-12-11T20:29:25.997Z"
+    },
+    "jamle-dimmuborgir": {
+      "status": "discography-review",
+      "mbid": "17167af8-c1da-45cc-bba2-9d23f068b7a3",
+      "aliases": [
+        "Dimmu Borgir (Live)",
+        "딤무 보거"
+      ],
+      "countryCode": "NO",
+      "originArea": "Oslo",
+      "genreCandidates": [
+        "black metal",
+        "melodic black metal",
+        "metal",
+        "symphonic black metal"
+      ],
+      "albums": [
+        {
+          "mbid": "0260d5d0-a929-353b-8052-9c4f8d2ca7cd",
+          "title": "Enthrone Darkness Triumphant",
+          "date": "1997-05-30"
+        },
+        {
+          "mbid": "5b3e13ef-bcfa-3aa9-bde4-aeea020a00a6",
+          "title": "Death Cult Armageddon",
+          "date": "2003-09-08"
+        },
+        {
+          "mbid": "6a9fe192-69e4-411d-bf1d-cc933c4f54f1",
+          "title": "Grand Serpent Rising",
+          "date": "2026-05-22"
+        },
+        {
+          "mbid": "6ee52d30-9bf2-3b4a-ba3e-13d86b7b46b8",
+          "title": "Spiritual Black Dimensions",
+          "date": "1999-03-01"
+        },
+        {
+          "mbid": "81da1fa8-361f-30dd-81ce-d52ecc27b4ad",
+          "title": "For all tid",
+          "date": "1994-12-01"
+        },
+        {
+          "mbid": "a029c745-dbac-3df5-8fd1-b047a6ca0338",
+          "title": "Stormblåst",
+          "date": "2005-11-09"
+        },
+        {
+          "mbid": "a812a230-4141-3b19-95d0-310109fae2f0",
+          "title": "In Sorte Diaboli",
+          "date": "2007-04-24"
+        },
+        {
+          "mbid": "aae4753f-6009-4d4e-b14e-fd15a9ef4b10",
+          "title": "Abrahadabra",
+          "date": "2010-09-22"
+        },
+        {
+          "mbid": "b9b54cba-3892-3566-9d82-0eb07235c965",
+          "title": "Puritanical Euphoric Misanthropia",
+          "date": "2001-03-12"
+        },
+        {
+          "mbid": "cf720301-e8f7-3667-8de8-22af92c8b1c7",
+          "title": "Stormblåst",
+          "date": "1996-01-25"
+        },
+        {
+          "mbid": "d7445d4b-d91e-41ba-b4b3-fef5a469d4b3",
+          "title": "Eonian",
+          "date": "2018-05-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/17167af8-c1da-45cc-bba2-9d23f068b7a3"
+      ],
+      "retrievedAt": "2026-12-11T20:29:29.567Z"
+    },
+    "jamle-dinosaurjr": {
+      "status": "discography-review",
+      "mbid": "77c167d2-4965-4421-830a-9815e4956475",
+      "aliases": [
+        "Dinosaur",
+        "Dinosaur Jnr",
+        "Dinosaur Junior",
+        "Dinosaur jr"
+      ],
+      "countryCode": "US",
+      "originArea": "Amherst",
+      "genreCandidates": [
+        "alternative rock",
+        "indie rock",
+        "new wave",
+        "noise rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0c1df9c2-b00d-43ce-981a-305dbb594e67",
+          "title": "Sweep It Into Space",
+          "date": "2021-04-23"
+        },
+        {
+          "mbid": "15bb23cc-0d7d-37ec-98b9-6c5efa90843b",
+          "title": "Green Mind",
+          "date": "1991-02-18"
+        },
+        {
+          "mbid": "193e442d-2d74-3703-b0ef-6c85146c3305",
+          "title": "Without a Sound",
+          "date": "1994-08-01"
+        },
+        {
+          "mbid": "22008771-d61c-4d37-9672-e5c0d1194547",
+          "title": "Give a Glimpse of What Yer Not",
+          "date": "2016-08-05"
+        },
+        {
+          "mbid": "398cd3ad-d2a5-4a05-9feb-80d4c990cede",
+          "title": "There Near",
+          "date": "2026-08-28"
+        },
+        {
+          "mbid": "40f8a16c-568b-3b94-9682-863c4dc7ab66",
+          "title": "You’re Living All Over Me",
+          "date": "1987-07"
+        },
+        {
+          "mbid": "4ff9cf5b-f0ae-3cd9-ac2f-b571839e4205",
+          "title": "Where You Been",
+          "date": "1993-02-09"
+        },
+        {
+          "mbid": "727e7b83-4709-4398-a285-da71e38b74da",
+          "title": "I Bet on Sky",
+          "date": "2012-09-12"
+        },
+        {
+          "mbid": "a30cb5bc-fc50-3cca-a2c1-57ba693c599c",
+          "title": "Dinosaur",
+          "date": "1985-07-05"
+        },
+        {
+          "mbid": "a98588da-cecf-448a-9cd9-b97f3abc7192",
+          "title": "Third Man Live",
+          "date": "2024"
+        },
+        {
+          "mbid": "b133859c-0853-4b52-9374-999adff7fea3",
+          "title": "Farm",
+          "date": "2009-06-19"
+        },
+        {
+          "mbid": "b45028e5-c9d9-34cf-9d2f-0e90ce500c9a",
+          "title": "Bug",
+          "date": "1988-10-31"
+        },
+        {
+          "mbid": "d016fa56-5f82-312d-8d19-391fd7743679",
+          "title": "Hand It Over",
+          "date": "1997-03-25"
+        },
+        {
+          "mbid": "e45ecb83-b53c-37d4-81f4-a64a9daadc26",
+          "title": "Beyond",
+          "date": "2007-04-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/77c167d2-4965-4421-830a-9815e4956475"
+      ],
+      "retrievedAt": "2026-12-11T20:29:57.951Z"
+    },
+    "jamle-dio": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c55193fb-f5d2-4839-a263-4c044fca1456",
+          "name": "Dio",
+          "score": 100,
+          "disambiguation": "band with Ronnie James Dio",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "8246a442-730e-4edf-ad9a-f0b855a5c07d",
+          "name": "Dio",
+          "score": 77,
+          "disambiguation": "Dutch rapper Diorno Braaf",
+          "country": "NL",
+          "type": "Person"
+        },
+        {
+          "mbid": "acdfb47e-91c2-418b-8438-fa4ddbd0db14",
+          "name": "Dio",
+          "score": 71,
+          "disambiguation": "Japanese twin sister duo",
+          "country": "JP",
+          "type": "Group"
+        },
+        {
+          "mbid": "febb73a6-2a1d-46e7-8eb7-a385528ea361",
+          "name": "Dio",
+          "score": 70,
+          "disambiguation": "Rum Raisin",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "e94a3bbe-826a-4918-b98d-ab2cb31d7f2a",
+          "name": "Dio",
+          "score": 70,
+          "disambiguation": "German house",
+          "country": "DE",
+          "type": null
+        },
+        {
+          "mbid": "7f23f08e-d195-4933-b036-254287f6ce94",
+          "name": "Dio",
+          "score": 70,
+          "disambiguation": "feat.",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-diplo": {
+      "status": "discography-review",
+      "mbid": "a56bd8f9-8ef8-4d63-89a4-794ed1360dd2",
+      "aliases": [
+        "Diplodocus"
+      ],
+      "countryCode": "US",
+      "originArea": "Tupelo",
+      "genreCandidates": [
+        "afro house",
+        "alternative r&b",
+        "bass house",
+        "club",
+        "contemporary r&b",
+        "country",
+        "dance",
+        "disco",
+        "edm",
+        "electro",
+        "electronic",
+        "electronica",
+        "electropop",
+        "festival trap",
+        "funk brasileiro",
+        "future bass",
+        "hip hop",
+        "house",
+        "latin",
+        "melodic house",
+        "melodic techno",
+        "moombahton",
+        "pop",
+        "pop rap",
+        "rock",
+        "tech house",
+        "trap",
+        "trap edm",
+        "trip hop",
+        "turntablism",
+        "twerk"
+      ],
+      "albums": [
+        {
+          "mbid": "476da98e-f5bb-4cdd-b459-7485128a8a54",
+          "title": "Diplo Presents Thomas Wesley: Chapter 1 - Snake Oil",
+          "date": "2020-05-27"
+        },
+        {
+          "mbid": "5a7e6aa7-8ca4-4669-a5bf-d7906486d743",
+          "title": "Diplo",
+          "date": "2022-03-04"
+        },
+        {
+          "mbid": "a95024e0-b4c9-474c-afd8-6cc44882369b",
+          "title": "MMXX",
+          "date": "2020-09-04"
+        },
+        {
+          "mbid": "db78ce52-e17a-3169-8d49-7ee9d148e3f0",
+          "title": "Florida",
+          "date": "2004-08-16"
+        },
+        {
+          "mbid": "e23046ad-942a-32b8-aff7-39c9f60951ee",
+          "title": "Sound and Fury",
+          "date": "2002"
+        },
+        {
+          "mbid": "e9af177b-1ab4-45de-8761-95b92b3848ad",
+          "title": "Do You Dance?",
+          "date": "2021-03-12"
+        },
+        {
+          "mbid": "f69d113b-2b5b-4c68-8365-7ef7ef28e554",
+          "title": "d00mscrvll, Vol. 1",
+          "date": "2025-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a56bd8f9-8ef8-4d63-89a4-794ed1360dd2"
+      ],
+      "retrievedAt": "2026-12-11T20:30:18.233Z"
     }
   }
 }
