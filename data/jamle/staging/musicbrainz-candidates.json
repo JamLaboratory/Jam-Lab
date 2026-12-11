@@ -62139,6 +62139,1973 @@
         "https://musicbrainz.org/artist/52b9e109-44a0-45eb-a197-226c4abab232"
       ],
       "retrievedAt": "2026-12-11T22:43:39.800Z"
+    },
+    "jamle-rush": {
+      "status": "discography-review",
+      "mbid": "534ee493-bfac-4575-a44a-0ae41e2c3fe4",
+      "aliases": [
+        "ラッシュ"
+      ],
+      "countryCode": "CA",
+      "originArea": "Toronto",
+      "genreCandidates": [
+        "alternative rock",
+        "aor",
+        "art rock",
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "pop rock",
+        "progressive",
+        "progressive metal",
+        "progressive pop",
+        "progressive rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0c6e24c8-3cc8-3b35-93c5-1fdf6c5641b6",
+          "title": "Fly by Night",
+          "date": "1975-02-15"
+        },
+        {
+          "mbid": "40e30dc1-55ac-33e1-85d3-1f1508140bfc",
+          "title": "Moving Pictures",
+          "date": "1981-02-06"
+        },
+        {
+          "mbid": "41b82b11-39ca-3e7b-a8a7-4249dbe3624e",
+          "title": "Vapor Trails",
+          "date": "2002-05-14"
+        },
+        {
+          "mbid": "44a619d4-f5b1-4e49-9b96-e50cf1fd9879",
+          "title": "Clockwork Angels",
+          "date": "2012-06-08"
+        },
+        {
+          "mbid": "484f8923-454e-3efa-8234-9d1b1f296cc8",
+          "title": "Hemispheres",
+          "date": "1978-11"
+        },
+        {
+          "mbid": "5f27a05d-a12a-3611-a836-f720c9ab00a2",
+          "title": "A Farewell to Kings",
+          "date": "1977-06"
+        },
+        {
+          "mbid": "63ebc338-a01b-398c-8520-fdb055fbcd7b",
+          "title": "Signals",
+          "date": "1982-09-10"
+        },
+        {
+          "mbid": "664ffb4c-8178-3f99-b0d3-0bab3a51f793",
+          "title": "Permanent Waves",
+          "date": "1980-01-01"
+        },
+        {
+          "mbid": "7711f116-6b8d-41a3-9389-84c424fc430e",
+          "title": "See You Again Sometime",
+          "date": "2003-02"
+        },
+        {
+          "mbid": "8a203722-a642-381d-80b1-dc927a32238c",
+          "title": "Counterparts",
+          "date": "1993-10-19"
+        },
+        {
+          "mbid": "9243ac59-9390-37e1-abee-fcf31fb8035f",
+          "title": "2112",
+          "date": "1976-03"
+        },
+        {
+          "mbid": "99fdce4e-b6be-309e-8dbf-531df564a95f",
+          "title": "Test for Echo",
+          "date": "1996-09-09"
+        },
+        {
+          "mbid": "a2ada2d0-d8aa-3406-94da-1ec352829903",
+          "title": "Snakes & Arrows",
+          "date": "2007-05-01"
+        },
+        {
+          "mbid": "a6044d81-743e-3a62-afdf-20bb943b2505",
+          "title": "Caress of Steel",
+          "date": "1975-09-15"
+        },
+        {
+          "mbid": "a83af341-a423-4bd2-ab8d-5154bf966ddb",
+          "title": "Roll Of The Dice",
+          "date": "2024"
+        },
+        {
+          "mbid": "bd4abba9-8016-3d05-81e2-120cd051b436",
+          "title": "Hold Your Fire",
+          "date": "1987-09-03"
+        },
+        {
+          "mbid": "d83a8fa7-6bd3-3fc9-bdb4-3122e78fd213",
+          "title": "Presto",
+          "date": "1989-11-07"
+        },
+        {
+          "mbid": "e188de4e-6d15-3ca3-be49-fa13c67a03c0",
+          "title": "Roll the Bones",
+          "date": "1991-09-03"
+        },
+        {
+          "mbid": "e8864dda-f0db-3a7c-a09c-b57314e4b910",
+          "title": "Power Windows",
+          "date": "1985-10-14"
+        },
+        {
+          "mbid": "ea47459b-a69e-3c15-8781-77227a78e1db",
+          "title": "Rush",
+          "date": "1974-03-01"
+        },
+        {
+          "mbid": "f9e8fa95-5c8f-31aa-8d5e-d9c849d88aba",
+          "title": "Grace Under Pressure",
+          "date": "1984-04-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/534ee493-bfac-4575-a44a-0ae41e2c3fe4"
+      ],
+      "retrievedAt": "2026-12-11T22:43:55.861Z"
+    },
+    "jamle-sammydavisjr": {
+      "status": "discography-review",
+      "mbid": "4bc9e8c3-7eae-454f-a56c-bccf96f3926b",
+      "aliases": [
+        "Sammy Davis Jnr",
+        "Sammy Davis Jr",
+        "Sammy Davis Junior",
+        "Sammy Davis, Jr",
+        "Sammy Davis, Jr."
+      ],
+      "countryCode": "US",
+      "originArea": "Harlem",
+      "genreCandidates": [
+        "jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "0b26f5e5-fcf9-4acd-8fa7-13de6dfe6ef3",
+          "title": "Mood To Be Wooed",
+          "date": "1958-02-17"
+        },
+        {
+          "mbid": "1167ff3a-004c-31ef-b6fa-6946480cb9a2",
+          "title": "Sings the Big Ones for Young Lovers",
+          "date": "1964-10"
+        },
+        {
+          "mbid": "13b968a1-5d4b-3f64-b2ed-edadfef9261c",
+          "title": "All-Star Spectacular",
+          "date": "2004"
+        },
+        {
+          "mbid": "19656618-8603-4a50-acbb-706b9399e7ba",
+          "title": "Mr. Bojangles",
+          "date": "1998"
+        },
+        {
+          "mbid": "1ba0b92c-b47a-37fd-80f2-33acec5de491",
+          "title": "The Nat King Cole Songbook",
+          "date": "2004"
+        },
+        {
+          "mbid": "1d737364-a4df-309b-8434-931af13c84f9",
+          "title": "The Shelter of Your Arms",
+          "date": "1964"
+        },
+        {
+          "mbid": "3d380834-edf6-4eac-ba6e-6df73ec59af4",
+          "title": "The Sammy Davis Jr. Show With Surprise Guest Stars",
+          "date": "1965"
+        },
+        {
+          "mbid": "42c72c01-8df7-4615-be21-c376a0ecb2f4",
+          "title": "Boy Meets Girl",
+          "date": "1957"
+        },
+        {
+          "mbid": "446b2f46-1dd7-4290-9806-b652fc77a4f6",
+          "title": "The Song and Dance Man",
+          "date": "1976"
+        },
+        {
+          "mbid": "515cf724-5ee4-35f7-84e7-7389be65ecba",
+          "title": "That’s All!",
+          "date": "1967"
+        },
+        {
+          "mbid": "55d52b01-2c2d-3591-8b49-b9c5c0a74c4c",
+          "title": "Sammy Davis & Count Basie: Our Shining Hour",
+          "date": "1965"
+        },
+        {
+          "mbid": "583e861c-6264-3281-87ac-7d80b0258c03",
+          "title": "All the Things You Are",
+          "date": null
+        },
+        {
+          "mbid": "5c4e89d6-bffb-3c98-a6db-d116325ea979",
+          "title": "When the Feeling Hits You!",
+          "date": "1965"
+        },
+        {
+          "mbid": "5c7be6f9-1e63-47bc-80a0-3fc5eb3c7908",
+          "title": "It’s All Over but the Swingin’",
+          "date": "1958"
+        },
+        {
+          "mbid": "61e64a37-4af3-4945-a38c-694cfa3517ee",
+          "title": "The Sounds of ’66",
+          "date": "1966"
+        },
+        {
+          "mbid": "68356e73-0993-4036-82be-a4e0c136f173",
+          "title": "Closest of Friends",
+          "date": "1981"
+        },
+        {
+          "mbid": "6fac76ed-b861-3519-9df3-04355946ec58",
+          "title": "At the Cocoanut Grove",
+          "date": "2001"
+        },
+        {
+          "mbid": "73f06cda-4008-427d-8f55-aec428e86c71",
+          "title": "Sammy Jumps With Joya",
+          "date": "1957"
+        },
+        {
+          "mbid": "7a5d04d9-7422-31b6-bdf0-28d850d58ac4",
+          "title": "Boy Meets Girl / Porgy and Bess",
+          "date": "2005"
+        },
+        {
+          "mbid": "87a6440e-eb5d-32a1-9fb2-5fc6143e8ffd",
+          "title": "Lena Horne & Sammy Davis Jr.",
+          "date": "1994"
+        },
+        {
+          "mbid": "904f8a03-faa2-40f4-ae87-d48b80615ceb",
+          "title": "The Sounds Of '66",
+          "date": "1996"
+        },
+        {
+          "mbid": "9064b61f-5dd9-3985-a673-037c96ed36dd",
+          "title": "Lonely Is the Name",
+          "date": "1968"
+        },
+        {
+          "mbid": "9372d1a0-bb94-407d-aac8-9c244e06b67d",
+          "title": "Salutes the Stars of the London Palladium",
+          "date": "2004"
+        },
+        {
+          "mbid": "96d0db7d-5c43-4cf8-b7e0-8b25a8ef56af",
+          "title": "Something for Everyone",
+          "date": "1971"
+        },
+        {
+          "mbid": "991cd06f-701f-4295-8511-fe6a58131815",
+          "title": "Sammy Davis, Jr. Sings the Complete \"Dr. Dolittle\"",
+          "date": "1967-10"
+        },
+        {
+          "mbid": "9c463566-954f-4536-aee2-195d94c1a855",
+          "title": "American Voices & Crooners",
+          "date": "2008"
+        },
+        {
+          "mbid": "a042aaaf-9e91-3976-a759-d7e9d998b924",
+          "title": "What Kind of Fool Am I: And Other Show‐Stoppers",
+          "date": "1962"
+        },
+        {
+          "mbid": "a70a6704-9232-4d88-a5ab-f71e50330f1d",
+          "title": "Sings Mel Torme’s California Suite",
+          "date": "1964"
+        },
+        {
+          "mbid": "a789f3e9-17d3-4faa-8b9e-5fe2b8b2d796",
+          "title": "I Gotta Right to Swing",
+          "date": "1960"
+        },
+        {
+          "mbid": "a92f5689-6847-4668-a24d-f18f23105991",
+          "title": "In Person '77",
+          "date": "1977"
+        },
+        {
+          "mbid": "aaca18df-880e-4444-b029-e56741b952db",
+          "title": "Porgy and Bess",
+          "date": "1959-03-23"
+        },
+        {
+          "mbid": "bc546b99-639d-3ce6-ae78-f6d39767a9dc",
+          "title": "Sammy Davis Jr. Sings and Laurindo Almeida Plays",
+          "date": "1966"
+        },
+        {
+          "mbid": "c6f8ef30-5e51-33b5-ba39-4511f49de206",
+          "title": "It’s All Over but the Swingin’ / I Gotta Right to Swing!",
+          "date": "1998"
+        },
+        {
+          "mbid": "cf68a6be-fef4-4a44-b3a9-2df644016b79",
+          "title": "Sammy Davis Jr. Now",
+          "date": "1972"
+        },
+        {
+          "mbid": "d088117e-0c21-46a3-9d84-eb0d44a9e7b7",
+          "title": "Sammy’s Back on Broadway",
+          "date": "1965"
+        },
+        {
+          "mbid": "d0cf1e6c-358c-357d-a088-642798ec9405",
+          "title": "Starring Sammy Davis Jr.",
+          "date": "1955-04"
+        },
+        {
+          "mbid": "d285bbe7-7023-442f-b100-834a3f3cb0f6",
+          "title": "What I've Got In Mind",
+          "date": "2003"
+        },
+        {
+          "mbid": "d2eeab3e-4658-3887-8341-e61019b09f7d",
+          "title": "Just for Lovers",
+          "date": "1995"
+        },
+        {
+          "mbid": "d8c1e5e1-685a-4483-9149-9ab60735e929",
+          "title": "As Long as She Needs Me",
+          "date": "1961"
+        },
+        {
+          "mbid": "de67e9b9-a4a2-4105-8e24-dff873550015",
+          "title": "I’ve Gotta Be Me",
+          "date": "1968"
+        },
+        {
+          "mbid": "effdafb2-2c7a-4898-ace1-61f1b10ba264",
+          "title": "What I’ve Got On My Mind",
+          "date": "2002"
+        },
+        {
+          "mbid": "f1df98cf-8c62-4606-a263-953aca320649",
+          "title": "The Wham of Sam",
+          "date": "1961"
+        },
+        {
+          "mbid": "f5265435-b428-4472-82a2-c3208ad47c6a",
+          "title": "The Goin’s Great",
+          "date": "2004"
+        },
+        {
+          "mbid": "ffb9a959-d5e9-491d-b853-0f63ed2c6c1a",
+          "title": "Sammy Swings",
+          "date": "1957-05-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 44,
+      "debutYearCandidate": 1955,
+      "latestYearCandidate": 2008,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4bc9e8c3-7eae-454f-a56c-bccf96f3926b"
+      ],
+      "retrievedAt": "2026-12-11T22:44:06.989Z"
+    },
+    "jamle-santana": {
+      "status": "discography-review",
+      "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+      "aliases": [
+        "Santana Band",
+        "サンタナ"
+      ],
+      "countryCode": "US",
+      "originArea": "San Francisco",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "jazz",
+        "jazz fusion",
+        "jazz rock",
+        "latin",
+        "latin rock",
+        "pop rock",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0e6c6c9b-bf10-3466-9efa-2694ec677584",
+          "title": "Milagro",
+          "date": "1992-05-05"
+        },
+        {
+          "mbid": "1df691bb-c409-3389-9076-eaf09913696b",
+          "title": "Inner Secrets",
+          "date": "1978-10-01"
+        },
+        {
+          "mbid": "216bd1a1-6ea3-321d-8059-d1c994f7b593",
+          "title": "Borboletta",
+          "date": "1974-10"
+        },
+        {
+          "mbid": "233d959e-f8aa-3016-bea7-c8a7fa0dedab",
+          "title": "Freedom",
+          "date": "1987-02"
+        },
+        {
+          "mbid": "32be5103-cf9a-47d3-9cf4-e90c51efcde0",
+          "title": "Shape Shifter",
+          "date": "2012-05-11"
+        },
+        {
+          "mbid": "34c100e7-7d88-47cf-b5c4-a2b28bb90f20",
+          "title": "Guitar Heaven: The Greatest Guitar Classics of All Time",
+          "date": "2010-09-17"
+        },
+        {
+          "mbid": "3654ca27-635d-3740-99bd-ebba85f04f58",
+          "title": "Shangó",
+          "date": "1982-08"
+        },
+        {
+          "mbid": "43424c73-fc58-36b0-b9cf-f8b057ac0603",
+          "title": "Abraxas",
+          "date": "1970-09-23"
+        },
+        {
+          "mbid": "536d1d19-f7ea-3c8c-9d5b-8cea6d4f606c",
+          "title": "Spirits Dancing in the Flesh",
+          "date": "1990-06-15"
+        },
+        {
+          "mbid": "5dc38932-b507-3bcd-94a9-3b39c1d96526",
+          "title": "Caravanserai",
+          "date": "1972-10-11"
+        },
+        {
+          "mbid": "61d34b6c-f1ff-3bf7-9e62-0bbde363a283",
+          "title": "Shaman",
+          "date": "2002-10-22"
+        },
+        {
+          "mbid": "6258df90-78c7-3395-8830-e7b4328a002c",
+          "title": "Santana",
+          "date": "1971-09"
+        },
+        {
+          "mbid": "6b34c665-c427-46f3-ab40-81d6eb8d7d74",
+          "title": "Santana IV",
+          "date": "2016-04-15"
+        },
+        {
+          "mbid": "70e23797-9da2-33bb-be6f-a85e7b581b69",
+          "title": "Supernatural",
+          "date": "1999-06-15"
+        },
+        {
+          "mbid": "74147aaa-dcb9-3401-919b-25a8bf7a7fa6",
+          "title": "Beyond Appearances",
+          "date": "1985-04-21"
+        },
+        {
+          "mbid": "7dd591ea-e6b4-44dd-a08a-3d8b8114f78d",
+          "title": "Corazón",
+          "date": "2014-05-02"
+        },
+        {
+          "mbid": "876c98fb-5404-3a66-8cbf-17d1e97d1c99",
+          "title": "Welcome",
+          "date": "1973-01"
+        },
+        {
+          "mbid": "9723bd80-8106-3ef1-8e85-3ed1067a1fae",
+          "title": "Marathon",
+          "date": "1979-09"
+        },
+        {
+          "mbid": "9da2d91b-be94-4987-b578-beea325ffdda",
+          "title": "Africa Speaks",
+          "date": "2019-06-07"
+        },
+        {
+          "mbid": "a283b3d8-0050-3681-93cf-a23dbc6570d8",
+          "title": "Amigos",
+          "date": "1976-03-26"
+        },
+        {
+          "mbid": "cbe55545-7a3e-3f8c-8c5f-33984a818e91",
+          "title": "Santana",
+          "date": "1969-08-30"
+        },
+        {
+          "mbid": "d3ce11d8-7920-4dc3-83cf-4cfc7c08be16",
+          "title": "Blessings and Miracles",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "d5f29850-40c4-33d2-b0d0-44eb96699b32",
+          "title": "Festivál",
+          "date": "1976-12"
+        },
+        {
+          "mbid": "db3643f5-a930-324f-b2e0-2c736ce6311f",
+          "title": "Zebop!",
+          "date": "1981-04-29"
+        },
+        {
+          "mbid": "de8a6b96-6845-484a-bb80-5e06cba974a5",
+          "title": "Power of Peace",
+          "date": "2017-07-28"
+        },
+        {
+          "mbid": "f47c76c1-4cce-3fc8-9c08-bc94c07940fb",
+          "title": "All That I Am",
+          "date": "2005-10-28"
+        },
+        {
+          "mbid": "0d282cc5-dccb-3edc-88a2-61acfc4d90be",
+          "title": "MCMLXVIII",
+          "date": "1993"
+        },
+        {
+          "mbid": "158e6316-becf-45eb-8963-0314ef0ff7e8",
+          "title": "Jingo",
+          "date": "2002"
+        },
+        {
+          "mbid": "2e7bde64-8ba2-45d6-9d80-be97680a09d7",
+          "title": "Santana Jam",
+          "date": "1994-07-13"
+        },
+        {
+          "mbid": "5f78d84e-a6db-41a8-b8aa-ea7cde67bb7b",
+          "title": "Soul Sacrifice",
+          "date": "1993-10"
+        },
+        {
+          "mbid": "88f958a8-762b-4e66-89aa-4c84e69bd0a6",
+          "title": "As Years Go By",
+          "date": "1988"
+        },
+        {
+          "mbid": "bd645c0b-97ea-41de-8556-19030fb729aa",
+          "title": "Evil Ways",
+          "date": "2001"
+        },
+        {
+          "mbid": "efe06bd9-1395-45d5-8207-3f534e0a3796",
+          "title": "Tanglewood 1970 – The Classic Early Broadcast",
+          "date": "2019"
+        }
+      ],
+      "studioAlbumCountCandidate": 33,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9a3bf45c-347d-4630-894d-7cf3e8e0b632"
+      ],
+      "retrievedAt": "2026-12-11T22:44:19.331Z"
+    },
+    "jamle-sexpistols": {
+      "status": "discography-review",
+      "mbid": "e5db18cb-4b1f-496d-a308-548b611090d3",
+      "aliases": [
+        "'Original' Sex Pistols",
+        "The Original Pistols",
+        "The Sex Pistols"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "punk",
+        "punk rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2fab39c6-c73f-46a9-9edc-77e27dadd83b",
+          "title": "More Product",
+          "date": "2017-08-25"
+        },
+        {
+          "mbid": "36c13ef5-7a6d-4bf7-a26a-7aa1a1c74342",
+          "title": "Anarchy in the UK",
+          "date": "2001"
+        },
+        {
+          "mbid": "7da25166-f367-4331-ba97-af285a6fd819",
+          "title": "76–77",
+          "date": "2021-09-24"
+        },
+        {
+          "mbid": "e959a4b3-6306-3c45-9df6-e7241dae9ea3",
+          "title": "Never Mind the Bollocks Here’s the Sex Pistols",
+          "date": "1977-10-28"
+        },
+        {
+          "mbid": "f49c9960-6e7a-433f-bcf1-9b2dae5e4cce",
+          "title": "The Mini Album",
+          "date": "1988"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e5db18cb-4b1f-496d-a308-548b611090d3"
+      ],
+      "retrievedAt": "2026-12-11T22:44:47.612Z"
+    },
+    "jamle-sexyyred": {
+      "status": "discography-review",
+      "mbid": "0953d634-b964-4f2a-b862-8de475aeaf47",
+      "aliases": [
+        "Janae Nierah Wherry",
+        "Sexxy Red",
+        "Sexxy Redd",
+        "Sexyy Redd"
+      ],
+      "countryCode": "US",
+      "originArea": "St. Louis",
+      "genreCandidates": [
+        "hip hop",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "0b2b8b06-727d-4101-8588-d4b8a7dc2c4a",
+          "title": "In Sexyy We Trust",
+          "date": "2024-05-24"
+        },
+        {
+          "mbid": "4156a528-2f17-4123-b3b5-4c13a2c686cc",
+          "title": "Yo Favorite Trappa Favorite Rappa",
+          "date": "2026-04-15"
+        },
+        {
+          "mbid": "ae9bffbe-35fa-40bb-b14a-16f21407a120",
+          "title": "Hood Hottest Princess",
+          "date": "2023-06-09"
+        },
+        {
+          "mbid": "b4c647e2-4f61-4b8c-8792-b28cfc3b789b",
+          "title": "Ghetto Superstar",
+          "date": "2021-12-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2021,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0953d634-b964-4f2a-b862-8de475aeaf47"
+      ],
+      "retrievedAt": "2026-12-11T22:45:03.903Z"
+    },
+    "jamle-shaggy": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "fc63d806-ca89-4ea3-a404-ee6de695743f",
+          "name": "Shaggy",
+          "score": 100,
+          "disambiguation": "Orville Richard Burrell, dancehall and reggae singer",
+          "country": "JM",
+          "type": "Person"
+        },
+        {
+          "mbid": "b97c5aad-078c-4a88-a6ff-42251bb80f26",
+          "name": "Shaggy",
+          "score": 75,
+          "disambiguation": "1970s band from Gothenburg, Sweden",
+          "country": "SE",
+          "type": "Group"
+        },
+        {
+          "mbid": "f7f1bc50-5702-473a-a116-118a80b6fcd3",
+          "name": "Shaggy",
+          "score": 72,
+          "disambiguation": "Synth-pop 80s",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-shakira": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
+          "name": "Shakira",
+          "score": 100,
+          "disambiguation": "Colombian singer-songwriter",
+          "country": "CO",
+          "type": "Person"
+        },
+        {
+          "mbid": "726cb350-d775-4e07-b006-898555f24b0d",
+          "name": "Shakira",
+          "score": 71,
+          "disambiguation": "German trance duo",
+          "country": "DE",
+          "type": "Group"
+        },
+        {
+          "mbid": "4e5f06b5-9a4b-41da-89bc-7bf49ccdb9f7",
+          "name": "Shakira",
+          "score": 70,
+          "disambiguation": "Indonesian singer",
+          "country": "ID",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-shaniatwain": {
+      "status": "discography-review",
+      "mbid": "faabb55d-3c9e-4c23-8779-732ac2ee2c0d",
+      "aliases": [
+        "Eilleen Regina Edwards",
+        "Eilleen Regina Lange",
+        "Eilleen Shania Twain",
+        "Twain, Shania"
+      ],
+      "countryCode": "CA",
+      "originArea": "Windsor",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "dance-pop",
+        "pop",
+        "pop rock",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0419ba7c-f4a3-39d9-8741-fb26322ed89c",
+          "title": "Shania Twain",
+          "date": "1993-04-20"
+        },
+        {
+          "mbid": "12c6896a-ce49-4247-ad2c-24daa696f413",
+          "title": "Now",
+          "date": "2017-09-29"
+        },
+        {
+          "mbid": "45bcf3e0-a274-3bdd-9130-299a5ef780ea",
+          "title": "Come On Over",
+          "date": "1997-11-04"
+        },
+        {
+          "mbid": "5b7e3584-aa21-4724-a929-d1ae12da25ba",
+          "title": "The Very Best ’99",
+          "date": "1999"
+        },
+        {
+          "mbid": "6f381dd5-4fb0-3ae1-8742-c0100466b535",
+          "title": "The Woman in Me",
+          "date": "1995-02-07"
+        },
+        {
+          "mbid": "8f5609d0-3736-4aad-978d-6918c17e7110",
+          "title": "Little Miss Twain",
+          "date": "2026-07-24"
+        },
+        {
+          "mbid": "abf9a049-4c21-3e9c-bdd0-b1f448804fd2",
+          "title": "The First Album",
+          "date": "2000"
+        },
+        {
+          "mbid": "c37ccbd1-f002-48ce-b46f-6ea308784b49",
+          "title": "Queen of Me",
+          "date": "2023-02-03"
+        },
+        {
+          "mbid": "f4b7d3e6-059a-4846-9eab-014e37d47290",
+          "title": "Up!",
+          "date": "2002-11-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/faabb55d-3c9e-4c23-8779-732ac2ee2c0d"
+      ],
+      "retrievedAt": "2026-12-11T22:46:05.200Z"
+    },
+    "jamle-shawnmendes": {
+      "status": "discography-review",
+      "mbid": "b7d92248-97e3-4450-8057-6fe06738f735",
+      "aliases": [
+        "Shawn Peter Raul Mendes",
+        "ショーン・メンデス"
+      ],
+      "countryCode": "CA",
+      "originArea": "Pickering",
+      "genreCandidates": [
+        "folk pop",
+        "piano rock",
+        "pop",
+        "pop rock",
+        "pop soul",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "10cda8bd-0880-46c4-a696-df6d46f35227",
+          "title": "Wonder",
+          "date": "2020-12-04"
+        },
+        {
+          "mbid": "3d59017f-bb26-4095-8a78-c9d372cc64f4",
+          "title": "Illuminate",
+          "date": "2016-09-23"
+        },
+        {
+          "mbid": "41b9c230-aee1-4f02-a01c-a2abdf4d4f36",
+          "title": "Shawn Mendes",
+          "date": "2018-05-25"
+        },
+        {
+          "mbid": "d0efb4c9-0578-49e7-bb3f-c64f98871009",
+          "title": "Handwritten",
+          "date": "2015-04-14"
+        },
+        {
+          "mbid": "dec742bc-3dd4-4a92-9ba6-88af77aee7b8",
+          "title": "Shawn",
+          "date": "2024-11-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b7d92248-97e3-4450-8057-6fe06738f735"
+      ],
+      "retrievedAt": "2026-12-11T22:46:15.054Z"
+    },
+    "jamle-sherylcrow": {
+      "status": "discography-review",
+      "mbid": "80ccfede-c258-4575-a7ad-c982e9932e0f",
+      "aliases": [
+        "Cheryl Crow",
+        "S. Crow",
+        "Shery Crow",
+        "Sheryl Crow and Friends",
+        "Sheryl Crown",
+        "Sheryl Suzanne Crow"
+      ],
+      "countryCode": "US",
+      "originArea": "Kennett",
+      "genreCandidates": [
+        "alternative rock",
+        "americana",
+        "pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "07ae9d2f-e79f-4aa1-83c4-ef7bc9a6e9a0",
+          "title": "Pick You Up",
+          "date": "2026-10-09"
+        },
+        {
+          "mbid": "0f0ecd4f-1d20-34b9-9f67-5aaa785c7f11",
+          "title": "Tuesday Night Music Club",
+          "date": "1993-08-03"
+        },
+        {
+          "mbid": "2cbd28b2-abb3-4b55-a55b-c53eca2126e7",
+          "title": "Feels Like Home",
+          "date": "2013-09-03"
+        },
+        {
+          "mbid": "50472532-8b63-4d94-9101-dd27497ab7b0",
+          "title": "Duets With Various Artists",
+          "date": "2002"
+        },
+        {
+          "mbid": "884d6a7f-051d-3250-8065-1c4ab8c78668",
+          "title": "The Unreleased Album",
+          "date": "1992"
+        },
+        {
+          "mbid": "8a037c23-6144-3a4e-b2d8-7beaf3252350",
+          "title": "The Globe Sessions",
+          "date": "1998-09-18"
+        },
+        {
+          "mbid": "8babf622-27ba-3418-8152-a58d46bf9c6b",
+          "title": "C’mon, C’mon",
+          "date": "2002-04-08"
+        },
+        {
+          "mbid": "8ef1dd7c-62bc-3df2-975f-abe23db370e1",
+          "title": "Wildflower",
+          "date": "2005-09-21"
+        },
+        {
+          "mbid": "9ba35d04-1c36-4218-8620-12e8a93df917",
+          "title": "100 Miles From Memphis",
+          "date": "2010-07-19"
+        },
+        {
+          "mbid": "9d95366b-4d7b-360a-a847-19286e55f98d",
+          "title": "Sheryl Crow",
+          "date": "1996-09-23"
+        },
+        {
+          "mbid": "a4b8eee7-ba4f-3b6e-a79c-17c94f02ab3c",
+          "title": "Detours",
+          "date": "2008-01-30"
+        },
+        {
+          "mbid": "c635a1c6-725c-47a9-bf01-f4f79322e61b",
+          "title": "Evolution",
+          "date": "2024-03-29"
+        },
+        {
+          "mbid": "d54940ba-08d6-412d-9e7e-5fe5a4897c9d",
+          "title": "Threads",
+          "date": "2019-08-30"
+        },
+        {
+          "mbid": "dc06b481-2d0d-3c39-84c9-e410bfe3f567",
+          "title": "Home for Christmas",
+          "date": "2008-09-30"
+        },
+        {
+          "mbid": "de67dfa0-454a-4285-ad8e-307b5bfbf560",
+          "title": "Be Myself",
+          "date": "2017-04-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/80ccfede-c258-4575-a7ad-c982e9932e0f"
+      ],
+      "retrievedAt": "2026-12-11T22:46:21.785Z"
+    },
+    "jamle-shinedown": {
+      "status": "discography-review",
+      "mbid": "adc0f033-95c2-4e0b-87bc-c23ed3f26ce6",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Jacksonville",
+      "genreCandidates": [
+        "alternative metal",
+        "hard rock",
+        "metal",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "28fead46-58a0-3c7b-bc7b-a884bd0e50f9",
+          "title": "The Sound of Madness",
+          "date": "2008-06-23"
+        },
+        {
+          "mbid": "3e891057-bc4c-4d0c-b075-af4fd7048626",
+          "title": "EI8HT",
+          "date": "2026-05-29"
+        },
+        {
+          "mbid": "426abefb-4c24-48db-9c68-9df1a091bb30",
+          "title": "Planet Zero",
+          "date": "2022-07-01"
+        },
+        {
+          "mbid": "5c4dd8be-5deb-45ea-bc39-f04acaa945d6",
+          "title": "ATTENTION ATTENTION",
+          "date": "2018-05-04"
+        },
+        {
+          "mbid": "ab17ee62-d119-42d1-9952-e73e60070128",
+          "title": "Threat to Survival",
+          "date": "2015-09-18"
+        },
+        {
+          "mbid": "b470ff4e-c976-4ad7-a449-638f8a8df0b8",
+          "title": "Amaryllis",
+          "date": "2012-03-23"
+        },
+        {
+          "mbid": "be0c86c6-e652-3367-bbd0-35aaf7d0263a",
+          "title": "Leave a Whisper",
+          "date": "2003-05-27"
+        },
+        {
+          "mbid": "fd69858a-1baf-3e95-a3bf-a3bfafb5a598",
+          "title": "Us and Them",
+          "date": "2005-10-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/adc0f033-95c2-4e0b-87bc-c23ed3f26ce6"
+      ],
+      "retrievedAt": "2026-12-11T22:46:31.887Z"
+    },
+    "jamle-sia": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "2f548675-008d-4332-876c-108b0c7ab9c5",
+          "name": "Sia",
+          "score": 100,
+          "disambiguation": "Australian singer‐songwriter",
+          "country": "AU",
+          "type": "Person"
+        },
+        {
+          "mbid": "076a3c36-f393-4f48-8754-302b146dcf12",
+          "name": "Sia",
+          "score": 78,
+          "disambiguation": "meditation music",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "57ea22c1-9d57-438f-ad4e-90a01743036c",
+          "name": "Sia",
+          "score": 70,
+          "disambiguation": "Sia Piano Covers",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "6635ae42-a8a2-4fdf-a4c1-319179bb05ec",
+          "name": "Sia",
+          "score": 70,
+          "disambiguation": "probably us hiphop",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "018157dd-5924-4550-ab20-52ec46397329",
+          "name": "sia",
+          "score": 70,
+          "disambiguation": "illustrator",
+          "country": "JP",
+          "type": "Person"
+        },
+        {
+          "mbid": "0fac1bb2-867f-4cee-87f8-8f8e03d6923c",
+          "name": "Sia",
+          "score": 70,
+          "disambiguation": "guitarist",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "ec2e3000-3b80-4763-bd27-7fc004ddaba1",
+          "name": "SIA",
+          "score": 70,
+          "disambiguation": "Japanese visual kei musician, former bassist with クオリア",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2554b894-ee6d-4347-8cec-7d2859ee9b96",
+          "name": "SIA",
+          "score": 70,
+          "disambiguation": "시아 채 (Sia Chae), Korean artist (AI Generated Content?)",
+          "country": "KR",
+          "type": "Person"
+        },
+        {
+          "mbid": "236e4aa7-1256-4d82-b865-7e27db22f9aa",
+          "name": "Sia",
+          "score": 70,
+          "disambiguation": "German singer",
+          "country": "DE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-silksonic": {
+      "status": "discography-review",
+      "mbid": "0fc78799-38c2-4ee1-8c0f-0b8f7009b7ba",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": null,
+      "genreCandidates": [
+        "funk",
+        "neo soul",
+        "pop",
+        "r&b",
+        "smooth soul",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "97a8636b-af26-46b9-a3f4-4ed57c75a2da",
+          "title": "An Evening With Silk Sonic",
+          "date": "2021-11-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 1,
+      "debutYearCandidate": 2021,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0fc78799-38c2-4ee1-8c0f-0b8f7009b7ba"
+      ],
+      "retrievedAt": "2026-12-11T22:46:52.126Z"
+    },
+    "jamle-silverchair": {
+      "status": "discography-review",
+      "mbid": "b0799818-22cb-4564-8e68-3c410d0722ee",
+      "aliases": [
+        "Silver Chair",
+        "Sliverchair"
+      ],
+      "countryCode": "AU",
+      "originArea": "Newcastle",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "art rock",
+        "baroque pop",
+        "experimental",
+        "grunge",
+        "hard rock",
+        "post-grunge",
+        "rock",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "51006b33-e0b6-33c0-958c-becd513d3a4f",
+          "title": "Frogstomp",
+          "date": "1995-03-27"
+        },
+        {
+          "mbid": "5272623a-0545-307b-b811-025f14e24669",
+          "title": "Diorama",
+          "date": "2002-03-31"
+        },
+        {
+          "mbid": "671d93a1-8bef-3ddb-8239-b54b8865e7ba",
+          "title": "Young Modern",
+          "date": "2007-03-31"
+        },
+        {
+          "mbid": "68e3a9aa-89cb-38b9-951f-16d35620aa1f",
+          "title": "Neon Ballroom",
+          "date": "1999-03-05"
+        },
+        {
+          "mbid": "f5c21025-eab7-3dec-9995-8c503cc42a9e",
+          "title": "Freak Show",
+          "date": "1996"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1995,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b0799818-22cb-4564-8e68-3c410d0722ee"
+      ],
+      "retrievedAt": "2026-12-11T22:47:02.162Z"
+    },
+    "jamle-silverstein": {
+      "status": "discography-review",
+      "mbid": "d89de379-665d-425c-b2e9-41b95d1edb36",
+      "aliases": [],
+      "countryCode": "CA",
+      "originArea": "Burlington",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "emocore",
+        "hard rock",
+        "melodic hardcore",
+        "metalcore",
+        "pop punk",
+        "pop screamo",
+        "post-hardcore",
+        "punk",
+        "rock",
+        "screamo"
+      ],
+      "albums": [
+        {
+          "mbid": "06c9b559-a89d-338f-9ee6-eafbd4ebd0f4",
+          "title": "When Broken Is Easily Fixed",
+          "date": "2003-05-20"
+        },
+        {
+          "mbid": "0c33c44a-4f6b-4e41-bf26-76641420f9a3",
+          "title": "Misery Made Me",
+          "date": "2022-05-06"
+        },
+        {
+          "mbid": "2d71b800-bcff-3ab1-8479-c68d69649f8d",
+          "title": "Discovering the Waterfront",
+          "date": "2005-08-16"
+        },
+        {
+          "mbid": "425cba07-9046-395f-90c8-e7f4a8f4e7a3",
+          "title": "Arrivals & Departures",
+          "date": "2007-07-03"
+        },
+        {
+          "mbid": "6c221a11-b153-4b73-bc6a-e4fa9687ee73",
+          "title": "Short Songs",
+          "date": "2012-02-07"
+        },
+        {
+          "mbid": "79185781-13d6-4e9c-8b82-2511982fdcd5",
+          "title": "Rescue",
+          "date": "2011-04-26"
+        },
+        {
+          "mbid": "80b668c0-1967-47cb-a67b-609b79f5c200",
+          "title": "Pink Moon",
+          "date": "2025-09-12"
+        },
+        {
+          "mbid": "941ee570-faa3-442b-846e-0126da9cdbf0",
+          "title": "I Am Alive in Everything I Touch",
+          "date": "2015-05-18"
+        },
+        {
+          "mbid": "aa6f1d33-f9d1-42d1-bff1-bea7804cbcb2",
+          "title": "This Is How the Wind Shifts",
+          "date": "2013-02-05"
+        },
+        {
+          "mbid": "cb470fb9-ca18-4764-9a60-f1cd17f5cbc5",
+          "title": "A Beautiful Place to Drown",
+          "date": "2020-03-06"
+        },
+        {
+          "mbid": "d0a29962-2f01-3fd7-8560-633b28ef9729",
+          "title": "A Shipwreck in the Sand",
+          "date": "2009-03-31"
+        },
+        {
+          "mbid": "dc393fcb-93b6-4c0a-a1ae-0faa9dd60581",
+          "title": "Antibloom",
+          "date": "2025-02-21"
+        },
+        {
+          "mbid": "f9347123-68af-48ce-8cf5-a04567d09cc6",
+          "title": "Dead Reflection",
+          "date": "2017-07-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d89de379-665d-425c-b2e9-41b95d1edb36"
+      ],
+      "retrievedAt": "2026-12-11T22:47:13.226Z"
+    },
+    "jamle-silversunpickups": {
+      "status": "discography-review",
+      "mbid": "b5bd9f88-962e-4730-84a7-795592ba42e8",
+      "aliases": [
+        "SSPU"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "indie rock",
+        "indietronica",
+        "rock",
+        "shoegaze"
+      ],
+      "albums": [
+        {
+          "mbid": "10bbffa8-2809-4666-9041-7219d6920fae",
+          "title": "Widow’s Weeds",
+          "date": "2019-06-07"
+        },
+        {
+          "mbid": "4eb68c5b-dc3f-3a1d-bcc1-9ade293f7627",
+          "title": "Carnavas",
+          "date": "2006-07-25"
+        },
+        {
+          "mbid": "83a4f2ce-a823-4d2f-ad69-daa6eab8ff19",
+          "title": "Tenterhooks",
+          "date": "2026-02-06"
+        },
+        {
+          "mbid": "8d58419b-6bd1-4acd-93db-8c93ef2daae2",
+          "title": "Neck of the Woods",
+          "date": "2012-05-07"
+        },
+        {
+          "mbid": "b22122f9-a8c7-473a-b988-5d9224edeb9f",
+          "title": "Physical Thrills",
+          "date": "2022-08-19"
+        },
+        {
+          "mbid": "c47dc68d-1ce6-39fb-bda3-2ce1be024eb1",
+          "title": "Swoon",
+          "date": "2009-04-14"
+        },
+        {
+          "mbid": "e731e566-acb8-4e48-92cd-601044f66bb1",
+          "title": "Better Nature",
+          "date": "2015-09-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b5bd9f88-962e-4730-84a7-795592ba42e8"
+      ],
+      "retrievedAt": "2026-12-11T22:47:22.249Z"
+    },
+    "jamle-simongarfunkel": {
+      "status": "discography-review",
+      "mbid": "5d02f264-e225-41ff-83f7-d9b1f0b1874a",
+      "aliases": [
+        "Paul Simon and Art Garfunkel",
+        "Paul Simon and Art Garfunkle",
+        "Paul Simon and Arthur Garfunkel",
+        "Simon & Garfunkal",
+        "Simon & Garfunkle",
+        "Simon and Garfunkel",
+        "Simon and Garfunkle",
+        "サイモン&ガーファンクル"
+      ],
+      "countryCode": "US",
+      "originArea": "Kew Gardens Hills",
+      "genreCandidates": [
+        "contemporary folk",
+        "folk",
+        "folk pop",
+        "folk rock",
+        "pop",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "1e9428ef-9c74-3bb8-8b14-e53defab3b48",
+          "title": "Parsley, Sage, Rosemary and Thyme",
+          "date": "1966-10-10"
+        },
+        {
+          "mbid": "340a9851-ef2f-4a44-9227-d106501215d6",
+          "title": "Feelin’ Groovy",
+          "date": "1994-01"
+        },
+        {
+          "mbid": "499a8142-b8a7-3ab1-a3db-641a41860afb",
+          "title": "Sounds of Silence",
+          "date": "1966-01-17"
+        },
+        {
+          "mbid": "6c21abaf-2962-3037-836f-842431587949",
+          "title": "Wednesday Morning, 3 A.M.",
+          "date": "1964-10-19"
+        },
+        {
+          "mbid": "c39f7f80-d42f-3669-9653-230f8e922083",
+          "title": "Bridge Over Troubled Water",
+          "date": "1970-01-26"
+        },
+        {
+          "mbid": "f4a26672-dcd8-342d-ad09-2b612d91c9fb",
+          "title": "Bookends",
+          "date": "1968-04-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 1994,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5d02f264-e225-41ff-83f7-d9b1f0b1874a"
+      ],
+      "retrievedAt": "2026-12-11T22:47:32.078Z"
+    },
+    "jamle-simpleminds": {
+      "status": "discography-review",
+      "mbid": "f41490ce-fe39-435d-86c0-ab5ce098b423",
+      "aliases": [
+        "Simple Mind",
+        "Simple Minds",
+        "Simple Minds Live"
+      ],
+      "countryCode": "GB",
+      "originArea": "Glasgow",
+      "genreCandidates": [
+        "art rock",
+        "electronic",
+        "glam rock",
+        "new wave",
+        "pop",
+        "pop rock",
+        "post-punk",
+        "rock",
+        "soft rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "07c98559-579a-4536-8470-48b2e0a480c4",
+          "title": "This is Your Land",
+          "date": "1989"
+        },
+        {
+          "mbid": "18a9bbd4-e9cd-3ece-aa3a-c3aa61af571b",
+          "title": "Empires and Dance",
+          "date": "1980-09-01"
+        },
+        {
+          "mbid": "37ae55a7-c940-36f5-b536-0c812a92cc85",
+          "title": "Cry",
+          "date": "2002-04-01"
+        },
+        {
+          "mbid": "495edcac-1cc3-4988-a3d2-51398efd40dd",
+          "title": "Big Music",
+          "date": "2014-10-28"
+        },
+        {
+          "mbid": "550f110e-8bee-4e02-855e-93268eaedfa6",
+          "title": "Neon Lights",
+          "date": "2001-10-08"
+        },
+        {
+          "mbid": "5b94f777-ebfd-43af-840b-d5af00d34ba0",
+          "title": "Graffiti Soul",
+          "date": "2009-05-25"
+        },
+        {
+          "mbid": "673b5144-b777-4ad7-97da-70f1123fb440",
+          "title": "Direction of the Heart",
+          "date": "2022-10-21"
+        },
+        {
+          "mbid": "6b70f6ab-aadf-46c8-8df5-c03b18964a38",
+          "title": "Good News From the Next World",
+          "date": "1995-01-30"
+        },
+        {
+          "mbid": "6bafcbb2-1318-34ad-a90a-f144dd7cd89d",
+          "title": "Néapolis",
+          "date": "1998-03-09"
+        },
+        {
+          "mbid": "71240fba-2d1e-30b8-adbe-4ae03f4173b1",
+          "title": "Real to Real Cacophony",
+          "date": "1979-11-23"
+        },
+        {
+          "mbid": "8b184afd-58a6-3626-a4c6-67089ab88734",
+          "title": "Once Upon a Time",
+          "date": "1985-10-21"
+        },
+        {
+          "mbid": "93fdc76b-32d2-4d80-bb2a-f43f330d521c",
+          "title": "Sons and Fascination",
+          "date": "1981-09-14"
+        },
+        {
+          "mbid": "9d431cc3-45c0-3b7d-9f4d-3b22f0bded6b",
+          "title": "Life in a Day",
+          "date": "1979-05-05"
+        },
+        {
+          "mbid": "a4d20069-2a9b-3aa4-acdb-da5c6b8aebeb",
+          "title": "Street Fighting Years",
+          "date": "1989-05-02"
+        },
+        {
+          "mbid": "ade5d860-ef46-46ae-8d26-01f5ac143792",
+          "title": "Sacrosanct",
+          "date": "2027-01-29"
+        },
+        {
+          "mbid": "b1d390bc-7dc6-4cd5-b479-31714702bfea",
+          "title": "Our Secrets Are the Same",
+          "date": "1999"
+        },
+        {
+          "mbid": "b9784057-a3d7-4297-ad4c-a66572d4f4d1",
+          "title": "Acoustic",
+          "date": "2016-11-11"
+        },
+        {
+          "mbid": "c7126542-56ab-3d15-8a86-9caf5b3d4de1",
+          "title": "New Gold Dream (81‐82‐83‐84)",
+          "date": "1982-09-13"
+        },
+        {
+          "mbid": "d5a86bb9-c3c0-3b98-bfa3-54813ed30257",
+          "title": "Sparkle in the Rain",
+          "date": "1984-02-06"
+        },
+        {
+          "mbid": "da6b60fd-5e9f-4755-8cf9-f9266a4982df",
+          "title": "Sister Feelings Call",
+          "date": "1981-10-16"
+        },
+        {
+          "mbid": "dbdc25f8-2c30-49d4-b72d-364be94b4c6a",
+          "title": "Walk Between Worlds",
+          "date": "2018-02-02"
+        },
+        {
+          "mbid": "e73c41ed-f279-327c-9c09-a219ea645a00",
+          "title": "Black & White 050505",
+          "date": "2005-09-12"
+        },
+        {
+          "mbid": "f826acec-e157-3d57-9d0a-6525422d4fb4",
+          "title": "Real Life",
+          "date": "1991-04-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1979,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f41490ce-fe39-435d-86c0-ab5ce098b423"
+      ],
+      "retrievedAt": "2026-12-11T22:47:42.104Z"
+    },
+    "jamle-simpleplan": {
+      "status": "discography-review",
+      "mbid": "b345af35-205e-4eca-8006-029e5c20127e",
+      "aliases": [
+        "A Simple Plan"
+      ],
+      "countryCode": "CA",
+      "originArea": "Montréal",
+      "genreCandidates": [
+        "alternative rock",
+        "pop punk"
+      ],
+      "albums": [
+        {
+          "mbid": "4a5b17c4-e622-415a-91b5-8e927ff0edcd",
+          "title": "Taking One for the Team",
+          "date": "2016-02-19"
+        },
+        {
+          "mbid": "63fc83b9-b927-3e56-a910-1d7e5ec0d34a",
+          "title": "Simple Plan",
+          "date": "2008-02-06"
+        },
+        {
+          "mbid": "918e4df1-d1c3-33d1-805a-1228f9c684db",
+          "title": "No Pads, No Helmets…Just Balls",
+          "date": "2002-03-19"
+        },
+        {
+          "mbid": "9faf48d0-02e7-310d-8765-035832859951",
+          "title": "Still Not Getting Any…",
+          "date": "2004-10-26"
+        },
+        {
+          "mbid": "c8967034-b5f5-4ffd-99cc-aa95e5b8750a",
+          "title": "Get Your Heart On!",
+          "date": "2011-06-14"
+        },
+        {
+          "mbid": "e17c38cf-2630-453c-b098-690942f633aa",
+          "title": "Harder Than It Looks",
+          "date": "2022-05-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b345af35-205e-4eca-8006-029e5c20127e"
+      ],
+      "retrievedAt": "2026-12-11T22:47:51.975Z"
+    },
+    "jamle-skidrow": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "6da0515e-a27d-449d-84cc-00713c38a140",
+          "name": "Skid Row",
+          "score": 100,
+          "disambiguation": "US hard rock / heavy metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "6d87dbc4-2e93-4b89-aae8-a6b9cf62e42f",
+          "name": "Skid Row",
+          "score": 86,
+          "disambiguation": "Irish Rock Band formed in 1967",
+          "country": "IE",
+          "type": "Group"
+        },
+        {
+          "mbid": "6d797b95-2011-4859-91ab-9284d1e1f472",
+          "name": "Skid Row",
+          "score": 83,
+          "disambiguation": "early version of Nirvana",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "bbcad71d-08dc-4199-b825-521f7411efcb",
+          "name": "Skid Row",
+          "score": 80,
+          "disambiguation": "PC Software Crackers",
+          "country": null,
+          "type": "Other"
+        }
+      ]
+    },
+    "jamle-skrillex": {
+      "status": "discography-review",
+      "mbid": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+      "aliases": [
+        "Skillrex",
+        "Skrillex",
+        "Sonny",
+        "Sonny John Moore",
+        "Sonny Moore",
+        "Twipz",
+        "Σκρίλλεξ",
+        "スクリレックス"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "afro house",
+        "bass house",
+        "bassline",
+        "breakbeat",
+        "breakcore",
+        "breaks",
+        "brostep",
+        "club",
+        "complextro",
+        "dance",
+        "drum and bass",
+        "drumstep",
+        "dubstep",
+        "edm",
+        "electro",
+        "electro house",
+        "electronic",
+        "electronica",
+        "funk brasileiro",
+        "future bass",
+        "future house",
+        "glitch hop",
+        "grime",
+        "hip hop",
+        "house",
+        "hybrid trap",
+        "latin",
+        "moombahton",
+        "pop",
+        "post-hardcore",
+        "riddim dubstep",
+        "rock",
+        "screamo",
+        "tech house",
+        "techno",
+        "trance",
+        "trap",
+        "trap edm",
+        "uk garage"
+      ],
+      "albums": [
+        {
+          "mbid": "25e1142d-e149-4af5-bfcb-cee5b984bd86",
+          "title": "Don’t Get Too Close",
+          "date": "2023-02-18"
+        },
+        {
+          "mbid": "88c5c028-0a80-401f-9340-562c70992140",
+          "title": "SOMA",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "c2142471-c85b-4433-849c-839aafc8e3a4",
+          "title": "Recess",
+          "date": "2014-03-14"
+        },
+        {
+          "mbid": "fa601528-2970-436a-8b57-6f6e05205964",
+          "title": "Quest for Fire",
+          "date": "2023-02-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ae002c5d-aac6-490b-a39a-30aa9e2edf2b"
+      ],
+      "retrievedAt": "2026-12-11T22:47:59.849Z"
+    },
+    "jamle-slash": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "5e7a7026-dfc5-4aba-8496-95140716f3db",
+          "name": "Slash",
+          "score": 100,
+          "disambiguation": "Guns N’ Roses guitarist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "a3068832-71ed-4367-8d74-c4f7979ee784",
+          "name": "Slash",
+          "score": 83,
+          "disambiguation": "Canadian IDM producer, alias Surasshu",
+          "country": "CA",
+          "type": "Person"
+        },
+        {
+          "mbid": "59f9ab7a-75a7-4ae0-bc5e-fbe2c83a0378",
+          "name": "/slash",
+          "score": 82,
+          "disambiguation": "Steven Velema",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "b63e1d48-d864-4d3b-84aa-15eb3f78a329",
+          "name": "/-SLASH-",
+          "score": 81,
+          "disambiguation": null,
+          "country": "JP",
+          "type": "Group"
+        },
+        {
+          "mbid": "ef2533cc-e8fa-4ba9-96a1-5a516e5bf850",
+          "name": "Slash",
+          "score": 81,
+          "disambiguation": "trance artist released Hypnotize",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "2ff78d2b-681e-4ff6-85b7-c28a6b785ced",
+          "name": "slash",
+          "score": 80,
+          "disambiguation": "Omar Mashaal",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "e7ed88e7-3ea6-49de-a728-c4c2195a6fbd",
+          "name": "Slash",
+          "score": 80,
+          "disambiguation": "US rapper, Some Love and Some Hate",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-slayer": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+          "name": "Slayer",
+          "score": 100,
+          "disambiguation": "US thrash metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "8869f326-16e0-4a88-aa8a-bc6fd4db2fe0",
+          "name": "Slayer",
+          "score": 68,
+          "disambiguation": "early 1980s US hard rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "72de5171-38cf-4734-bc8a-6ac374dea523",
+          "name": "Slayer",
+          "score": 68,
+          "disambiguation": "UK grime MC",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "0ae515f5-df75-4303-a39a-683f5b04c61c",
+          "name": "Slayer",
+          "score": 68,
+          "disambiguation": "jungle",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "1d92eb6a-22a5-4d55-a152-59a97e5c7862",
+          "name": "Slayer",
+          "score": 68,
+          "disambiguation": "German rap",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "681c1ed9-99f0-4a12-9101-28d90c19f16b",
+          "name": "Slayer",
+          "score": 68,
+          "disambiguation": "Brazilian DJ and producer",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "5e33b0c2-afdc-4be7-be19-acb11214c0f1",
+          "name": "slayer",
+          "score": 68,
+          "disambiguation": "soundcloud producer",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-sleepingwithsirens": {
+      "status": "discography-review",
+      "mbid": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
+      "aliases": [
+        "SWS"
+      ],
+      "countryCode": "US",
+      "originArea": "Orlando",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "emo pop",
+        "emocore",
+        "experimental",
+        "hard rock",
+        "metalcore",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "pop screamo",
+        "post-hardcore",
+        "rock",
+        "screamo"
+      ],
+      "albums": [
+        {
+          "mbid": "1b2c7976-228a-475a-b1fb-2444ef4ddf34",
+          "title": "An Ending in Itself",
+          "date": "2026-06-12"
+        },
+        {
+          "mbid": "4c4bb1c5-34d1-4a8f-9a9f-cd822f9906bc",
+          "title": "Madness",
+          "date": "2015-03-13"
+        },
+        {
+          "mbid": "63f7f419-0fd8-408f-b093-2eae908fb9b6",
+          "title": "Complete Collapse",
+          "date": "2022-10-14"
+        },
+        {
+          "mbid": "91a2ea9a-a908-4b46-a985-e21657a7d93b",
+          "title": "Let’s Cheers to This",
+          "date": "2011-05-09"
+        },
+        {
+          "mbid": "97170fea-a5c1-4e36-b089-680207b05b7a",
+          "title": "With Ears to See, and Eyes to Hear",
+          "date": "2010-03-22"
+        },
+        {
+          "mbid": "9b891733-24ea-40f5-8f76-126a26c534eb",
+          "title": "Gossip",
+          "date": "2017-09-22"
+        },
+        {
+          "mbid": "b3f21edc-db11-4f25-93d7-10fc87fa4afa",
+          "title": "How It Feels to Be Lost",
+          "date": "2019-09-06"
+        },
+        {
+          "mbid": "f614b7db-8800-41ef-818b-b4d688037f2a",
+          "title": "Feel",
+          "date": "2013-05-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3267d5a3-c72c-4c3b-bafe-ec8a569c0b74"
+      ],
+      "retrievedAt": "2026-12-11T22:49:13.885Z"
+    },
+    "jamle-slipknot": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
+          "name": "Slipknot",
+          "score": 100,
+          "disambiguation": "US metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "ceb7b6be-1dbb-4d80-b157-5588bc884764",
+          "name": "Slipknot",
+          "score": 71,
+          "disambiguation": "Late-80's punk band",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
     }
   }
 }
