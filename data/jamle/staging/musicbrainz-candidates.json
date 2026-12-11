@@ -1945,6 +1945,1983 @@
         "https://musicbrainz.org/artist/8ac6cc32-8ddf-43b1-9ac4-4b04f9053176"
       ],
       "retrievedAt": "2026-12-11T19:29:54.225Z"
+    },
+    "jamle-acdc": {
+      "status": "discography-review",
+      "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
+      "aliases": [
+        "AC DC",
+        "AC-DC",
+        "AC.DC",
+        "AC/DC",
+        "AC?DC",
+        "ACDC",
+        "AC\\DC",
+        "AC|DC",
+        "AC⚡DC",
+        "AC⚡︎DC",
+        "Acca Dacca",
+        "Akka Dakka"
+      ],
+      "countryCode": "AU",
+      "originArea": "Sydney",
+      "genreCandidates": [
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "03759365-2f74-3f12-b884-280d3aa17f0e",
+          "title": "The Razors Edge",
+          "date": "1990-09-21"
+        },
+        {
+          "mbid": "17841c18-e49d-45d6-b11b-db867ab6d452",
+          "title": "Power Up",
+          "date": "2020-11-13"
+        },
+        {
+          "mbid": "2b81e645-4586-4456-843a-9bc19a217470",
+          "title": "High Voltage",
+          "date": "1975-02-17"
+        },
+        {
+          "mbid": "331084ff-497b-3e3a-958e-0fefdae80cb6",
+          "title": "For Those About to Rock (We Salute You)",
+          "date": "1981-11-23"
+        },
+        {
+          "mbid": "46fd6f83-e94a-3060-8457-13b8ea8e1262",
+          "title": "Ballbreaker",
+          "date": "1995-09-22"
+        },
+        {
+          "mbid": "5d535147-2316-4da1-9214-8772863499e8",
+          "title": "'74 Jailbreak",
+          "date": "1984"
+        },
+        {
+          "mbid": "8bc8ca25-77ae-43a6-a242-038093dbcb08",
+          "title": "Rock or Bust",
+          "date": "2014-11-28"
+        },
+        {
+          "mbid": "91a288b8-8404-3d1e-991c-cdc837cf915d",
+          "title": "Flick of the Switch",
+          "date": "1983-08-15"
+        },
+        {
+          "mbid": "af8a0f91-5326-3acb-b6e1-03a9b22d30e6",
+          "title": "Fly on the Wall",
+          "date": "1985-06-28"
+        },
+        {
+          "mbid": "afca53c1-c5b3-3f91-8590-281b0aa12722",
+          "title": "Black Ice",
+          "date": "2008-10-17"
+        },
+        {
+          "mbid": "baab9433-37a8-32ee-a1d3-34c7d6cf6e69",
+          "title": "Blow Up Your Video",
+          "date": "1988-01-18"
+        },
+        {
+          "mbid": "c2492c23-011d-4765-bda9-954c34bac93c",
+          "title": "Who Made Who",
+          "date": null
+        },
+        {
+          "mbid": "c8dcd7b4-d104-3559-bc18-a62f559e912e",
+          "title": "Stiff Upper Lip",
+          "date": "2000-02-25"
+        },
+        {
+          "mbid": "c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
+          "title": "Let There Be Rock",
+          "date": "1977-03-21"
+        },
+        {
+          "mbid": "d1b829ec-6112-3562-b38f-26949564e106",
+          "title": "Powerage",
+          "date": "1978-05-05"
+        },
+        {
+          "mbid": "d3bc1a64-7561-3787-b680-0003aa50f8f1",
+          "title": "Back in Black",
+          "date": "1980-07-25"
+        },
+        {
+          "mbid": "e01e5b5c-5ca6-3876-b6ff-b9ad88dd71ee",
+          "title": "T.N.T.",
+          "date": "1975-12-01"
+        },
+        {
+          "mbid": "f070e302-96a0-455d-92d3-86312e11b5c3",
+          "title": "Girls Got Rhythm / If You Want Blood (You´ve Got It)",
+          "date": "1979"
+        },
+        {
+          "mbid": "f30734f4-333c-344c-98e9-71174cc5ebde",
+          "title": "Dirty Deeds Done Dirt Cheap",
+          "date": "1976-09-20"
+        },
+        {
+          "mbid": "f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
+          "title": "Highway to Hell",
+          "date": "1979-07-27"
+        },
+        {
+          "mbid": "f9436295-745c-4b8a-8e4d-e61a75773e91",
+          "title": "Fire Your Guns",
+          "date": "1991"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1975,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/66c662b6-6e2f-4930-8610-912e24c63ed1"
+      ],
+      "retrievedAt": "2026-12-11T19:30:10.754Z"
+    },
+    "jamle-afrojack": {
+      "status": "discography-review",
+      "mbid": "a3ee920f-4e7f-4993-8aca-4b8538cfaa4a",
+      "aliases": [
+        "Afrojack feat. Wrabel",
+        "Afrojacks",
+        "N. van de Wall"
+      ],
+      "countryCode": "NL",
+      "originArea": "Spijkenisse",
+      "genreCandidates": [
+        "big room house",
+        "dance-pop",
+        "dutch house",
+        "electro house",
+        "electronic",
+        "house",
+        "progressive house"
+      ],
+      "albums": [
+        {
+          "mbid": "0584f5a7-bc04-4cd7-9e37-fd273f8d91d5",
+          "title": "Forget the World",
+          "date": "2014-01-01"
+        },
+        {
+          "mbid": "14a2878a-802c-48be-a9aa-9f1d77bf6ca4",
+          "title": "GF Masters, Vol 4",
+          "date": "2011-10-25"
+        },
+        {
+          "mbid": "1899717d-c51e-40ae-ac0a-d6c43ca32b4a",
+          "title": "Afrojack presents NLW",
+          "date": "2022-07-29"
+        },
+        {
+          "mbid": "7bf854a3-a865-467a-91e4-3568a936d8f6",
+          "title": "Afrojack, Volume 1",
+          "date": "2010-12-03"
+        },
+        {
+          "mbid": "828d039f-5f0f-4af4-a4f6-25a413a922ca",
+          "title": "Press Play",
+          "date": "2018-08-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a3ee920f-4e7f-4993-8aca-4b8538cfaa4a"
+      ],
+      "retrievedAt": "2026-12-11T19:30:20.539Z"
+    },
+    "jamle-airbourne": {
+      "status": "discography-review",
+      "mbid": "5365f55c-b1e1-48f9-b09f-078f7a14cb1f",
+      "aliases": [
+        "Airborne"
+      ],
+      "countryCode": "AU",
+      "originArea": "Warrnambool",
+      "genreCandidates": [
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0b8f9642-461a-3a83-b98e-7409b5b19186",
+          "title": "Runnin’ Wild",
+          "date": "2007-06-23"
+        },
+        {
+          "mbid": "27a952a1-8a85-41f2-b69c-719e3494329c",
+          "title": "Airbourne",
+          "date": "2026-09-04"
+        },
+        {
+          "mbid": "2d74ca42-10ee-4c1b-a2f0-dfb4d9f8611f",
+          "title": "No Guts. No Glory.",
+          "date": "2010-03-05"
+        },
+        {
+          "mbid": "2fc31654-445c-418f-9265-e051b764a670",
+          "title": "Breakin’ Outta Hell",
+          "date": "2016-09-23"
+        },
+        {
+          "mbid": "837c6f9c-bf63-439d-a86f-0ba05266b087",
+          "title": "Black Dog Barking",
+          "date": "2013-05-17"
+        },
+        {
+          "mbid": "8768d1f0-bc25-4309-b318-379d81942c11",
+          "title": "Boneshaker",
+          "date": "2019-10-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5365f55c-b1e1-48f9-b09f-078f7a14cb1f"
+      ],
+      "retrievedAt": "2026-12-11T19:30:30.507Z"
+    },
+    "jamle-aliceinchains": {
+      "status": "discography-review",
+      "mbid": "4bd95eea-b9f6-4d70-a36c-cfea77431553",
+      "aliases": [
+        "Alice and Chains",
+        "Alice in Chains",
+        "Diamond Lie",
+        "アリス・イン・チェインズ",
+        "앨리스 인 체인스"
+      ],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative metal",
+        "alternative rock",
+        "doom metal",
+        "glam metal",
+        "grunge",
+        "hard rock",
+        "heavy metal",
+        "rock",
+        "sludge metal",
+        "stoner metal"
+      ],
+      "albums": [
+        {
+          "mbid": "14291f3f-24f2-4187-b6d6-d920c206fb23",
+          "title": "Them Bones",
+          "date": "1993"
+        },
+        {
+          "mbid": "5918ad2b-91e7-4edd-b8e9-dfb57afa0f80",
+          "title": "Alice in Chains",
+          "date": "1989"
+        },
+        {
+          "mbid": "5bf55ee1-5074-4fbe-9cce-fde92e9161cf",
+          "title": "Black Gives Way to Blue",
+          "date": "2009-09-29"
+        },
+        {
+          "mbid": "66a00e64-afa2-409f-a5b0-8b5eaaa3f14b",
+          "title": "Rainier Fog",
+          "date": "2018-08-24"
+        },
+        {
+          "mbid": "7d026b9c-9159-34b5-a40d-14f134718394",
+          "title": "Facelift",
+          "date": "1990-08-28"
+        },
+        {
+          "mbid": "7f925584-7f01-4965-addf-e5d254f875d1",
+          "title": "The Devil Put Dinosaurs Here",
+          "date": "2013-05-24"
+        },
+        {
+          "mbid": "92d8f0c4-8c64-3bee-bee1-812a70e77efa",
+          "title": "Dirt",
+          "date": "1992-09-29"
+        },
+        {
+          "mbid": "a45061bb-eb8a-4f65-a63e-fe3b98f8a492",
+          "title": "Savage Messiah",
+          "date": "1993"
+        },
+        {
+          "mbid": "d2f5bcb9-a6e7-3d24-b2d6-95890b188c94",
+          "title": "Alice in Chains",
+          "date": "1995-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1989,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4bd95eea-b9f6-4d70-a36c-cfea77431553"
+      ],
+      "retrievedAt": "2026-12-11T19:30:38.027Z"
+    },
+    "jamle-allthatremains": {
+      "status": "discography-review",
+      "mbid": "4f8b7186-b2a2-40db-97ae-6e1cd46d57b1",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Springfield",
+      "genreCandidates": [
+        "death metal",
+        "deathcore",
+        "heavy metal",
+        "melodic death metal",
+        "melodic metalcore",
+        "metal",
+        "metalcore"
+      ],
+      "albums": [
+        {
+          "mbid": "08d2584e-d2e4-4bca-a6a6-05647e8a88f9",
+          "title": "Victim of the New Disease",
+          "date": "2018-11-09"
+        },
+        {
+          "mbid": "1084c7d7-c742-4ac5-83ea-50f1c56f8692",
+          "title": "AntiFragile",
+          "date": "2025-01-31"
+        },
+        {
+          "mbid": "5c551745-450a-397b-b368-599c72d42b93",
+          "title": "This Darkened Heart",
+          "date": "2004-03-23"
+        },
+        {
+          "mbid": "7d91211c-6ff3-4212-9203-78d116b004d3",
+          "title": "The Order of Things",
+          "date": "2015-02-24"
+        },
+        {
+          "mbid": "7de83943-1550-3855-a67e-b77de34b9edb",
+          "title": "Behind Silence and Solitude",
+          "date": "2002-03-26"
+        },
+        {
+          "mbid": "babbea06-3f72-46ab-8b93-c87b206b2525",
+          "title": "…For We Are Many",
+          "date": "2010-10-12"
+        },
+        {
+          "mbid": "cac4b6a5-4608-4035-b5a9-250ebbdb41c5",
+          "title": "A War You Cannot Win",
+          "date": "2012-11-06"
+        },
+        {
+          "mbid": "e2878c28-8e97-4521-a9d2-23170fd7ca1f",
+          "title": "Madness",
+          "date": "2017-04-28"
+        },
+        {
+          "mbid": "e916931d-aa5d-3bd3-9b54-be32dfc14dc8",
+          "title": "Overcome",
+          "date": "2008-09-16"
+        },
+        {
+          "mbid": "f7d9fae4-a5bd-3d69-b32c-95b8f81d0476",
+          "title": "The Fall of Ideals",
+          "date": "2006-07-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4f8b7186-b2a2-40db-97ae-6e1cd46d57b1"
+      ],
+      "retrievedAt": "2026-12-11T19:31:08.036Z"
+    },
+    "jamle-altj": {
+      "status": "discography-review",
+      "mbid": "fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+      "aliases": [
+        "∆"
+      ],
+      "countryCode": "GB",
+      "originArea": "Leeds",
+      "genreCandidates": [
+        "alternative rock",
+        "art pop",
+        "art rock",
+        "blues rock",
+        "electronic",
+        "electronic rock",
+        "experimental rock",
+        "folktronica",
+        "indie pop",
+        "indie rock",
+        "indietronica",
+        "rock",
+        "trip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "09cd958e-754b-414d-b8da-e2376135dcd0",
+          "title": "The Dream",
+          "date": "2022-02-11"
+        },
+        {
+          "mbid": "0d8562eb-7f72-427b-8a0b-984cc5ee7766",
+          "title": "An Awesome Wave",
+          "date": "2012-05-28"
+        },
+        {
+          "mbid": "23f52d25-a4bd-4b1f-9d7e-62dd47cdf375",
+          "title": "This Is All Yours",
+          "date": "2014-09-19"
+        },
+        {
+          "mbid": "8a103b36-a632-425f-8980-da934b0c1eb3",
+          "title": "Relaxer",
+          "date": "2017-06-02"
+        },
+        {
+          "mbid": "b5ed2369-3b70-449b-87cf-4a5dfed7e5fd",
+          "title": "An Awesome Wave",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/fc7bbf00-fbaa-4736-986b-b3ac0266ca9b"
+      ],
+      "retrievedAt": "2026-12-11T19:32:00.713Z"
+    },
+    "jamle-alterbridge": {
+      "status": "discography-review",
+      "mbid": "60a23fda-a440-4ab9-a344-7dfdd2ed341a",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Orlando",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03b56aa5-cbae-4b93-ae79-082d1110ebe3",
+          "title": "The Last Hero",
+          "date": "2016-10-07"
+        },
+        {
+          "mbid": "23885e42-01ca-348b-81f9-b3077b3c8a5e",
+          "title": "One Day Remains",
+          "date": "2004-08-10"
+        },
+        {
+          "mbid": "2771aac5-f732-4e3f-9c7b-58ca00281895",
+          "title": "Pawns & Kings",
+          "date": "2022-10-14"
+        },
+        {
+          "mbid": "2d0bf0b1-b1c9-4163-ae4e-830d2395aaf9",
+          "title": "Walk the Sky",
+          "date": "2019-10-18"
+        },
+        {
+          "mbid": "78cd8235-38b0-497e-afbc-f49fcd2383d1",
+          "title": "Alter Bridge",
+          "date": "2026-01-09"
+        },
+        {
+          "mbid": "86bdae66-86c6-44cc-8651-27fe3f924160",
+          "title": "AB III",
+          "date": "2010-10-08"
+        },
+        {
+          "mbid": "ae403b22-323c-36b7-9352-2bd597083545",
+          "title": "Blackbird",
+          "date": "2007-10-05"
+        },
+        {
+          "mbid": "d49ad853-5ca1-4cbb-a6b9-90f358239829",
+          "title": "Fortress",
+          "date": "2013-09-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/60a23fda-a440-4ab9-a344-7dfdd2ed341a"
+      ],
+      "retrievedAt": "2026-12-11T19:32:11.636Z"
+    },
+    "jamle-america": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "34cf95c7-4be9-4efd-a48a-c2ea4a0bb114",
+          "name": "America",
+          "score": 100,
+          "disambiguation": "US folk/soft rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "d7bb9925-b1bb-4b11-92a4-c05fe444f04d",
+          "name": "America",
+          "score": 68,
+          "disambiguation": "unknown, released single “Just Wasn’t Meant to Be”",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "6a63488d-d803-4d6f-8e28-920058912238",
+          "name": "America",
+          "score": 68,
+          "disambiguation": "Track \"Wake Up\"",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-americanfootball": {
+      "status": "discography-review",
+      "mbid": "4ebb5ad3-9018-407d-8c24-c03011ab9ac6",
+      "aliases": [
+        "Americ anFootball",
+        "americ anfootball",
+        "아메리칸 풋볼"
+      ],
+      "countryCode": "US",
+      "originArea": "Urbana",
+      "genreCandidates": [
+        "emo",
+        "indie rock",
+        "math rock",
+        "midwest emo"
+      ],
+      "albums": [
+        {
+          "mbid": "0ea364bc-243b-4d6b-92ec-521b3a363cff",
+          "title": "American Football",
+          "date": "2026-05-01"
+        },
+        {
+          "mbid": "28fe6c10-7f47-3926-810a-e67028abb029",
+          "title": "All of Us",
+          "date": null
+        },
+        {
+          "mbid": "8e40a68c-58e8-3c92-a763-645fda2ce8a7",
+          "title": "American Football",
+          "date": "1999-09-14"
+        },
+        {
+          "mbid": "e19106eb-74a7-4ddf-b52b-381788f447f1",
+          "title": "American Football",
+          "date": "2019-03-22"
+        },
+        {
+          "mbid": "f98334d4-5eb5-48b2-820b-faa8db645c10",
+          "title": "American Football",
+          "date": "2016-09-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4ebb5ad3-9018-407d-8c24-c03011ab9ac6"
+      ],
+      "retrievedAt": "2026-12-11T19:32:32.080Z"
+    },
+    "jamle-amonamarth": {
+      "status": "discography-review",
+      "mbid": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
+      "aliases": [
+        "Amon_Amarth",
+        "Fate Of Norns"
+      ],
+      "countryCode": "SE",
+      "originArea": "Tumba",
+      "genreCandidates": [
+        "death metal",
+        "melodic death metal",
+        "metal",
+        "viking metal"
+      ],
+      "albums": [
+        {
+          "mbid": "55177ec2-c278-3e83-bfb1-c03b63ff724b",
+          "title": "Versus the World",
+          "date": "2002-11-18"
+        },
+        {
+          "mbid": "6f6d289e-cd5b-3408-9d91-81da47a88ef0",
+          "title": "With Oden on Our Side",
+          "date": "2006-09-20"
+        },
+        {
+          "mbid": "732fa5a7-b4ab-4e83-adb0-ab132e6993b5",
+          "title": "Deceiver of the Gods",
+          "date": "2013-06-21"
+        },
+        {
+          "mbid": "86da6d7a-725b-48a1-a649-cce3d280832a",
+          "title": "The Allfather Awakens",
+          "date": "2026-10-02"
+        },
+        {
+          "mbid": "8ec28379-a932-406d-aa1f-c2737de5bba1",
+          "title": "Surtur Rising",
+          "date": "2011-03-25"
+        },
+        {
+          "mbid": "9a6f9e35-d05f-3f2b-b2b9-af7f8e619aca",
+          "title": "Twilight of the Thunder God",
+          "date": "2008-09-17"
+        },
+        {
+          "mbid": "a6ff490b-86a3-34ea-a3f2-bce002f31752",
+          "title": "The Crusher",
+          "date": "2001-02-28"
+        },
+        {
+          "mbid": "c84f7d23-750c-423c-968e-d82a4195414e",
+          "title": "The Great Heathen Army",
+          "date": "2022-08-05"
+        },
+        {
+          "mbid": "d1d668e3-6204-3c51-9360-a07385ef2268",
+          "title": "Once Sent From the Golden Hall",
+          "date": "1998-02-10"
+        },
+        {
+          "mbid": "f0607e1d-c2e1-41a4-b69b-f3fc396a5e67",
+          "title": "Jomsviking",
+          "date": "2016-03-25"
+        },
+        {
+          "mbid": "fa6b9363-3fe4-490c-a6d4-c148d19af25c",
+          "title": "Berserker",
+          "date": "2019-05-03"
+        },
+        {
+          "mbid": "fc46c06e-7e19-3a28-a7eb-20f73a2c1dc1",
+          "title": "Fate of Norns",
+          "date": "2004-09-06"
+        },
+        {
+          "mbid": "ff9a60ba-b966-35ca-b5b9-f158bb029be4",
+          "title": "The Avenger",
+          "date": "1999-09-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5b687684-ad34-4a9f-b425-0e7aa81fbd38"
+      ],
+      "retrievedAt": "2026-12-11T19:32:48.286Z"
+    },
+    "jamle-amywinehouse": {
+      "status": "discography-review",
+      "mbid": "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
+      "aliases": [
+        "Amy Jade Winehouse",
+        "Amy Whinehouse",
+        "Amy Winhouse",
+        "エイミー・ワインハウス"
+      ],
+      "countryCode": "GB",
+      "originArea": "Southgate",
+      "genreCandidates": [
+        "blues",
+        "contemporary r&b",
+        "crossover jazz",
+        "jazz",
+        "jazz pop",
+        "neo soul",
+        "pop",
+        "pop soul",
+        "r&b",
+        "singer-songwriter",
+        "soul",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "6eac2e57-ee50-36f8-b0c4-c4c847a2c098",
+          "title": "Back to Black",
+          "date": "2006-10-30"
+        },
+        {
+          "mbid": "9a9d41e9-2080-3293-8676-9e26f44a05b1",
+          "title": "Frank",
+          "date": "2003-10-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2006,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3"
+      ],
+      "retrievedAt": "2026-12-11T19:32:58.131Z"
+    },
+    "jamle-andersonpaak": {
+      "status": "discography-review",
+      "mbid": "d02dd67e-f655-4600-bc47-f789f59e7367",
+      "aliases": [
+        "Anderson .Pakk",
+        "Anderson.Paak",
+        "Brandon Anderson Park",
+        "Brandon Paak Anderson",
+        "Breezy Lovejoy",
+        "DJ Pee .Wee"
+      ],
+      "countryCode": "US",
+      "originArea": "Oxnard",
+      "genreCandidates": [
+        "alternative hip hop",
+        "alternative r&b",
+        "contemporary r&b",
+        "funk",
+        "hip hop",
+        "neo soul",
+        "r&b",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "4094a410-3839-4991-9133-841203d93a8a",
+          "title": "O.B.E. Volume 1",
+          "date": "2012-06-30"
+        },
+        {
+          "mbid": "4be291f2-4faf-4fe5-b60f-4515e08ada99",
+          "title": "Malibu",
+          "date": "2016-01-15"
+        },
+        {
+          "mbid": "5839672f-1d89-4fd0-8ecd-281a804aef8a",
+          "title": "Venice",
+          "date": "2014-10-28"
+        },
+        {
+          "mbid": "59732510-a2ad-447d-bd8b-9cbdfef39f88",
+          "title": "Ventura",
+          "date": "2019-04-11"
+        },
+        {
+          "mbid": "89d1a299-a5c2-4751-bd03-1b803ef3c27a",
+          "title": "Heavy Is the Crown",
+          "date": "2026-10-23"
+        },
+        {
+          "mbid": "bb14008a-b20c-4857-ad95-c181ca2d014d",
+          "title": "Oxnard",
+          "date": "2018-11-15"
+        },
+        {
+          "mbid": "d5928d54-0554-44a2-96ca-1ee996be1ed3",
+          "title": "LOVEJOY",
+          "date": "2012-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d02dd67e-f655-4600-bc47-f789f59e7367"
+      ],
+      "retrievedAt": "2026-12-11T19:33:14.213Z"
+    },
+    "jamle-andywilliams": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "57cb4257-9855-4a42-b1be-bfba1d9b520d",
+          "name": "Andy Williams",
+          "score": 100,
+          "disambiguation": "US pop/jazz vocalist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "668b4f4f-56b8-440f-824a-450b300dea47",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "Velona, Ramin",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "499beb76-d760-42da-8585-367601932e2d",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "guitarist in Every Time I Die",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "7924f0b1-8a8c-4cee-a4c9-7f63a822496a",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "of Doves",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "5cf8bebf-2685-4223-8497-d264886ddf0f",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "photographer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "157b1e04-c8b5-4fe4-ab0b-02f3a4c830b1",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "UK producer",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "4cb45ecb-b17c-4cd1-84ff-b26d3459987b",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "old-time fiddler",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "81e23b53-ede9-4321-a210-d29e94cf1398",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "K-Klass",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "7ea94a35-7bf8-4a14-bccc-41e6c0d563dd",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "CCM artist / drummer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "ab7c3708-9761-4f7e-9636-68ed38f609ca",
+          "name": "Andy Williams",
+          "score": 66,
+          "disambiguation": "UK techno producer aka King Shakira",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-animalsasleaders": {
+      "status": "discography-review",
+      "mbid": "5c2d2520-950b-4c78-84fc-78a9328172a3",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Washington, D.C.",
+      "genreCandidates": [
+        "djent",
+        "experimental",
+        "instrumental",
+        "progressive metal"
+      ],
+      "albums": [
+        {
+          "mbid": "051c358c-cec9-41a2-8a16-200d35fdc29a",
+          "title": "Animals as Leaders (Encore Edition)",
+          "date": "2009-04-28"
+        },
+        {
+          "mbid": "05a7cec1-23fd-4b0f-8fc0-96bc327fb1f1",
+          "title": "The Madness of Many",
+          "date": "2016-11-11"
+        },
+        {
+          "mbid": "35bc29f9-4c09-4d07-840a-01ce4b2d4865",
+          "title": "Weightless",
+          "date": "2011-11-04"
+        },
+        {
+          "mbid": "51a74d4a-f21d-49de-8655-5335dafd82d2",
+          "title": "The Joy of Motion",
+          "date": "2014-03-24"
+        },
+        {
+          "mbid": "99e01013-b7c7-32cd-ba11-ffe845543632",
+          "title": "Animals as Leaders",
+          "date": "2009-04-28"
+        },
+        {
+          "mbid": "eb7c1504-7f86-4f12-90e1-0aa0a827ba0e",
+          "title": "Parrhesia",
+          "date": "2022-03-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5c2d2520-950b-4c78-84fc-78a9328172a3"
+      ],
+      "retrievedAt": "2026-12-11T19:33:28.495Z"
+    },
+    "jamle-anthrax": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+          "name": "Anthrax",
+          "score": 100,
+          "disambiguation": "US thrash metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "315126eb-86bc-475c-a308-b8edfdd6c08c",
+          "name": "Anthrax",
+          "score": 77,
+          "disambiguation": "UK anarcho punk band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "ec87cf44-71d6-408e-ab8e-60052555d09f",
+          "name": "Anthrax",
+          "score": 72,
+          "disambiguation": "DnB DJ/Production duo based in Tenerife, Spain",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "f5f822f1-cc63-4b29-9ca7-b13dd4a33b01",
+          "name": "Anthrax",
+          "score": 70,
+          "disambiguation": "French coldwave",
+          "country": "FR",
+          "type": "Group"
+        },
+        {
+          "mbid": "de56531d-a03c-4f98-9cc8-d1cdb00157f7",
+          "name": "Anthrax",
+          "score": 70,
+          "disambiguation": "Rapper",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "1a754058-b5b1-458e-bf2a-b0e4e3a41534",
+          "name": "Anthrax",
+          "score": 70,
+          "disambiguation": "psytrance",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-arcadefire": {
+      "status": "discography-review",
+      "mbid": "52074ba6-e495-4ef3-9bb4-0703888a9f68",
+      "aliases": [
+        "Arcade Fire",
+        "The Arcade Fire"
+      ],
+      "countryCode": "CA",
+      "originArea": "Montréal",
+      "genreCandidates": [
+        "alternative dance",
+        "alternative rock",
+        "art rock",
+        "baroque pop",
+        "chamber pop",
+        "indie pop",
+        "indie rock",
+        "post-punk revival",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "05affa96-5959-32da-8d75-1c9eb985ca59",
+          "title": "Funeral",
+          "date": "2004-09-14"
+        },
+        {
+          "mbid": "08c61147-ec81-48e2-b91a-333de26d1ce8",
+          "title": "Pink Elephant",
+          "date": "2025-05-09"
+        },
+        {
+          "mbid": "3491b3c7-47ff-49fc-ab71-c654f66401e7",
+          "title": "WE",
+          "date": "2022-05-06"
+        },
+        {
+          "mbid": "3dc9ee80-0768-490d-9e43-534796da3076",
+          "title": "Reflektor",
+          "date": "2013-10-25"
+        },
+        {
+          "mbid": "7a2b865d-0e23-45de-bf08-f0fcbd364883",
+          "title": "Everything Now",
+          "date": "2017-07-27"
+        },
+        {
+          "mbid": "bf306022-c851-449d-a619-7864caddf5c7",
+          "title": "The Suburbs",
+          "date": "2010-07-03"
+        },
+        {
+          "mbid": "c091b282-aa91-3bc0-9c95-938db1f1f930",
+          "title": "Neon Bible",
+          "date": "2007-03-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/52074ba6-e495-4ef3-9bb4-0703888a9f68"
+      ],
+      "retrievedAt": "2026-12-11T19:33:39.617Z"
+    },
+    "jamle-architects": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "05dffdbe-dc6e-4c8d-a075-50a09c4cb45c",
+          "name": "Architects",
+          "score": 100,
+          "disambiguation": "British metal band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "a87130ac-5936-4704-a5bf-b7e3d9472afb",
+          "name": "Architects",
+          "score": 79,
+          "disambiguation": "Charlotte Moore",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-arethafranklin": {
+      "status": "discography-review",
+      "mbid": "2f9ecbed-27be-40e6-abca-6de49d50299e",
+      "aliases": [
+        "Aretha Fanklin",
+        "Aretha Franklyn",
+        "Aretha Louise Franklin",
+        "Aretja Franklin",
+        "Arthaa Franklin",
+        "Franklin, Aretha",
+        "アレサ・フランクリン"
+      ],
+      "countryCode": "US",
+      "originArea": "Memphis",
+      "genreCandidates": [
+        "deep soul",
+        "gospel",
+        "jazz",
+        "quiet storm",
+        "r&b",
+        "soul",
+        "southern soul"
+      ],
+      "albums": [
+        {
+          "mbid": "043bdb62-67dc-3545-b0cf-a3aafd426770",
+          "title": "A Rose Is Still a Rose",
+          "date": "1998-03-24"
+        },
+        {
+          "mbid": "04a9d78b-2005-31b8-9994-e1b12dad9c22",
+          "title": "Aretha",
+          "date": "1980-09-30"
+        },
+        {
+          "mbid": "05571372-5b11-39b7-89c5-1c02589a27c8",
+          "title": "Lady Soul",
+          "date": "1968-01-22"
+        },
+        {
+          "mbid": "0a10e2ae-c5ea-3825-adf1-546231b10ede",
+          "title": "So Damn Happy",
+          "date": "2003-09-16"
+        },
+        {
+          "mbid": "0fde93a4-1120-4d33-9c0c-65dccb5cdf94",
+          "title": "Soft and Beautiful",
+          "date": "1969"
+        },
+        {
+          "mbid": "1b4745ce-aff4-474f-92f9-ae1ade3628e4",
+          "title": "Yeah!!!",
+          "date": "1965-05-17"
+        },
+        {
+          "mbid": "1d72a1f8-9b14-351e-8af2-8b20a1db04da",
+          "title": "Aretha",
+          "date": "1986-11-03"
+        },
+        {
+          "mbid": "29e70d35-ad03-4485-af02-310f9b98c104",
+          "title": "Aretha",
+          "date": "1961-02-27"
+        },
+        {
+          "mbid": "2a173434-77b9-362d-afbe-fca70ed3364a",
+          "title": "Through the Storm",
+          "date": "1989"
+        },
+        {
+          "mbid": "2a6fe3e3-5bb9-4a4d-84cc-b0fdbea921fb",
+          "title": "A Brand New Me",
+          "date": "2017-11-10"
+        },
+        {
+          "mbid": "2cda9fbd-e6dd-3f49-a9be-244fd511f1ae",
+          "title": "Get It Right",
+          "date": "1983"
+        },
+        {
+          "mbid": "2e6af305-6200-38aa-b738-73cb7e5e996f",
+          "title": "Only a Look",
+          "date": "1996"
+        },
+        {
+          "mbid": "3bd7c297-8342-3fa5-828e-db564fdb8496",
+          "title": "Love All the Hurt Away",
+          "date": "1981-08-20"
+        },
+        {
+          "mbid": "3c1ce591-4ec1-3273-890f-9a7df48354f4",
+          "title": "Unforgettable: A Tribute to Dinah Washington",
+          "date": "1964"
+        },
+        {
+          "mbid": "4044a4bd-3a63-3986-89b1-19e2accb6810",
+          "title": "This Christmas",
+          "date": "2008-10-14"
+        },
+        {
+          "mbid": "48600773-64fd-37ac-ad6b-977248b99651",
+          "title": "You",
+          "date": "1975-10-16"
+        },
+        {
+          "mbid": "57aff5b3-7ec9-3be6-9b66-ce41df646f06",
+          "title": "The Tender, the Moving, the Swinging Aretha Franklin",
+          "date": "1962-08-13"
+        },
+        {
+          "mbid": "5c086a8c-bd5e-4967-83ca-1112998c3eff",
+          "title": "Sweet Passion",
+          "date": "1977-05-19"
+        },
+        {
+          "mbid": "6be61306-3361-4679-848b-7e3a37d8caa7",
+          "title": "Aretha Franklin Sings the Great Diva Classics",
+          "date": "2014-10-17"
+        },
+        {
+          "mbid": "7a175574-ec88-3c4d-b87c-528fe272a201",
+          "title": "Soul ’69",
+          "date": "1969"
+        },
+        {
+          "mbid": "7c17499e-4a6f-4397-b934-89354f4f8329",
+          "title": "La Diva",
+          "date": "1979"
+        },
+        {
+          "mbid": "7d8f07a7-4c64-3afb-8daf-8f1d4df89a78",
+          "title": "I Never Loved a Man the Way I Love You",
+          "date": "1967-03-10"
+        },
+        {
+          "mbid": "8780e02a-c2c9-34cd-8e6e-0be2a2d84656",
+          "title": "What You See Is What You Sweat",
+          "date": "1991-09-11"
+        },
+        {
+          "mbid": "8b314aab-312b-307e-8b21-095084cec577",
+          "title": "Aretha Arrives",
+          "date": "1967-08-04"
+        },
+        {
+          "mbid": "97b2f21e-5cb1-4605-a90a-b1cab0088aab",
+          "title": "A Woman Falling Out of Love",
+          "date": "2011-05-03"
+        },
+        {
+          "mbid": "9a192daf-2d2c-4cd6-bcd2-5d235d945e19",
+          "title": "Soul Sister",
+          "date": "1966"
+        },
+        {
+          "mbid": "9e113726-108e-472c-a99a-0872fdcc3bf4",
+          "title": "Almighty Fire",
+          "date": "1978-04-13"
+        },
+        {
+          "mbid": "a8cb39e9-da59-3c89-904a-3b8443ed3424",
+          "title": "Hey Now Hey (The Other Side of the Sky)",
+          "date": "1973"
+        },
+        {
+          "mbid": "b26d1ec6-2500-3ecf-9528-7bc5a360efbe",
+          "title": "Aretha Now",
+          "date": "1968-06-14"
+        },
+        {
+          "mbid": "be5819f2-ea8c-37ae-b08f-141e377e48b0",
+          "title": "The Electrifying Aretha Franklin",
+          "date": "1962-03-19"
+        },
+        {
+          "mbid": "c0f1f899-5538-46dc-b6d7-d0d2148fab9a",
+          "title": "Never Grow Old",
+          "date": "1973"
+        },
+        {
+          "mbid": "c7569131-1c0f-36b0-a7c2-236990629f23",
+          "title": "Let Me in Your Life",
+          "date": "1974"
+        },
+        {
+          "mbid": "d027dc23-9ed5-4836-a864-c4dc1a6ab0fb",
+          "title": "Take It Like You Give It",
+          "date": "1967"
+        },
+        {
+          "mbid": "d4541106-8d24-4fb2-bbe4-1c98bf595a01",
+          "title": "Runnin’ Out of Fools",
+          "date": "1964-11-16"
+        },
+        {
+          "mbid": "d4596b8b-ffa2-32ca-968b-f489883db646",
+          "title": "Spirit in the Dark",
+          "date": "1970-08-24"
+        },
+        {
+          "mbid": "d583dbf9-5cb5-388a-9ef0-ace0af20318b",
+          "title": "Who’s Zoomin’ Who?",
+          "date": "1985"
+        },
+        {
+          "mbid": "e3ac9cd0-11fb-3267-b7f7-20728a9c2e2d",
+          "title": "Jump to It",
+          "date": "1982-07-26"
+        },
+        {
+          "mbid": "e776ec01-bcd0-3c6f-b1fa-c07cbb5cfb3a",
+          "title": "With Everything I Feel in Me",
+          "date": "1974"
+        },
+        {
+          "mbid": "e812c2f3-fb94-3454-afb6-7c3dd8c31262",
+          "title": "This Girl’s in Love With You",
+          "date": "1970-01-15"
+        },
+        {
+          "mbid": "f62ec525-7158-37c1-8535-6eaac62435b3",
+          "title": "Young, Gifted and Black",
+          "date": "1972-01-24"
+        },
+        {
+          "mbid": "fa40688d-92e0-4234-a1a1-748a3020dba1",
+          "title": "Laughing on the Outside",
+          "date": "1963-08-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 41,
+      "debutYearCandidate": 1961,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2f9ecbed-27be-40e6-abca-6de49d50299e"
+      ],
+      "retrievedAt": "2026-12-11T19:34:51.737Z"
+    },
+    "jamle-arianagrande": {
+      "status": "discography-review",
+      "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+      "aliases": [
+        "Ariana Grande-Butera",
+        "אריאנא גראנדע",
+        "آریانا گرانده",
+        "آریانا گراندِی-بوترا",
+        "أريانا غراندي",
+        "أريانا غراندي-بوتيرا",
+        "ئاریانا گراندێی",
+        "ئاریانا گراندێی-بوتێرا",
+        "アリアナ・グランデ",
+        "爱莉安娜·格兰德",
+        "艾尼安娜格兰德",
+        "아리아나 그란데"
+      ],
+      "countryCode": "US",
+      "originArea": "Boca Raton",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "new jack swing",
+        "pop",
+        "r&b",
+        "soul",
+        "trap soul"
+      ],
+      "albums": [
+        {
+          "mbid": "1237b040-fb8f-4f23-8000-fb6909486c83",
+          "title": "Yours Truly",
+          "date": "2013-08-30"
+        },
+        {
+          "mbid": "17fd3576-b584-4f32-8ff0-12206d4cb66c",
+          "title": "My Everything",
+          "date": "2014-08-22"
+        },
+        {
+          "mbid": "2b8f453f-ffd6-4860-8742-7cff1c2feae3",
+          "title": "petal",
+          "date": "2026-07-31"
+        },
+        {
+          "mbid": "485d3241-ef02-49a4-88df-a03eaa86d9cd",
+          "title": "thank u, next",
+          "date": "2019-02-07"
+        },
+        {
+          "mbid": "58afd5f5-a3cb-43c4-a0dc-fd15fbfe33bf",
+          "title": "Sweetener",
+          "date": "2018-08-17"
+        },
+        {
+          "mbid": "7db1808d-53bc-4bde-9ee2-5dfc96cfeb45",
+          "title": "Positions",
+          "date": "2020-10-30"
+        },
+        {
+          "mbid": "95f67cef-d8d9-4c1f-b4c3-1698e31e84f4",
+          "title": "Yours Unreleased",
+          "date": null
+        },
+        {
+          "mbid": "97158862-5832-4bf6-ad5b-df2dead07566",
+          "title": "sweet dreams",
+          "date": "2024-09-06"
+        },
+        {
+          "mbid": "dfd582da-ab2e-4009-9365-405bf1ad2c49",
+          "title": "Dangerous Woman",
+          "date": "2016-05-20"
+        },
+        {
+          "mbid": "fb992c06-9807-4ffd-90d8-115db5d513f6",
+          "title": "eternal sunshine",
+          "date": "2024-03-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
+      ],
+      "retrievedAt": "2026-12-11T19:35:01.649Z"
+    },
+    "jamle-artblakey": {
+      "status": "discography-review",
+      "mbid": "601e7466-eaf5-4a91-9909-ffd770b7e04a",
+      "aliases": [
+        "Abdullah Ibn Buhaina",
+        "Art Blakely"
+      ],
+      "countryCode": "US",
+      "originArea": "Pittsburgh",
+      "genreCandidates": [
+        "afro-cuban jazz",
+        "afro-jazz",
+        "bebop",
+        "hard bop",
+        "jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "052ef8a9-55c1-4814-a619-c9ff3d451be2",
+          "title": "Jody",
+          "date": "1999"
+        },
+        {
+          "mbid": "074ec988-0cea-31ea-87c2-18302232eeed",
+          "title": "Blues March",
+          "date": "1988"
+        },
+        {
+          "mbid": "15c9d18c-3a11-38dc-8dfd-ea276a27ece5",
+          "title": "Ritual: The Modern Jazz Messengers",
+          "date": "1988"
+        },
+        {
+          "mbid": "22a06808-7c2a-4b50-8871-2b949049fd83",
+          "title": "Drum Night At Birdland",
+          "date": "1986"
+        },
+        {
+          "mbid": "304df317-5c77-4d3f-a0ef-32f5db744a6f",
+          "title": "Art Blakey & His Jazz Messengers",
+          "date": "1972"
+        },
+        {
+          "mbid": "38228ebb-1e24-479c-ba29-413e37d57181",
+          "title": "Holiday for Skins",
+          "date": "2006-06-06"
+        },
+        {
+          "mbid": "40bb780a-ede4-4eb9-9345-22a9fd33fb1a",
+          "title": "Orgy in Rhythm, Volumes One & Two",
+          "date": "1997-06-17"
+        },
+        {
+          "mbid": "4ebfeb24-c7a3-49b5-b927-1409356de01f",
+          "title": "Hooray for Art Blakey",
+          "date": null
+        },
+        {
+          "mbid": "55d7fd30-8d37-46c5-94ec-eb25b8294875",
+          "title": "Feel the Wind",
+          "date": "1989"
+        },
+        {
+          "mbid": "5ef5035d-e6f2-4b4d-8183-a96c01ad1eba",
+          "title": "Orgy in Rhythm, Volume Two",
+          "date": "1957"
+        },
+        {
+          "mbid": "65b3cbe6-2cd8-44b4-9d9c-019201d31193",
+          "title": "Vol. 2",
+          "date": "1954"
+        },
+        {
+          "mbid": "6a766890-c9d1-3565-8492-05d20ffda570",
+          "title": "Solo, Duo & Trio",
+          "date": "2000-10-10"
+        },
+        {
+          "mbid": "6bf5ac95-b39f-4567-b0f7-54b19514c0e7",
+          "title": "Art Blakey & His Jazz Messangers",
+          "date": "1995"
+        },
+        {
+          "mbid": "6edba933-21bc-3903-8390-dd6e4c8952e5",
+          "title": "Introducing Paul Bley",
+          "date": "1954"
+        },
+        {
+          "mbid": "6fc93997-7cb4-464e-aeb7-688e99f0834b",
+          "title": "Percussion Discussion",
+          "date": "1976"
+        },
+        {
+          "mbid": "8149e172-f000-4f04-b947-5f3e0c61ad92",
+          "title": "Killer Joe",
+          "date": "1991-02-21"
+        },
+        {
+          "mbid": "8fd4875c-79cf-3e04-a278-9736b3620f6f",
+          "title": "Child's Dance",
+          "date": "1972"
+        },
+        {
+          "mbid": "918177b9-3be5-4c69-9c61-6a81afa73919",
+          "title": "1957 Second Edition",
+          "date": "1995-04-01"
+        },
+        {
+          "mbid": "92872d5b-4b01-4d09-90c4-30ec737ca9c7",
+          "title": "New Sounds",
+          "date": "1952"
+        },
+        {
+          "mbid": "95fafef9-d1bb-4db7-8adb-706f6e69738c",
+          "title": "Hold On, I’m Coming",
+          "date": "1966"
+        },
+        {
+          "mbid": "970066dc-2f18-4bd6-9a37-00b9ceae3c94",
+          "title": "Drum king",
+          "date": null
+        },
+        {
+          "mbid": "a5aaa8d3-d67e-4f94-9692-cc9397f169f3",
+          "title": "Art Blakey & Clifford Brown",
+          "date": null
+        },
+        {
+          "mbid": "a81322c9-cc76-39ba-8b7b-4b3d441864e2",
+          "title": "Orgy in Rhythm, Volume One",
+          "date": "1957"
+        },
+        {
+          "mbid": "a82858a0-0e37-3d50-bcee-50b4fecd117e",
+          "title": "Drums Around the Corner",
+          "date": "1999-10-19"
+        },
+        {
+          "mbid": "c66ab03d-32e0-46ea-8ab9-d942091b56b8",
+          "title": "Orgy In Rhythm",
+          "date": "1997-06-05"
+        },
+        {
+          "mbid": "c7575fd2-f30a-421f-b293-983a3f09a0df",
+          "title": "Golden Boy",
+          "date": "1963"
+        },
+        {
+          "mbid": "d090a6c2-9b48-3d21-9dd4-0c6908a2a2b8",
+          "title": "Sonny Rollins With the Modern Jazz Quartet",
+          "date": "1956"
+        },
+        {
+          "mbid": "d096354a-7afe-4913-88bd-cf173c7abf9c",
+          "title": "Art Blakey & Friends: Wynton Marsalis",
+          "date": "1992"
+        },
+        {
+          "mbid": "ec1dafce-12aa-3f82-91dc-2c2142307c30",
+          "title": "Theory of Art",
+          "date": "1987"
+        },
+        {
+          "mbid": "f43ecd59-7314-337e-8ea0-22ffa852b60c",
+          "title": "Holiday for Skins, Volume 1",
+          "date": "1958"
+        },
+        {
+          "mbid": "f5159ead-b289-3f48-b621-106817f6e07b",
+          "title": "Holiday for Skins, Volume 2",
+          "date": "1958"
+        },
+        {
+          "mbid": "fe4a7281-f70f-4a32-af69-88cafe61acc1",
+          "title": "Trio and Solo",
+          "date": "1957"
+        }
+      ],
+      "studioAlbumCountCandidate": 32,
+      "debutYearCandidate": 1952,
+      "latestYearCandidate": 2006,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/601e7466-eaf5-4a91-9909-ffd770b7e04a"
+      ],
+      "retrievedAt": "2026-12-11T19:35:14.751Z"
+    },
+    "jamle-asilaydying": {
+      "status": "discography-review",
+      "mbid": "ba147ea0-60c4-4a40-9da6-0d5c2b2e7b03",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "San Diego",
+      "genreCandidates": [
+        "christian metal",
+        "death metal",
+        "melodic death metal",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "03a6ca4c-a46c-3766-b96a-9032257201bc",
+          "title": "Frail Words Collapse",
+          "date": "2003-07-01"
+        },
+        {
+          "mbid": "145975b8-5a52-38a4-b265-aa88be5599f2",
+          "title": "Beneath the Encasing of Ashes",
+          "date": "2001-06-12"
+        },
+        {
+          "mbid": "2a3ceab1-1ab2-42b3-a43b-93602355be2a",
+          "title": "Shaped by Fire",
+          "date": "2019-09-20"
+        },
+        {
+          "mbid": "77b2fee4-de04-4b9c-ab16-663d27e7df93",
+          "title": "The Powerless Rise",
+          "date": "2010-05-07"
+        },
+        {
+          "mbid": "89924ae3-1cb7-4a37-8bfd-6899580c1ce9",
+          "title": "As I Lay Dying",
+          "date": "2027-02-05"
+        },
+        {
+          "mbid": "8ea51aa5-d71f-4f64-81e2-b8f8b7ecc938",
+          "title": "Through Storms Ahead",
+          "date": "2024-11-15"
+        },
+        {
+          "mbid": "cf968cc1-a541-3e53-abc4-05dee65ad670",
+          "title": "An Ocean Between Us",
+          "date": "2007-08-21"
+        },
+        {
+          "mbid": "f3f42dcd-61c6-4732-8187-7ec8a92f72bf",
+          "title": "Awakened",
+          "date": "2012-09-25"
+        },
+        {
+          "mbid": "fca9f5a9-34ca-39f4-bfae-11a88e533401",
+          "title": "Shadows Are Security",
+          "date": "2005-06-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ba147ea0-60c4-4a40-9da6-0d5c2b2e7b03"
+      ],
+      "retrievedAt": "2026-12-11T19:35:24.970Z"
+    },
+    "jamle-asia": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8f695099-c714-4ad0-8888-36eca37fee84",
+          "name": "Asia",
+          "score": 100,
+          "disambiguation": "UK progressive rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "677a8ff7-69cc-4a38-a80f-220b45a1966d",
+          "name": "A.S.I.A.",
+          "score": 77,
+          "disambiguation": "Romanian pop band",
+          "country": "RO",
+          "type": "Group"
+        },
+        {
+          "mbid": "fea27804-9b86-47a5-9552-684af9e90af0",
+          "name": "Asia",
+          "score": 70,
+          "disambiguation": "South Dakota prog rock",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "56b087c0-d336-4e4d-a0fe-67a04708bb13",
+          "name": "Asia",
+          "score": 69,
+          "disambiguation": "Sharon Rose Francis; trks \"Happy to Be\", \"The Mountain of King\"",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "b6e3eb3b-ab52-4b0a-8f52-cf6fe70b9634",
+          "name": "asia",
+          "score": 69,
+          "disambiguation": "Belgian singer/songwriter Asia Boselli",
+          "country": "BE",
+          "type": "Person"
+        },
+        {
+          "mbid": "b1987af4-5615-4cc9-91b5-5794e3e34ded",
+          "name": "Asia",
+          "score": 68,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": null
+        },
+        {
+          "mbid": "c27a6fb0-54a8-4891-89de-c51729cfb6c9",
+          "name": "Asia",
+          "score": 68,
+          "disambiguation": "featured on Knock Me by DEVMO",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-atreyu": {
+      "status": "discography-review",
+      "mbid": "17e137fb-59e5-4fd7-af48-afc34995396c",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Yorba Linda",
+      "genreCandidates": [
+        "heavy metal",
+        "metal",
+        "metalcore",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "19baa6ba-060e-30eb-862e-d8105990c30b",
+          "title": "Suicide Notes and Butterfly Kisses",
+          "date": "2002-06-04"
+        },
+        {
+          "mbid": "29453ef2-7ed5-32ca-a4a4-ca1511bb4513",
+          "title": "The Curse",
+          "date": "2004-06-28"
+        },
+        {
+          "mbid": "44fd080c-9745-4344-bd0b-522cc8eb7b40",
+          "title": "The Beautiful Dark of Life",
+          "date": "2023-12-08"
+        },
+        {
+          "mbid": "5af57b6f-0a82-3a95-866f-9c7291985bec",
+          "title": "Lead Sails Paper Anchor",
+          "date": "2007-08-27"
+        },
+        {
+          "mbid": "6934a3b7-ee18-4f3f-aa0e-b00495cbfc59",
+          "title": "The End Is Not the End",
+          "date": "2026-04-24"
+        },
+        {
+          "mbid": "9fdf7ec9-bd88-4712-82e2-abd183ba83a9",
+          "title": "Congregation of the Damned",
+          "date": "2009-10-23"
+        },
+        {
+          "mbid": "a2debf91-055f-3e61-b52e-a01350ea372f",
+          "title": "A Death‐Grip on Yesterday",
+          "date": "2006-03-28"
+        },
+        {
+          "mbid": "bbca1602-5738-4e9c-a560-3c5fc97c26a2",
+          "title": "The Pronoia Sessions",
+          "date": "2024-10-25"
+        },
+        {
+          "mbid": "c4c623b2-c62c-4f75-8750-89c6c05bea0e",
+          "title": "Long Live",
+          "date": "2015-09-18"
+        },
+        {
+          "mbid": "d63d78e0-7e5c-4964-b357-589ce0e5237e",
+          "title": "The Curse (Instrumental)",
+          "date": "2017-07-30"
+        },
+        {
+          "mbid": "dd11089c-93f1-424e-9215-84cafabd69cb",
+          "title": "Baptize",
+          "date": "2021-06-04"
+        },
+        {
+          "mbid": "fa10e6f9-2fb1-41cb-b828-799395a259cf",
+          "title": "In Our Wake",
+          "date": "2018-10-12"
+        },
+        {
+          "mbid": "fa9b20ed-ab20-4ec7-bab0-b7100abcccbb",
+          "title": "The Curse 2025",
+          "date": "2025-07-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/17e137fb-59e5-4fd7-af48-afc34995396c"
+      ],
+      "retrievedAt": "2026-12-11T19:35:35.795Z"
+    },
+    "jamle-audioslave": {
+      "status": "discography-review",
+      "mbid": "020bfbb4-05c3-4c86-b372-17825c262094",
+      "aliases": [
+        "オーディオスレイヴ"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "hard rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0bdfa8da-22c2-40fa-a23f-5c93281b8ecc",
+          "title": "Covers & Rare II",
+          "date": "2007"
+        },
+        {
+          "mbid": "156f5e11-10db-34f4-b874-f8b6c59b7c43",
+          "title": "Out of Exile",
+          "date": "2005-05-23"
+        },
+        {
+          "mbid": "38b34599-6352-389b-ad6a-02866357dabe",
+          "title": "Audioslave",
+          "date": "2002-11-15"
+        },
+        {
+          "mbid": "4490bc26-ffa0-481f-acd0-27951d530191",
+          "title": "Revelations",
+          "date": "2006-09-01"
+        },
+        {
+          "mbid": "9cb83f90-80a2-440b-9638-c8197a3bfe9c",
+          "title": "Covers & Rare",
+          "date": "2006"
+        },
+        {
+          "mbid": "b90dccda-c991-47f5-954d-716a3a642de7",
+          "title": "Live in Tokyo",
+          "date": "2003"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/020bfbb4-05c3-4c86-b372-17825c262094"
+      ],
+      "retrievedAt": "2026-12-11T19:35:45.701Z"
+    },
+    "jamle-augustburnsred": {
+      "status": "discography-review",
+      "mbid": "5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+      "aliases": [
+        "August Turns Red"
+      ],
+      "countryCode": "US",
+      "originArea": "Lancaster",
+      "genreCandidates": [
+        "christian hardcore",
+        "heavy metal",
+        "mathcore",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "progressive metalcore"
+      ],
+      "albums": [
+        {
+          "mbid": "31f79e6f-7c81-463a-b4a8-6b745cd4937c",
+          "title": "Season of Surrender",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "347ec66c-2d53-4210-bad0-a613645efac3",
+          "title": "Rescue & Restore",
+          "date": "2013-06-25"
+        },
+        {
+          "mbid": "38bbbdcc-bc4e-4d9d-91cd-5f706c3820aa",
+          "title": "Leveler: 10th Anniversary Edition",
+          "date": "2021-05-21"
+        },
+        {
+          "mbid": "57b57a6a-eab0-4a76-a32b-ee75c2bd4d63",
+          "title": "Phantom Anthem",
+          "date": "2017-10-05"
+        },
+        {
+          "mbid": "738c554b-7d4d-4328-a70b-223a43a71d6f",
+          "title": "Death Below",
+          "date": "2023-03-24"
+        },
+        {
+          "mbid": "79e8d6d0-7cb3-4a5a-96d0-7a5c6df22dcb",
+          "title": "Leveler",
+          "date": "2011-06-21"
+        },
+        {
+          "mbid": "adf275ed-29aa-435e-b7fa-fa61e8a8c0c3",
+          "title": "Found in Far Away Places",
+          "date": "2015-06-26"
+        },
+        {
+          "mbid": "cd574a06-8314-4711-987c-296cdcc0edd7",
+          "title": "Guardians",
+          "date": "2020-04-03"
+        },
+        {
+          "mbid": "cfe9f926-629c-4a60-aca4-804b6fa6a3c8",
+          "title": "Constellations",
+          "date": "2009-07-14"
+        },
+        {
+          "mbid": "e7b835a5-2648-4f5d-8e77-b1d7d9074764",
+          "title": "August Burns Red Presents: Sleddin’ Hill, a Holiday Album",
+          "date": "2012-10-09"
+        },
+        {
+          "mbid": "ed803955-40b2-324c-a417-7778ed4b6e47",
+          "title": "Messengers",
+          "date": "2007-06-19"
+        },
+        {
+          "mbid": "f9032838-4cad-3595-b199-c18a4c867a7f",
+          "title": "Thrill Seeker",
+          "date": "2005-11-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5bac9b4f-2f1c-4d39-8d11-231d5b6650ce"
+      ],
+      "retrievedAt": "2026-12-11T19:35:52.821Z"
     }
   }
 }
