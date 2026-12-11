@@ -11151,6 +11151,1775 @@
         "https://musicbrainz.org/artist/4336a134-d091-4e54-9967-c7c433db6d4e"
       ],
       "retrievedAt": "2026-12-11T20:00:38.268Z"
+    },
+    "jamle-bobmarleythewailers": {
+      "status": "discography-review",
+      "mbid": "c296e10c-110a-4103-9e77-47bfebb7fb2e",
+      "aliases": [
+        "Bob Harley and the Wailers",
+        "Bob Marley & The Wailers & I Threes",
+        "Bob Marley and",
+        "Bob Marley and The Wailers",
+        "Bob Marley and the Whalers",
+        "Bob Marley; The Wailers",
+        "ボブ・マーリー",
+        "ボブ・マーリー＆ザ・ウェイラーズ"
+      ],
+      "countryCode": "JM",
+      "originArea": "Kingston",
+      "genreCandidates": [
+        "classic rock",
+        "dub",
+        "jamaican ska",
+        "reggae",
+        "rocksteady",
+        "roots reggae",
+        "ska"
+      ],
+      "albums": [
+        {
+          "mbid": "549f63a0-10ba-3350-92b6-6b176606aeaa",
+          "title": "Survival",
+          "date": "1979-10-02"
+        },
+        {
+          "mbid": "58637e09-dec9-4023-80ff-734da967301c",
+          "title": "Soul Rebels",
+          "date": "1970-12"
+        },
+        {
+          "mbid": "58c74d55-ca15-4eff-9636-8450d41a53c4",
+          "title": "Soul Revolution Part II Dub",
+          "date": "1971"
+        },
+        {
+          "mbid": "6dd29c00-7539-319d-98e0-b2f07e861497",
+          "title": "Uprising",
+          "date": "1980-06-10"
+        },
+        {
+          "mbid": "8f743b3d-3aa8-4c49-a403-464804358ac3",
+          "title": "Kaya",
+          "date": "2015"
+        },
+        {
+          "mbid": "9e64450d-608d-3d85-b881-9b1de24f9195",
+          "title": "Rastaman Vibration",
+          "date": "1976-04-30"
+        },
+        {
+          "mbid": "c5650313-60f3-34d3-92e4-300545133792",
+          "title": "Exodus",
+          "date": "1977-06-03"
+        },
+        {
+          "mbid": "da0fbebe-0cef-344e-a0de-c9412ae0eb1a",
+          "title": "Kaya",
+          "date": "1978-03-23"
+        },
+        {
+          "mbid": "e20b6b85-f911-31f2-933b-391f2d10dcb3",
+          "title": "Confrontation",
+          "date": "1983-03-23"
+        },
+        {
+          "mbid": "e664129e-53ba-3866-839c-129465368b70",
+          "title": "Soul Revolution Part II",
+          "date": "1971"
+        },
+        {
+          "mbid": "e776533c-4132-3b63-bfaa-94fe901951b5",
+          "title": "Natty Dread",
+          "date": "1974-10-25"
+        },
+        {
+          "mbid": "026de352-992f-4421-996e-daa4dadc93b7",
+          "title": "BBC Sessions, Volume 4: In Concert, Stanley Theater, Pittsburgh, PA, 9-23-1980",
+          "date": null
+        },
+        {
+          "mbid": "2e2a63e9-435f-4b8f-b4d9-e019cc0579a6",
+          "title": "BBC Sessions, Volume 3: In Concert, Rainbow Theatre, London, Britain, 6-4-1977",
+          "date": null
+        },
+        {
+          "mbid": "36f695b2-54e7-40ea-b58f-8c9a22dd7802",
+          "title": "Catch a Fire Sessions",
+          "date": "1972"
+        },
+        {
+          "mbid": "3d50f8b9-8be2-42c3-86e8-3614e1f8106c",
+          "title": "Survival Sessions",
+          "date": "1979"
+        },
+        {
+          "mbid": "410dfd6d-143e-4e9a-96ed-603a0fa53b63",
+          "title": "Sun Is Shining",
+          "date": "1999"
+        },
+        {
+          "mbid": "70726d1d-ea91-4d1b-8508-d2869cc4f199",
+          "title": "Uprising (Alt. Version)",
+          "date": null
+        },
+        {
+          "mbid": "813269ba-9e1d-43a7-9809-dc6111ecb8e9",
+          "title": "Natty Dread Sessions",
+          "date": "1974"
+        },
+        {
+          "mbid": "815af34d-f419-499d-8734-9f07f77a3c74",
+          "title": "Exodus Sessions",
+          "date": "1977"
+        },
+        {
+          "mbid": "99ba4be2-493c-4794-9b1e-0e86ed5ca14b",
+          "title": "BBC Sessions, Volume 1: 1973-1980",
+          "date": null
+        },
+        {
+          "mbid": "9a0af3db-865d-417d-814c-dab7004e0c0a",
+          "title": "BBC Sessions, Volume 2: In Concert, Paris Theatre, London, Britain, 5-24-1973",
+          "date": null
+        },
+        {
+          "mbid": "c423c761-4a3a-4719-b9f0-7852baad7479",
+          "title": "Kaya Sessions",
+          "date": "1978"
+        },
+        {
+          "mbid": "fa5b4735-964d-4acf-ad95-481b6948e76a",
+          "title": "Uprising Sessions",
+          "date": "1980"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c296e10c-110a-4103-9e77-47bfebb7fb2e"
+      ],
+      "retrievedAt": "2026-12-11T20:01:09.875Z"
+    },
+    "jamle-bobbymcferrin": {
+      "status": "discography-review",
+      "mbid": "a996b5bd-db99-4257-b036-336f63448aa2",
+      "aliases": [
+        "Bobby Mc Ferrin",
+        "Bobby McFerrin",
+        "Bobby McFerrin With The Saint Paul Chamber Orchestra",
+        "McFerrin"
+      ],
+      "countryCode": "US",
+      "originArea": "Manhattan",
+      "genreCandidates": [
+        "classical",
+        "jazz",
+        "smooth jazz",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "04518097-93d6-362f-9f6d-2069634a816b",
+          "title": "Bobby McFerrin",
+          "date": "1982-09"
+        },
+        {
+          "mbid": "136d71d7-d911-3d0d-816e-3701b539df28",
+          "title": "The Mozart Sessions",
+          "date": "1996-10-01"
+        },
+        {
+          "mbid": "16807826-f4bf-3d4a-8028-2784980fc713",
+          "title": "Bang! Zoom",
+          "date": "1995"
+        },
+        {
+          "mbid": "1ab16c3b-7d1e-3a0d-b653-2c37a6a6421d",
+          "title": "Paper Music",
+          "date": "1995-07-18"
+        },
+        {
+          "mbid": "1ad3095a-09b1-3b02-9593-92e0f93b283c",
+          "title": "Hush",
+          "date": "1991-08-28"
+        },
+        {
+          "mbid": "3178062f-b842-3e47-823c-1e0f71e4c713",
+          "title": "Medicine Music",
+          "date": "1990-10-16"
+        },
+        {
+          "mbid": "36ba634b-b0a6-4b75-b5a1-e66f5edb5379",
+          "title": "Tangents",
+          "date": "1984"
+        },
+        {
+          "mbid": "3bcbe8aa-354d-473e-83e8-6e6e0a94a95e",
+          "title": "Spirityouall",
+          "date": "2013-04-16"
+        },
+        {
+          "mbid": "6e844ba6-e276-3050-9b5a-ede5fbb1d3a8",
+          "title": "Simple Pleasures",
+          "date": "1988-08-22"
+        },
+        {
+          "mbid": "752905aa-6b6b-46e4-81d4-d478164d77ae",
+          "title": "Live in Barcelona: Palau De La Música Catalana",
+          "date": "2009-02-24"
+        },
+        {
+          "mbid": "ca244b94-04c0-3bb0-ae7d-184462f1694f",
+          "title": "Circlesongs",
+          "date": "1997-04-01"
+        },
+        {
+          "mbid": "da5482c6-a047-3024-a8cb-b00008471cdb",
+          "title": "Beyond Words",
+          "date": "2002-03-12"
+        },
+        {
+          "mbid": "e0e69f2d-923b-40ff-b31c-f4c0188aef3c",
+          "title": "Don't Worry Be Happy!",
+          "date": "1997"
+        },
+        {
+          "mbid": "edaf1918-2f65-43c9-af5a-9fb13b5e257c",
+          "title": "Vocal Summit",
+          "date": "1983"
+        },
+        {
+          "mbid": "fab3c3ae-d182-46ff-be72-4bbee36c5721",
+          "title": "VOCAbuLarieS",
+          "date": "2010-03-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a996b5bd-db99-4257-b036-336f63448aa2"
+      ],
+      "retrievedAt": "2026-12-11T20:01:38.298Z"
+    },
+    "jamle-boniver": {
+      "status": "discography-review",
+      "mbid": "437a0e49-c6ae-42f6-a6c1-84f25ed366bc",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Eau Claire",
+      "genreCandidates": [
+        "ambient pop",
+        "art pop",
+        "contemporary folk",
+        "folk",
+        "folktronica",
+        "indie folk",
+        "indie rock",
+        "lo-fi",
+        "singer-songwriter",
+        "sophisti-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "187935b5-a0a4-3e6f-9684-48b67a5190a1",
+          "title": "For Emma, Forever Ago",
+          "date": "2007-07-08"
+        },
+        {
+          "mbid": "2cb36662-3560-4b90-a0a5-7924ac039490",
+          "title": "Bon Iver, Bon Iver",
+          "date": "2011-06-20"
+        },
+        {
+          "mbid": "4843294e-a8ab-4a39-864b-36faa09a2dd8",
+          "title": "SABLE, fABLE",
+          "date": "2025-04-11"
+        },
+        {
+          "mbid": "e53d381a-3b37-4154-9a6e-7d343b3e182e",
+          "title": "i,i",
+          "date": "2019-08-09"
+        },
+        {
+          "mbid": "f0e8f425-a941-48df-b5d7-2ceeaaf77c71",
+          "title": "22, a Million",
+          "date": "2016-09-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/437a0e49-c6ae-42f6-a6c1-84f25ed366bc"
+      ],
+      "retrievedAt": "2026-12-11T20:01:54.231Z"
+    },
+    "jamle-bretteldredge": {
+      "status": "discography-review",
+      "mbid": "46510d46-ce20-4dde-b9ea-207e474353f4",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Paris",
+      "genreCandidates": [
+        "country"
+      ],
+      "albums": [
+        {
+          "mbid": "29551412-b9fc-4519-9c65-37f8cf14711e",
+          "title": "Brett Eldredge",
+          "date": "2017-08-04"
+        },
+        {
+          "mbid": "4a32ec9f-0ca6-4090-89f3-358f00ef8ec2",
+          "title": "Merry Christmas (Welcome To The Family)",
+          "date": "2024-09-27"
+        },
+        {
+          "mbid": "6788357f-7605-4046-9be3-db3899a69f23",
+          "title": "Holiday Party with Mr. Christmas",
+          "date": "2023-12-01"
+        },
+        {
+          "mbid": "804cdb60-83d5-4187-bec2-6be0309acc54",
+          "title": "Glow",
+          "date": "2016-10-28"
+        },
+        {
+          "mbid": "9902c471-92aa-4c88-87fd-1b95e849abec",
+          "title": "Mr. Christmas",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "aeb121e8-f977-4351-aaab-19023a4a2d74",
+          "title": "Bring You Back",
+          "date": "2013-08-06"
+        },
+        {
+          "mbid": "d70b6a1c-ad1c-40ef-ae55-6428703a050e",
+          "title": "Illinois",
+          "date": "2015-09-11"
+        },
+        {
+          "mbid": "f2cf0c1c-1dc4-4a9b-816f-6fce1dd08809",
+          "title": "Songs About You",
+          "date": "2022-06-17"
+        },
+        {
+          "mbid": "f42eecde-289e-4b18-b154-6c727d84e09d",
+          "title": "Sunday Drive",
+          "date": "2020-07-10"
+        },
+        {
+          "mbid": "f99342ea-d237-44bb-a5d9-9eeee4a78481",
+          "title": "Beautiful Lonely",
+          "date": "2025"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/46510d46-ce20-4dde-b9ea-207e474353f4"
+      ],
+      "retrievedAt": "2026-12-11T20:02:56.228Z"
+    },
+    "jamle-buffalospringfield": {
+      "status": "discography-review",
+      "mbid": "22dc19af-d085-4c9b-adfb-22ec256251f1",
+      "aliases": [
+        "Buffalo Spingfiel"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "baroque pop",
+        "country rock",
+        "folk pop",
+        "folk rock",
+        "hard rock",
+        "pop rock",
+        "psychedelic folk",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "045b64e4-2bec-3b56-a94c-7a892a5f47c2",
+          "title": "Buffalo Springfield",
+          "date": "1966-12-05"
+        },
+        {
+          "mbid": "28768f4d-dd43-382d-a56f-79ddfa6597a9",
+          "title": "Buffalo Springfield Again",
+          "date": "1967-10-30"
+        },
+        {
+          "mbid": "dfc5e789-0dc9-472d-af58-400e6b00515c",
+          "title": "Sell Out",
+          "date": "2002"
+        },
+        {
+          "mbid": "fb39d4c7-d68c-36d1-a2c2-93fc7ccbdcc8",
+          "title": "Last Time Around",
+          "date": "1968-07-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2002,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/22dc19af-d085-4c9b-adfb-22ec256251f1"
+      ],
+      "retrievedAt": "2026-12-11T20:04:44.210Z"
+    },
+    "jamle-builttospill": {
+      "status": "discography-review",
+      "mbid": "3ac482b8-1494-4071-a0e9-f192f9d2c2b0",
+      "aliases": [
+        "Build to Spill",
+        "Буилт То Спилл"
+      ],
+      "countryCode": "US",
+      "originArea": "Boise",
+      "genreCandidates": [
+        "indie rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "060b2c77-1d7b-387e-921e-3d8578246200",
+          "title": "Ancient Melodies of the Future",
+          "date": "2001-07-10"
+        },
+        {
+          "mbid": "06729175-db17-3443-add7-921739a92762",
+          "title": "Ultimate Alternative Wavers",
+          "date": "1993-05-01"
+        },
+        {
+          "mbid": "1ca2e8a0-0347-42f0-874e-a889f706502a",
+          "title": "Built to Spill Plays the Songs of Daniel Johnston",
+          "date": "2020-05-01"
+        },
+        {
+          "mbid": "8bcfdf35-83e9-3148-b97e-3912976e7c58",
+          "title": "There’s Nothing Wrong With Love",
+          "date": "1994-09-13"
+        },
+        {
+          "mbid": "bc4a482f-ed5d-3a2f-b365-c3dc48117376",
+          "title": "You in Reverse",
+          "date": "2006-04-11"
+        },
+        {
+          "mbid": "c3e447bd-bbc7-437d-a50e-26330fd5e13b",
+          "title": "Untethered Moon",
+          "date": "2015-04-18"
+        },
+        {
+          "mbid": "db8ddfee-1069-3a49-9e36-ef195ce1ab4a",
+          "title": "Keep It Like a Secret",
+          "date": "1998"
+        },
+        {
+          "mbid": "e79d22e8-bad6-4b4b-a7b1-ea62796b7eee",
+          "title": "Perfect From Now On",
+          "date": "1996"
+        },
+        {
+          "mbid": "ef4d4b99-a73c-48f4-8e7f-5244c38e4cbd",
+          "title": "When the Wind Forgets Your Name",
+          "date": "2022-09-09"
+        },
+        {
+          "mbid": "fac943de-389e-4c35-a108-ad8eaeb79996",
+          "title": "There Is No Enemy",
+          "date": "2009-10-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3ac482b8-1494-4071-a0e9-f192f9d2c2b0"
+      ],
+      "retrievedAt": "2026-12-11T20:05:00.331Z"
+    },
+    "jamle-bulletformyvalentine": {
+      "status": "discography-review",
+      "mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
+      "aliases": [
+        "BfMV",
+        "Bullet For My Valintine",
+        "Bullet for My Vallentine"
+      ],
+      "countryCode": "GB",
+      "originArea": "Bridgend",
+      "genreCandidates": [
+        "emo",
+        "heavy metal",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "5f2b51b4-3c8f-48ba-993a-94bd2b8f4919",
+          "title": "Fever",
+          "date": "2010-04-21"
+        },
+        {
+          "mbid": "5f80e5c8-3e0b-4809-8faa-7c78a964508b",
+          "title": "Gravity",
+          "date": "2018-06-29"
+        },
+        {
+          "mbid": "7c5cfb99-04c5-469a-9c9c-ae4e34afd2ec",
+          "title": "Social Apocalypse",
+          "date": "2027-03-19"
+        },
+        {
+          "mbid": "8fc4742b-2d82-36a1-9736-685e56333f47",
+          "title": "The Poison",
+          "date": "2005-09-30"
+        },
+        {
+          "mbid": "aa3e90c1-8105-4264-bc09-eb6a0234e26e",
+          "title": "Venom",
+          "date": "2015-08-14"
+        },
+        {
+          "mbid": "aad96520-2ffa-44b5-b311-24e61f55c794",
+          "title": "Bullet for My Valentine",
+          "date": "2021-11-05"
+        },
+        {
+          "mbid": "bd7d9636-9147-47e2-b25f-dbe21bcdedf4",
+          "title": "Temper Temper",
+          "date": "2013-02-06"
+        },
+        {
+          "mbid": "d93f7b01-256f-3d69-8456-b61fbff701a1",
+          "title": "Scream Aim Fire",
+          "date": "2008-01-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d530dbf9-69b1-404f-98f2-0431104f5a1e"
+      ],
+      "retrievedAt": "2026-12-11T20:05:16.368Z"
+    },
+    "jamle-bush": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "93ccd76c-3790-4435-a8bf-02bc26294b93",
+          "name": "Bush",
+          "score": 95,
+          "disambiguation": "English rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "d5319d7c-7c20-430e-acef-2718aaa90554",
+          "name": "Bush",
+          "score": 70,
+          "disambiguation": "seventies band with Domenic Troiano",
+          "country": "CA",
+          "type": "Group"
+        },
+        {
+          "mbid": "6d6d62b2-cff7-447b-ab26-72910aa15c31",
+          "name": "Bush",
+          "score": 70,
+          "disambiguation": "electronic music artist; real name Thomas Bruchschmidt",
+          "country": "DE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-bustarhymes": {
+      "status": "discography-review",
+      "mbid": "10a9ff92-9637-4498-afea-7044b2ab0dc0",
+      "aliases": [
+        "Busta Rhymes",
+        "Busta Rhymez",
+        "Bustah Rymes",
+        "Buster Rhymes",
+        "T. Smith",
+        "Trevor George Smith, Jr.",
+        "Trevor Smith",
+        "Trevor Tahiem Smith, Jr."
+      ],
+      "countryCode": "US",
+      "originArea": "Brooklyn",
+      "genreCandidates": [
+        "east coast hip hop",
+        "hardcore hip hop",
+        "hip hop",
+        "hip hop soul",
+        "underground hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "22750c27-9eab-358e-8cd9-6cf36ce34823",
+          "title": "The Big Bang",
+          "date": "2006-01-01"
+        },
+        {
+          "mbid": "27433492-d4a1-422d-a96a-b620a8c53d3f",
+          "title": "Extinction Level Event 2: The Wrath of God",
+          "date": "2020-10-30"
+        },
+        {
+          "mbid": "2d481a78-600a-48a6-b0ca-704d7d83d37f",
+          "title": "Extinction Level Event 2 The Wrath Of God (The Leak)",
+          "date": "2020"
+        },
+        {
+          "mbid": "2eec8f9a-f4d4-4d7d-916c-eef3e7cf476c",
+          "title": "Year of the Dragon",
+          "date": "2012-08-21"
+        },
+        {
+          "mbid": "3bbae6e8-c10e-46b3-b5ca-7988d35e21c0",
+          "title": "DILLAGENCE II",
+          "date": "2026-08-25"
+        },
+        {
+          "mbid": "55de2c89-cabe-329a-9ade-995e95aad7e3",
+          "title": "It Ain’t Safe No More…",
+          "date": "2002-11-25"
+        },
+        {
+          "mbid": "5a3ba47b-a308-3747-8f31-1036fdd9da6d",
+          "title": "Back on My B.S.",
+          "date": "2009-05-18"
+        },
+        {
+          "mbid": "69255a17-0fea-4351-90ee-139e1592ac32",
+          "title": "Take You There",
+          "date": "2012-01-01"
+        },
+        {
+          "mbid": "81dc4274-a559-3ce9-b5e9-73292c4773d7",
+          "title": "Genesis",
+          "date": "2001-10-10"
+        },
+        {
+          "mbid": "8e1da0a6-3c81-3889-b20c-641079942cf5",
+          "title": "When Disaster Strikes…",
+          "date": "1997-09-16"
+        },
+        {
+          "mbid": "97a38f41-fa6a-4406-a20c-16bd06c9e5cb",
+          "title": "BLOCKBUSTA",
+          "date": "2023-11-24"
+        },
+        {
+          "mbid": "9d574c23-f4b8-39c4-9ef6-985887e36812",
+          "title": "Anarchy",
+          "date": "2000-06-20"
+        },
+        {
+          "mbid": "ab86867b-33a8-3e54-93ec-aaf6470cf340",
+          "title": "Extinction Level Event: The Final World Front",
+          "date": "1998-12-14"
+        },
+        {
+          "mbid": "fd3633d9-5c56-3016-97cd-b232a4a6d576",
+          "title": "The Coming",
+          "date": "1996-03-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/10a9ff92-9637-4498-afea-7044b2ab0dc0"
+      ],
+      "retrievedAt": "2026-12-11T20:05:33.667Z"
+    },
+    "jamle-cagetheelephant": {
+      "status": "discography-review",
+      "mbid": "b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Bowling Green",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative rock",
+        "garage rock",
+        "garage rock revival",
+        "indie rock",
+        "neo-psychedelia",
+        "pop",
+        "post-punk revival",
+        "psychedelic rock",
+        "punk",
+        "punk blues",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "3ae55ffa-ba5a-4325-b386-5ae4a9327021",
+          "title": "Dying in Reverse",
+          "date": "2027-02-05"
+        },
+        {
+          "mbid": "4eb84fe2-4a42-473b-9f50-4b670030a0ea",
+          "title": "Thank You, Happy Birthday",
+          "date": "2011-01-10"
+        },
+        {
+          "mbid": "6252c7b4-3971-4f85-9ef6-536d7efd3a21",
+          "title": "Neon Pill",
+          "date": "2024-05-17"
+        },
+        {
+          "mbid": "865ca6c7-64f2-4b88-a79f-33ca42d49811",
+          "title": "Tell Me I’m Pretty",
+          "date": "2015-12-05"
+        },
+        {
+          "mbid": "b248952b-f242-4526-8877-b051b48812ce",
+          "title": "Social Cues",
+          "date": "2019-04-19"
+        },
+        {
+          "mbid": "df784e72-c6dc-48a6-b86e-805702d91781",
+          "title": "Melophobia",
+          "date": "2013-10-04"
+        },
+        {
+          "mbid": "fbd0f91f-e5a3-3fef-8363-663ec65ce1ff",
+          "title": "Cage the Elephant",
+          "date": "2008-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b41b38d4-ef3e-4f37-8c75-cfe9af999696"
+      ],
+      "retrievedAt": "2026-12-11T20:05:40.402Z"
+    },
+    "jamle-cake": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "fa7b9055-3703-473a-8a09-adf2fe031a24",
+          "name": "CAKE",
+          "score": 100,
+          "disambiguation": "US alt. rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "e78260a0-bdce-4348-9542-cfad7b152cd8",
+          "name": "Cake",
+          "score": 79,
+          "disambiguation": "Bristol, UK band 1991 - 1995",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "d6e04a67-ecec-46b9-b023-13964a12dc76",
+          "name": "Cake",
+          "score": 77,
+          "disambiguation": "lo‐fi beatmaker",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "a6d03f0f-7aa9-4509-87ad-1fa8b869bfed",
+          "name": "Cake",
+          "score": 76,
+          "disambiguation": "Hip-Hop/Rap",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "260bc30d-e3f5-47a9-96ed-0f57eb48dc6a",
+          "name": "Cake",
+          "score": 76,
+          "disambiguation": "Dutch reggae/pop band",
+          "country": "NL",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-calvinharris": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+          "name": "Calvin Harris",
+          "score": 100,
+          "disambiguation": "Scottish DJ and producer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d4caad3c-c5c4-44a4-b90c-900650965ba8",
+          "name": "Calvin Harris",
+          "score": 73,
+          "disambiguation": "American soul singer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "6428a204-8558-49b2-a7e9-02c3dd7ea460",
+          "name": "Calvin Harris",
+          "score": 72,
+          "disambiguation": "guitarist",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-camilacabello": {
+      "status": "discography-review",
+      "mbid": "01b8b5bf-06cb-45da-85fb-61ada72fcd69",
+      "aliases": [
+        "Karla Camila Cabello Estrabao"
+      ],
+      "countryCode": "US",
+      "originArea": "Cojímar",
+      "genreCandidates": [
+        "dance-pop",
+        "electropop",
+        "hyperpop",
+        "latin pop",
+        "pop",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "03e3ccec-c1ee-443f-994f-8c81a35841c2",
+          "title": "Romance",
+          "date": "2019-12-06"
+        },
+        {
+          "mbid": "69701f2b-aaef-41e1-9910-d23276c5cff8",
+          "title": "Familia",
+          "date": "2022-04-08"
+        },
+        {
+          "mbid": "dcb330a0-f1cb-477d-8699-f9d773b5cb4e",
+          "title": "C,XOXO",
+          "date": "2024-06-28"
+        },
+        {
+          "mbid": "e774d274-e3ee-434a-a5c0-4a113b3b5d8f",
+          "title": "Camila",
+          "date": "2018-01-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/01b8b5bf-06cb-45da-85fb-61ada72fcd69"
+      ],
+      "retrievedAt": "2026-12-11T20:05:55.915Z"
+    },
+    "jamle-cannibalcorpse": {
+      "status": "discography-review",
+      "mbid": "af8e4cc5-ef54-458d-a194-7b210acf638f",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Buffalo",
+      "genreCandidates": [
+        "death metal"
+      ],
+      "albums": [
+        {
+          "mbid": "0dcc7878-2b61-30ef-af7f-cd3f7c244c4f",
+          "title": "Bloodthirst",
+          "date": "1999-10-06"
+        },
+        {
+          "mbid": "0ec40692-3e74-375a-abd4-e4ad8d6eb3f9",
+          "title": "Kill",
+          "date": "2006-03-21"
+        },
+        {
+          "mbid": "130ef8f7-04e9-4555-94f0-3f9a87071740",
+          "title": "Violence Unimagined",
+          "date": "2021-04-16"
+        },
+        {
+          "mbid": "1ff09aa6-3257-3c75-aca6-1217eb9cd730",
+          "title": "The Wretched Spawn",
+          "date": "2004-02-24"
+        },
+        {
+          "mbid": "21c87fb0-af42-3f50-986f-3b0fcee01176",
+          "title": "Evisceration Plague",
+          "date": "2009-01-30"
+        },
+        {
+          "mbid": "2cc0391b-82bd-49a8-847d-ba3f227f4bf4",
+          "title": "A Skeletal Domain",
+          "date": "2014-09-10"
+        },
+        {
+          "mbid": "4a107622-eda0-40f0-81c8-f31ffdbec591",
+          "title": "Red Before Black",
+          "date": "2017-11-03"
+        },
+        {
+          "mbid": "4b71f77f-06d8-32ac-ae9c-5dc6995223b3",
+          "title": "Gore Obsessed",
+          "date": "2002-02-25"
+        },
+        {
+          "mbid": "6e5e828a-2d3e-4042-9dd1-928cb657e587",
+          "title": "Torture",
+          "date": "2012-03-09"
+        },
+        {
+          "mbid": "846e5976-9b9b-3e4f-a96b-f15c2585b725",
+          "title": "Butchered at Birth",
+          "date": "1991-07-01"
+        },
+        {
+          "mbid": "96e7f3d4-1717-37db-830a-773f9104d071",
+          "title": "Eaten Back to Life",
+          "date": "1990-08-16"
+        },
+        {
+          "mbid": "ad3ab04c-923a-42c1-b2f9-30eb9f8cde43",
+          "title": "Chaos Horrific",
+          "date": "2023-09-22"
+        },
+        {
+          "mbid": "c996f842-dd0d-30e8-af7b-53137dac2209",
+          "title": "Tomb of the Mutilated",
+          "date": "1992-01-01"
+        },
+        {
+          "mbid": "cf8a7d5b-5ff9-3fd8-94b6-4e00b55523de",
+          "title": "The Bleeding",
+          "date": "1994-03"
+        },
+        {
+          "mbid": "ec20212c-b11e-3af0-bdda-577bfacd933c",
+          "title": "Vile",
+          "date": "1996-05-10"
+        },
+        {
+          "mbid": "f4b40763-795e-369e-9ccb-5bcf53660c14",
+          "title": "Gallery of Suicide",
+          "date": "1998-04-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/af8e4cc5-ef54-458d-a194-7b210acf638f"
+      ],
+      "retrievedAt": "2026-12-11T20:06:05.897Z"
+    },
+    "jamle-carcass": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "d50a4b89-ff1f-4659-9fde-f76f8d5b3c89",
+          "name": "Carcass",
+          "score": 100,
+          "disambiguation": "British grindcore/technical death metal",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "dcf567cb-1753-4b4a-b233-2074f8f5e924",
+          "name": "CARCASS",
+          "score": 74,
+          "disambiguation": "producer",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-cardib": {
+      "status": "discography-review",
+      "mbid": "2f3c4d70-0462-40da-bba3-0aec5772c556",
+      "aliases": [
+        "Belcalis Almanzar",
+        "Belcalis Marlenis Almánzar",
+        "カーディ・B"
+      ],
+      "countryCode": "US",
+      "originArea": "The Bronx",
+      "genreCandidates": [
+        "alternative pop",
+        "east coast hip hop",
+        "hardcore hip hop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "trap",
+        "trap soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0b7306c9-16d4-434a-ad8d-890333359710",
+          "title": "AM I THE DRAMA?",
+          "date": "2025-09-19"
+        },
+        {
+          "mbid": "45c6de75-bea5-4dd9-a912-55fb9497c3fc",
+          "title": "Invasion of Privacy",
+          "date": "2018-04-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2f3c4d70-0462-40da-bba3-0aec5772c556"
+      ],
+      "retrievedAt": "2026-12-11T20:06:38.494Z"
+    },
+    "jamle-carlyraejepsen": {
+      "status": "discography-review",
+      "mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+      "aliases": [
+        "CRJ",
+        "Carly Rae Jespen",
+        "カーリー・レイ・ジェプセン"
+      ],
+      "countryCode": "CA",
+      "originArea": "Mission",
+      "genreCandidates": [
+        "chillwave",
+        "dance",
+        "dance-pop",
+        "disco",
+        "electropop",
+        "folk",
+        "pop",
+        "pop rock",
+        "synth-pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "38c3e9ea-ba92-3bf0-b7ac-dcabc6617d51",
+          "title": "Tug of War",
+          "date": "2008-09-30"
+        },
+        {
+          "mbid": "4e7fe7ee-0b48-4dc4-8bed-eed5d725d5ae",
+          "title": "The Loneliest + Loveliest Time",
+          "date": "2026-08-16"
+        },
+        {
+          "mbid": "7f6a30d1-2b8e-4847-9ce0-578f563d65f5",
+          "title": "Dedicated Side B",
+          "date": "2020-05-21"
+        },
+        {
+          "mbid": "9daf07b9-82d9-4a61-bbca-e9a3ca3cc79c",
+          "title": "Disco Sweat",
+          "date": "2016"
+        },
+        {
+          "mbid": "9ff8a8fe-6aa7-473a-ae93-8488051e3f2d",
+          "title": "E•MO•TION",
+          "date": "2015-06-24"
+        },
+        {
+          "mbid": "b012a117-afa3-4ea3-879f-eeb61b974b0a",
+          "title": "Day and Night",
+          "date": "2026-09-18"
+        },
+        {
+          "mbid": "b0af8e78-ed92-43d3-a274-697a5dce290c",
+          "title": "The Loveliest Time",
+          "date": "2023-07-28"
+        },
+        {
+          "mbid": "b6990e83-2426-492d-8859-8502707b1130",
+          "title": "Dedicated",
+          "date": "2019-05-17"
+        },
+        {
+          "mbid": "c9752675-a342-4031-b1d9-3aad84a4a570",
+          "title": "The Loneliest Time",
+          "date": "2022-10-21"
+        },
+        {
+          "mbid": "e7ce6cac-d26e-470c-b8a1-97ecc07354df",
+          "title": "Kiss",
+          "date": "2012-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/09887aa7-226e-4ecc-9a0c-02d2ae5777e1"
+      ],
+      "retrievedAt": "2026-12-11T20:06:54.543Z"
+    },
+    "jamle-caroleking": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bf6c29f5-b69f-4842-9031-37f9645d365d",
+          "name": "Carole King",
+          "score": 100,
+          "disambiguation": "US singer-songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "a3a318a1-c0d0-4c95-9dad-0b474f5a0c99",
+          "name": "Carole King",
+          "score": 67,
+          "disambiguation": "Australian singer, member of The Executives",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-carrieunderwood": {
+      "status": "discography-review",
+      "mbid": "70f0e309-5418-49b6-a130-666e2f76eecd",
+      "aliases": [
+        "Carrie M. Underwood",
+        "Carrie Marie Underwood",
+        "Carrie Underwood Backing Band"
+      ],
+      "countryCode": "US",
+      "originArea": "Muskogee",
+      "genreCandidates": [
+        "contemporary christian",
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "pop",
+        "pop rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "00df7500-453d-3339-8ae7-0633e6e59093",
+          "title": "Carnival Ride",
+          "date": "2007-10-23"
+        },
+        {
+          "mbid": "11a60327-57fb-4e98-84ff-c649c2fd8eba",
+          "title": "My Savior",
+          "date": "2021-03-26"
+        },
+        {
+          "mbid": "218798f7-24cb-4d73-95cf-70cc9ca7d3c6",
+          "title": "My Gift",
+          "date": "2020-09-25"
+        },
+        {
+          "mbid": "23907548-964e-45d2-b2f0-2eea18a00947",
+          "title": "Cry Pretty",
+          "date": "2018-09-14"
+        },
+        {
+          "mbid": "35c692f5-3e8a-4d60-b474-9d115e17389a",
+          "title": "Blown Away",
+          "date": "2012-05-01"
+        },
+        {
+          "mbid": "59bd42c6-ed95-4e90-bd5a-28ef9cc6924d",
+          "title": "The First Studio Sessions",
+          "date": "1997"
+        },
+        {
+          "mbid": "6320d9e1-e193-4017-9d7c-b5b670114f5f",
+          "title": "Storyteller",
+          "date": "2015-10-23"
+        },
+        {
+          "mbid": "9b5bcfd7-fb7f-46d1-b206-f089f1727ec5",
+          "title": "Denim & Rhinestones",
+          "date": "2022-06-10"
+        },
+        {
+          "mbid": "cc41abcc-f5d5-3e73-a1d2-7c39ea903dd4",
+          "title": "Some Hearts",
+          "date": "2005-11-15"
+        },
+        {
+          "mbid": "f938faab-5ced-4539-899b-51e25773e611",
+          "title": "Play On",
+          "date": "2009-11-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/70f0e309-5418-49b6-a130-666e2f76eecd"
+      ],
+      "retrievedAt": "2026-12-11T20:07:08.802Z"
+    },
+    "jamle-catstevens": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e2345fdf-2be7-47c5-a6dd-be64353ad134",
+          "name": "Cat Stevens",
+          "score": 100,
+          "disambiguation": "now known as Yusuf Islam",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "da8a7465-cf8a-42fd-b7d9-d2ab8f5dbf0d",
+          "name": "Cat Stevens",
+          "score": 70,
+          "disambiguation": "photographer",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-catfishandthebottlemen": {
+      "status": "discography-review",
+      "mbid": "7ed36954-f027-43df-b353-c7239f4faa27",
+      "aliases": [],
+      "countryCode": "GB",
+      "originArea": null,
+      "genreCandidates": [
+        "alternative rock",
+        "garage punk",
+        "indie rock",
+        "post-punk revival"
+      ],
+      "albums": [
+        {
+          "mbid": "87a849d8-ef27-4d73-823d-51cf698840ce",
+          "title": "The Balance",
+          "date": "2019-04-26"
+        },
+        {
+          "mbid": "8f368435-7cfc-4443-91fa-58ff950385ec",
+          "title": "The Balcony (10th Anniversary Edition)",
+          "date": "2024-09-13"
+        },
+        {
+          "mbid": "d40376b5-fc15-42b6-b4fc-b7414ce6f30d",
+          "title": "The Ride",
+          "date": "2016-05-27"
+        },
+        {
+          "mbid": "ede6afe4-38ed-408e-9903-9f77eb121d3a",
+          "title": "The Balcony",
+          "date": "2014-09-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7ed36954-f027-43df-b353-c7239f4faa27"
+      ],
+      "retrievedAt": "2026-12-11T20:07:19.932Z"
+    },
+    "jamle-celinedion": {
+      "status": "discography-review",
+      "mbid": "847e8a0c-cc20-4213-9e16-975515c2a926",
+      "aliases": [
+        "Celine Dion",
+        "Celline Dion",
+        "Céline Dion",
+        "Céline Marie Claudette Dion",
+        "Dion Celine",
+        "Dion, Celin",
+        "Dion, Celine",
+        "セリーヌ・ディオン"
+      ],
+      "countryCode": "CA",
+      "originArea": "Charlemagne",
+      "genreCandidates": [
+        "contemporary r&b",
+        "pop",
+        "pop soul",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "02e14ace-49d2-357d-a289-474c356af3d4",
+          "title": "Les chemins de ma maison",
+          "date": "1983-09-06"
+        },
+        {
+          "mbid": "083abbfa-80e9-42c5-becb-14bec338276c",
+          "title": "French Duets and Early Rarities",
+          "date": "2017"
+        },
+        {
+          "mbid": "09b86375-0965-3fc0-8fc5-7d583c4b52f1",
+          "title": "S’il suffisait d’aimer",
+          "date": "1998-08-31"
+        },
+        {
+          "mbid": "2be7767c-3032-3e28-9b16-73d893b926b9",
+          "title": "C’est pour toi",
+          "date": "1985-08-27"
+        },
+        {
+          "mbid": "48d0bd2b-0507-334b-8b67-6ab3897b9a3b",
+          "title": "Céline Dion",
+          "date": "1992-03-30"
+        },
+        {
+          "mbid": "49230064-f1f2-3bb7-9cbf-354b9cb786e3",
+          "title": "Dion chante Plamondon",
+          "date": "1991-11-04"
+        },
+        {
+          "mbid": "51ba9ee7-f3b5-48ba-aaaf-19bbebcedbfe",
+          "title": "Encore un soir",
+          "date": "2016-08-26"
+        },
+        {
+          "mbid": "5c31125f-270e-371c-8531-aeff498a173a",
+          "title": "Mélanie",
+          "date": "1984"
+        },
+        {
+          "mbid": "610620aa-13bf-35e8-ac9a-946f15b3431c",
+          "title": "Tellement j’ai d’amour…",
+          "date": "1982-09-07"
+        },
+        {
+          "mbid": "62640ced-15bd-46f7-b6ab-546f25f6ddc8",
+          "title": "Love Me Back To Life (Remixes)",
+          "date": "2013"
+        },
+        {
+          "mbid": "62985df1-a39d-35f0-bfc9-f1a581bc8877",
+          "title": "One Heart",
+          "date": "2003-03-25"
+        },
+        {
+          "mbid": "6b16dd63-4470-3747-9b6d-f802ea746ac5",
+          "title": "Taking Chances",
+          "date": "2007-11-01"
+        },
+        {
+          "mbid": "7692aa63-96c8-4acc-a8dd-46d8f3d8d00a",
+          "title": "Voice of Love",
+          "date": "1994"
+        },
+        {
+          "mbid": "7c89982d-e6a6-3811-828d-5462a69f0ddf",
+          "title": "Falling Into You",
+          "date": "1996-03-07"
+        },
+        {
+          "mbid": "8a6f1b6b-ecbf-3a04-bcc3-da70cfb2997c",
+          "title": "Céline Dion chante Noël",
+          "date": "1981-12-01"
+        },
+        {
+          "mbid": "8a90f0f8-06bd-36fa-9345-15405c26a26b",
+          "title": "D’elles",
+          "date": "2007-05-21"
+        },
+        {
+          "mbid": "8c382a8b-8a02-3492-b881-f0fc4359ee83",
+          "title": "The Colour of My Love",
+          "date": "1993-11-09"
+        },
+        {
+          "mbid": "93cee8a8-f6a7-3a69-906c-4e7a6e74697c",
+          "title": "Miracle",
+          "date": "2004-10-11"
+        },
+        {
+          "mbid": "974d3660-cf9b-3e12-abeb-6ce977d652b0",
+          "title": "A New Day Has Come",
+          "date": "2002-03-25"
+        },
+        {
+          "mbid": "9fe516f5-8e2c-3664-9903-c852c2fffd6b",
+          "title": "D'eux",
+          "date": "1995-03-27"
+        },
+        {
+          "mbid": "a814e997-ff5d-4891-a584-f16b1519fe8a",
+          "title": "Sans attendre",
+          "date": "2012-11-02"
+        },
+        {
+          "mbid": "b05c3c90-db17-3d09-8fa8-28ab7356987d",
+          "title": "Unison",
+          "date": "1990-04-02"
+        },
+        {
+          "mbid": "bdcf440f-73b7-440a-9747-7a96e6f8d808",
+          "title": "Loved Me Back to Life",
+          "date": "2013-11-01"
+        },
+        {
+          "mbid": "c3db9e05-4f49-3d31-9086-1611a300d3e7",
+          "title": "La Voix du bon Dieu",
+          "date": "1981-11-09"
+        },
+        {
+          "mbid": "c42c5b7b-5f67-40a6-85b4-c1b3d2e7ba5c",
+          "title": "Courage",
+          "date": "2019-11-15"
+        },
+        {
+          "mbid": "d6084692-1c53-3fee-a288-ab2c2c83f41f",
+          "title": "Incognito",
+          "date": "1987-04-02"
+        },
+        {
+          "mbid": "d90d5240-d510-3d82-95ba-13c6624ea28c",
+          "title": "Let’s Talk About Love",
+          "date": "1997-11-14"
+        },
+        {
+          "mbid": "d9d3c123-95cf-3989-bf16-9d86efecce9f",
+          "title": "1 fille & 4 types",
+          "date": "2003-10-13"
+        },
+        {
+          "mbid": "dbc4727d-320c-3868-beb0-e25c0586a4ee",
+          "title": "These Are Special Times",
+          "date": "1998-10-31"
+        },
+        {
+          "mbid": "df0df0a8-e00e-3b80-a2e4-41e6288e630a",
+          "title": "Chants et contes de Noël",
+          "date": "1983-11-14"
+        },
+        {
+          "mbid": "e591c438-858f-471f-b236-58704916d28b",
+          "title": "Unique 5-track Sampler",
+          "date": "1996"
+        }
+      ],
+      "studioAlbumCountCandidate": 31,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/847e8a0c-cc20-4213-9e16-975515c2a926"
+      ],
+      "retrievedAt": "2026-12-11T20:07:29.900Z"
+    },
+    "jamle-chakakhan": {
+      "status": "discography-review",
+      "mbid": "900e9144-019d-4043-86cb-ec0e127c39d0",
+      "aliases": [
+        "Chacka Khan",
+        "Chaka",
+        "Chaka Kahn",
+        "Yvette Marie Stevens",
+        "チャカ・カーン"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "contemporary r&b",
+        "disco",
+        "funk",
+        "pop soul",
+        "r&b",
+        "soul",
+        "synth funk"
+      ],
+      "albums": [
+        {
+          "mbid": "02e69cb9-6113-3f22-84d0-5305057ea8cc",
+          "title": "Classikhan",
+          "date": "2004-10-05"
+        },
+        {
+          "mbid": "1b04254e-4ddf-3727-a0dc-ac57f925b4c7",
+          "title": "C.K.",
+          "date": "1988-11-22"
+        },
+        {
+          "mbid": "291fa36c-210f-4373-946d-96dedd6371e1",
+          "title": "Chakzilla",
+          "date": "2026-09-18"
+        },
+        {
+          "mbid": "2e90e7df-82a6-44c6-bf5f-88e557dc80a5",
+          "title": "Camouflage",
+          "date": "1981-10-09"
+        },
+        {
+          "mbid": "4785610e-75d6-3caf-bb74-82b18791edaf",
+          "title": "Funk This",
+          "date": "2007-09-20"
+        },
+        {
+          "mbid": "4936c087-239a-38f7-b2d8-54167cb33d94",
+          "title": "I Feel for You",
+          "date": "1984-10-01"
+        },
+        {
+          "mbid": "53393ca2-f0f0-4000-a141-9acc94ce5b72",
+          "title": "Hello Happiness",
+          "date": "2019-02-15"
+        },
+        {
+          "mbid": "6f31beda-9796-3178-9b82-489f65431860",
+          "title": "Naughty",
+          "date": "1980-06-02"
+        },
+        {
+          "mbid": "78ea6eb4-a10e-3b37-af06-53a42b59397d",
+          "title": "Rags to Rufus",
+          "date": "1974"
+        },
+        {
+          "mbid": "93fa14f7-9ca0-3229-8a46-55daee8a8c83",
+          "title": "Destiny",
+          "date": "1986-07-28"
+        },
+        {
+          "mbid": "94c950c7-6d71-372e-90e1-75782b7478dc",
+          "title": "Chaka",
+          "date": "1978-10-12"
+        },
+        {
+          "mbid": "a7b23b0a-7aee-35e9-8185-fa373cc4a954",
+          "title": "What Cha’ Gonna Do for Me",
+          "date": "1981-04-20"
+        },
+        {
+          "mbid": "aa16ac32-6d6f-3673-a50f-82c03edfffdc",
+          "title": "Rufus featuring Chaka Khan",
+          "date": "1975-11-18"
+        },
+        {
+          "mbid": "b1e3b932-0ea1-3e71-9a30-4f29c649f5e9",
+          "title": "Come 2 My House",
+          "date": "1998-09-29"
+        },
+        {
+          "mbid": "bda6d0e1-0c6d-3a82-8d8b-89e1dd523fc6",
+          "title": "Street Player",
+          "date": "1978-01-20"
+        },
+        {
+          "mbid": "cb6327b8-4ef5-3ca2-bbe2-260473c457cd",
+          "title": "Ask Rufus",
+          "date": "1977"
+        },
+        {
+          "mbid": "de011fb8-6efb-3e30-a13e-4d77396f2acc",
+          "title": "Rufusized",
+          "date": "1974"
+        },
+        {
+          "mbid": "ec0bd65d-7013-4b9c-9903-4b2f4b40bb34",
+          "title": "Masterjam",
+          "date": "1979-10-26"
+        },
+        {
+          "mbid": "f901de2e-c98e-3c29-bc91-59372cb8ed99",
+          "title": "The Woman I Am",
+          "date": "1992-04-10"
+        },
+        {
+          "mbid": "fa4b3cb1-af8e-3e81-9ab2-b4fa3a55c33e",
+          "title": "Chaka Khan",
+          "date": "1982-11-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/900e9144-019d-4043-86cb-ec0e127c39d0"
+      ],
+      "retrievedAt": "2026-12-11T20:07:36.636Z"
+    },
+    "jamle-chappellroan": {
+      "status": "discography-review",
+      "mbid": "56a55378-f155-48de-80a5-d80104221267",
+      "aliases": [
+        "Chapell Roan",
+        "Chappell Roan",
+        "ChappellRoanVEVO",
+        "Kayleigh Rose Amstutz"
+      ],
+      "countryCode": "US",
+      "originArea": "Willard",
+      "genreCandidates": [
+        "alternative pop",
+        "dance-pop",
+        "electropop",
+        "indie pop",
+        "pop",
+        "pop rock",
+        "singer-songwriter",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "eda0f5d3-44eb-42cf-bcfd-5c9f93e05c7a",
+          "title": "The Rise and Fall of a Midwest Princess",
+          "date": "2023-09-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 1,
+      "debutYearCandidate": 2023,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/56a55378-f155-48de-80a5-d80104221267"
+      ],
+      "retrievedAt": "2026-12-11T20:08:29.173Z"
+    },
+    "jamle-charlixcx": {
+      "status": "discography-review",
+      "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+      "aliases": [
+        "Charli XCX",
+        "Charli xcx",
+        "Charlie XCX",
+        "Charlotte Aitchison",
+        "Charlotte Emma Aitchison",
+        "charli xcx",
+        "Чарли XCX",
+        "Чарли Екс Си Екс",
+        "Чарли Екс-Си-Екс",
+        "Шарлота Ема Ејчисон",
+        "Չարլի ԷքսՍիԷքս",
+        "צ'ארלי XCX",
+        "شارلوت اما ایچیسن",
+        "شارلي إكس سي إكس",
+        "چارلي ايڪس‌سي ايڪس",
+        "چارلی ئێکس سی ئێکس",
+        "چارلی ایکس‌سیایکس",
+        "چارلی ایکس‌سی‌ایکس",
+        "چارلی ایکس‌سی‌ایکس",
+        "சார்லி எக்ஸ்சிஎக்ஸ்",
+        "ชาร์ลี เอ็กซ์ซีเอ็กซ์",
+        "ชาร์ล็อตส์ เอ็มม่า อิชชิซัน",
+        "ჩარლი ექსიექსი",
+        "チャーリーxcx",
+        "チャーリー・XCX",
+        "チャーリー・エックス・シー・エックス",
+        "夏洛特·愛瑪·阿奇森",
+        "查莉 XCX",
+        "查里",
+        "찰리 XCX"
+      ],
+      "countryCode": "GB",
+      "originArea": "Cambridge",
+      "genreCandidates": [
+        "art pop",
+        "avant-garde pop",
+        "bubblegum bass",
+        "dance",
+        "dance-pop",
+        "deconstructed club",
+        "electroclash",
+        "electronic",
+        "electronica",
+        "electropop",
+        "europop",
+        "experimental hip hop",
+        "grime",
+        "hip hop",
+        "house",
+        "hyperpop",
+        "indie pop",
+        "new jack swing",
+        "new wave",
+        "pop",
+        "pop punk",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "02f318be-99a1-46f4-b8c4-a8b99cea47ee",
+          "title": "XCX World",
+          "date": "2015-04-01"
+        },
+        {
+          "mbid": "05a6e326-1e03-4b4d-a19a-84790fdadb7f",
+          "title": "SUCKER",
+          "date": "2014-12-15"
+        },
+        {
+          "mbid": "15010f36-5433-4a29-9b68-26c13fb4c7ec",
+          "title": "Music, Fashion, Film",
+          "date": "2026-07-24"
+        },
+        {
+          "mbid": "6716defb-8800-45b3-8443-e186e97ab7ec",
+          "title": "True Romance",
+          "date": "2013-04-12"
+        },
+        {
+          "mbid": "8d0f0148-7c6e-455d-872e-9851284c5522",
+          "title": "CRASH",
+          "date": "2022-03-18"
+        },
+        {
+          "mbid": "dc396430-1e1c-4f0b-8b05-d69603d7fb12",
+          "title": "Charli",
+          "date": "2019-09-13"
+        },
+        {
+          "mbid": "e0fdb431-0109-420d-8a37-f99eaeb4d671",
+          "title": "BRAT",
+          "date": "2024-06-07"
+        },
+        {
+          "mbid": "e6f8d52b-3b24-4546-b86d-99d79b0df209",
+          "title": "how i’m feeling now",
+          "date": "2020-05-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/260b6184-8828-48eb-945c-bc4cb6fc34ca"
+      ],
+      "retrievedAt": "2026-12-11T20:08:38.923Z"
     }
   }
 }
