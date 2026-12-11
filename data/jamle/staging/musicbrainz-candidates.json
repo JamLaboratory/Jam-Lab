@@ -73199,6 +73199,1709 @@
         "https://musicbrainz.org/artist/d2ccb26b-b3ef-4e12-a336-f07c1bfa00ef"
       ],
       "retrievedAt": "2026-12-11T23:22:11.338Z"
+    },
+    "jamle-thegoogoodolls": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-theprettyreckless": {
+      "status": "discography-review",
+      "mbid": "54f8c12e-571c-4c5a-9f79-5336b39e84b0",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "blues rock",
+        "grunge",
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "metalcore",
+        "pop",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1bce0538-dfed-4993-ac43-b075c1ee6b4c",
+          "title": "Light Me Up",
+          "date": "2010-08-27"
+        },
+        {
+          "mbid": "267169f3-4070-4e88-b95b-eef32d44e30f",
+          "title": "Dear God",
+          "date": "2026-06-26"
+        },
+        {
+          "mbid": "3540d7c4-c3a6-4f2d-90d5-3fb197bb374a",
+          "title": "Death By Rock and Roll",
+          "date": "2021-02-12"
+        },
+        {
+          "mbid": "48244f0f-f111-4430-99cc-b008c3567440",
+          "title": "Who You Selling For",
+          "date": "2016-10-21"
+        },
+        {
+          "mbid": "b6c02ae3-bc37-47b8-88af-e4cf8e86342e",
+          "title": "Going to Hell",
+          "date": "2014-03-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/54f8c12e-571c-4c5a-9f79-5336b39e84b0"
+      ],
+      "retrievedAt": "2026-12-11T23:22:29.775Z"
+    },
+    "jamle-thestoneroses": {
+      "status": "discography-review",
+      "mbid": "b5fa29f1-6c22-4321-a488-b5f363b06b06",
+      "aliases": [
+        "Stone Roses",
+        "Stone Roses, The",
+        "The Stone Rosses",
+        "The Stones Roses"
+      ],
+      "countryCode": "GB",
+      "originArea": "Manchester",
+      "genreCandidates": [
+        "alternative dance",
+        "alternative rock",
+        "indie rock",
+        "jangle pop",
+        "madchester",
+        "neo-psychedelia",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "78142b2a-fa4d-32f6-aef2-915efb1ad4b4",
+          "title": "Second Coming",
+          "date": "1994-12-05"
+        },
+        {
+          "mbid": "88b86fe0-26f5-3949-817a-8082145e704d",
+          "title": "The Stone Roses",
+          "date": "1989-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 1989,
+      "latestYearCandidate": 1994,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b5fa29f1-6c22-4321-a488-b5f363b06b06"
+      ],
+      "retrievedAt": "2026-12-11T23:22:40.662Z"
+    },
+    "jamle-thestorysofar": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bc303c9e-3ffb-49ca-acf1-088ef4d46ed7",
+          "name": "The Story So Far",
+          "score": 100,
+          "disambiguation": "pop punk band from Walnut Creek, CA, 2007–present",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "05c27da8-ef83-48ee-b7c0-aaa0c2854146",
+          "name": "The Story So Far",
+          "score": 89,
+          "disambiguation": "Welsh post-hardcore band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "c762b3e7-eb93-4ef5-b59a-d672b84da833",
+          "name": "The Story So Far",
+          "score": 89,
+          "disambiguation": "Punk rock band from Chicago, IL (late 90s-early 2000s)",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thestrokes": {
+      "status": "discography-review",
+      "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+      "aliases": [
+        "ザ・ストロークス"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "alternative rock",
+        "garage rock",
+        "garage rock revival",
+        "indie rock",
+        "new wave",
+        "pop",
+        "post-punk revival",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "01ef7a08-cb49-49ff-a93d-83ac1089ade1",
+          "title": "Lasting Memory",
+          "date": "2002"
+        },
+        {
+          "mbid": "1e9db573-5671-301f-87fc-846a605fe35b",
+          "title": "Room on Fire",
+          "date": "2003-10-16"
+        },
+        {
+          "mbid": "43ca5aa6-92de-47e9-8f0b-9112e4881426",
+          "title": "The New Abnormal",
+          "date": "2020-04-10"
+        },
+        {
+          "mbid": "461e255f-b56e-4788-b989-8ff610242b94",
+          "title": "Comedown Machine",
+          "date": "2013-03-22"
+        },
+        {
+          "mbid": "5ef51a9b-55eb-3400-99a8-47b892e11df7",
+          "title": "First Impressions of Earth",
+          "date": "2005-12-30"
+        },
+        {
+          "mbid": "82534223-127b-489c-9e52-45091d425208",
+          "title": "Angles",
+          "date": "2011-03-18"
+        },
+        {
+          "mbid": "b9df3445-4699-4221-9994-734c1c912468",
+          "title": "Reality Awaits",
+          "date": "2026-07-24"
+        },
+        {
+          "mbid": "efea26d1-a016-30f6-b8e2-bc8c02336b0a",
+          "title": "Is This It",
+          "date": "2001-01-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f181961b-20f7-459e-89de-920ef03c7ed0"
+      ],
+      "retrievedAt": "2026-12-11T23:22:54.003Z"
+    },
+    "jamle-thesupremes": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c1aa2ec9-53e7-4d90-8d36-bac75832e986",
+          "name": "The Supremes",
+          "score": 100,
+          "disambiguation": "60s/70s Motown singing group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "188ebb26-eacb-4f0b-8916-44d250960774",
+          "name": "The Supremes",
+          "score": 69,
+          "disambiguation": "1950s Columbus, OH doo‐wop group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "83251559-2873-446c-8d80-d887116df53e",
+          "name": "The Supremes",
+          "score": 69,
+          "disambiguation": "1950s New York doo-wop group",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "1d9e0bf6-172e-48d3-9ef3-c328f0def131",
+          "name": "The Supremes",
+          "score": 67,
+          "disambiguation": "R&B doo‐wop vocal quartet from Milwaukee, WI; single “I Love You, Patricia”",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "2acef380-1ccd-44f3-affb-e4636601759c",
+          "name": "The Supremes",
+          "score": 67,
+          "disambiguation": "1950s doo‐wop vocal group from Lawrence, MA; single “Could This Be You / Margie”",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "2ddca6c6-a769-4e79-b107-96872cf3da93",
+          "name": "The Supremes",
+          "score": 66,
+          "disambiguation": "1950s teenage vocal group from Buffalo, NY; single “Snap, Crackle and Pop”",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9013f46f-0225-4f53-af5d-c48d71ec0c19",
+          "name": "The Supremes",
+          "score": 66,
+          "disambiguation": "1960s doo‐wop group from Akron, OH; single “Fidgety / Another Chance to Love”",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "50f81967-daa4-416e-9807-953c7c467701",
+          "name": "The Supremes",
+          "score": 66,
+          "disambiguation": "1960s R&B/doo‐wop, single “Just Yell / Little Sally Walker”",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thetemptations": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "d8df96ae-8fcf-4997-b3e6-e5d1aaf0f69e",
+          "name": "The Temptations",
+          "score": 100,
+          "disambiguation": "Motown soul vocal group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "131248c9-3750-43d4-bdfd-daefe16f4a56",
+          "name": "The Temptations",
+          "score": 69,
+          "disambiguation": "obscure early 60s New York vocal group \"Barbara\"",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "3e060d78-405d-4a69-8aee-1bde87930b78",
+          "name": "The Temptations",
+          "score": 69,
+          "disambiguation": "50s New Jersey rockabilly band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "850fd519-bba7-4286-b715-935ed1a98028",
+          "name": "The Temptations",
+          "score": 67,
+          "disambiguation": "Obscure 60's Garage - Hey Bo Diddley / Donna",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "d2910bbd-7e17-4ba2-ac76-da7aea6edd14",
+          "name": "The Temptations",
+          "score": 67,
+          "disambiguation": "Early 60s surf rock group from Southern California.",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-thetravelingwilburys": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-theused": {
+      "status": "discography-review",
+      "mbid": "8262d8e4-9137-4bb3-a787-3caabbbc13e9",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Orem",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "emo pop",
+        "emocore",
+        "pop punk",
+        "post-hardcore",
+        "rock",
+        "screamo"
+      ],
+      "albums": [
+        {
+          "mbid": "2c578537-d479-3345-a1cd-2bd424619ce7",
+          "title": "The Used",
+          "date": "2002-06-25"
+        },
+        {
+          "mbid": "3edcef50-8395-47e4-a743-65493dc2e00d",
+          "title": "Toxic Positivity",
+          "date": "2023-05-19"
+        },
+        {
+          "mbid": "4879bb52-ca44-42cb-8563-e70a5f72f1db",
+          "title": "Imaginary Enemy",
+          "date": "2014-04-01"
+        },
+        {
+          "mbid": "5d520ec4-edcc-425a-87dd-b505c178c88c",
+          "title": "MEDZ",
+          "date": "2024-06-21"
+        },
+        {
+          "mbid": "60e8359a-1062-3597-9dc2-a3516126c115",
+          "title": "Lies for the Liars",
+          "date": "2007-05-18"
+        },
+        {
+          "mbid": "9988beec-8273-4b57-977e-3fac4f9a8d3a",
+          "title": "Artwork",
+          "date": "2009-08-10"
+        },
+        {
+          "mbid": "d95672cc-f93e-4db2-ac89-9793fe0f14a8",
+          "title": "The Canyon",
+          "date": "2017-10-27"
+        },
+        {
+          "mbid": "dd410749-443c-4708-bf8f-ae095f263d31",
+          "title": "Vulnerable",
+          "date": "2012-03-26"
+        },
+        {
+          "mbid": "e5540cfd-9da2-4928-9f5e-1a85c6bebf5e",
+          "title": "Heartwork",
+          "date": "2020-04-24"
+        },
+        {
+          "mbid": "f9d76741-7b7a-30f3-beb0-f90f5e6986f1",
+          "title": "In Love and Death",
+          "date": "2004-09-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8262d8e4-9137-4bb3-a787-3caabbbc13e9"
+      ],
+      "retrievedAt": "2026-12-11T23:23:28.948Z"
+    },
+    "jamle-thevelvetunderground": {
+      "status": "discography-review",
+      "mbid": "94b0fb9d-a066-4823-b2ec-af1d324bcfcf",
+      "aliases": [
+        "The Velvet Underground & Nico",
+        "The Velvet Underground and Nico",
+        "The Velvets",
+        "Velvet Underground",
+        "Velvet Underground & Nico",
+        "Velvet Underground, The"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "art rock",
+        "experimental rock",
+        "garage rock",
+        "noise rock",
+        "pop rock",
+        "proto-punk",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1a3e7766-8e55-4d6d-b591-b9a752230d26",
+          "title": "The Great Banana",
+          "date": "1994-01"
+        },
+        {
+          "mbid": "22043f04-d13a-4617-9799-990c292d094f",
+          "title": "Even More Vengeance",
+          "date": "1993"
+        },
+        {
+          "mbid": "3a553e49-8933-44df-8f7c-d81d452e7d85",
+          "title": "Transmission Impossible",
+          "date": "2018"
+        },
+        {
+          "mbid": "4be9d91f-6ed7-34b8-aa5e-45be79819273",
+          "title": "Loaded",
+          "date": "1970-09"
+        },
+        {
+          "mbid": "5cbd9d7b-597a-3c5e-bfd1-c2b364215560",
+          "title": "The Velvet Underground & Nico",
+          "date": "1967-03"
+        },
+        {
+          "mbid": "5d5e464c-05d1-4767-87d6-e8e38335893c",
+          "title": "The Complete Matrix Tapes",
+          "date": "2019-06-21"
+        },
+        {
+          "mbid": "79555128-e080-428e-8966-a8499d0719f5",
+          "title": "The Inevitable World of The Velvet Underground",
+          "date": "2012"
+        },
+        {
+          "mbid": "9120a855-fae1-4951-8429-37ee2e4d08a8",
+          "title": "Evil Mothers (Rare Velvets)",
+          "date": "1974"
+        },
+        {
+          "mbid": "9b3c626f-4343-4144-8d18-f6798806f0c7",
+          "title": "Dispatches From the Dream Factory",
+          "date": "2008-05"
+        },
+        {
+          "mbid": "a616dcf5-7a1f-3afe-a53b-27281c2bf75e",
+          "title": "The Velvet Underground",
+          "date": "1969-03"
+        },
+        {
+          "mbid": "d1952e89-80fa-3746-a3c8-dd10f855f832",
+          "title": "Squeeze",
+          "date": "1972"
+        },
+        {
+          "mbid": "da3530ba-895c-4d5e-ae83-a79587a82c4c",
+          "title": "All Tomorrow’s Parties (Remembering The Velvet Underground)",
+          "date": "1996-05"
+        },
+        {
+          "mbid": "e29c4c8b-0b11-421d-ab69-6f78ee84d877",
+          "title": "La Cave 1968 (Problems in Urban Living)",
+          "date": "1996"
+        },
+        {
+          "mbid": "ef56e44f-fa5a-44b3-82bb-16f72fc6e4c4",
+          "title": "The Playhouse 1993 SBD",
+          "date": "2007"
+        },
+        {
+          "mbid": "fa5dcd65-cfe3-4143-8cf8-5c02e4489ca5",
+          "title": "At the Andy Warhol Museum",
+          "date": "1998"
+        },
+        {
+          "mbid": "fc0885e0-0284-3f9d-81ee-17c5e7196346",
+          "title": "White Light/White Heat",
+          "date": "1968-01-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/94b0fb9d-a066-4823-b2ec-af1d324bcfcf"
+      ],
+      "retrievedAt": "2026-12-11T23:23:40.076Z"
+    },
+    "jamle-thewarondrugs": {
+      "status": "discography-review",
+      "mbid": "87b9b3b8-ab93-426c-a200-4012d667a626",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Philadelphia",
+      "genreCandidates": [
+        "dream pop",
+        "heartland rock",
+        "indie rock",
+        "neo-psychedelia"
+      ],
+      "albums": [
+        {
+          "mbid": "51a008af-2d56-3ea3-b2f8-cb9b773575ba",
+          "title": "Wagonwheel Blues",
+          "date": "2008-06-17"
+        },
+        {
+          "mbid": "943b191f-616f-4091-8516-0979987b5eef",
+          "title": "Lost in the Dream",
+          "date": "2014-03-18"
+        },
+        {
+          "mbid": "a08e02b3-f076-42c2-9a6a-374e15eda4fe",
+          "title": "A Deeper Understanding",
+          "date": "2017-08-25"
+        },
+        {
+          "mbid": "af8f5795-7d03-449d-b6ee-65cf4b1e3a95",
+          "title": "I Don’t Live Here Anymore",
+          "date": "2021-10-29"
+        },
+        {
+          "mbid": "eb4c7037-4a8f-457f-b0e3-bc7bd8542c6d",
+          "title": "Slave Ambient",
+          "date": "2011-08-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/87b9b3b8-ab93-426c-a200-4012d667a626"
+      ],
+      "retrievedAt": "2026-12-11T23:24:36.010Z"
+    },
+    "jamle-theweeknd": {
+      "status": "discography-review",
+      "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+      "aliases": [
+        "Abel Makkonen Tesfaye",
+        "Abel Tesfaye",
+        "The Weekend",
+        "The Weeknd",
+        "The Weeknd feat. Playboi Carti",
+        "አቤል መኮንን ተስፋዬ",
+        "ザ・ウィークエンド"
+      ],
+      "countryCode": "CA",
+      "originArea": "Scarborough",
+      "genreCandidates": [
+        "alternative r&b",
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "dubstep",
+        "electronic",
+        "electropop",
+        "funk brasileiro",
+        "hip hop",
+        "hypnagogic pop",
+        "pop",
+        "r&b",
+        "soul",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "14f83b04-2b9e-4974-9169-476f26475be3",
+          "title": "Hurry Up Tomorrow",
+          "date": "2025-01-31"
+        },
+        {
+          "mbid": "3344452a-3da9-4b4f-8954-ae23a86c2ecf",
+          "title": "Dawn FM",
+          "date": "2022-01-07"
+        },
+        {
+          "mbid": "78570bea-2a26-467c-a3db-c52723ceb394",
+          "title": "After Hours",
+          "date": "2020-02-19"
+        },
+        {
+          "mbid": "a0888d31-5309-4b99-82d5-42a1a871604e",
+          "title": "Popular (The Remixes)",
+          "date": "2024"
+        },
+        {
+          "mbid": "a85b8aff-fcbc-4431-95ba-d8c20bbfb77e",
+          "title": "Beauty Behind the Madness",
+          "date": "2015-08-28"
+        },
+        {
+          "mbid": "b3d13306-d66a-4555-805e-94b11ba32b27",
+          "title": "OVOXO [Dear Valerie]",
+          "date": "2013"
+        },
+        {
+          "mbid": "ceaa5c39-91c7-4c8a-886c-85b11fa8a1f6",
+          "title": "Starboy",
+          "date": "2016-11-24"
+        },
+        {
+          "mbid": "de9470f4-f4a3-4ddf-967b-ac77c886ad49",
+          "title": "Kiss Land",
+          "date": "2013-09-09"
+        },
+        {
+          "mbid": "fe076892-b55d-4f01-809f-36e9dc786a68",
+          "title": "Private Sessions",
+          "date": "2013"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9"
+      ],
+      "retrievedAt": "2026-12-11T23:24:45.928Z"
+    },
+    "jamle-thewhitestripes": {
+      "status": "discography-review",
+      "mbid": "11ae9fbb-f3d7-4a47-936f-4c0a04d3b3b5",
+      "aliases": [
+        "Las Rayas Blancas",
+        "The Redd & White Stripes",
+        "White Stripes",
+        "ザ・ホワイト・ストライプス"
+      ],
+      "countryCode": "US",
+      "originArea": "Detroit",
+      "genreCandidates": [
+        "alternative rock",
+        "blues rock",
+        "garage punk",
+        "garage rock",
+        "garage rock revival",
+        "indie rock",
+        "pop",
+        "post-punk revival",
+        "punk blues",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "17d13708-d267-3e28-9f7a-dc27eaaf2eb1",
+          "title": "De Stijl",
+          "date": "2000-06-20"
+        },
+        {
+          "mbid": "2956b5fb-fd54-3da7-b742-690bc6788e99",
+          "title": "Icky Thump",
+          "date": "2007-06-15"
+        },
+        {
+          "mbid": "5c5589a7-1561-3b45-9ea9-650888413b4e",
+          "title": "The White Stripes",
+          "date": "1999-06-15"
+        },
+        {
+          "mbid": "74320679-5c59-44e8-a2a7-3b7f84ca7d5f",
+          "title": "The Peeler Sessions",
+          "date": "2002-01-01"
+        },
+        {
+          "mbid": "86e96114-072e-4bfb-b705-1ec392132715",
+          "title": "Ellie",
+          "date": "2003"
+        },
+        {
+          "mbid": "c5a0411f-374e-360d-9364-3ddec3007162",
+          "title": "White Blood Cells",
+          "date": "2001-07-03"
+        },
+        {
+          "mbid": "d85b9684-4277-3565-b89b-115c8b4b7fd3",
+          "title": "Elephant",
+          "date": "2003-03-19"
+        },
+        {
+          "mbid": "e6960f09-7b61-370e-9f42-71bb4be41af1",
+          "title": "Get Behind Me Satan",
+          "date": "2005-06-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2007,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/11ae9fbb-f3d7-4a47-936f-4c0a04d3b3b5"
+      ],
+      "retrievedAt": "2026-12-11T23:24:53.868Z"
+    },
+    "jamle-thewho": {
+      "status": "discography-review",
+      "mbid": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa",
+      "aliases": [
+        "Who",
+        "ザ・フー"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "art rock",
+        "british rhythm & blues",
+        "classic rock",
+        "freakbeat",
+        "hard rock",
+        "mod",
+        "pop rock",
+        "rock",
+        "rock opera"
+      ],
+      "albums": [
+        {
+          "mbid": "00c3da9f-309b-3f78-ba23-6a753fd6313d",
+          "title": "My Generation",
+          "date": "1965-12-03"
+        },
+        {
+          "mbid": "0e587339-406a-3d21-8678-73e46e250379",
+          "title": "Tommy",
+          "date": "1969-05-23"
+        },
+        {
+          "mbid": "12f22673-c7f7-384d-a0ab-c92530890302",
+          "title": "Who Are You",
+          "date": "1978-08-18"
+        },
+        {
+          "mbid": "475af630-84df-3243-9888-c03c67d54d1a",
+          "title": "A Quick One",
+          "date": "1966-12-03"
+        },
+        {
+          "mbid": "60f9782d-f382-3136-88e8-5088df5be69e",
+          "title": "The Who by Numbers",
+          "date": "1975-10-18"
+        },
+        {
+          "mbid": "634b1ad8-9be3-348e-bf1e-5456aabdfc77",
+          "title": "Face Dances",
+          "date": "1981-03-16"
+        },
+        {
+          "mbid": "67898886-90bd-3c37-a407-432e3680e872",
+          "title": "It’s Hard",
+          "date": "1982-09-04"
+        },
+        {
+          "mbid": "74c78f51-013a-4985-b2d7-58f56b20468c",
+          "title": "WHO",
+          "date": "2019-11-22"
+        },
+        {
+          "mbid": "750b7a2d-dbac-4e3a-bb64-1da7c8ff5054",
+          "title": "See Me Feel Me",
+          "date": "2019"
+        },
+        {
+          "mbid": "9584e28b-66a7-3846-8d52-b3008a283539",
+          "title": "Who’s Next",
+          "date": "1971-08-14"
+        },
+        {
+          "mbid": "9b191575-fa1f-3531-bff5-121782318972",
+          "title": "Quadrophenia",
+          "date": "1973-11-16"
+        },
+        {
+          "mbid": "aa02a102-f7b5-3584-8d21-bd9c560effb6",
+          "title": "The Who Sell Out",
+          "date": "1967-12-16"
+        },
+        {
+          "mbid": "fcd56d87-95b6-34e1-aee7-20b6b6b6dfe9",
+          "title": "Endless Wire",
+          "date": "2006-10-27"
+        },
+        {
+          "mbid": "285acc34-c746-47db-9b92-1aedda0ad45d",
+          "title": "The Singles Collected 1964–68",
+          "date": "2020-08-12"
+        },
+        {
+          "mbid": "2c56c32d-f66c-4e26-bb6b-caed0e0cffa4",
+          "title": "Who’s Next",
+          "date": "2023-09-13"
+        },
+        {
+          "mbid": "4355aef1-e11e-499b-b2c4-2fef9dc77130",
+          "title": "Remembers The High Numbers",
+          "date": "1999"
+        },
+        {
+          "mbid": "4e29b7a3-69db-4817-ab1b-b4d8466114a9",
+          "title": "Largo 1973",
+          "date": "2022"
+        },
+        {
+          "mbid": "f0828e91-057b-4322-9d43-61500bc2ea79",
+          "title": "Sleep on the Beach",
+          "date": "2022"
+        }
+      ],
+      "studioAlbumCountCandidate": 18,
+      "debutYearCandidate": 1965,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa"
+      ],
+      "retrievedAt": "2026-12-11T23:25:06.165Z"
+    },
+    "jamle-thewonderyears": {
+      "status": "discography-review",
+      "mbid": "ae13e1fc-a2b1-4e3c-bfb9-737d3aeb7dab",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Lansdale",
+      "genreCandidates": [
+        "easycore",
+        "emo",
+        "emo pop",
+        "melodic hardcore",
+        "pop punk"
+      ],
+      "albums": [
+        {
+          "mbid": "0b4467e4-d658-4faa-8174-d0a9325069cf",
+          "title": "The Upsides",
+          "date": "2010-01-26"
+        },
+        {
+          "mbid": "21017566-f66a-45b2-abab-9f6dc0c1a968",
+          "title": "Suburbia I've Given You All and Now I'm Nothing",
+          "date": "2011-06-14"
+        },
+        {
+          "mbid": "27a28aed-33bb-34b8-90b3-ac6f62f42b7b",
+          "title": "Get Stoked on It!",
+          "date": "2007-10-30"
+        },
+        {
+          "mbid": "a43ba98d-0fb0-4e9b-ab7b-7ef712692e96",
+          "title": "The Greatest Generation",
+          "date": "2013-05-14"
+        },
+        {
+          "mbid": "b4efa59f-3fbf-4c02-bbca-2ba3531c2596",
+          "title": "Sister Cities",
+          "date": "2018-04-06"
+        },
+        {
+          "mbid": "d726dc26-1a98-46ff-a866-8a0102300f07",
+          "title": "No Closer to Heaven",
+          "date": "2015-08-28"
+        },
+        {
+          "mbid": "fcec07c6-aa4c-4ba9-aa61-868c348dd143",
+          "title": "The Hum Goes On Forever",
+          "date": "2022-09-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ae13e1fc-a2b1-4e3c-bfb9-737d3aeb7dab"
+      ],
+      "retrievedAt": "2026-12-11T23:25:16.122Z"
+    },
+    "jamle-theyardbirds": {
+      "status": "discography-review",
+      "mbid": "191de76f-a224-445d-b041-54df16d65bf7",
+      "aliases": [
+        "Eric Clapton & The Yardbirds",
+        "Eric Clapton and The Yardbirds",
+        "Eric Clapton with The Yardbirds",
+        "The Yarbirds",
+        "The Yardbierds",
+        "Yard Birds",
+        "Yardbirds",
+        "Yardbirds ft. Eric Clapton"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "blues rock",
+        "british blues",
+        "british rhythm & blues",
+        "freakbeat",
+        "mod",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "051e7eb4-a90a-36fd-99aa-5db693ba3a07",
+          "title": "Yardbirds",
+          "date": "1966-08-08"
+        },
+        {
+          "mbid": "22e6125d-461f-3b14-8bfa-ffa179a36785",
+          "title": "Having a Rave Up",
+          "date": "1965-11-15"
+        },
+        {
+          "mbid": "64672dea-4d66-39ec-a8a5-f268d3295022",
+          "title": "Birdland",
+          "date": "2003-04-22"
+        },
+        {
+          "mbid": "728b0f2b-a382-4629-b020-74e233c043bf",
+          "title": "Last Rave-Up in L.A.",
+          "date": "1997"
+        },
+        {
+          "mbid": "88280af5-cd28-49d4-979b-9dacce95f9b4",
+          "title": "For Your Love",
+          "date": "1965-07-05"
+        },
+        {
+          "mbid": "a8ce27db-efff-3e56-9527-9b4787e7a1eb",
+          "title": "Little Games",
+          "date": "1967"
+        },
+        {
+          "mbid": "09228ba0-d51f-4f69-9936-ba6144593cd7",
+          "title": "More Golden Eggs",
+          "date": "1975"
+        },
+        {
+          "mbid": "1e102041-6719-45ae-8109-5c1c15002252",
+          "title": "“Greatest Hits”",
+          "date": null
+        },
+        {
+          "mbid": "6ed8b5cd-511e-4bd5-9bed-95f6e66ba764",
+          "title": "Zeppelin Presentation",
+          "date": "1988"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1965,
+      "latestYearCandidate": 2003,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/191de76f-a224-445d-b041-54df16d65bf7"
+      ],
+      "retrievedAt": "2026-12-11T23:25:30.336Z"
+    },
+    "jamle-thezombies": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "230ca093-1d00-4c57-9235-147942f66930",
+          "name": "The Zombies",
+          "score": 100,
+          "disambiguation": "British band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "720f4d86-cab5-463d-98bc-5d4bf5c3470e",
+          "name": "The Zombies",
+          "score": 70,
+          "disambiguation": "Italo-disco act",
+          "country": "IT",
+          "type": "Group"
+        },
+        {
+          "mbid": "46299617-5832-493e-9e04-dcd95c894541",
+          "name": "The Zombies",
+          "score": 70,
+          "disambiguation": "South African group",
+          "country": "ZA",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-theloniousmonk": {
+      "status": "discography-review",
+      "mbid": "8e8c7417-c905-46b1-b42a-5260b4274ed4",
+      "aliases": [
+        "Monk",
+        "Monk Thelonious",
+        "Monk, Thelonious",
+        "Monk, Thelonius",
+        "T. Monk",
+        "Th. Monk",
+        "Thelenious Monk",
+        "Thelonios Monk",
+        "Thelonious Sphere Monk",
+        "Thelonius Monk",
+        "Theolonius Monk",
+        "Т. Монк",
+        "Телониус Монк",
+        "セロニアス・モンク"
+      ],
+      "countryCode": "US",
+      "originArea": "Rocky Mount",
+      "genreCandidates": [
+        "bebop",
+        "big band",
+        "free jazz",
+        "hard bop",
+        "instrumental",
+        "jazz",
+        "post-bop",
+        "stride"
+      ],
+      "albums": [
+        {
+          "mbid": "00283f0e-27ed-3323-9e8e-79ddd6d5c506",
+          "title": "Mulligan Meets Monk",
+          "date": "1957-10"
+        },
+        {
+          "mbid": "07dfbfba-dc70-4e4b-9791-9eaf61a0aaba",
+          "title": "Thelonious Himself",
+          "date": "1957"
+        },
+        {
+          "mbid": "13de8458-1f64-38fa-bcd4-fa2750f2861b",
+          "title": "Monk’s Blues",
+          "date": "1969"
+        },
+        {
+          "mbid": "20052b09-e445-3bca-b8b5-110c0efd559f",
+          "title": "Thelonious Monk with John Coltrane",
+          "date": "1961"
+        },
+        {
+          "mbid": "26fbe319-0825-3818-9177-d93b9d99c775",
+          "title": "Thelonious Alone in San Francisco",
+          "date": "1959"
+        },
+        {
+          "mbid": "2fa4f0a6-c919-3de6-8836-0de992957ecc",
+          "title": "Straight, No Chaser",
+          "date": "1967"
+        },
+        {
+          "mbid": "4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c",
+          "title": "Genius of Modern Music, Volume 1",
+          "date": "1951"
+        },
+        {
+          "mbid": "56f7e460-a78d-39a6-ba91-79632fa2020c",
+          "title": "The Unique Thelonious Monk",
+          "date": "1956"
+        },
+        {
+          "mbid": "5b83a45b-3bcd-35e2-a462-fc98260df180",
+          "title": "Underground",
+          "date": "1968"
+        },
+        {
+          "mbid": "5fbe740a-c497-3907-bcba-dd72415848fd",
+          "title": "Thelonious Monk Plays Duke Ellington",
+          "date": "1956-02"
+        },
+        {
+          "mbid": "63c2659c-cd61-43ed-9f09-49ee8065108e",
+          "title": "Blue Sphere",
+          "date": "1980"
+        },
+        {
+          "mbid": "67d95db5-252b-38ea-9e98-4ad865aa9e12",
+          "title": "Monk",
+          "date": "1956"
+        },
+        {
+          "mbid": "764d0d9e-68b1-39fe-b1d1-eda104926777",
+          "title": "Brilliant Corners",
+          "date": "1957"
+        },
+        {
+          "mbid": "79340f70-27fb-336b-8508-bc2537d0a74d",
+          "title": "It’s Monk’s Time",
+          "date": "1964"
+        },
+        {
+          "mbid": "7dfc2379-6873-34d8-9be7-04e1ac64c2cf",
+          "title": "Criss-Cross",
+          "date": "1963"
+        },
+        {
+          "mbid": "8131cfe4-a4d7-36b6-9089-e3014dab4c3e",
+          "title": "Piano Solo",
+          "date": "1954"
+        },
+        {
+          "mbid": "976852e1-f01c-44dc-b39c-0d05c4a97441",
+          "title": "Round Midnight",
+          "date": "2016-02"
+        },
+        {
+          "mbid": "b280ea34-986b-36da-a84a-54faab5ce33d",
+          "title": "In Orbit",
+          "date": "1958"
+        },
+        {
+          "mbid": "b2d27c98-61b5-4a4f-8efb-90f6850ddd12",
+          "title": "The London Collection",
+          "date": "1988"
+        },
+        {
+          "mbid": "b32f881e-d62a-460e-9b28-87770b4e48d5",
+          "title": "The Great Dizzy Gillespie",
+          "date": "1965"
+        },
+        {
+          "mbid": "b7c8c951-8b66-361a-9156-ba9805bedbd5",
+          "title": "Genius of Modern Music, Volume 2",
+          "date": "1952"
+        },
+        {
+          "mbid": "be3db52f-cd5d-3a82-b139-ea99e6a062a9",
+          "title": "Art Blakey’s Jazz Messengers With Thelonious Monk",
+          "date": "1958-06"
+        },
+        {
+          "mbid": "c7737b4b-dd3b-4cb2-868d-d3eddd43db4d",
+          "title": "Thelonious Monk Plays",
+          "date": "1954"
+        },
+        {
+          "mbid": "c7f301c7-9e6d-39fe-a256-df5a51f123c5",
+          "title": "Thelonious Monk Trio",
+          "date": "1953"
+        },
+        {
+          "mbid": "dd6698ba-9cb7-436f-a1da-8b86707283ae",
+          "title": "The Man I Love",
+          "date": "1973"
+        },
+        {
+          "mbid": "ec90a51b-05c4-3ba4-a572-8a85a417e140",
+          "title": "More Genius of Thelonious Monk",
+          "date": "1985"
+        },
+        {
+          "mbid": "ef34f7b9-1003-3047-9933-457117c2fab4",
+          "title": "Monk.",
+          "date": "1964"
+        },
+        {
+          "mbid": "ef931e7d-2350-469a-aa74-3bddfeee6cb4",
+          "title": "Something in Blue",
+          "date": "1972"
+        },
+        {
+          "mbid": "fbde6943-13f7-4273-a583-de46807760eb",
+          "title": "Solo Monk",
+          "date": "1965"
+        }
+      ],
+      "studioAlbumCountCandidate": 29,
+      "debutYearCandidate": 1951,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8e8c7417-c905-46b1-b42a-5260b4274ed4"
+      ],
+      "retrievedAt": "2026-12-11T23:26:08.533Z"
+    },
+    "jamle-themcrookedvultures": {
+      "status": "discography-review",
+      "mbid": "4bc09c51-5d42-4c93-9ba6-8cc21a0edb8d",
+      "aliases": [
+        "TCV"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "hard rock",
+        "rock",
+        "stoner rock"
+      ],
+      "albums": [
+        {
+          "mbid": "c433d46d-e1d1-4053-922c-f542c43b6e67",
+          "title": "Them Crooked Vultures",
+          "date": "2009-11-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 1,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4bc09c51-5d42-4c93-9ba6-8cc21a0edb8d"
+      ],
+      "retrievedAt": "2026-12-11T23:26:24.659Z"
+    },
+    "jamle-thirdeyeblind": {
+      "status": "discography-review",
+      "mbid": "92a42e82-b36f-4308-82c1-68bad2e03c89",
+      "aliases": [
+        "3eb",
+        "3rd Eye Blind",
+        "Third Eye Blind -"
+      ],
+      "countryCode": "US",
+      "originArea": "San Francisco",
+      "genreCandidates": [
+        "alternative rock",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "post-grunge",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2ccf437c-9b4e-35f5-98d6-812b08c8ac43",
+          "title": "Third Eye Blind",
+          "date": "1997-04-08"
+        },
+        {
+          "mbid": "2e56f44a-7f49-34d6-86bd-dec184160004",
+          "title": "Out of the Vein",
+          "date": "2003-05-13"
+        },
+        {
+          "mbid": "437775da-0a70-4127-95fc-5d779b48f114",
+          "title": "Dopamine",
+          "date": "2015-06-16"
+        },
+        {
+          "mbid": "5a0756a0-b9b7-3d61-8fae-4d3c6df2f244",
+          "title": "Blue",
+          "date": "1999-11-23"
+        },
+        {
+          "mbid": "61027558-6136-4427-bbb8-9d83ccaae2f3",
+          "title": "Our Bande Apart",
+          "date": "2021-09-24"
+        },
+        {
+          "mbid": "d653471d-2c7b-4cab-8548-4e25b390fc9b",
+          "title": "Screamer",
+          "date": "2019-10-10"
+        },
+        {
+          "mbid": "d82d0b79-9bd0-4630-b318-568d84a1082a",
+          "title": "Unplugged",
+          "date": "2022-06-24"
+        },
+        {
+          "mbid": "e201010f-578a-4e4f-893d-a730e7ab9fba",
+          "title": "Ursa Major",
+          "date": "2009-08-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/92a42e82-b36f-4308-82c1-68bad2e03c89"
+      ],
+      "retrievedAt": "2026-12-11T23:27:26.803Z"
+    },
+    "jamle-thomasrhett": {
+      "status": "discography-review",
+      "mbid": "bca8bfc0-9d5b-449b-b713-914596f88d56",
+      "aliases": [
+        "Thomas Rhett Akins, Jr."
+      ],
+      "countryCode": "US",
+      "originArea": "Valdosta",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop"
+      ],
+      "albums": [
+        {
+          "mbid": "1500a027-5654-4a3a-9daa-29ea76328807",
+          "title": "About a Woman",
+          "date": "2024-08-23"
+        },
+        {
+          "mbid": "247641c1-fee2-4342-816e-037d61845f72",
+          "title": "Center Point Road",
+          "date": "2019-05-31"
+        },
+        {
+          "mbid": "2c708b27-1407-4457-a9f8-2ed04c0d85ac",
+          "title": "Tangled Up",
+          "date": "2015-09-25"
+        },
+        {
+          "mbid": "3fb5c7f5-967e-4db5-b13c-33ddb703bcc8",
+          "title": "Where We Started",
+          "date": "2022-03-31"
+        },
+        {
+          "mbid": "b4f1a264-e8c5-4c2a-92bb-1a0f647b6e9d",
+          "title": "It Goes Like This",
+          "date": "2013-10-29"
+        },
+        {
+          "mbid": "ba106bd7-762d-4ef5-b9df-3babbff9949f",
+          "title": "Country Again: Side A",
+          "date": "2021-04-30"
+        },
+        {
+          "mbid": "bca913da-a360-4e22-b771-a24f78143fbf",
+          "title": "Life Changes",
+          "date": "2017-09-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bca8bfc0-9d5b-449b-b713-914596f88d56"
+      ],
+      "retrievedAt": "2026-12-11T23:27:30.456Z"
+    },
+    "jamle-timmcgraw": {
+      "status": "discography-review",
+      "mbid": "7e5cfc9a-e9e1-46f1-b81a-861b12049488",
+      "aliases": [
+        "Tim Mc Graw",
+        "Time Mcgraw",
+        "tim mcgraw"
+      ],
+      "countryCode": "US",
+      "originArea": "Delhi",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "pop",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "0bf025fc-9726-4eeb-8776-228b334e6f50",
+          "title": "Sundown Heaven Town",
+          "date": "2014-09-16"
+        },
+        {
+          "mbid": "1c77bf1e-961a-32a2-b72f-28da7bc72207",
+          "title": "All I Want",
+          "date": "1995-09-19"
+        },
+        {
+          "mbid": "1c84fa17-b8e7-38f1-9939-d041c902c85a",
+          "title": "Set This Circus Down",
+          "date": "2001-04-24"
+        },
+        {
+          "mbid": "4958cf50-ad3b-37f6-b1dd-7e396de63816",
+          "title": "Everywhere",
+          "date": "1997-06-03"
+        },
+        {
+          "mbid": "4eefa03a-74a3-31ef-b0cc-30fe9269f553",
+          "title": "Tim McGraw and The Dancehall Doctors",
+          "date": "2002-11-26"
+        },
+        {
+          "mbid": "6ebdd8d5-3f2b-344c-bc28-817e1f535782",
+          "title": "Tim McGraw",
+          "date": "1993-04-20"
+        },
+        {
+          "mbid": "6f9fb612-f9ce-4855-a37d-9b979435b64a",
+          "title": "The Rest of Our Life",
+          "date": "2017-11-17"
+        },
+        {
+          "mbid": "76727aad-9cff-333c-a3d7-4b12fce55f99",
+          "title": "A Place in the Sun",
+          "date": "1999-05-04"
+        },
+        {
+          "mbid": "7cf57bad-150a-4fe7-bcf5-031f5cd7c47d",
+          "title": "Emotional Traffic",
+          "date": "2012-01-24"
+        },
+        {
+          "mbid": "7d7f31b4-d70a-4e9e-ab1e-5f67cbbdff08",
+          "title": "Two Lanes of Freedom",
+          "date": "2013-02-05"
+        },
+        {
+          "mbid": "801d1d7a-4b12-4c08-abc2-5d756239122c",
+          "title": "Damn Country Music",
+          "date": "2015-11-06"
+        },
+        {
+          "mbid": "828caaa7-c80c-4f05-8469-1452a44c17be",
+          "title": "Standing Room Only",
+          "date": "2023-08-24"
+        },
+        {
+          "mbid": "9e1f86cd-66da-354f-9386-b997711f7c9e",
+          "title": "Let It Go",
+          "date": "2007-03-27"
+        },
+        {
+          "mbid": "ad683df3-9161-329a-80c1-40f826234e98",
+          "title": "Live Like You Were Dying",
+          "date": "2004-08-24"
+        },
+        {
+          "mbid": "b140259b-6e23-4aeb-8317-0fcbc8a20409",
+          "title": "Here on Earth",
+          "date": "2020-08-21"
+        },
+        {
+          "mbid": "e03cb79c-7c5f-48f2-8940-c3e8f06f23ee",
+          "title": "Southern Voice",
+          "date": "2009-10-20"
+        },
+        {
+          "mbid": "f8aa0a02-9259-388d-916a-7d140e73fe2b",
+          "title": "Not a Moment Too Soon",
+          "date": "1994-03-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 17,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7e5cfc9a-e9e1-46f1-b81a-861b12049488"
+      ],
+      "retrievedAt": "2026-12-11T23:29:58.288Z"
+    },
+    "jamle-timbaland": {
+      "status": "discography-review",
+      "mbid": "daa09819-5da5-4c7a-8bef-eb372bb27ff1",
+      "aliases": [
+        "T. Mosley",
+        "Tim Mosley",
+        "Timberland",
+        "Timothy Mosley",
+        "Timothy Z. Mosley",
+        "Timothy Zachery Mosley"
+      ],
+      "countryCode": "US",
+      "originArea": "Norfolk",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "electropop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "08725be1-06f3-3015-a9f9-f4403e3eae7b",
+          "title": "Indecent Proposal",
+          "date": "2001-11-19"
+        },
+        {
+          "mbid": "2510a0fd-39a0-4edc-8223-8bc48b638ad3",
+          "title": "TIMBO PROGRESSION",
+          "date": "2025-03-28"
+        },
+        {
+          "mbid": "54b13731-592c-340e-b7dc-339691ba54ab",
+          "title": "Shock Value",
+          "date": "2007-03-31"
+        },
+        {
+          "mbid": "7b5bf4e7-525b-4557-ba8e-f974bcb8dba2",
+          "title": "Yellow",
+          "date": "2024-12-05"
+        },
+        {
+          "mbid": "8a4f1172-4e83-489b-94d8-48cbd45b9717",
+          "title": "Shock Value II",
+          "date": "2009-01-01"
+        },
+        {
+          "mbid": "d0bf3470-43da-4b6f-9704-dbd0510da787",
+          "title": "SEVEN TRUMPETS",
+          "date": "2026-10-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/daa09819-5da5-4c7a-8bef-eb372bb27ff1"
+      ],
+      "retrievedAt": "2026-12-11T23:30:08.214Z"
+    },
+    "jamle-tinaturner": {
+      "status": "discography-review",
+      "mbid": "9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
+      "aliases": [
+        "Anna Mae Bullock",
+        "Little Ann",
+        "T.Turner",
+        "Tina Tor",
+        "Tina Tuner",
+        "Tina Turner",
+        "TinaTurner",
+        "Tine Turner",
+        "Turner, Tina",
+        "ティナ・ターナー"
+      ],
+      "countryCode": "CH",
+      "originArea": "Nutbush",
+      "genreCandidates": [
+        "pop",
+        "pop rock",
+        "pop soul",
+        "rock",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "41e037c2-6c8d-4c15-ac74-87c6cb72a1f8",
+          "title": "Children Beyond: Understanding Through Singing",
+          "date": "2011"
+        },
+        {
+          "mbid": "5316a137-86d2-3531-b10b-aa23473c7056",
+          "title": "Acid Queen",
+          "date": "1975"
+        },
+        {
+          "mbid": "614c1a23-3f2f-3a07-afd9-8e898a504f42",
+          "title": "Wildest Dreams",
+          "date": "1996-04-22"
+        },
+        {
+          "mbid": "6ef79cde-6fca-3ac7-a5e6-d78d795fd036",
+          "title": "Foreign Affair",
+          "date": "1989-09-12"
+        },
+        {
+          "mbid": "74737c0f-911d-4eec-a7bd-f02787002a00",
+          "title": "Tina Turns the Country On!",
+          "date": "1974"
+        },
+        {
+          "mbid": "96977ac9-efcc-42d8-926c-97749f14dbd7",
+          "title": "The Edge",
+          "date": "1980"
+        },
+        {
+          "mbid": "976b1f1b-2273-3f42-8921-699fa7284ca7",
+          "title": "Love Explosion",
+          "date": "1979"
+        },
+        {
+          "mbid": "b51946fa-14cb-3ec6-add5-5ec67f5525e5",
+          "title": "Twenty Four Seven",
+          "date": "1999-10-28"
+        },
+        {
+          "mbid": "b7cda27a-6174-3b99-aaf9-d2420a62319c",
+          "title": "Break Every Rule",
+          "date": "1986-09-24"
+        },
+        {
+          "mbid": "cffc5347-3b75-37cc-9120-0ae98b2748dc",
+          "title": "Private Dancer",
+          "date": "1984-05-29"
+        },
+        {
+          "mbid": "f5cde969-6193-3ed9-8feb-ed817fb43bb9",
+          "title": "Rough",
+          "date": "1978-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9072df14-b61e-42e2-b4f4-6bbb7fdb5586"
+      ],
+      "retrievedAt": "2026-12-11T23:30:18.142Z"
+    },
+    "jamle-tlc": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "99790314-885a-4975-8614-9c5bc890364d",
+          "name": "TLC",
+          "score": 100,
+          "disambiguation": "US pop/R&B trio",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9981566d-6e60-4abd-bace-450ccda1f873",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "s6jr, chiptune composer",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "67a324c3-4c49-48e3-b166-1d7e5376d3ae",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "not sure which one",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "70039d71-7d94-4bff-b2d0-8cb9dfd8e925",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "released Ordkonstnär",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "83baac25-6c12-4374-a99f-8efb69bddf21",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "released 18",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "29adcea0-29b5-4546-829c-506d57c09f3e",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "with Rude Crew",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "a636e9b2-2588-4e29-b581-67f2b9814075",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "Phil Terry, T.G. Conway, Theodore Life",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "52be19a3-241e-4fcc-b3eb-df2a11d7add7",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "released Easy Come",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "a1142a00-2207-465f-8c56-38dd60791cb5",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "released Respect",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "54542f1b-83f9-4cba-9a32-eb52b3bcd68e",
+          "name": "TLC",
+          "score": 74,
+          "disambiguation": "Antonio Brutus",
+          "country": null,
+          "type": null
+        }
+      ]
     }
   }
 }
