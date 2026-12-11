@@ -24017,6 +24017,2542 @@
         "https://musicbrainz.org/artist/b896aa8c-2761-40ce-b485-0e1fffd26167"
       ],
       "retrievedAt": "2026-12-11T20:36:45.676Z"
+    },
+    "jamle-direstraits": {
+      "status": "discography-review",
+      "mbid": "614e3804-7d34-41ba-857f-811bad7c2b7a",
+      "aliases": [
+        "Dire Straights",
+        "Dire Straits (TH)",
+        "ダイアー・ストレイツ",
+        "다이어 스트레이츠"
+      ],
+      "countryCode": "GB",
+      "originArea": "Deptford",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "classic rock",
+        "pop rock",
+        "progressive rock",
+        "pub rock",
+        "rock",
+        "rock and roll",
+        "roots rock",
+        "soft rock",
+        "sophisti-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0c9bc273-a9e9-3290-b423-c61b9f8d20bc",
+          "title": "Dire Straits",
+          "date": "1978-06-02"
+        },
+        {
+          "mbid": "5b0a15ce-8aa9-323b-8fb6-02b657756ba9",
+          "title": "Making Movies",
+          "date": "1980-10-17"
+        },
+        {
+          "mbid": "7e1ada24-6fb0-3b23-a671-9cdaf865c515",
+          "title": "Communiqué",
+          "date": "1979-04"
+        },
+        {
+          "mbid": "935dde7e-8390-39fa-8e0d-1350db96bc3f",
+          "title": "Love Over Gold",
+          "date": "1982-09-20"
+        },
+        {
+          "mbid": "b02f651e-32a1-30ae-bc23-070b59170278",
+          "title": "Brothers in Arms",
+          "date": "1985-05-15"
+        },
+        {
+          "mbid": "b286b831-931e-3680-97f1-aa18541f5cc2",
+          "title": "On Every Street",
+          "date": "1991-09-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1978,
+      "latestYearCandidate": 1991,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/614e3804-7d34-41ba-857f-811bad7c2b7a"
+      ],
+      "retrievedAt": "2026-12-11T20:36:54.204Z"
+    },
+    "jamle-dirtyhoney": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "de7ecc1f-487c-4ef9-8a0c-c18146c309c4",
+          "name": "Dirty Honey",
+          "score": 100,
+          "disambiguation": "Los Angeles blues/hard rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9da0a669-6f1f-42b6-b5b0-8fd42db27aa9",
+          "name": "Dirty Honey",
+          "score": 92,
+          "disambiguation": "EP \"Something To Believe In\"",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-eagles": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f46bd570-5768-462e-b84c-c7c993bbf47e",
+          "name": "Eagles",
+          "score": 100,
+          "disambiguation": "US country rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "c7fe8416-6a18-41dd-b636-3827503c34ea",
+          "name": "Eagles",
+          "score": 66,
+          "disambiguation": "reggae artist",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-eaglesofdeathmetal": {
+      "status": "discography-review",
+      "mbid": "de11b037-d880-40e0-8901-0397c768c457",
+      "aliases": [
+        "Eagels of Death Metal",
+        "Eagles Of Deathmetal",
+        "EoDM"
+      ],
+      "countryCode": "US",
+      "originArea": "Palm Desert",
+      "genreCandidates": [
+        "alternative rock",
+        "garage rock",
+        "garage rock revival",
+        "hard rock",
+        "rock",
+        "stoner rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0b03c949-6be2-41c7-bab7-02aee1c139b5",
+          "title": "EODM Presents: Boots Electric Performing the Best Songs We Never Wrote",
+          "date": "2019-06-07"
+        },
+        {
+          "mbid": "16cbc1c7-9817-37c6-8ae6-fa5c54d4b32a",
+          "title": "Heart On",
+          "date": "2008-10-25"
+        },
+        {
+          "mbid": "310df18e-d90f-3642-a034-35f28dbbb972",
+          "title": "Peace Love Death Metal",
+          "date": "2004-03-22"
+        },
+        {
+          "mbid": "6a5fb7f7-35a6-4124-b3db-e88ebbddbae2",
+          "title": "Zipper Down",
+          "date": "2015-10-02"
+        },
+        {
+          "mbid": "d6f0995d-4b37-353f-a847-eff61cbb131b",
+          "title": "Death by Sexy…",
+          "date": "2006-04-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/de11b037-d880-40e0-8901-0397c768c457"
+      ],
+      "retrievedAt": "2026-12-11T20:37:46.616Z"
+    },
+    "jamle-earthwindfire": {
+      "status": "discography-review",
+      "mbid": "535afeda-2538-435d-9dd1-5e10be586774",
+      "aliases": [
+        "Earth , Win and Fire",
+        "Earth Wind & Fire",
+        "Earth Wind and Fire",
+        "Earth, Wind + Fire",
+        "Earth, Wind and Fire",
+        "Earth, Wind, and Fire",
+        "Earth,Wind & Fire",
+        "Earth,Wind,Fire",
+        "Heart, Wind & Fire",
+        "アース・ウィンド＆ファイア",
+        "アース・ウインド&ファイアー"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "big band",
+        "dance",
+        "disco",
+        "funk",
+        "jazz",
+        "pop",
+        "progressive soul",
+        "psychedelic soul",
+        "quiet storm",
+        "r&b",
+        "smooth soul",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "013e40ab-ac8c-33a5-adac-97abfbf8cfbc",
+          "title": "All ’n All",
+          "date": "1977-11-21"
+        },
+        {
+          "mbid": "0a28e7a2-836e-35c9-9a0b-26833dc5eefc",
+          "title": "Raise!",
+          "date": "1981-11"
+        },
+        {
+          "mbid": "0d16d7b8-b8bb-347e-bedb-88f42ad18f6a",
+          "title": "Millennium",
+          "date": "1993-09-14"
+        },
+        {
+          "mbid": "1f2eb6e9-93c0-44d7-865f-8f6a223025ef",
+          "title": "The Promise",
+          "date": "2003-05-20"
+        },
+        {
+          "mbid": "26ac96ef-f07e-3c7e-92f0-03aaa21f087a",
+          "title": "Earth, Wind & Fire",
+          "date": "1971-02"
+        },
+        {
+          "mbid": "3da072f5-fc94-4021-a4ef-6fd2566a5afc",
+          "title": "The Classic Christmas Album",
+          "date": "2015-10-02"
+        },
+        {
+          "mbid": "7a5badae-4179-3c8c-bda0-2f22ca92e341",
+          "title": "Head to the Sky",
+          "date": "1973"
+        },
+        {
+          "mbid": "831cdea4-c742-3c7f-8596-ec8c1763ec11",
+          "title": "Touch the World",
+          "date": "1987"
+        },
+        {
+          "mbid": "852c19ea-2083-35e7-a3a7-6ed67f9d268f",
+          "title": "Faces",
+          "date": "1980"
+        },
+        {
+          "mbid": "85911eaa-d1ae-3b76-b8b3-e8eadc8fe7ed",
+          "title": "Electric Universe",
+          "date": "1983-11"
+        },
+        {
+          "mbid": "85db1372-ca6b-44c2-a5dc-9b195e1c7e90",
+          "title": "Holiday",
+          "date": "2014-10-17"
+        },
+        {
+          "mbid": "866e9d8e-200e-334c-8df6-9b8f8384bb22",
+          "title": "I Am",
+          "date": "1979-07-16"
+        },
+        {
+          "mbid": "9018d41d-1bd7-33f7-a9ab-715c345f6e12",
+          "title": "Open Our Eyes",
+          "date": "1974-02-22"
+        },
+        {
+          "mbid": "95cc5b00-5837-347c-9452-27e9fac85d81",
+          "title": "Powerlight",
+          "date": "1983-02-07"
+        },
+        {
+          "mbid": "9974af29-ff86-422d-b53f-1a407355bb16",
+          "title": "Illumination",
+          "date": "2005-09-19"
+        },
+        {
+          "mbid": "ac93ba03-6d59-358d-bd6a-e34aaee98c52",
+          "title": "The Need of Love",
+          "date": "1971-11"
+        },
+        {
+          "mbid": "af393e0b-ea92-48fd-a1dc-a0b391e62676",
+          "title": "Now, Then & Forever",
+          "date": "2013-09-10"
+        },
+        {
+          "mbid": "dc5fbe50-47bc-3687-b4eb-147d5a3b428e",
+          "title": "Spirit",
+          "date": "1976"
+        },
+        {
+          "mbid": "df0ba0f2-1858-3396-aa8b-c1cf2fdbce93",
+          "title": "Heritage",
+          "date": "1990-01-29"
+        },
+        {
+          "mbid": "e0bd9d95-cfb9-3480-94b8-d847b42e0e4d",
+          "title": "Avatar",
+          "date": "1996-07-24"
+        },
+        {
+          "mbid": "e5550754-9430-30c6-8bc1-cdd771da0216",
+          "title": "In the Name of Love",
+          "date": "1997-07-22"
+        },
+        {
+          "mbid": "fed9dd1c-8f2e-3309-bef3-2955f36884b9",
+          "title": "Last Days and Time",
+          "date": "1972-10-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/535afeda-2538-435d-9dd1-5e10be586774"
+      ],
+      "retrievedAt": "2026-12-11T20:38:07.085Z"
+    },
+    "jamle-eazye": {
+      "status": "discography-review",
+      "mbid": "c3009d7a-51ac-4c9c-888a-04f5c3c4be0c",
+      "aliases": [
+        "E. Wright",
+        "EAZY - E",
+        "Easy E",
+        "Easy-E",
+        "Eazy E",
+        "Eazy-Motherfuckin'-E",
+        "Eazy‐E",
+        "Eric Lynn Wright",
+        "Eric Wright",
+        "Eric “Eazy‐E” Wright",
+        "Mr. Roach Clip"
+      ],
+      "countryCode": "US",
+      "originArea": "Compton",
+      "genreCandidates": [
+        "g-funk",
+        "gangsta rap",
+        "hip hop",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "9c32d266-006d-3301-94b0-da3ca5daf3a9",
+          "title": "Eazy‐Duz‐It",
+          "date": "1988-09-13"
+        },
+        {
+          "mbid": "cd55ab56-fcdf-33e9-9fac-c09204662a41",
+          "title": "Str8 off tha Streetz of Muthaphukkin’ Compton",
+          "date": "1995-11-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 1995,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c3009d7a-51ac-4c9c-888a-04f5c3c4be0c"
+      ],
+      "retrievedAt": "2026-12-11T20:38:17.005Z"
+    },
+    "jamle-edsheeran": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+          "name": "Ed Sheeran",
+          "score": 100,
+          "disambiguation": "UK singer‐songwriter",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "3bca1168-e7c6-4beb-9af9-db9dc674b1fa",
+          "name": "Ed Sheeran",
+          "score": 73,
+          "disambiguation": "another UK singer‐songwriter, “Eddie Sheeran”, not the +/×/÷/- Ed Sheeran",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "c590f877-9bd4-45ac-b0f5-799ac5496d1a",
+          "name": "Ed Sheeran",
+          "score": 72,
+          "disambiguation": "Plunderphonics",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-electriclightorchestra": {
+      "status": "discography-review",
+      "mbid": "0c502791-4ee9-4c5f-9696-0602b721ff3b",
+      "aliases": [
+        "E. L. O.",
+        "E.L.O",
+        "E.L.O.",
+        "ELO",
+        "Electric Light Orchestra ELO",
+        "Jeff Lynne's ELO",
+        "Jeff Lynne's Elo",
+        "The Electric Light Orchestra",
+        "エレクトリック・ライト・オーケストラ"
+      ],
+      "countryCode": "GB",
+      "originArea": "Birmingham",
+      "genreCandidates": [
+        "art rock",
+        "classic rock",
+        "crossover prog",
+        "pop",
+        "pop rock",
+        "progressive",
+        "progressive pop",
+        "progressive rock",
+        "rock",
+        "symphonic prog",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "06c9ea56-a66c-37a1-866e-939100e73998",
+          "title": "The Electric Light Orchestra",
+          "date": "1971-12-03"
+        },
+        {
+          "mbid": "1f558f0f-9a51-44fe-8f20-d42c6490f916",
+          "title": "On the Third Day",
+          "date": "1973-11"
+        },
+        {
+          "mbid": "2afe820d-6783-3eef-8527-eefd61e3a134",
+          "title": "Secret Messages",
+          "date": "1983-06-17"
+        },
+        {
+          "mbid": "46cd9bf8-6105-39c8-a4a6-c9af27ac13bf",
+          "title": "Zoom",
+          "date": "2001-06-06"
+        },
+        {
+          "mbid": "66252478-bb2b-4069-ac4e-81f2a1e7c58b",
+          "title": "Alone in the Universe",
+          "date": "2015-11-13"
+        },
+        {
+          "mbid": "6e99fef5-9f41-491f-a060-e43639186ef7",
+          "title": "From out of Nowhere",
+          "date": "2019-11-01"
+        },
+        {
+          "mbid": "82ef108c-b246-39bc-8f99-65deac6c692b",
+          "title": "Face the Music",
+          "date": "1975-10"
+        },
+        {
+          "mbid": "8c64bcf7-d73f-37c1-8a04-9b2f80a6d30f",
+          "title": "Eldorado: A Symphony by the Electric Light Orchestra",
+          "date": "1974-09"
+        },
+        {
+          "mbid": "9e484c34-e248-374a-a438-d5fd1bffe1b9",
+          "title": "Balance of Power",
+          "date": "1986-02-11"
+        },
+        {
+          "mbid": "a413adb4-919c-3a4d-b004-e8b1b39a38ad",
+          "title": "Electric Light Orchestra II",
+          "date": "1973-03-02"
+        },
+        {
+          "mbid": "a720436f-9c8e-439a-a147-18e83441edab",
+          "title": "Out of the Blue",
+          "date": "1977-10-28"
+        },
+        {
+          "mbid": "dc020487-5f78-3d97-b06e-5f7a3dbb2265",
+          "title": "Time",
+          "date": "1981-07-31"
+        },
+        {
+          "mbid": "e3fb6403-71d2-3815-b85a-4f4edb18a556",
+          "title": "A New World Record",
+          "date": "1976-09-11"
+        },
+        {
+          "mbid": "e4f25e55-94d2-3037-a826-b3610490ea2d",
+          "title": "Discovery",
+          "date": "1979-05-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0c502791-4ee9-4c5f-9696-0602b721ff3b"
+      ],
+      "retrievedAt": "2026-12-11T20:38:29.371Z"
+    },
+    "jamle-ellafitzgerald": {
+      "status": "discography-review",
+      "mbid": "54799c0e-eb45-4eea-996d-c4d71a63c499",
+      "aliases": [
+        "Ella Fitzgerard",
+        "Ella Fiztgerald",
+        "Ella Fiztgerarld",
+        "Ella Jane Fitzgerald",
+        "First Lady of Song",
+        "Fitzgerald",
+        "Lady Ella",
+        "Queen of Jazz",
+        "エラ・フィッツジェラルド",
+        "フィッツジェラルド"
+      ],
+      "countryCode": "US",
+      "originArea": "Newport News",
+      "genreCandidates": [
+        "big band",
+        "blues",
+        "jazz",
+        "pop",
+        "smooth jazz",
+        "swing",
+        "traditional pop",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "03510992-9fd7-30e3-9a17-cf8b20bed0b3",
+          "title": "Ella at Duke’s Place",
+          "date": "1966"
+        },
+        {
+          "mbid": "063f7a7e-56e3-3591-b1b8-a8f2122ccc60",
+          "title": "Ella Fitzgerald’s Christmas",
+          "date": "1967-11"
+        },
+        {
+          "mbid": "0b7f7617-e0d8-46a0-96e6-a6c61a089660",
+          "title": "The George and Ira Gershwin Songbook",
+          "date": "1978"
+        },
+        {
+          "mbid": "0ed5bfb3-dfdb-3e8d-91b8-eea11e9a9e94",
+          "title": "Ella Loves Cole",
+          "date": "1972"
+        },
+        {
+          "mbid": "1286983d-b924-4cfe-859e-6b1b70802b5e",
+          "title": "It Ain't Over...",
+          "date": "2007"
+        },
+        {
+          "mbid": "13379fdf-2974-3dd3-a69e-f50789e2184f",
+          "title": "Ella Fitzgerald Sings the George and Ira Gershwin Song Book",
+          "date": "1959-11-01"
+        },
+        {
+          "mbid": "13c2976d-5c40-305e-959e-d00f70097b06",
+          "title": "Ella Fitzgerald Sings the Irving Berlin Song Book",
+          "date": "1958-07-04"
+        },
+        {
+          "mbid": "14f06581-a479-4f5c-bcf7-6a6ec98f7dad",
+          "title": "Ella and Her Fellas",
+          "date": "1957"
+        },
+        {
+          "mbid": "18f7bb59-93ac-4686-af88-0a45f8f50bd8",
+          "title": "Ella Fitzgerald Sings the Gershwin Song Book, Volume 1",
+          "date": "1959"
+        },
+        {
+          "mbid": "1cc684d8-cede-492b-9828-1a2889996eef",
+          "title": "Souvenir Album",
+          "date": "1949"
+        },
+        {
+          "mbid": "24da479c-8b1d-3903-98f6-e1cd897ebaa6",
+          "title": "Take Love Easy",
+          "date": "1974"
+        },
+        {
+          "mbid": "279f191a-b736-47b4-9e73-8b09ce1d6ed0",
+          "title": "Jazz at the Philharmonic: The Ella Fitzgerald Set",
+          "date": "2016-03-25"
+        },
+        {
+          "mbid": "290b7f73-37b3-3b37-839a-29eb930cb4fe",
+          "title": "One O’Clock Jump",
+          "date": "1999"
+        },
+        {
+          "mbid": "2d4e7eea-f269-3bbf-bf1c-14397b45f4c0",
+          "title": "Misty Blue",
+          "date": "1968"
+        },
+        {
+          "mbid": "2dedc86d-7d2f-4c58-8a0e-f295347378d3",
+          "title": "Ella Sings the Blues",
+          "date": "2023-06-15"
+        },
+        {
+          "mbid": "2e993213-217b-4c74-8949-b2353efbcb92",
+          "title": "All My Life",
+          "date": "2005"
+        },
+        {
+          "mbid": "2efb3860-6c09-36fd-b2e7-22ab7206aa3e",
+          "title": "Hello, Dolly!",
+          "date": "1964-01-01"
+        },
+        {
+          "mbid": "340e9755-e6bf-41f0-8e4a-a82a8b424bff",
+          "title": "Cryin' Mood",
+          "date": null
+        },
+        {
+          "mbid": "3560f23c-4b90-391a-b999-57c7cee25fd1",
+          "title": "Ella Fitzgerald Sings the Jerome Kern Songbook",
+          "date": "1963"
+        },
+        {
+          "mbid": "3750e756-fcaa-38d7-9b43-bbea69fdadaa",
+          "title": "Ella Fitzgerald Sings the Rodgers and Hart Song Book",
+          "date": "1956"
+        },
+        {
+          "mbid": "3b0ce0a7-9716-3b7a-8a0b-21258fa734ab",
+          "title": "Sweet and Hot",
+          "date": "1955"
+        },
+        {
+          "mbid": "3b925458-026d-4fbd-8169-321c9c2ee413",
+          "title": "Sings Cole Porter",
+          "date": "2007-02-12"
+        },
+        {
+          "mbid": "3d03bcc5-1f65-4015-a663-0d22a277dadc",
+          "title": "How High the Moon",
+          "date": "1996"
+        },
+        {
+          "mbid": "3fbfdef7-68ce-4bbf-a604-9ee225d0986c",
+          "title": "This Is Christmas",
+          "date": "2012-11-27"
+        },
+        {
+          "mbid": "40bd6214-daf2-438d-b83a-238a6d259c4c",
+          "title": "Jukebox Ella: The Complete Verve Singles, Volume 2",
+          "date": "2025-11-14"
+        },
+        {
+          "mbid": "430c0b13-8c95-4cd1-adbb-1a33311e0536",
+          "title": "Ella",
+          "date": "1969"
+        },
+        {
+          "mbid": "435a51f8-faa0-3daf-81eb-3c33489e6d3a",
+          "title": "Rhythm Is My Business",
+          "date": "1999-01-26"
+        },
+        {
+          "mbid": "467f1e95-2839-46ab-b124-be1d54b017f5",
+          "title": "Ella Fitzgerald Sings the Gershwin Song Book, Vol. 2",
+          "date": "1959"
+        },
+        {
+          "mbid": "48145947-5fff-3cf0-861b-bbaea31dcaaa",
+          "title": "Dream Dancing: Ella Fitzgerald & Cole Porter",
+          "date": "1978"
+        },
+        {
+          "mbid": "489936d4-889e-3e41-a993-57894a45b826",
+          "title": "30 by Ella",
+          "date": "1968"
+        },
+        {
+          "mbid": "4b1d593f-aedf-354b-aadf-278607a26f10",
+          "title": "All That Jazz",
+          "date": "1989"
+        },
+        {
+          "mbid": "4b7758e9-6820-3f35-ab83-00ecadee2386",
+          "title": "Ella Fitzgerald Sings the Duke Ellington Song Book",
+          "date": "1957"
+        },
+        {
+          "mbid": "506a52f5-4ae9-3609-87ff-ebd38835ea31",
+          "title": "Lullabies of Birdland / Sweet and Hot",
+          "date": "1998"
+        },
+        {
+          "mbid": "558c2b1b-79b3-3f78-b4ae-14cecc2c9036",
+          "title": "Sings Sweet Songs for Swingers",
+          "date": "1959"
+        },
+        {
+          "mbid": "56ff9405-42d4-3718-b3d3-d3cc69883258",
+          "title": "A Classy Pair",
+          "date": "1982"
+        },
+        {
+          "mbid": "5c9fea64-0a35-3074-bfe1-13319f50ddc5",
+          "title": "Lady Time",
+          "date": "1978"
+        },
+        {
+          "mbid": "5d5c2695-01c3-36e9-a824-5d70ea34767b",
+          "title": "Ella Swings Brightly With Nelson",
+          "date": "1993-07-20"
+        },
+        {
+          "mbid": "67006347-32cf-4449-b6b4-e14d7bb3a376",
+          "title": "Let No Man Write My Epitaph",
+          "date": "1960"
+        },
+        {
+          "mbid": "69a8029e-37b7-4096-9f97-0ac4adec9e61",
+          "title": "Ella Fitzgerald Sings the Duke Ellington Song Book, Volume 2",
+          "date": "1957"
+        },
+        {
+          "mbid": "6a8ec885-544e-3b31-859a-a73289a01421",
+          "title": "Ella and Louis",
+          "date": "1956"
+        },
+        {
+          "mbid": "7108712f-b350-310b-9419-232dceaaba00",
+          "title": "Ella and Louis Again",
+          "date": "1957-10-11"
+        },
+        {
+          "mbid": "7bc3ef85-1337-4f14-a557-666a6059f76c",
+          "title": "I Want to Be Happy",
+          "date": "2002"
+        },
+        {
+          "mbid": "7f328fe8-6bad-4f6a-8936-d1e8104d098e",
+          "title": "I Love Paris",
+          "date": "1993"
+        },
+        {
+          "mbid": "7fdfdc43-7793-3df3-8665-45d5e083f213",
+          "title": "Ella Wishes You a Swinging Christmas",
+          "date": "1960-11-01"
+        },
+        {
+          "mbid": "81068632-90c1-4fe1-92dc-41964f0c26c8",
+          "title": "Jazz Portraits Ella Fitzgerald",
+          "date": "1993"
+        },
+        {
+          "mbid": "82d728f2-c4e4-374e-9ed0-77858ecaa370",
+          "title": "Brighten the Corner",
+          "date": "1967"
+        },
+        {
+          "mbid": "845afd12-a118-352c-b214-fda1a89c34cc",
+          "title": "Ella Fitzgerald Sings the Harold Arlen Song Book",
+          "date": "1961"
+        },
+        {
+          "mbid": "866adf73-13a0-304c-ad89-b608e440672c",
+          "title": "Fitzgerald and Pass… Again",
+          "date": "1976"
+        },
+        {
+          "mbid": "8a60ee63-8f86-3510-b406-96807fcfa6ac",
+          "title": "Ella Fitzgerald Sings the Johnny Mercer Song Book",
+          "date": "1965"
+        },
+        {
+          "mbid": "8e698496-47b3-332f-9e7b-712314d0ea20",
+          "title": "Ella and Oscar",
+          "date": "1976"
+        },
+        {
+          "mbid": "8f7d250b-6d7b-3cf2-92f3-72a7c74b166b",
+          "title": "Nice Work If You Can Get It",
+          "date": "1983-05-23"
+        },
+        {
+          "mbid": "91a762f4-81a7-3999-a0d6-cec864a6f00c",
+          "title": "These Are the Blues",
+          "date": "1963"
+        },
+        {
+          "mbid": "94f040ea-1535-4355-9316-cb6069f57db6",
+          "title": "Sings Christmas",
+          "date": "1997"
+        },
+        {
+          "mbid": "957ecf93-f184-3378-959b-c19cc8f947ec",
+          "title": "Clap Hands, Here Comes Charlie!",
+          "date": "1961-11"
+        },
+        {
+          "mbid": "95a6a9de-094e-3234-bca2-b7a6918b1d95",
+          "title": "Porgy & Bess",
+          "date": "1957-08"
+        },
+        {
+          "mbid": "95d5c540-330e-37a9-b042-3c8dd73cc4e0",
+          "title": "Whisper Not",
+          "date": "1966"
+        },
+        {
+          "mbid": "980a14d7-38bc-35b1-b18f-01c757e671af",
+          "title": "The Best Is Yet to Come",
+          "date": "1982"
+        },
+        {
+          "mbid": "9e2aa3d8-731e-4c2e-a00b-4d60e20316af",
+          "title": "Live in Cologne, 1974 (live)",
+          "date": "2016-06-17"
+        },
+        {
+          "mbid": "a8e646ef-6139-31c9-92c8-2c8aa15e8a36",
+          "title": "“Fine and Mellow”: Ella Fitzgerald Jams",
+          "date": "1978"
+        },
+        {
+          "mbid": "aa8fecf2-db3e-4d96-a52c-b2e42b7dfce7",
+          "title": "The Christmas Songs",
+          "date": "2024-11-09"
+        },
+        {
+          "mbid": "b016b13a-33b5-3885-993e-418f978d68af",
+          "title": "Hello Love",
+          "date": "1960"
+        },
+        {
+          "mbid": "b8a1486e-89bb-33cf-8766-86e033e7bded",
+          "title": "Get Happy!",
+          "date": "1959"
+        },
+        {
+          "mbid": "bdfc8417-0478-3060-a31e-d22744364ec1",
+          "title": "Ella and Basie!",
+          "date": "1963-09"
+        },
+        {
+          "mbid": "c54d9e7b-3fa8-49b7-b214-f87c38a9f8fc",
+          "title": "Miss Ella’s Playhouse",
+          "date": "2008-08-19"
+        },
+        {
+          "mbid": "c63316e6-dcbb-460b-a103-f4a8f63c510f",
+          "title": "Ella Sings Gershwin",
+          "date": "1950"
+        },
+        {
+          "mbid": "c6bec4db-1515-43de-b33d-215ee60dc1b5",
+          "title": "The Secret of Christmas",
+          "date": "2022"
+        },
+        {
+          "mbid": "cdd584cb-f2ad-4e2c-bbaa-ebd6fef96d35",
+          "title": "Lullabies of Birdland",
+          "date": "1955"
+        },
+        {
+          "mbid": "d8fae106-b387-4eaa-8ade-355393e2f8d5",
+          "title": "Ella Abraça Jobim: Ella Fitzgerald Sings the Antonio Carlos Jobim Song Book",
+          "date": "1981"
+        },
+        {
+          "mbid": "dc347819-c7d0-42c2-a8a0-80a40849b281",
+          "title": "The First Lady of Song",
+          "date": "1958"
+        },
+        {
+          "mbid": "dc7c41ae-9639-3443-bca3-b170a5603599",
+          "title": "Speak Love",
+          "date": "1983"
+        },
+        {
+          "mbid": "dcc0d723-e27f-36e8-8438-dbbde7eb9a67",
+          "title": "Ella Fitzgerald Sings the Cole Porter Song Book",
+          "date": "1956-09"
+        },
+        {
+          "mbid": "ddd113ef-9bb4-4f09-a8fe-6d5d11f2784b",
+          "title": "Things Ain’t What They Used to Be (and You Better Believe It)",
+          "date": "1971"
+        },
+        {
+          "mbid": "e2c97deb-aad4-4728-a505-fbf8c26d3bac",
+          "title": "Ella Swings Brightly With Nelson",
+          "date": "1962"
+        },
+        {
+          "mbid": "e526ce20-1ba5-3b60-a405-358bbb845dea",
+          "title": "Like Someone in Love",
+          "date": "1957-12"
+        },
+        {
+          "mbid": "ea3517c8-9c47-3275-8e7b-1b6782108641",
+          "title": "“Easy Living”",
+          "date": "1986"
+        },
+        {
+          "mbid": "ee010160-b42d-3443-a815-4fc0ceb837ff",
+          "title": "Ella Swings Lightly",
+          "date": "1959"
+        },
+        {
+          "mbid": "ee8b0c17-2a1b-4648-8aee-9bee862e0b7e",
+          "title": "That Old Black Magic",
+          "date": "1998"
+        },
+        {
+          "mbid": "efd17113-15ff-3b5c-8fe1-128eaac242b0",
+          "title": "Ella Swings Gently With Nelson",
+          "date": "1962"
+        },
+        {
+          "mbid": "f7e65e2b-020e-4ba4-a7bf-d5fa485f2581",
+          "title": "Ella-Songs in a Mellow Mood",
+          "date": "1954"
+        },
+        {
+          "mbid": "fc5e58a0-c8b2-360a-95b7-a5712bab3660",
+          "title": "Ella Sings Broadway",
+          "date": "1963"
+        },
+        {
+          "mbid": "fe0ea1ca-4b6d-453e-a9d3-5dc9f41ccd5f",
+          "title": "Ella Fitzgerald Christmas",
+          "date": null
+        },
+        {
+          "mbid": "9a522881-a121-4c38-8db0-85272b24068c",
+          "title": "Ella Fitzgerald the Legend",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 82,
+      "debutYearCandidate": 1949,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/54799c0e-eb45-4eea-996d-c4d71a63c499"
+      ],
+      "retrievedAt": "2026-12-11T20:38:46.263Z"
+    },
+    "jamle-eltonjohn": {
+      "status": "discography-review",
+      "mbid": "b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+      "aliases": [
+        "Ann Orson",
+        "E. John",
+        "Elthon John",
+        "Elton Hercules John",
+        "Elton Jphn",
+        "Eltonas Džonas",
+        "John Elton",
+        "John, Elton",
+        "Reg Dwight",
+        "Reginald Dwight",
+        "Reginald Kenneth Dwight",
+        "Seras Eltonas Džonas",
+        "Sir Elton Hercules John",
+        "Sir Elton John",
+        "エルトン・ジョン"
+      ],
+      "countryCode": "GB",
+      "originArea": "Pinner",
+      "genreCandidates": [
+        "classic rock",
+        "country",
+        "dance",
+        "disco",
+        "electronica",
+        "folk rock",
+        "glam rock",
+        "hip hop",
+        "house",
+        "piano rock",
+        "pop",
+        "pop rock",
+        "progressive rock",
+        "psychedelic rock",
+        "r&b",
+        "rock",
+        "rock and roll",
+        "singer-songwriter",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0293c693-a065-395b-b9be-06a7f69b3e57",
+          "title": "Don’t Shoot Me I’m Only the Piano Player",
+          "date": "1973-01-26"
+        },
+        {
+          "mbid": "06e023f6-8b88-3554-9ce6-e2b8f1e69925",
+          "title": "Too Low for Zero",
+          "date": "1983-05-23"
+        },
+        {
+          "mbid": "09064761-d34e-335b-a3da-eb4063042dc6",
+          "title": "A Single Man",
+          "date": "1978-10-10"
+        },
+        {
+          "mbid": "13cf84d6-f548-38b6-9422-452fa5a1f7c7",
+          "title": "The Captain & The Kid",
+          "date": "2006-09-15"
+        },
+        {
+          "mbid": "1bb53c4a-56a5-305a-ab71-0cc1dc535844",
+          "title": "Peachtree Road",
+          "date": "2004-11-08"
+        },
+        {
+          "mbid": "2071430f-44d2-3ed2-a172-dd38d590ccc4",
+          "title": "Blue Moves",
+          "date": "1976-10-22"
+        },
+        {
+          "mbid": "20df37ba-ed63-3fd2-aea9-4a5c67f44d88",
+          "title": "Reg Strikes Back",
+          "date": "1988-06-01"
+        },
+        {
+          "mbid": "31edc094-37e7-3b02-b79b-f8442cc3fbdb",
+          "title": "Captain Fantastic and the Brown Dirt Cowboy",
+          "date": "1975-05-19"
+        },
+        {
+          "mbid": "3336dd5d-563d-38b0-af6f-3e1cedd471bb",
+          "title": "The Fox",
+          "date": "1981"
+        },
+        {
+          "mbid": "364607c7-ae6f-3ec8-bb1a-fcee332497a7",
+          "title": "The One",
+          "date": "1992-02-22"
+        },
+        {
+          "mbid": "375ad2c5-4fe6-3ede-a899-b7c4d259eea1",
+          "title": "Rock of the Westies",
+          "date": "1975-10-04"
+        },
+        {
+          "mbid": "40bf8997-7983-427a-9379-06d02b7029aa",
+          "title": "Who Believes in Angels?",
+          "date": "2025-04-04"
+        },
+        {
+          "mbid": "4fed2c09-60cd-36ca-9db1-c9c016bb1f0b",
+          "title": "Tumbleweed Connection",
+          "date": "1970-10-30"
+        },
+        {
+          "mbid": "5276a1aa-cd46-3bc2-bcf7-4f1f8a21b771",
+          "title": "Breaking Hearts",
+          "date": "1984-07-09"
+        },
+        {
+          "mbid": "527eeafc-adbc-3c85-a048-0711acb4a932",
+          "title": "Elton John",
+          "date": "1970-07-22"
+        },
+        {
+          "mbid": "5a9e28b6-1a83-3581-82eb-eeedf5673b7f",
+          "title": "Caribou",
+          "date": "1974-06-24"
+        },
+        {
+          "mbid": "6167d059-f8d4-40dd-a9e6-1643524c3c20",
+          "title": "The Union",
+          "date": "2010-10-11"
+        },
+        {
+          "mbid": "67be09d7-0701-34fc-812e-ef6c93864285",
+          "title": "Sleeping With the Past",
+          "date": "1989-08-07"
+        },
+        {
+          "mbid": "73924e33-3fe3-3dd4-94cf-b97529f6e9af",
+          "title": "Empty Sky",
+          "date": "1969-06-03"
+        },
+        {
+          "mbid": "778c3991-2237-32a6-b8de-62f6562c64bb",
+          "title": "Duets",
+          "date": "1993-11"
+        },
+        {
+          "mbid": "78b65cee-4a6d-49c8-a98e-9159bf147cd1",
+          "title": "The Lockdown Sessions",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "78c4c7ef-c5b7-3089-ba1e-452d5d483a74",
+          "title": "Leather Jackets",
+          "date": "1986"
+        },
+        {
+          "mbid": "7d98ad0b-cba1-413d-aeea-a5799940900f",
+          "title": "Wonderful Crazy Night",
+          "date": "2016-02-05"
+        },
+        {
+          "mbid": "80df0f1b-4ce7-348a-aa1b-0d31ebff111a",
+          "title": "Goodbye Yellow Brick Road",
+          "date": "1973-10-05"
+        },
+        {
+          "mbid": "86da5ad9-4742-35f1-a28e-7fd67b58ef5b",
+          "title": "21 at 33",
+          "date": "1980-05-13"
+        },
+        {
+          "mbid": "8de350f3-021e-4f11-bf1b-d37bf205a795",
+          "title": "The Diving Board",
+          "date": "2013-09-13"
+        },
+        {
+          "mbid": "9c371adb-37de-308c-88ea-8e52248ab1a1",
+          "title": "Madman Across the Water",
+          "date": "1971-11-05"
+        },
+        {
+          "mbid": "a4ffedd3-0c03-3477-8fbf-6ffc352721b6",
+          "title": "Jump Up!",
+          "date": "1982-04-09"
+        },
+        {
+          "mbid": "c3faec37-3bc7-3bba-9e1f-143728881d3d",
+          "title": "Ice on Fire",
+          "date": "1985-11-04"
+        },
+        {
+          "mbid": "c6cb2ba4-bcaf-39de-b945-3594f5a9ee82",
+          "title": "The Big Picture",
+          "date": "1997-09-22"
+        },
+        {
+          "mbid": "e17f2d6e-7849-37f9-a6d8-cda4d59cea28",
+          "title": "Honky Château",
+          "date": "1972-05-19"
+        },
+        {
+          "mbid": "e32c3a29-14e1-3b47-a605-d134ea4363c1",
+          "title": "Victim of Love",
+          "date": "1979-10-13"
+        },
+        {
+          "mbid": "e5fa9446-4c0e-3eef-afb5-c2c1f67bb0d1",
+          "title": "Songs From the West Coast",
+          "date": "2001-10-02"
+        },
+        {
+          "mbid": "ebd01e91-117b-30af-b4a5-df18880d125a",
+          "title": "Made in England",
+          "date": "1995-03-06"
+        },
+        {
+          "mbid": "f1a0274b-67fe-437f-84eb-3b410e155a63",
+          "title": "Regimental Sgt. Zippo",
+          "date": "2021-06-02"
+        },
+        {
+          "mbid": "3916d57c-55b5-47c3-af80-b9c5d60bc291",
+          "title": "Elton John's Gold",
+          "date": "1995"
+        },
+        {
+          "mbid": "4777f27c-7ad8-4606-833a-de0ed0a842c1",
+          "title": "Elton John 1998 World Tour",
+          "date": "1998"
+        },
+        {
+          "mbid": "79e89557-d43b-4c71-9dfc-a234f53c0fb0",
+          "title": "Hognuts Blues And Other Obscurities",
+          "date": "1997"
+        },
+        {
+          "mbid": "7e2bec8b-c105-48e2-879a-b17ebff4b95b",
+          "title": "Elton For Gianni",
+          "date": "1996"
+        },
+        {
+          "mbid": "99109ef6-4a55-4104-8ca6-9a8da38e4438",
+          "title": "Piano Demos 1968-1970",
+          "date": null
+        },
+        {
+          "mbid": "c2f229dc-a516-4eb5-ab5d-fd66f43288fe",
+          "title": "The Early Years - BBC Studios, London, 1970",
+          "date": "2008"
+        },
+        {
+          "mbid": "f56a4a9e-8333-445c-a8b9-d3aa020fac93",
+          "title": "Elton John & Tim Rice’s Aida: The Demos",
+          "date": "1999"
+        }
+      ],
+      "studioAlbumCountCandidate": 42,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b83bc61f-8451-4a5d-8b8e-7e9ed295e822"
+      ],
+      "retrievedAt": "2026-12-11T20:39:50.839Z"
+    },
+    "jamle-elvispresley": {
+      "status": "discography-review",
+      "mbid": "01809552-4f87-45b0-afff-2c6f0730a3be",
+      "aliases": [
+        "Elvis",
+        "Elvis A. Presley",
+        "Elvis Aaron Presley",
+        "Elvis Presley",
+        "Presley Elvis",
+        "Priesley",
+        "The King",
+        "The King of Rock and Roll",
+        "Елвіс Преслі",
+        "Элвис Пресли",
+        "Элвис Пресли",
+        "إلفيس بريسلي",
+        "الویس پرسلی",
+        "エルヴィス・プレスリー",
+        "埃爾維斯·皮禮士利"
+      ],
+      "countryCode": "US",
+      "originArea": "Tupelo",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "blues",
+        "christmas music",
+        "classic rock",
+        "country",
+        "country rock",
+        "gospel",
+        "pop",
+        "pop rock",
+        "progressive country",
+        "r&b",
+        "rock",
+        "rock and roll",
+        "rockabilly",
+        "soul",
+        "traditional country"
+      ],
+      "albums": [
+        {
+          "mbid": "01e9f928-9fe4-3153-9404-e6b2b1e95f34",
+          "title": "Elvis Country: I’m 10,000 Years Old",
+          "date": "1971-01-02"
+        },
+        {
+          "mbid": "07af1498-2709-30f5-80b8-232ce07f605c",
+          "title": "Elvis Sings the Wonderful World of Christmas",
+          "date": "1971-10-20"
+        },
+        {
+          "mbid": "2a753764-89d5-3b72-8dff-8c599f1ea925",
+          "title": "From Elvis in Memphis",
+          "date": "1969-06-17"
+        },
+        {
+          "mbid": "2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc",
+          "title": "Elvis Presley",
+          "date": "1956-03-13"
+        },
+        {
+          "mbid": "40c090b7-cf63-33c2-9493-e15075a72035",
+          "title": "Elvis Now",
+          "date": "1972-02-20"
+        },
+        {
+          "mbid": "4524e346-681e-364d-b975-bad70d71f2d7",
+          "title": "Elvis Is Back!",
+          "date": "1960-04-08"
+        },
+        {
+          "mbid": "5334291d-f8f1-39d7-b293-361c0d473191",
+          "title": "Elvis",
+          "date": "1973-07-16"
+        },
+        {
+          "mbid": "53dc4b12-cf49-31f2-bb27-e93a70b1c617",
+          "title": "Raised on Rock / For Ol’ Times Sake",
+          "date": "1973-11-01"
+        },
+        {
+          "mbid": "626a3486-a3ef-3cf6-bdda-11c55b529509",
+          "title": "Elvis’ Christmas Album",
+          "date": "1957-10-15"
+        },
+        {
+          "mbid": "63b80a2c-bfa9-391b-b199-fbaaafeedfdf",
+          "title": "From Elvis Presley Boulevard, Memphis, Tennessee",
+          "date": "1976-05"
+        },
+        {
+          "mbid": "6590150a-22bf-3904-8b38-1a978f6b03f0",
+          "title": "Elvis for Everyone!",
+          "date": "1965-08-10"
+        },
+        {
+          "mbid": "79dabce4-71c2-34ce-9d5d-83f9442fb325",
+          "title": "Elvis",
+          "date": "1956-10-19"
+        },
+        {
+          "mbid": "84324cfa-4827-30e8-88ef-e432a98de181",
+          "title": "How Great Thou Art",
+          "date": "1967-02"
+        },
+        {
+          "mbid": "86830b54-b672-3bf6-a9ca-27158f50b1be",
+          "title": "Pot Luck",
+          "date": "1962-06-05"
+        },
+        {
+          "mbid": "99d47a96-4666-3d8f-a613-75561cda1b48",
+          "title": "That’s the Way It Is",
+          "date": "1970-11-01"
+        },
+        {
+          "mbid": "9bbbe5c6-a7ac-3899-84d5-2788a9003e8d",
+          "title": "Promised Land",
+          "date": "1975-01-01"
+        },
+        {
+          "mbid": "a61b9898-0d5c-3850-a655-68dcc1462688",
+          "title": "Moody Blue",
+          "date": "1977"
+        },
+        {
+          "mbid": "a984e509-51fe-447c-a66b-28784cdb03dd",
+          "title": "Elvis in the movies",
+          "date": "1978"
+        },
+        {
+          "mbid": "ac2a98ba-6578-3196-8d8e-7f2ca9687338",
+          "title": "He Touched Me",
+          "date": "1972-04-01"
+        },
+        {
+          "mbid": "d2fa78f3-50d9-3d5c-8760-a00074d5d376",
+          "title": "Back in Memphis",
+          "date": "1969-10-14"
+        },
+        {
+          "mbid": "d4edda0a-d70a-34aa-a31b-5bb00f3cdb8b",
+          "title": "Today",
+          "date": "1975-05-07"
+        },
+        {
+          "mbid": "d6090b20-bee8-38e1-bb25-8c4ee0a52204",
+          "title": "Something for Everybody",
+          "date": "1961-06-17"
+        },
+        {
+          "mbid": "d7695480-d8e5-3cbb-beed-7de7021f2d0b",
+          "title": "Good Times",
+          "date": "1974-03-20"
+        },
+        {
+          "mbid": "d76fa095-8801-30b7-85be-65cbad806378",
+          "title": "His Hand in Mine",
+          "date": "1960-11-10"
+        },
+        {
+          "mbid": "db779002-25dc-45f5-b39a-339879b30007",
+          "title": "Love Letters From Elvis",
+          "date": "1971-06"
+        },
+        {
+          "mbid": "16ca63bc-a50e-4274-8369-067cbcdb8631",
+          "title": "Here I Go Again",
+          "date": "2006"
+        },
+        {
+          "mbid": "49e067c1-be87-4d38-9d26-67dd735be971",
+          "title": "A Bright Midnight With Elvis",
+          "date": "2004"
+        },
+        {
+          "mbid": "76f4ec08-be8e-4003-8746-20ec2f8522ee",
+          "title": "Rockin’ With Elvis New Years’ Eve",
+          "date": "1977"
+        },
+        {
+          "mbid": "a2cb12cc-6bce-44a8-bce2-4e581faefc26",
+          "title": "Totally Stung!",
+          "date": "2001"
+        },
+        {
+          "mbid": "a3014cad-0c61-4aef-97b5-cbbcd6f1f44c",
+          "title": "Animal Instinct",
+          "date": "1997"
+        },
+        {
+          "mbid": "cc86fefd-6e70-488f-bb1a-72633becf8e3",
+          "title": "Behind Closed Doors",
+          "date": "1979"
+        },
+        {
+          "mbid": "d6171e24-3018-4249-aca9-5604010a1e00",
+          "title": "Let It Roll",
+          "date": "2006"
+        },
+        {
+          "mbid": "dd26a5f6-958f-487d-8cda-bc6b86091f0e",
+          "title": "The American Way Volume Four (Sound of the City)",
+          "date": "2006"
+        },
+        {
+          "mbid": "f6028076-49d7-46d5-9bb1-18968a1891ac",
+          "title": "Cut Me and I Bleed",
+          "date": "1999"
+        },
+        {
+          "mbid": "169419ec-60e0-4cc3-bc7c-0929444f8fcc",
+          "title": "Greetings From Germany",
+          "date": null
+        },
+        {
+          "mbid": "175d52ad-f030-41d8-96a2-ba03ffe4f737",
+          "title": "Unedited Masters: Stax 1973",
+          "date": "2011"
+        },
+        {
+          "mbid": "2be0c626-b53d-4480-9863-b2062edf02f4",
+          "title": "Unedited Masters: Nashville 1971",
+          "date": "2012"
+        },
+        {
+          "mbid": "2d6149ae-9747-472e-97a3-671dbbed4a84",
+          "title": "Red-Hot In Richmond, Standing Room Only Tapes, Volume 2",
+          "date": "2008"
+        },
+        {
+          "mbid": "8f6e1d7e-5adb-4503-afa8-809a991e3f2e",
+          "title": "Unedited Masters: Nashville 1970",
+          "date": "2011"
+        },
+        {
+          "mbid": "ba27c622-d7f0-3a99-84eb-3addf322f4b3",
+          "title": "American Crown Jewels",
+          "date": null
+        },
+        {
+          "mbid": "bcb18d46-061b-4e2b-a334-fdd3b6194f69",
+          "title": "Unedited Masters: Hollywood to Nashville 1972 – 1980",
+          "date": "2012"
+        },
+        {
+          "mbid": "d0de6326-db02-4b60-8bca-28ea8a377da1",
+          "title": "True Studio Magic",
+          "date": null
+        },
+        {
+          "mbid": "f224efe4-7fc3-42d6-8bd8-881db5cfbd14",
+          "title": "The Collection of Master Pieces",
+          "date": null
+        },
+        {
+          "mbid": "f71a3f2d-e1a7-487c-ba3d-ffa16b7dfbf9",
+          "title": "The Hillbilly Cat Live",
+          "date": "2012-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 44,
+      "debutYearCandidate": 1956,
+      "latestYearCandidate": 2012,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/01809552-4f87-45b0-afff-2c6f0730a3be"
+      ],
+      "retrievedAt": "2026-12-11T20:40:34.855Z"
+    },
+    "jamle-emersonlakepalmer": {
+      "status": "discography-review",
+      "mbid": "ad996aef-cc1c-42ac-af5c-619c370f4b8a",
+      "aliases": [
+        "ELP",
+        "Emerson Lake & Palmer",
+        "Emerson Lake and Palmer",
+        "Emerson, Lake and Palmer",
+        "Emerson, Lake, & Palmer",
+        "Emerson, Lake, and Palmer",
+        "Emmerson, Lake & Palmer"
+      ],
+      "countryCode": "GB",
+      "originArea": "Bournemouth",
+      "genreCandidates": [
+        "aor",
+        "art rock",
+        "classic rock",
+        "folk rock",
+        "pop rock",
+        "progressive rock",
+        "rock",
+        "symphonic prog",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2b3bd117-e157-39d0-bafb-8bcc2ee2f1e9",
+          "title": "Works, Volume 1",
+          "date": "1977-03-17"
+        },
+        {
+          "mbid": "2b57e907-e573-31d8-b24e-853a672d5c47",
+          "title": "Black Moon",
+          "date": "1992-06-27"
+        },
+        {
+          "mbid": "2b92d1fc-81d0-35de-9ad0-56bd6fd7c9ce",
+          "title": "Works, Volume 2",
+          "date": "1977-11-01"
+        },
+        {
+          "mbid": "37350bff-31b4-3cdc-8344-4acd6ce4868e",
+          "title": "In the Hot Seat",
+          "date": "1994-08-03"
+        },
+        {
+          "mbid": "86e88318-dd1e-36e9-bb62-c5d0b8a8b4e5",
+          "title": "Emerson, Lake & Palmer",
+          "date": "1970-11"
+        },
+        {
+          "mbid": "94e2aefb-d3f8-37bd-8412-130b158ab40b",
+          "title": "Brain Salad Surgery",
+          "date": "1973-12"
+        },
+        {
+          "mbid": "990536ff-396d-37ad-9df3-fa7f548abcac",
+          "title": "Trilogy",
+          "date": "1972-07-06"
+        },
+        {
+          "mbid": "ad40bf4c-470c-3e0e-ab8e-87d152bdaa61",
+          "title": "Love Beach",
+          "date": "1978-11-18"
+        },
+        {
+          "mbid": "e940f4e4-1b0a-3d83-9ccd-6ed712a55b3c",
+          "title": "Tarkus",
+          "date": "1971-06-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 1994,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ad996aef-cc1c-42ac-af5c-619c370f4b8a"
+      ],
+      "retrievedAt": "2026-12-11T20:40:44.906Z"
+    },
+    "jamle-eminem": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+          "name": "Eminem",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "9091bc03-ee73-476b-8d29-840b29388762",
+          "name": "Eminem",
+          "score": 67,
+          "disambiguation": "Turkish singer",
+          "country": "TR",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-engelberthumperdinck": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "62c28bc0-f696-4c50-8e54-5f8e9120bdb8",
+          "name": "Engelbert Humperdinck",
+          "score": 100,
+          "disambiguation": "British pop singer",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "30060b66-4ed3-47a5-89d7-cb4f13437441",
+          "name": "Engelbert Humperdinck",
+          "score": 90,
+          "disambiguation": "German composer",
+          "country": "DE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-enriqueiglesias": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "35f866dc-c061-48ba-8157-cf2e0eac4857",
+          "name": "Enrique Iglesias",
+          "score": 100,
+          "disambiguation": "Spanish pop singer",
+          "country": "ES",
+          "type": "Person"
+        },
+        {
+          "mbid": "de02f887-e571-4e9a-8b46-42019cf65889",
+          "name": "Enrique Iglesias",
+          "score": 75,
+          "disambiguation": "violinist",
+          "country": "ES",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-enya": {
+      "status": "discography-review",
+      "mbid": "4967c0a1-b9f3-465e-8440-4598fd9fc33c",
+      "aliases": [
+        "ENYA (GB 1)",
+        "Eithne Patricia Brennan",
+        "Eithne Patricia Ní Bhraonáin",
+        "Eithne Pádraigín Ní Bhraonáin",
+        "Enya",
+        "Enya Patricia Brennan",
+        "NI BHRAONAIN EITH",
+        "エンヤ"
+      ],
+      "countryCode": "IE",
+      "originArea": "Gweedore",
+      "genreCandidates": [
+        "celtic",
+        "celtic new age",
+        "folk",
+        "new age",
+        "progressive folk"
+      ],
+      "albums": [
+        {
+          "mbid": "261ffbde-b719-38b2-96fb-d604bd67247f",
+          "title": "Amarantine",
+          "date": "2005-11-18"
+        },
+        {
+          "mbid": "289a0459-65d8-305a-aa7d-15b6e7ee329c",
+          "title": "And Winter Came…",
+          "date": "2008-11-07"
+        },
+        {
+          "mbid": "678a2bac-4b27-314e-929b-2612938dd1f2",
+          "title": "Shepherd Moons",
+          "date": "1991-11-04"
+        },
+        {
+          "mbid": "a1e948b1-808f-35f8-a799-c5322670aab9",
+          "title": "Enya",
+          "date": "1986"
+        },
+        {
+          "mbid": "a2ab6f5d-c9b4-44ed-86db-4946d15c9b26",
+          "title": "Dark Sky Island",
+          "date": "2015-11-20"
+        },
+        {
+          "mbid": "a2cb6793-9f04-35d9-8cb8-03c6fa7ae240",
+          "title": "Watermark",
+          "date": "1988-09-19"
+        },
+        {
+          "mbid": "ac954fa2-8c31-3667-aa2d-8be1e93c54bc",
+          "title": "A Day Without Rain",
+          "date": "2000-11-11"
+        },
+        {
+          "mbid": "b0254fd5-2a7e-3546-9243-9861bbd5b60e",
+          "title": "The Memory of Trees",
+          "date": "1995-11-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4967c0a1-b9f3-465e-8440-4598fd9fc33c"
+      ],
+      "retrievedAt": "2026-12-11T20:41:16.691Z"
+    },
+    "jamle-ericchurch": {
+      "status": "discography-review",
+      "mbid": "15856215-cc51-4423-879c-9ac955ccb11a",
+      "aliases": [
+        "Kenneth Eric Church"
+      ],
+      "countryCode": "US",
+      "originArea": "Granite Falls",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "heartland rock"
+      ],
+      "albums": [
+        {
+          "mbid": "43a50cd3-205a-4a73-89a5-a326042e5ba9",
+          "title": "Carolina",
+          "date": "2009-03-24"
+        },
+        {
+          "mbid": "5931e769-4bf6-4531-a76e-b0dde9d8cc6e",
+          "title": "Mr. Misunderstood",
+          "date": "2015-11-04"
+        },
+        {
+          "mbid": "63fd16ce-b877-4daf-99fc-f9ee7a9e3cbb",
+          "title": "Heart",
+          "date": "2021-04-16"
+        },
+        {
+          "mbid": "669a0114-048e-4ea8-96d9-c33f050d1b9c",
+          "title": "Soul",
+          "date": "2021-04-23"
+        },
+        {
+          "mbid": "86e77228-1df8-4dab-91a1-4e94b9c2b20b",
+          "title": "Sinners Like Me",
+          "date": "2006-07-18"
+        },
+        {
+          "mbid": "8f8991c9-cf2a-4860-8d2c-9eb9b83f7f3d",
+          "title": "Desperate Man",
+          "date": "2018-10-05"
+        },
+        {
+          "mbid": "9583496d-d240-4178-aca6-a2c9b9ae6c98",
+          "title": "Evangeline vs. The Machine",
+          "date": "2025-05-02"
+        },
+        {
+          "mbid": "979e5e4d-0c1d-46c0-9fda-fa9b6fce89a6",
+          "title": "Chief",
+          "date": "2011-07-22"
+        },
+        {
+          "mbid": "9c7c2b4e-b094-4bc9-849e-d62e45e32bdf",
+          "title": "The Outsiders",
+          "date": "2014-02-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/15856215-cc51-4423-879c-9ac955ccb11a"
+      ],
+      "retrievedAt": "2026-12-11T20:41:32.759Z"
+    },
+    "jamle-ericclapton": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "618b6900-0618-4f1e-b835-bccb17f84294",
+          "name": "Eric Clapton",
+          "score": 100,
+          "disambiguation": null,
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "cf27ff23-90a3-4077-8c68-54a0e161f925",
+          "name": "Eric Clapton",
+          "score": 64,
+          "disambiguation": "seemingly not the well known one",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-errollgarner": {
+      "status": "discography-review",
+      "mbid": "75bd5186-9d89-4da9-95de-fce055c28895",
+      "aliases": [
+        "Errol Garner",
+        "Erroll Gardner",
+        "Erroll Louis Garner",
+        "Ерол Гарнър"
+      ],
+      "countryCode": "US",
+      "originArea": "Pittsburgh",
+      "genreCandidates": [
+        "jazz",
+        "stride",
+        "swing"
+      ],
+      "albums": [
+        {
+          "mbid": "04e67b35-b608-4c60-9eff-af65c708dec1",
+          "title": "Solo Flight",
+          "date": "1952"
+        },
+        {
+          "mbid": "0b150035-acbe-4510-b43c-5c3ac78724ba",
+          "title": "The Most Happy Piano",
+          "date": "1957"
+        },
+        {
+          "mbid": "11d49023-e6b7-4a5f-960c-7ef748af7702",
+          "title": "Gone With Garner",
+          "date": "1951"
+        },
+        {
+          "mbid": "12bda213-561d-495f-a04a-0e7901e2b7f5",
+          "title": "Erroll Garner at the Piano",
+          "date": "1949"
+        },
+        {
+          "mbid": "1407814a-7a73-44c2-a06b-d38f96444ef2",
+          "title": "Gone-Garner-Gonest",
+          "date": "1958"
+        },
+        {
+          "mbid": "160537b3-dc38-3b41-a284-7442859033eb",
+          "title": "That's My Kick and Gemini",
+          "date": "1993"
+        },
+        {
+          "mbid": "1f0eb758-57f5-468a-b6e8-a8780793b595",
+          "title": "Garnering",
+          "date": "1954"
+        },
+        {
+          "mbid": "2863ec6e-3a59-4615-acdc-c51ef3bd1f6c",
+          "title": "Passport to Fame: Erroll Garner’s First Recordings",
+          "date": "1952"
+        },
+        {
+          "mbid": "2cdf806e-b4df-4534-81e7-dc4c84ce2a28",
+          "title": "Overture to Dawn, Volume 3",
+          "date": "1953"
+        },
+        {
+          "mbid": "32409bc6-51c0-4c34-8dd1-3ebfa9245562",
+          "title": "Magician",
+          "date": "1974"
+        },
+        {
+          "mbid": "3272d027-8374-42c5-830d-9a7baa22be8c",
+          "title": "Encores in Hi Fi",
+          "date": "1958-09-18"
+        },
+        {
+          "mbid": "34a94037-8efe-3f72-96de-59579fd506c5",
+          "title": "Plays Gershwin & Kern",
+          "date": "1985"
+        },
+        {
+          "mbid": "38e6fb67-a2b6-444d-9e4f-a15e805628d6",
+          "title": "Paris Impressions",
+          "date": "2001"
+        },
+        {
+          "mbid": "3ef21ea1-8d17-48ca-b2df-6b4993270cec",
+          "title": "Overture to Dawn (The Apartment Sessions, Volume 1)",
+          "date": "1952"
+        },
+        {
+          "mbid": "445379a7-1c77-485b-9152-fb8e3b2b7663",
+          "title": "Feeling is Believing",
+          "date": "2020"
+        },
+        {
+          "mbid": "53d2a8e7-0b80-4c96-9312-b69de5cdd931",
+          "title": "Piano Moods",
+          "date": "1950"
+        },
+        {
+          "mbid": "551cc8a2-3215-496b-87cc-c31f28096012",
+          "title": "Dreamstreet",
+          "date": "1961"
+        },
+        {
+          "mbid": "617be308-c110-3cf9-b337-7836c23ff5cd",
+          "title": "That's My Kick",
+          "date": "1967"
+        },
+        {
+          "mbid": "61daf39e-759c-41ed-a99e-7a661b445881",
+          "title": "The Elf",
+          "date": "1989"
+        },
+        {
+          "mbid": "6249065a-9f01-48d7-a867-1c36589d1793",
+          "title": "Serenade to Laura",
+          "date": "1955"
+        },
+        {
+          "mbid": "636573d9-810f-45a6-a74f-fd00b2163629",
+          "title": "Piano",
+          "date": "1946"
+        },
+        {
+          "mbid": "685a451b-2321-4fa5-b7a3-e3e6f66e50d6",
+          "title": "Playing Piano Solos, Vol. 3",
+          "date": "1950"
+        },
+        {
+          "mbid": "6bc6781a-cedb-4683-9268-7d24ee56a81d",
+          "title": "Music for Tired Lovers",
+          "date": "1955"
+        },
+        {
+          "mbid": "6f036b64-62f6-4e03-9bf0-113d8485ba35",
+          "title": "Singin' Kay Starr, Swingin' Erroll Garner",
+          "date": "2008"
+        },
+        {
+          "mbid": "73403d73-489e-4070-980a-14ad9e940fdf",
+          "title": "Soliloquy",
+          "date": "1958"
+        },
+        {
+          "mbid": "73a00773-278c-436c-8f41-b2f018436183",
+          "title": "Erroll Garner, Vol. 2",
+          "date": "1951"
+        },
+        {
+          "mbid": "75c35897-a9c7-4f8f-a677-50e67849a05e",
+          "title": "Other Voices",
+          "date": "1970-05"
+        },
+        {
+          "mbid": "7cca3eb7-a3ff-3f37-a5c7-674e69c48fb3",
+          "title": "Contrasts",
+          "date": "1955"
+        },
+        {
+          "mbid": "8653480f-5ca9-4552-86f9-21e89d8d08a8",
+          "title": "Gemini",
+          "date": "1972"
+        },
+        {
+          "mbid": "8739b48d-1f4b-4362-b560-7410ff938c86",
+          "title": "Turquoise",
+          "date": "1967"
+        },
+        {
+          "mbid": "8c6dede5-a3b0-3c31-83cf-cecf61ac9782",
+          "title": "Magician / Gershwin and Kern",
+          "date": "1995"
+        },
+        {
+          "mbid": "8e16c103-d780-47a4-8d04-3a3906ed82c7",
+          "title": "Up in Erroll’s Room",
+          "date": "1968"
+        },
+        {
+          "mbid": "8e4b8df8-9da3-4ac7-8ab7-5d7d89deb26b",
+          "title": "Piano Stylist",
+          "date": "1952"
+        },
+        {
+          "mbid": "927fad28-f222-408c-bf66-1ffec1b20d89",
+          "title": "Overture to Dawn, Volume 2",
+          "date": "1952"
+        },
+        {
+          "mbid": "94403c8f-1e24-3cf7-bdd8-049e504b385a",
+          "title": "Play It Again, Erroll!",
+          "date": "1974"
+        },
+        {
+          "mbid": "95813a19-71fe-48ca-8abb-791ad4280dcf",
+          "title": "Piano Solos",
+          "date": "1951"
+        },
+        {
+          "mbid": "97ec8193-fba1-4b15-bd21-2dfeba4abacd",
+          "title": "The Concert Garner",
+          "date": null
+        },
+        {
+          "mbid": "9f20de0d-b215-4b0e-8b8e-20f6fa2404f1",
+          "title": "Erroll Garner",
+          "date": "1951"
+        },
+        {
+          "mbid": "a1a47724-6fe8-419c-b2ed-c112fdc48ee5",
+          "title": "A New Kind of Love",
+          "date": "2019"
+        },
+        {
+          "mbid": "a2d9e918-6cc4-36f5-acaf-4b98327840a2",
+          "title": "Campus Concert / Feeling Is Believing",
+          "date": "1998-07-28"
+        },
+        {
+          "mbid": "a97ca7f8-a13e-4c24-b073-4860c0b1da9e",
+          "title": "Rhapsody",
+          "date": "1950"
+        },
+        {
+          "mbid": "af9c1089-edec-4677-9e80-54789fb49bf2",
+          "title": "Plays For Dancing",
+          "date": "1955"
+        },
+        {
+          "mbid": "b29fe890-9640-4b6b-89d2-d10a716ee73a",
+          "title": "Live in L.A.",
+          "date": "1994"
+        },
+        {
+          "mbid": "b4e5cd59-d338-4c89-9b11-8217d5930ac6",
+          "title": "Erroll",
+          "date": "1957"
+        },
+        {
+          "mbid": "b9006302-515f-4654-85b6-dc0ac23838b5",
+          "title": "Piano Solos, Vol. II",
+          "date": "1952"
+        },
+        {
+          "mbid": "c357046d-b0ae-3b80-92af-d142ab09fd5a",
+          "title": "Mambo Moves Garner",
+          "date": "1955"
+        },
+        {
+          "mbid": "c4a37bb8-f3fd-4201-a9c1-adb14054412f",
+          "title": "Now Playing",
+          "date": "1965"
+        },
+        {
+          "mbid": "c6beb31e-ddbd-48c0-8546-6f99c54345c8",
+          "title": "Gems",
+          "date": "1957"
+        },
+        {
+          "mbid": "c6d606ae-8643-47d7-9706-014ad076c26b",
+          "title": "Other Voices",
+          "date": "1957"
+        },
+        {
+          "mbid": "ca5c25c8-b738-4e18-8514-a8bf9d0c5b04",
+          "title": "Plays Misty",
+          "date": "2022-05"
+        },
+        {
+          "mbid": "d5cc33b1-3119-4650-9e05-4525eb9f0880",
+          "title": "Piano Solos",
+          "date": "1946"
+        },
+        {
+          "mbid": "e0f5966f-d33e-398d-8de0-3ba55a6e1cde",
+          "title": "Solitaire",
+          "date": "1955"
+        },
+        {
+          "mbid": "e1512bf3-be26-4dc3-be8e-5270b8202e29",
+          "title": "Closeup in Swing",
+          "date": "2019"
+        },
+        {
+          "mbid": "e52f5064-23db-4889-a87d-0ccfaf7bebdb",
+          "title": "Overture to Dawn, Volume 4",
+          "date": "1953"
+        },
+        {
+          "mbid": "e5dbeb8e-3756-30d8-8a5b-f21cf49d9422",
+          "title": "Erroll Garner",
+          "date": "1956"
+        },
+        {
+          "mbid": "e618993f-37dc-4f73-b451-f689cab6e2b4",
+          "title": "Overture to Dawn, Volume 5",
+          "date": "1953"
+        },
+        {
+          "mbid": "e6fa57f5-0fe4-4fbe-ba76-21bda932ed0f",
+          "title": "Penthouse Serenade",
+          "date": "1996"
+        },
+        {
+          "mbid": "e84cf756-b888-45f3-83a6-4dfee0511d37",
+          "title": "Ready Take One",
+          "date": "2016"
+        },
+        {
+          "mbid": "eb084957-1033-489f-98f5-474efba5c627",
+          "title": "Erroll Garner Plays for Dancing",
+          "date": "1953"
+        },
+        {
+          "mbid": "ed22d125-fc01-41b2-8a8a-28551df34bcb",
+          "title": "Erroll Garner, Solo, New York, 1944-'45",
+          "date": "2002"
+        },
+        {
+          "mbid": "edf839b5-8af7-4bd5-ad07-18267c15c201",
+          "title": "Afternoon of an Elf",
+          "date": "1955"
+        },
+        {
+          "mbid": "f42a0f27-f358-4282-b3d2-c41cef3e5ec8",
+          "title": "Erroll Garner Playing Piano Solos",
+          "date": "1950"
+        },
+        {
+          "mbid": "f5c8927b-e0ef-4d27-a1dc-81793d26c557",
+          "title": "Magic Keys",
+          "date": "1955"
+        },
+        {
+          "mbid": "f6014127-3d4c-4e04-9a2d-40dd4a0c884a",
+          "title": "Piano",
+          "date": "1952"
+        },
+        {
+          "mbid": "f8e08f72-7dbf-48b8-899a-fab1bc570766",
+          "title": "Magician",
+          "date": "2020-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 65,
+      "debutYearCandidate": 1946,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/75bd5186-9d89-4da9-95de-fce055c28895"
+      ],
+      "retrievedAt": "2026-12-11T20:41:48.349Z"
+    },
+    "jamle-europe": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
+          "name": "Europe",
+          "score": 100,
+          "disambiguation": "Swedish band",
+          "country": "SE",
+          "type": "Group"
+        },
+        {
+          "mbid": "918f1482-6704-4f38-91ca-7dba370a7d1d",
+          "name": "Europe",
+          "score": 72,
+          "disambiguation": "Dutch band",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "9e320d24-1fb6-4567-b042-ee7b1b3fca05",
+          "name": "Europe",
+          "score": 71,
+          "disambiguation": "Raymond Heg, Sander Kleinenberg. NOT “The Final Countdown”",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "7d9991be-7936-4cf5-8423-061168e5ff3a",
+          "name": "Europe",
+          "score": 71,
+          "disambiguation": "Italo disco trio, key track \"Six, Two, Eight\"",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "3b90c888-34dd-406b-bad7-4cbaf768b3df",
+          "name": "Europe",
+          "score": 71,
+          "disambiguation": "Italo Disco / Pop",
+          "country": "IT",
+          "type": "Group"
+        },
+        {
+          "mbid": "03dd8967-95ae-4f07-911c-5612199593b9",
+          "name": "Europe",
+          "score": 70,
+          "disambiguation": "French Hip Hop artist",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-eurythmics": {
+      "status": "discography-review",
+      "mbid": "b4d32cff-f19e-455f-86c4-f347d824ca61",
+      "aliases": [
+        "Eurithmics",
+        "Eurthymics",
+        "Eurythmic",
+        "Eurythmics, Annie Lennox & David A. Stewart",
+        "The Eurythmics",
+        "ユーリズミックス"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "art pop",
+        "electronic",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "91604bc5-4b88-316d-bdd7-03ac0cc4e453",
+          "title": "In the Garden",
+          "date": "1981-10-16"
+        },
+        {
+          "mbid": "953aa7d8-fe77-3ed0-9f96-24ac60bac8fc",
+          "title": "We Too Are One",
+          "date": "1989-09-11"
+        },
+        {
+          "mbid": "a671aef7-cc5a-426b-bd80-dba17072e606",
+          "title": "Sexcrime",
+          "date": "1992"
+        },
+        {
+          "mbid": "abb94ca4-b489-4618-9526-c917f574c8ab",
+          "title": "Savage",
+          "date": "1987-11-09"
+        },
+        {
+          "mbid": "b969f851-b5cf-3a3f-9bfe-1280eb271406",
+          "title": "Sweet Dreams (Are Made of This)",
+          "date": "1983"
+        },
+        {
+          "mbid": "c40266f2-4f32-3dde-a639-6672ed7a4e6c",
+          "title": "Be Yourself Tonight",
+          "date": "1985-04-29"
+        },
+        {
+          "mbid": "d7b6d973-3c55-3d15-be7a-149586456958",
+          "title": "Peace",
+          "date": "1999-10-19"
+        },
+        {
+          "mbid": "e746a920-13f7-353a-a93e-b2d059eb4db1",
+          "title": "Revenge",
+          "date": "1986-06-30"
+        },
+        {
+          "mbid": "eac43114-d949-322d-b2a2-4515b824316e",
+          "title": "Touch",
+          "date": "1983-11-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1981,
+      "latestYearCandidate": 1999,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b4d32cff-f19e-455f-86c4-f347d824ca61"
+      ],
+      "retrievedAt": "2026-12-11T20:43:40.935Z"
+    },
+    "jamle-evanescence": {
+      "status": "discography-review",
+      "mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+      "aliases": [
+        "Evanescene",
+        "Evanescense",
+        "Evanesence",
+        "Evanscence",
+        "エバネッセンス",
+        "エヴァネッセンス"
+      ],
+      "countryCode": "US",
+      "originArea": "Little Rock",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "gothic",
+        "gothic metal",
+        "gothic rock",
+        "heavy metal",
+        "metal",
+        "piano rock",
+        "post-grunge",
+        "rock",
+        "symphonic metal",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "07de8cfe-5ef6-448f-888f-3eeb9d3fb112",
+          "title": "Sanctuary",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "2187d248-1a3b-35d0-a4ec-bead586ff547",
+          "title": "Fallen",
+          "date": "2003-03-04"
+        },
+        {
+          "mbid": "b1f3d25e-80ba-47f6-b0b8-7310e0dfe3e2",
+          "title": "Evanescence",
+          "date": "2011-10-05"
+        },
+        {
+          "mbid": "e596c4a9-88be-4dee-a3b0-f62f291b45d7",
+          "title": "Synthesis",
+          "date": "2017-11-08"
+        },
+        {
+          "mbid": "e7e5eaa6-baf3-3539-b163-759431597f3a",
+          "title": "The Open Door",
+          "date": "2006-09-25"
+        },
+        {
+          "mbid": "eaba15c2-80a3-49dc-ae9e-bcd424646153",
+          "title": "The Bitter Truth",
+          "date": "2021-03-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f4a31f0a-51dd-4fa7-986d-3095c40c5ed9"
+      ],
+      "retrievedAt": "2026-12-11T20:43:44.611Z"
+    },
+    "jamle-everclear": {
+      "status": "discography-review",
+      "mbid": "3604c99d-c146-4276-aa0c-9376d333aeb8",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Portland",
+      "genreCandidates": [
+        "alternative rock",
+        "cowpunk",
+        "grunge",
+        "hard rock",
+        "pop punk",
+        "pop rock",
+        "post-grunge",
+        "power pop",
+        "rock",
+        "slacker rock"
+      ],
+      "albums": [
+        {
+          "mbid": "29f4bb5b-1dd9-489a-8b46-820af49275da",
+          "title": "Return to Santa Monica",
+          "date": "2011-09-27"
+        },
+        {
+          "mbid": "589f215e-e7c3-33cd-b059-d37b9721ea21",
+          "title": "Songs From an American Movie, Vol. Two: Good Time for a Bad Attitude",
+          "date": "2000-11-21"
+        },
+        {
+          "mbid": "5aacfd4d-7149-40d4-90be-7bd674b6336a",
+          "title": "Invisible Stars",
+          "date": "2012-06-26"
+        },
+        {
+          "mbid": "5bd8a009-8991-37a1-adef-ed820c4ff06e",
+          "title": "World of Noise",
+          "date": "1993-12-10"
+        },
+        {
+          "mbid": "5e95721c-3df4-334f-8ae1-bb8a1c855aad",
+          "title": "So Much for the Afterglow",
+          "date": "1997-09-18"
+        },
+        {
+          "mbid": "755989ab-c0ab-4dd2-bfc7-ca90476feff8",
+          "title": "Black Is the New Black",
+          "date": "2015-04-24"
+        },
+        {
+          "mbid": "9d12bd6d-21d7-4a03-ae75-7396a23c7183",
+          "title": "Impure White Evil",
+          "date": "2011"
+        },
+        {
+          "mbid": "b561d09c-3674-3dae-8956-bd68a398bdfc",
+          "title": "Sparkle and Fade",
+          "date": "1995-05-23"
+        },
+        {
+          "mbid": "b8df0787-3832-31ba-a215-a2f4e9d8bd62",
+          "title": "Slow Motion Daydream",
+          "date": "2003-03-11"
+        },
+        {
+          "mbid": "d132564d-0a73-44dc-9f58-4b9ea9450764",
+          "title": "In a Different Light",
+          "date": "2009-10-06"
+        },
+        {
+          "mbid": "ecb6fc5e-7647-3fd1-a672-4e0eca5b02b5",
+          "title": "Welcome to the Drama Club",
+          "date": "2006-09-12"
+        },
+        {
+          "mbid": "f1af8fce-9662-3c63-bb17-8acf4edda4e6",
+          "title": "Songs From an American Movie, Vol. One: Learning How to Smile",
+          "date": "2000-06-29"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3604c99d-c146-4276-aa0c-9376d333aeb8"
+      ],
+      "retrievedAt": "2026-12-11T20:44:12.850Z"
+    },
+    "jamle-exodus": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "18e9bfd5-db23-4bc1-be0f-5710e5d656e4",
+          "name": "Exodus",
+          "score": 100,
+          "disambiguation": "American thrash metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "6c8acdfe-8c08-4737-ba24-a2c54c358652",
+          "name": "Exodus",
+          "score": 86,
+          "disambiguation": "Polish rock band",
+          "country": "PL",
+          "type": "Group"
+        },
+        {
+          "mbid": "a1327a38-f856-409e-bd6b-72ef0886c575",
+          "name": "Exodus",
+          "score": 78,
+          "disambiguation": "reggae musician Angel Luis Bolques Jr.",
+          "country": "VI",
+          "type": "Person"
+        },
+        {
+          "mbid": "04cd8b27-e6c7-4dd0-b812-f2f35b3d68b3",
+          "name": "Exodus",
+          "score": 77,
+          "disambiguation": "Australian reggae group",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "1067b675-7637-48e4-9085-0378526b357a",
+          "name": "Exodus",
+          "score": 77,
+          "disambiguation": "Steelpan Orchestra of Trinidad and Tobago",
+          "country": "TT",
+          "type": "Group"
+        },
+        {
+          "mbid": "37118666-d022-43bd-b7c8-89f1ecf8894c",
+          "name": "Exodus",
+          "score": 77,
+          "disambiguation": "funk group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "a5de3827-a9fb-4a8b-8d30-6e139e1fbfc9",
+          "name": "Exodus",
+          "score": 77,
+          "disambiguation": "hardcore/gabber, track \"Bust da Beat\"",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "57340e7a-d935-4550-adae-8b8740dbea10",
+          "name": "Exodus",
+          "score": 76,
+          "disambiguation": "New York City based DJ",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "98abb5b4-ac27-4b36-ab25-3751141b0370",
+          "name": "Exodus",
+          "score": 76,
+          "disambiguation": "French beatmaker / dj / producer Christian Nouck-Nouck, aka 7AC",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-extreme": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "0e6cc5e5-4f03-4993-a481-d70d0e354d9f",
+          "name": "Extreme",
+          "score": 100,
+          "disambiguation": "US rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "22521737-e5a5-44a1-a4d4-765d68b80390",
+          "name": "Extreme",
+          "score": 74,
+          "disambiguation": "US rapper, Rhymesayers‐associated",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "640295b7-f228-4016-8e89-28ea65ed1396",
+          "name": "Extreme",
+          "score": 73,
+          "disambiguation": "Italian house producer",
+          "country": "IT",
+          "type": "Person"
+        }
+      ]
     }
   }
 }
