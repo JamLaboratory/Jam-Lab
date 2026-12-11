@@ -69867,6 +69867,1895 @@
         "https://musicbrainz.org/artist/69ee3720-a7cb-4402-b48d-a02c366f2bcf"
       ],
       "retrievedAt": "2026-12-11T23:09:39.493Z"
+    },
+    "jamle-theanimals": {
+      "status": "discography-review",
+      "mbid": "4d8afa16-4018-4ca8-8b5e-ede8f9314562",
+      "aliases": [
+        "Alan Price Rhythm and Blues Combo",
+        "Animals",
+        "The Annimals",
+        "The Original Animals"
+      ],
+      "countryCode": "GB",
+      "originArea": "Newcastle upon Tyne",
+      "genreCandidates": [
+        "blues rock",
+        "british blues",
+        "british rhythm & blues",
+        "mod",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1871f672-5c6b-3b83-a009-f090e8f1db0b",
+          "title": "Before We Were So Rudely Interrupted",
+          "date": "1977-08"
+        },
+        {
+          "mbid": "3131932b-bc2f-3c6a-a08c-23a5ae95ec27",
+          "title": "The Animals",
+          "date": "1964-11"
+        },
+        {
+          "mbid": "3eebdd3c-62c8-30c8-b553-ab24a3064ddb",
+          "title": "The Animals on Tour",
+          "date": "1965-03"
+        },
+        {
+          "mbid": "4a427ac4-bbb4-4500-bd39-322ab84dd727",
+          "title": "Boom Boom",
+          "date": null
+        },
+        {
+          "mbid": "6704f186-f0de-4f7a-8294-ea0469cd9667",
+          "title": "The Animals",
+          "date": "1964-09"
+        },
+        {
+          "mbid": "699a2639-e1b6-45af-91b1-dbe55e0fc41d",
+          "title": "Animal Tracks",
+          "date": "1965-05-07"
+        },
+        {
+          "mbid": "76013fef-e9a1-350c-bd6c-dbbe1acb0086",
+          "title": "Animalization",
+          "date": "1966"
+        },
+        {
+          "mbid": "977eed35-9b01-3217-b10e-79979051eb72",
+          "title": "Animal Tracks",
+          "date": "1965-09"
+        },
+        {
+          "mbid": "a5302150-1f87-4ac8-98d0-cb518c0bca2b",
+          "title": "The Animals",
+          "date": "1997"
+        },
+        {
+          "mbid": "a63c9d9f-d8bb-380a-9fba-9525861c6495",
+          "title": "Ark",
+          "date": "1983-09"
+        },
+        {
+          "mbid": "a990a881-49d7-3751-895e-3188e0eb94ff",
+          "title": "Animalisms",
+          "date": "1966-05"
+        },
+        {
+          "mbid": "dc291a4f-325d-4ab8-8982-68a8d0f7d7af",
+          "title": "Boom Boom: The Ultimate Animals",
+          "date": "2026-12-04"
+        },
+        {
+          "mbid": "f2689784-8a09-34a9-b53d-e49d9c3e0f23",
+          "title": "Animalism",
+          "date": "1966-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4d8afa16-4018-4ca8-8b5e-ede8f9314562"
+      ],
+      "retrievedAt": "2026-12-11T23:09:47.350Z"
+    },
+    "jamle-thecarpenters": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-thecars": {
+      "status": "discography-review",
+      "mbid": "092b603f-eb4c-4958-b10e-02420de5885b",
+      "aliases": [
+        "Cars",
+        "カーズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Boston",
+      "genreCandidates": [
+        "aor",
+        "new wave",
+        "pop rock",
+        "power pop",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "165d6798-b3bb-30ee-bbaf-9538471fb4a0",
+          "title": "Panorama",
+          "date": "1980-08-12"
+        },
+        {
+          "mbid": "325fb14f-d971-39c6-a78d-e6cc790164ab",
+          "title": "Door to Door",
+          "date": "1987-08-11"
+        },
+        {
+          "mbid": "36172f3d-9b55-37f1-9fd4-0cbd2f3af0ce",
+          "title": "The Cars",
+          "date": "1978-06-06"
+        },
+        {
+          "mbid": "752631da-6546-4551-ab44-0f77f9c6b13d",
+          "title": "Move Like This",
+          "date": "2011-05-06"
+        },
+        {
+          "mbid": "a3b93384-c6b9-3350-8e21-06b550897e2f",
+          "title": "Shake It Up",
+          "date": "1981-11-06"
+        },
+        {
+          "mbid": "a5af2abc-fa10-3b5d-90f0-a64575866ac8",
+          "title": "Candy‐O",
+          "date": "1979-06-12"
+        },
+        {
+          "mbid": "d8e2c87d-767c-3a9c-87eb-b344d1228021",
+          "title": "Heartbeat City",
+          "date": "1984-03-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1978,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/092b603f-eb4c-4958-b10e-02420de5885b"
+      ],
+      "retrievedAt": "2026-12-11T23:11:05.901Z"
+    },
+    "jamle-thechainsmokers": {
+      "status": "discography-review",
+      "mbid": "91a81925-92f9-4fc9-b897-93cf01226282",
+      "aliases": [
+        "Chainsmokers"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "edm",
+        "electro",
+        "electro house",
+        "electronic",
+        "electropop",
+        "future bass",
+        "house",
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "27d6de8e-0201-4a32-9330-bebe64097102",
+          "title": "So Far So Good",
+          "date": "2022-05-13"
+        },
+        {
+          "mbid": "2a665ddf-370a-43bf-aa60-edfbbb759905",
+          "title": "Summertime Friends",
+          "date": "2023-10-20"
+        },
+        {
+          "mbid": "b4deecbb-2b7d-42ac-b7df-9ae7439d532b",
+          "title": "Memories…Do Not Open",
+          "date": "2017-04-07"
+        },
+        {
+          "mbid": "cc07ffab-a386-447d-b4a7-e0f5c0fb191c",
+          "title": "Sick Boy",
+          "date": "2018-12-14"
+        },
+        {
+          "mbid": "fba647ce-1dd8-456e-a29c-607265a0eedc",
+          "title": "World War Joy",
+          "date": "2019-12-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/91a81925-92f9-4fc9-b897-93cf01226282"
+      ],
+      "retrievedAt": "2026-12-11T23:11:15.830Z"
+    },
+    "jamle-theclash": {
+      "status": "discography-review",
+      "mbid": "8f92558c-2baa-4758-8c38-615519e9deda",
+      "aliases": [
+        "Clash",
+        "Clash, The",
+        "Clash, Thr"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "classic rock",
+        "dance-punk",
+        "funk",
+        "new wave",
+        "post-punk",
+        "punk",
+        "punk rock",
+        "reggae",
+        "reggae rock",
+        "rock",
+        "ska"
+      ],
+      "albums": [
+        {
+          "mbid": "03c0b1da-cf7d-406e-81e6-7bf80af9d4cf",
+          "title": "Sandinista Now!",
+          "date": "1980"
+        },
+        {
+          "mbid": "8d73e45e-7ca1-3cb4-ae28-6da76196c17c",
+          "title": "London Calling",
+          "date": "1979-12-14"
+        },
+        {
+          "mbid": "b1907b62-6aaf-3ea4-9895-b71234a0e5c1",
+          "title": "Combat Rock",
+          "date": "1982-05-14"
+        },
+        {
+          "mbid": "b7f9d8a3-e5d0-47f8-a185-23a7a81fac73",
+          "title": "Rat Patrol From Fort Bragg",
+          "date": "2003"
+        },
+        {
+          "mbid": "baa6b405-9291-39c1-9722-602c391dda81",
+          "title": "Cut the Crap",
+          "date": "1985-11-04"
+        },
+        {
+          "mbid": "ca91cb5a-7ecc-3c46-84a0-0d4951889374",
+          "title": "The Clash",
+          "date": "1977-04-08"
+        },
+        {
+          "mbid": "fcd23bde-a71f-3a1e-8c7a-cde4eb427532",
+          "title": "Give ’Em Enough Rope",
+          "date": "1978-11-10"
+        },
+        {
+          "mbid": "ff729e76-b7c5-3877-bf7d-bbad4fde43cb",
+          "title": "Sandinista!",
+          "date": "1980-12-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2003,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8f92558c-2baa-4758-8c38-615519e9deda"
+      ],
+      "retrievedAt": "2026-12-11T23:11:23.801Z"
+    },
+    "jamle-thedarkness": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "81df2271-03a1-46a3-bb30-cce187235312",
+          "name": "The Darkness",
+          "score": 100,
+          "disambiguation": "UK rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "433fde8a-4025-48bd-a19c-7ca6e05a2396",
+          "name": "The Darkness",
+          "score": 74,
+          "disambiguation": "IDM (Not the rock band!)",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "8cf45baf-8585-40d5-bff1-8e3b7173e596",
+          "name": "The Darkness",
+          "score": 73,
+          "disambiguation": "Roger McKenzie alias",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "fcbf6590-5c79-4bec-899c-eb857208cc70",
+          "name": "The Darkness",
+          "score": 73,
+          "disambiguation": "newhifuuclub",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-thedavematthewsband": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-thedoobiebrothers": {
+      "status": "discography-review",
+      "mbid": "588dea29-eea3-456b-a815-3ee04f75c8e7",
+      "aliases": [
+        "Doobie Brothers",
+        "Dooby Brothers",
+        "The Dobbie Brothers",
+        "The Doobie Bros",
+        "The Doobie Bros.",
+        "The Doobie Brother",
+        "The Doobies",
+        "ドゥービー・ブラザーズ"
+      ],
+      "countryCode": "US",
+      "originArea": "San Jose",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "classic rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "soft rock",
+        "yacht rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0171932e-296d-4241-b869-8a5d30c78e0f",
+          "title": "Walk This Road",
+          "date": "2025-06-06"
+        },
+        {
+          "mbid": "023d4049-d7ce-3d2c-a6db-7bf675bf5dc2",
+          "title": "The Captain and Me",
+          "date": "1973-03-02"
+        },
+        {
+          "mbid": "2bf9fde0-064e-4366-a7a7-4594d077f102",
+          "title": "Long Train Runnin’",
+          "date": "1998"
+        },
+        {
+          "mbid": "46a30189-f006-3c6e-b3e7-3bfff13aa7cb",
+          "title": "One Step Closer",
+          "date": "1980-09-22"
+        },
+        {
+          "mbid": "4c845430-fcaf-33eb-8cb8-f371f405ca38",
+          "title": "Minute by Minute",
+          "date": "1978-12-07"
+        },
+        {
+          "mbid": "6d527f30-f354-45e0-ae3f-6ac3c95b9dd2",
+          "title": "World Gone Crazy",
+          "date": "2010-09-27"
+        },
+        {
+          "mbid": "7366bbf8-b921-3e7b-a9ec-6bbbf5e79102",
+          "title": "Stampede",
+          "date": "1975-04-25"
+        },
+        {
+          "mbid": "74deb950-febd-3564-b0a1-b1fefa40b539",
+          "title": "What Were Once Vices Are Now Habits",
+          "date": "1974-02-01"
+        },
+        {
+          "mbid": "7f32e0c7-d9db-3e81-b244-529d3717971f",
+          "title": "Sibling Rivalry",
+          "date": "2000-10-03"
+        },
+        {
+          "mbid": "7ff3431d-e5b4-4e72-b528-2c6b4cf563aa",
+          "title": "Southbound",
+          "date": "2014-10-28"
+        },
+        {
+          "mbid": "a438be35-7fd1-3953-ae47-54523a72d8c5",
+          "title": "Takin’ It to the Streets",
+          "date": "1976-03-19"
+        },
+        {
+          "mbid": "b1850e5d-495c-3ec7-9379-9f109fbd5105",
+          "title": "Brotherhood",
+          "date": "1991-04-15"
+        },
+        {
+          "mbid": "c299a214-494c-43cc-8795-073d97ff9ef6",
+          "title": "Liberté",
+          "date": "2021-10-01"
+        },
+        {
+          "mbid": "c7296dbe-28d5-31b4-b3fd-7debba4afee6",
+          "title": "Toulouse Street",
+          "date": "1972-07"
+        },
+        {
+          "mbid": "dc626395-247a-38f8-bbe8-1350945ab39e",
+          "title": "Cycles",
+          "date": "1989-05-17"
+        },
+        {
+          "mbid": "ddd219ca-90bf-398e-9f56-011bed3e0fe8",
+          "title": "Livin’ on the Fault Line",
+          "date": "1977-08-19"
+        },
+        {
+          "mbid": "f6a5f0e2-6165-39f9-810e-25ad4faeddb8",
+          "title": "The Doobie Brothers",
+          "date": "1971-04-30"
+        }
+      ],
+      "studioAlbumCountCandidate": 17,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/588dea29-eea3-456b-a815-3ee04f75c8e7"
+      ],
+      "retrievedAt": "2026-12-11T23:11:36.124Z"
+    },
+    "jamle-thedoors": {
+      "status": "discography-review",
+      "mbid": "9efff43b-3b29-4082-824e-bc82f646f93d",
+      "aliases": [
+        "Doors",
+        "Jim Morrison & the Doors"
+      ],
+      "countryCode": "US",
+      "originArea": "Venice",
+      "genreCandidates": [
+        "acid rock",
+        "art rock",
+        "blues",
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "psychedelic",
+        "psychedelic rock",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "15413e52-71db-3c31-9d6e-888cfb7c2561",
+          "title": "Other Voices",
+          "date": "1971-10"
+        },
+        {
+          "mbid": "624782ae-cc06-3f55-87e4-3c3aeb4e5d59",
+          "title": "An American Prayer",
+          "date": "1978-11-17"
+        },
+        {
+          "mbid": "7be633bd-d1f6-3d89-8939-803ae0ed0de8",
+          "title": "L.A. Woman",
+          "date": "1971-04"
+        },
+        {
+          "mbid": "8ebffd15-06c3-3b88-a761-ec18c5513287",
+          "title": "The Doors",
+          "date": "1967-01-04"
+        },
+        {
+          "mbid": "9b1acd78-3d19-37bb-8ca0-5816d44da439",
+          "title": "Strange Days",
+          "date": "1967-09-27"
+        },
+        {
+          "mbid": "cf90c9a0-4831-3d30-a545-ed77308e807b",
+          "title": "The Soft Parade",
+          "date": "1969-07"
+        },
+        {
+          "mbid": "de421f76-b558-3ebd-9d6b-57a6c9c2b2ff",
+          "title": "Full Circle",
+          "date": "1972-07"
+        },
+        {
+          "mbid": "deee6f92-2662-3095-8aea-6892b10b8265",
+          "title": "Morrison Hotel",
+          "date": "1970-02-20"
+        },
+        {
+          "mbid": "fcd64234-7729-3697-b5db-e172b739ef40",
+          "title": "Waiting for the Sun",
+          "date": "1968-07"
+        },
+        {
+          "mbid": "14175afd-bb89-4ccd-a5bc-4ed1f4add542",
+          "title": "Stockholm ’68",
+          "date": "2019"
+        },
+        {
+          "mbid": "a0ee6900-30c6-46a6-944c-504fce8ebc18",
+          "title": "The Celebration of the Lizard",
+          "date": "2013-12-24"
+        },
+        {
+          "mbid": "a991b45e-f6a3-429d-8ca3-9b568a6fb3f9",
+          "title": "Greatest Hits",
+          "date": "2008"
+        },
+        {
+          "mbid": "e4835235-d1b9-434c-88b6-a1fb9cf289c4",
+          "title": "Without a Safety Net / The Future Ain’t What It Used to Be",
+          "date": "2004"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9efff43b-3b29-4082-824e-bc82f646f93d"
+      ],
+      "retrievedAt": "2026-12-11T23:11:52.047Z"
+    },
+    "jamle-theeverlybrothers": {
+      "status": "discography-review",
+      "mbid": "091ec508-877f-4e3c-92a3-10903bbbc7ad",
+      "aliases": [
+        "Everly Bros",
+        "Everly Brothers",
+        "Everly Brothers (The)",
+        "Everly Brothers, The",
+        "Every Brothers",
+        "The Everley Brothers",
+        "The Everly Borthers"
+      ],
+      "countryCode": "US",
+      "originArea": "Knoxville",
+      "genreCandidates": [
+        "close harmony",
+        "country pop",
+        "pop",
+        "pop rock",
+        "rock and roll",
+        "rockabilly"
+      ],
+      "albums": [
+        {
+          "mbid": "0006ca57-0351-3823-a3ee-cd3060cabe43",
+          "title": "Born Yesterday",
+          "date": "1985"
+        },
+        {
+          "mbid": "04870af0-f45f-3c12-ada9-d97d36eb13cb",
+          "title": "Roots",
+          "date": "1968"
+        },
+        {
+          "mbid": "0a053209-1028-381b-93c2-8106d64b51b8",
+          "title": "Both Sides of an Evening",
+          "date": "1961"
+        },
+        {
+          "mbid": "1bed44c2-a287-493c-9d6a-33a405b8b4f2",
+          "title": "Rock’n Soul",
+          "date": "1965"
+        },
+        {
+          "mbid": "21ef891b-bc3a-3e0f-9fc2-9ca294818dbd",
+          "title": "A Date With The Everly Brothers",
+          "date": "1960-10"
+        },
+        {
+          "mbid": "261aaafe-a157-408b-b177-97a5156703ad",
+          "title": "Wake Up, Little Susie",
+          "date": "2000"
+        },
+        {
+          "mbid": "29d8de26-a3df-32a0-8051-6db02d9ffdba",
+          "title": "The Hit Sound of the Everly Brothers",
+          "date": "1967"
+        },
+        {
+          "mbid": "2a52fd3a-a854-4dd4-8617-12a03959fef5",
+          "title": "The Everly Brothers",
+          "date": "1996"
+        },
+        {
+          "mbid": "350b9e62-08d7-3cac-9a72-a1d8c9619be5",
+          "title": "Gone, Gone, Gone",
+          "date": "1964"
+        },
+        {
+          "mbid": "397af7e1-d5ff-4b03-b470-5e5370774bf8",
+          "title": "EB 84",
+          "date": "1984"
+        },
+        {
+          "mbid": "5b7fd0e7-73be-4211-85b9-654abc1d415d",
+          "title": "The Everly Brothers Sing Great Country Hits",
+          "date": "1963"
+        },
+        {
+          "mbid": "6b5ca4af-684d-4357-8193-14a261f0dd0b",
+          "title": "Walk Right Back",
+          "date": "2006"
+        },
+        {
+          "mbid": "755e894a-c71a-4110-bec1-1f2405b4db60",
+          "title": "The Price of Love",
+          "date": "2006"
+        },
+        {
+          "mbid": "78e97c1d-268f-42ec-8e79-b0b1180ed26b",
+          "title": "Reunion Concert, Vol. 2",
+          "date": "1996"
+        },
+        {
+          "mbid": "79ff2769-f6c1-4b39-87bc-de7a1815f822",
+          "title": "The Everly Brothers",
+          "date": "1995"
+        },
+        {
+          "mbid": "7ae75a4c-74bd-4562-ad2d-95da011c9593",
+          "title": "Reunion Concert",
+          "date": "1996"
+        },
+        {
+          "mbid": "81340ea3-c207-4e5e-9be6-cd8806b82f00",
+          "title": "The Songs of the Everly Brothers",
+          "date": "2016-01-15"
+        },
+        {
+          "mbid": "924e2346-86f2-446d-82ab-f6517a48b3c0",
+          "title": "Heartache & Harmony",
+          "date": "2009"
+        },
+        {
+          "mbid": "9261a50d-490d-3abe-82d7-14cb11f852ff",
+          "title": "The Everly Brothers Sing",
+          "date": "1967"
+        },
+        {
+          "mbid": "98684202-b0d0-4fec-91f7-65554526056b",
+          "title": "The Everly Brothers",
+          "date": "1996"
+        },
+        {
+          "mbid": "99aafca7-44e6-46b3-a86a-a16873396ce0",
+          "title": "Beat & Soul",
+          "date": "1965"
+        },
+        {
+          "mbid": "9a37beed-f876-4262-8b6c-db9b91e58bd3",
+          "title": "Stories We Could Tell",
+          "date": "1972-03"
+        },
+        {
+          "mbid": "9e170c52-42e1-43f2-af33-fcd452e04656",
+          "title": "Some Hearts",
+          "date": "1988-11-04"
+        },
+        {
+          "mbid": "9e1cb5af-6844-4224-b279-5dd5adf4e8a6",
+          "title": "Two Yanks in England",
+          "date": "1966"
+        },
+        {
+          "mbid": "a06e50a2-502c-39d6-9548-cf31946b5e09",
+          "title": "In Our Image",
+          "date": "1966"
+        },
+        {
+          "mbid": "a0cab80e-80a2-447a-bb4f-63024a089b96",
+          "title": "Wake Up Little Susie (CD1)",
+          "date": "2001"
+        },
+        {
+          "mbid": "a9127a1d-4ca9-4201-b7e5-90db5228cfaa",
+          "title": "The Everly Brothers: The Ultimate Collection",
+          "date": null
+        },
+        {
+          "mbid": "b42dbcb3-db3c-4f8c-9a63-506b08930b1a",
+          "title": "Pass the Chicken & Listen",
+          "date": "1972"
+        },
+        {
+          "mbid": "bcf04fe7-b999-3105-9234-40804ebcf594",
+          "title": "The Everly Brothers",
+          "date": "1958"
+        },
+        {
+          "mbid": "cab644d1-e2d4-31dc-b40a-79f50df343de",
+          "title": "Christmas With The Everly Brothers & the Boys Town Choir",
+          "date": "1962-12-01"
+        },
+        {
+          "mbid": "cd796fe4-28b7-3ad6-8e54-b9b56794804e",
+          "title": "It’s Everly Time!",
+          "date": "1960"
+        },
+        {
+          "mbid": "da0040c5-8bee-38ba-a1b5-56c9f4650fa6",
+          "title": "Instant Party!",
+          "date": "1962"
+        },
+        {
+          "mbid": "de99c164-497b-468b-9629-49f9d91f08cb",
+          "title": "Songs Our Daddy Taught Us",
+          "date": "1958"
+        },
+        {
+          "mbid": "edc47c1a-2406-4e60-9da5-bb3c2cd744ab",
+          "title": "Sentimental Rocking Brothers",
+          "date": "2023-03-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 34,
+      "debutYearCandidate": 1958,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/091ec508-877f-4e3c-92a3-10903bbbc7ad"
+      ],
+      "retrievedAt": "2026-12-11T23:12:13.969Z"
+    },
+    "jamle-theflaminglips": {
+      "status": "discography-review",
+      "mbid": "1f43d76f-8edf-44f6-aaf1-b65f05ad9402",
+      "aliases": [
+        "Flaming Lips"
+      ],
+      "countryCode": "US",
+      "originArea": "Oklahoma City",
+      "genreCandidates": [
+        "alternative rock",
+        "experimental rock",
+        "indie rock",
+        "neo-psychedelia",
+        "noise pop",
+        "noise rock",
+        "psychedelic pop",
+        "psychedelic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1a021034-95d1-3a2d-bdca-73b25e455e49",
+          "title": "The Soft Bulletin",
+          "date": "1999-05-17"
+        },
+        {
+          "mbid": "22ffd5ec-81ac-47ea-9b69-0506b6ea14c3",
+          "title": "7 Skies H3",
+          "date": "2011-10"
+        },
+        {
+          "mbid": "2650cc67-41d7-44c0-afaf-a63ecc254976",
+          "title": "Oczy Mlody",
+          "date": "2017-01-12"
+        },
+        {
+          "mbid": "3a895ee6-b695-47aa-85d4-3eb893b63d9d",
+          "title": "The Flaming Lips and Heady Fwends",
+          "date": "2012-04-21"
+        },
+        {
+          "mbid": "40413103-e161-3130-8a4d-a06ead0d417b",
+          "title": "At War With the Mystics",
+          "date": "2006-04-03"
+        },
+        {
+          "mbid": "54b1ad4e-7e86-308d-b053-a0843f6abbdb",
+          "title": "Yoshimi Battles the Pink Robots",
+          "date": "2002-05-13"
+        },
+        {
+          "mbid": "59c44bcb-2496-338a-8691-d53e77017eac",
+          "title": "Telepathic Surgery",
+          "date": "1989-02-17"
+        },
+        {
+          "mbid": "6654ee18-9421-4204-ae48-f0fdc3d6ab9e",
+          "title": "Embryonic",
+          "date": "2009-10-09"
+        },
+        {
+          "mbid": "66eada26-4acb-3d1a-b14f-01ff69eb566a",
+          "title": "Clouds Taste Metallic",
+          "date": "1995-09-19"
+        },
+        {
+          "mbid": "6e359f79-9205-45dd-8975-2e9f3bf33725",
+          "title": "The Time Has Come to Shoot You Down… What a Sound",
+          "date": "2013-11-29"
+        },
+        {
+          "mbid": "7b564b0e-200a-47de-98b5-126bbf9bebf7",
+          "title": "The Teardrop Throbs",
+          "date": "2027-01-22"
+        },
+        {
+          "mbid": "7e60f308-4f5c-412f-b753-f5966cf03840",
+          "title": "With a Little Help From My Fwends",
+          "date": "2014-10-24"
+        },
+        {
+          "mbid": "89047ee3-12ab-43a9-9973-43631d2ec715",
+          "title": "The Terror",
+          "date": "2013-03-29"
+        },
+        {
+          "mbid": "9110fa7a-360b-3a7e-a693-50526d05a2d3",
+          "title": "Transmissions From the Satellite Heart",
+          "date": "1993-06-22"
+        },
+        {
+          "mbid": "9403ebd5-23a8-491e-aa29-1b68fa359d6b",
+          "title": "Where the Viaduct Looms",
+          "date": "2021-11-26"
+        },
+        {
+          "mbid": "97870987-eb2e-4d57-9b0b-5c294bfbbc0a",
+          "title": "Imagene Peise: Atlas Eets Christmas",
+          "date": "2014-12-02"
+        },
+        {
+          "mbid": "9a8bab2e-40ae-45ec-a011-d5d4ee44eeda",
+          "title": "King’s Mouth: Music and Songs",
+          "date": "2019-04-13"
+        },
+        {
+          "mbid": "a7cc2c09-c6a5-3801-84e9-659a0d3cd8db",
+          "title": "Hit to Death in the Future Head",
+          "date": "1992-08-11"
+        },
+        {
+          "mbid": "ab6c045d-e3ca-38cf-b531-0f9c6fa27d52",
+          "title": "Oh My Gawd!!!… The Flaming Lips",
+          "date": "1987-01-07"
+        },
+        {
+          "mbid": "b22f66d5-9455-393f-9f8a-d2e1528789fa",
+          "title": "Hear It Is",
+          "date": "1986-01-21"
+        },
+        {
+          "mbid": "d1d5f78c-3301-3c93-aec1-16d341a3ca59",
+          "title": "In a Priest Driven Ambulance",
+          "date": "1990-09-01"
+        },
+        {
+          "mbid": "d2dc5bf8-080c-4438-9bc2-d9407243b9da",
+          "title": "American Head",
+          "date": "2020-08-28"
+        },
+        {
+          "mbid": "d3e3879d-1676-3e9d-8a55-0ed4816220df",
+          "title": "Zaireeka",
+          "date": "1997-10-28"
+        },
+        {
+          "mbid": "e5462df5-af44-41bd-a5b7-df9824aa85ff",
+          "title": "The Dark Side of the Moon",
+          "date": "2009-12-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 24,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1f43d76f-8edf-44f6-aaf1-b65f05ad9402"
+      ],
+      "retrievedAt": "2026-12-11T23:12:23.901Z"
+    },
+    "jamle-thefourtops": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-thefray": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "2ddd167f-5b8a-4372-b350-6ad50493bac0",
+          "name": "The Fray",
+          "score": 100,
+          "disambiguation": "US alternative rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "81547ba4-cb28-44c5-93f7-d411d8af0c27",
+          "name": "The Fray",
+          "score": 78,
+          "disambiguation": "UK Hardcore",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-thegogos": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "dae9c45a-6f2f-4ab0-ac49-4147568a89cf",
+          "name": "The Go-Go’s",
+          "score": 100,
+          "disambiguation": "RCA Victor group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "f18a5b98-e388-4f4b-9ae1-c079cc7e5830",
+          "name": "The Go-Go’s",
+          "score": 98,
+          "disambiguation": "1960s",
+          "country": "GB",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-theguesswho": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "4c567499-3a26-40e3-9471-20feb6c73767",
+          "name": "The Guess Who",
+          "score": 100,
+          "disambiguation": "Canadian rock band",
+          "country": "CA",
+          "type": "Group"
+        },
+        {
+          "mbid": "ed83bf7f-565c-4863-9f88-e888a5c24c68",
+          "name": "The Guess Who",
+          "score": 79,
+          "disambiguation": "Jim Kale's Incarnation",
+          "country": "CA",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thehighwaymen": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c685765c-b778-4ed6-9035-8f7088431765",
+          "name": "The Highwaymen",
+          "score": 100,
+          "disambiguation": "country supergroup",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "5bf05dd4-3ac1-4b8b-b9a1-163790d10192",
+          "name": "The Highwaymen",
+          "score": 92,
+          "disambiguation": "60s USA folk group",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thehollies": {
+      "status": "discography-review",
+      "mbid": "d4305549-6b4e-4a57-b24d-8af0743fe191",
+      "aliases": [
+        "Graham Nash & the Hollies",
+        "Hollies"
+      ],
+      "countryCode": "GB",
+      "originArea": "Lancashire",
+      "genreCandidates": [
+        "baroque pop",
+        "beat music",
+        "classic rock",
+        "pop",
+        "pop rock",
+        "psychedelic pop",
+        "rock",
+        "soft rock",
+        "sunshine pop"
+      ],
+      "albums": [
+        {
+          "mbid": "02574543-bc48-3001-8f96-f0f90b349292",
+          "title": "A Crazy Steal",
+          "date": "1978-03-01"
+        },
+        {
+          "mbid": "14b8d964-2f00-3562-a1a4-d2e023d278f6",
+          "title": "Would You Believe?",
+          "date": "1966-05"
+        },
+        {
+          "mbid": "1b2665e6-f242-4b68-9ced-e0dc34b63bcf",
+          "title": "Out on the Road",
+          "date": "1973"
+        },
+        {
+          "mbid": "2a702efe-6360-341d-9608-e3788c758602",
+          "title": "For Certain Because…",
+          "date": "1966-10"
+        },
+        {
+          "mbid": "300886b3-f8f6-44ae-91e0-fb51d147711c",
+          "title": "Staying Power",
+          "date": "2006-01-01"
+        },
+        {
+          "mbid": "31f7dfe4-79ed-4eca-9cac-06bd4794a518",
+          "title": "Buddy Holly",
+          "date": "1980"
+        },
+        {
+          "mbid": "56b1f024-2f6a-350e-a78d-b9de2f19d32a",
+          "title": "Hollies Sing Dylan",
+          "date": "1969-05"
+        },
+        {
+          "mbid": "607ef855-3743-3630-884e-374de9f3db93",
+          "title": "Romany",
+          "date": "1972"
+        },
+        {
+          "mbid": "6cf39074-82a8-3315-83e4-0db38fbbe609",
+          "title": "Butterfly",
+          "date": "1967-11"
+        },
+        {
+          "mbid": "75416647-c62f-3574-83dd-4a0193f90de4",
+          "title": "Confessions of the Mind",
+          "date": "1970-11"
+        },
+        {
+          "mbid": "7ab25bf5-9242-4e62-bb39-0dceb57367bd",
+          "title": "Hollies Sing Hollies",
+          "date": "1969-11"
+        },
+        {
+          "mbid": "8584febe-9a44-4cd9-8e7a-64399dea4193",
+          "title": "Russian Roulette",
+          "date": "1976-12"
+        },
+        {
+          "mbid": "87b44ae1-a30d-3497-9db7-1e97784986ed",
+          "title": "In the Hollies Style",
+          "date": "1964-11-01"
+        },
+        {
+          "mbid": "9fdd9dae-e7f8-4972-b98f-989c5366679c",
+          "title": "Dear Eloise / King Midas in Reverse",
+          "date": "1967-11-27"
+        },
+        {
+          "mbid": "a2544e4b-e6bf-3ca9-9629-e38c714d14bc",
+          "title": "Evolution",
+          "date": "1967-06"
+        },
+        {
+          "mbid": "a2a6e2dd-77cd-3b0b-8331-99f53113e9cf",
+          "title": "Distant Light",
+          "date": "1971-12"
+        },
+        {
+          "mbid": "a68d1203-95d9-4f54-bb70-9418cf4a685e",
+          "title": "Five Three One-Double Seven O Four",
+          "date": "1979-03"
+        },
+        {
+          "mbid": "aa60e11e-34fd-357d-a58f-f5f142e069f6",
+          "title": "Hollies",
+          "date": "1974"
+        },
+        {
+          "mbid": "b57f6524-05d4-3d00-82a9-fccafa6c0f51",
+          "title": "Stay With the Hollies",
+          "date": "1964-01"
+        },
+        {
+          "mbid": "bddc3469-b842-4439-8f62-e26487e59804",
+          "title": "Bus Stop",
+          "date": "1966-10"
+        },
+        {
+          "mbid": "c4b51f8f-fae0-4dba-878f-ae0831a972e4",
+          "title": "What Goes Around…",
+          "date": "1983"
+        },
+        {
+          "mbid": "c7bc119f-b9f3-3bae-90cb-b66d84d58cbe",
+          "title": "Another Night",
+          "date": "1975-02"
+        },
+        {
+          "mbid": "ce50a9d6-9def-4cdb-bdf0-052b1480d038",
+          "title": "Then, Now, Always",
+          "date": "2009"
+        },
+        {
+          "mbid": "e48dda8c-1d68-3712-89ed-bd6371b58f9e",
+          "title": "Hollies",
+          "date": "1965-10"
+        },
+        {
+          "mbid": "e55d7e35-b945-3af4-8080-6db51310a028",
+          "title": "Write On",
+          "date": "1976-01"
+        },
+        {
+          "mbid": "3ba7dd1a-7e15-40c5-b949-f27ac5ef680c",
+          "title": "Live in London",
+          "date": "2013"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d4305549-6b4e-4a57-b24d-8af0743fe191"
+      ],
+      "retrievedAt": "2026-12-11T23:14:37.815Z"
+    },
+    "jamle-theisleybrothers": {
+      "status": "discography-review",
+      "mbid": "4a76400d-283f-492e-9754-18ef41755f81",
+      "aliases": [
+        "Iseley Brothers",
+        "Isley Bothers",
+        "Isley Bros",
+        "Isley Brothers",
+        "The Isley Bros",
+        "The Isley Bros.",
+        "The Isleys",
+        "アイズレー・ブラザーズ"
+      ],
+      "countryCode": "US",
+      "originArea": "Cincinnati",
+      "genreCandidates": [
+        "funk",
+        "funk rock",
+        "progressive soul",
+        "r&b",
+        "rock",
+        "smooth soul",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "153fc1f2-1be6-3671-b5d6-21e074971004",
+          "title": "Eternal",
+          "date": "2001-08-13"
+        },
+        {
+          "mbid": "17127903-1abc-4e9e-a364-114885f881ae",
+          "title": "Twisting and Shouting",
+          "date": "1963-07-25"
+        },
+        {
+          "mbid": "35b9d2db-6081-35bb-aa95-5ee7894da947",
+          "title": "Spend the Night",
+          "date": "1989-08-08"
+        },
+        {
+          "mbid": "3a85abb4-6666-37b2-a9d1-1ea4bbc1deef",
+          "title": "The Heat Is On",
+          "date": "1975"
+        },
+        {
+          "mbid": "46985e97-7bf7-3290-a9a8-21c46e4fe105",
+          "title": "Baby Makin’ Music",
+          "date": "2006-05-09"
+        },
+        {
+          "mbid": "4bd047b1-b964-340e-852d-b15b888b64cc",
+          "title": "Brother, Brother, Brother",
+          "date": "1972"
+        },
+        {
+          "mbid": "4e71149d-e632-32f5-9d9f-83cb8d6e3757",
+          "title": "3+3",
+          "date": "1973"
+        },
+        {
+          "mbid": "56f3a3a1-31b1-3d88-9653-d8250351f481",
+          "title": "I'll Be Home for Christmas",
+          "date": "2007-10-09"
+        },
+        {
+          "mbid": "5a5818f1-26b3-4567-aa8f-178ee92a4b62",
+          "title": "The Brothers: Isley",
+          "date": "1969-10"
+        },
+        {
+          "mbid": "5b146cc5-8ab5-39f4-883c-fb91f38951a3",
+          "title": "Mission to Please",
+          "date": "1996-05-14"
+        },
+        {
+          "mbid": "647e9f5a-0cbd-41b7-a90f-2af797985b2a",
+          "title": "Make Me Say It Again, Girl",
+          "date": "2022-09-30"
+        },
+        {
+          "mbid": "78773c33-556e-3462-9aea-f062a4ff9b5a",
+          "title": "Body Kiss",
+          "date": "2003-01-01"
+        },
+        {
+          "mbid": "7f936cf0-bedf-3dae-a2bc-51f45aec7ed4",
+          "title": "Live It Up",
+          "date": "1974"
+        },
+        {
+          "mbid": "82c1abb3-43e7-4474-bc0b-2845f485fcb7",
+          "title": "Smooth Sailin’",
+          "date": "1987-01-01"
+        },
+        {
+          "mbid": "8d3a38c3-2c5c-4b8a-915c-b6f448b61315",
+          "title": "Inside You",
+          "date": "1981-10-09"
+        },
+        {
+          "mbid": "8f4d99ba-ad76-4d01-bcfc-9d7921ea46db",
+          "title": "Tracks of Life",
+          "date": "1992-05-26"
+        },
+        {
+          "mbid": "a2680c5e-249e-384c-b96b-f4ff90745604",
+          "title": "Go All the Way",
+          "date": "1980-03-28"
+        },
+        {
+          "mbid": "a3ae6046-98a3-4665-955b-685f96691cf6",
+          "title": "The Real Deal",
+          "date": "1982-07-23"
+        },
+        {
+          "mbid": "a8a5734b-bc92-4bb1-b66c-03c7e6799c88",
+          "title": "Masterpiece",
+          "date": "1985-11-11"
+        },
+        {
+          "mbid": "aa83e235-4f34-3903-9466-62df43829cb5",
+          "title": "Go for Your Guns",
+          "date": "1977-04-16"
+        },
+        {
+          "mbid": "ae674546-3434-3dcb-ad5b-9fab55f8719b",
+          "title": "Soul on the Rocks",
+          "date": "1967"
+        },
+        {
+          "mbid": "b3f65bdf-775d-3606-b8bb-bc5cdb4fcd64",
+          "title": "Twist & Shout",
+          "date": "1962"
+        },
+        {
+          "mbid": "b56844c8-e0e5-33c8-a49a-a1a7c613ba29",
+          "title": "It’s Our Thing",
+          "date": "1969"
+        },
+        {
+          "mbid": "b724182e-bfa6-3cb2-be7d-5ada6f041617",
+          "title": "Winner Takes All",
+          "date": "1979-08-21"
+        },
+        {
+          "mbid": "b81d5205-5310-3c8b-b264-88b5955582b4",
+          "title": "Between the Sheets",
+          "date": "1983-05-06"
+        },
+        {
+          "mbid": "b90967fc-aba5-302e-9b3b-85dff1d41ced",
+          "title": "Grand Slam",
+          "date": "1981-02-27"
+        },
+        {
+          "mbid": "ba0c43fd-d276-3559-b258-01824486c7cc",
+          "title": "This Old Heart of Mine",
+          "date": "1966"
+        },
+        {
+          "mbid": "d19db781-9e5d-3129-b6ee-eba7c215e3bb",
+          "title": "Get Into Something",
+          "date": "1969"
+        },
+        {
+          "mbid": "de8a6b96-6845-484a-bb80-5e06cba974a5",
+          "title": "Power of Peace",
+          "date": "2017-07-28"
+        },
+        {
+          "mbid": "e468a699-3a6e-3e89-8627-316b85030c07",
+          "title": "Givin’ It Back",
+          "date": "1971"
+        },
+        {
+          "mbid": "ebb3a273-4b1d-3449-bd19-f92b78a1cfd5",
+          "title": "Harvest for the World",
+          "date": "1976-05-04"
+        },
+        {
+          "mbid": "eca5c5d4-c0f9-4020-8e6d-077f2b469275",
+          "title": "Twist And Shout",
+          "date": null
+        },
+        {
+          "mbid": "f05e726d-e162-33e8-aba1-6873892e09ab",
+          "title": "Shout!",
+          "date": "1959-10-12"
+        },
+        {
+          "mbid": "f5005e0a-6e2d-31ab-9f76-0a71985175ae",
+          "title": "Showdown",
+          "date": "1978-04-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 34,
+      "debutYearCandidate": 1959,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4a76400d-283f-492e-9754-18ef41755f81"
+      ],
+      "retrievedAt": "2026-12-11T23:15:56.298Z"
+    },
+    "jamle-thejgeilsband": {
+      "status": "discography-review",
+      "mbid": "43b9b30b-f719-464a-8bf3-07c294c257b2",
+      "aliases": [
+        "J Geils Band",
+        "J Gelis Band",
+        "J. Geils",
+        "J. Geils Band",
+        "J. Geils Band, The",
+        "J. Giles Band",
+        "J.Geils Band",
+        "Jay Giles Band",
+        "The J Geils Band",
+        "The J. Geils Bands",
+        "The J. Geils Dand"
+      ],
+      "countryCode": "US",
+      "originArea": "Worcester",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "blues rock",
+        "boogie rock",
+        "new wave",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "36be99ed-fcee-3535-99e2-2d465c8f2320",
+          "title": "Sanctuary",
+          "date": "1978"
+        },
+        {
+          "mbid": "371754c6-7bff-3a9b-a67e-08facd200fc4",
+          "title": "The J. Geils Band",
+          "date": "1970"
+        },
+        {
+          "mbid": "4fe0ad88-a47e-4d2a-83ce-57288c7b0f15",
+          "title": "Homework… Live Fillmore East, New York July 27th 1971",
+          "date": "2017"
+        },
+        {
+          "mbid": "60a7b472-5a3f-301d-8a99-86a928ecb005",
+          "title": "You’re Gettin’ Even While I’m Gettin’ Odd",
+          "date": "1984"
+        },
+        {
+          "mbid": "6fac9778-6a8c-3bd0-99ba-130dd9890f4f",
+          "title": "Nightmares…and Other Tales From the Vinyl Jungle",
+          "date": "1974-09-25"
+        },
+        {
+          "mbid": "70a3b013-4dd3-3868-9380-30ebd3cf958a",
+          "title": "Freeze‐Frame",
+          "date": "1981-10-26"
+        },
+        {
+          "mbid": "82c79476-2280-3f67-bc66-ffb733fc419a",
+          "title": "Monkey Island",
+          "date": "1977-06-09"
+        },
+        {
+          "mbid": "91b1a17d-0112-4fb1-8237-98c75d3e3597",
+          "title": "Ladies Invited",
+          "date": "1973-11"
+        },
+        {
+          "mbid": "af2375b9-3e45-3e4e-80f6-a1280fd0541c",
+          "title": "Hotline",
+          "date": "1975-09-09"
+        },
+        {
+          "mbid": "e58129c5-8be5-307e-aa4a-a966efff1904",
+          "title": "The Morning After",
+          "date": "1971"
+        },
+        {
+          "mbid": "f21bc956-d00d-3624-bf4b-5e4fcf0d6bbc",
+          "title": "Bloodshot",
+          "date": "1973-04-12"
+        },
+        {
+          "mbid": "fc309086-1689-3a2d-b563-8a67bc305f04",
+          "title": "Love Stinks",
+          "date": "1980"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/43b9b30b-f719-464a-8bf3-07c294c257b2"
+      ],
+      "retrievedAt": "2026-12-11T23:16:06.226Z"
+    },
+    "jamle-thejackson5": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-thejesusandmarychain": {
+      "status": "discography-review",
+      "mbid": "e938a15c-b17e-4e7a-9f68-ff0d536cab44",
+      "aliases": [
+        "JAMC",
+        "Jesus & Mary Chain",
+        "Jesus and Mary Chain",
+        "The Jesus & Mary Chain",
+        "The Jesus And Mary Chain",
+        "The Jesus And Marychain"
+      ],
+      "countryCode": "GB",
+      "originArea": "East Kilbride",
+      "genreCandidates": [
+        "alternative rock",
+        "indie rock",
+        "noise pop",
+        "post-punk",
+        "rock",
+        "shoegaze"
+      ],
+      "albums": [
+        {
+          "mbid": "13e2bad1-98db-31f8-a13e-75cce84b8a94",
+          "title": "Automatic",
+          "date": "1989-10-09"
+        },
+        {
+          "mbid": "1a6da894-6ef0-3bea-8eb2-9fda55697367",
+          "title": "Munki",
+          "date": "1998-06-01"
+        },
+        {
+          "mbid": "240e7810-1c7a-45c0-8537-339ee98c78ef",
+          "title": "Damage and Joy",
+          "date": "2017-03-24"
+        },
+        {
+          "mbid": "27c22707-7f36-42dc-9da1-e14c8b0176ab",
+          "title": "Glasgow Eyes",
+          "date": "2024-03-22"
+        },
+        {
+          "mbid": "3bf7ca40-6eeb-4bc7-b011-bc7c888cd845",
+          "title": "Searching for the Mary Chain",
+          "date": "1986"
+        },
+        {
+          "mbid": "7534461f-d5ed-3ab0-b5a8-48d7f9b49c70",
+          "title": "Psychocandy",
+          "date": "1985-02"
+        },
+        {
+          "mbid": "a2ab3549-c5c0-40fe-9292-4a7ec7ea9721",
+          "title": "Barbed Wire Kisses (B-Sides and More)",
+          "date": "1988-04-01"
+        },
+        {
+          "mbid": "b1726b94-8e1b-301e-a825-38da17ddb1d8",
+          "title": "Stoned & Dethroned",
+          "date": "1994-08-15"
+        },
+        {
+          "mbid": "ba046194-5b17-3394-90ad-03aeb5ee1714",
+          "title": "Honey’s Dead",
+          "date": "1992-03-22"
+        },
+        {
+          "mbid": "c07c4a55-9f70-4c90-8637-cc7a83e6887b",
+          "title": "Fuck",
+          "date": "1988"
+        },
+        {
+          "mbid": "cda63ecb-5777-37e2-8aa6-32f5c93e0f9f",
+          "title": "Darklands",
+          "date": "1987-08-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e938a15c-b17e-4e7a-9f68-ff0d536cab44"
+      ],
+      "retrievedAt": "2026-12-11T23:16:17.387Z"
+    },
+    "jamle-thejudds": {
+      "status": "discography-review",
+      "mbid": "ae2d4af4-6b37-42f9-80d3-052ee958515b",
+      "aliases": [
+        "Judds"
+      ],
+      "countryCode": "US",
+      "originArea": "Nashville",
+      "genreCandidates": [
+        "country"
+      ],
+      "albums": [
+        {
+          "mbid": "0a20c2cc-231c-3ae6-bf5d-07b2182dabe3",
+          "title": "Christmas Time With The Judds",
+          "date": "1987"
+        },
+        {
+          "mbid": "432aa98c-aa79-3333-b361-425a35067d9e",
+          "title": "Rockin’ With the Rhythm",
+          "date": "1985"
+        },
+        {
+          "mbid": "57060706-3d34-341e-a2a9-705b90be5c22",
+          "title": "Heartland",
+          "date": "1987"
+        },
+        {
+          "mbid": "5d202f81-b305-45e2-9755-0ef8d85e174b",
+          "title": "Love Can Build A Bridge: Songs Of Faith, Hope & Love",
+          "date": "2016-04-29"
+        },
+        {
+          "mbid": "761cea89-84c9-356e-b086-54292a69d5e7",
+          "title": "Love Can Build a Bridge",
+          "date": "1990-09-11"
+        },
+        {
+          "mbid": "972214b2-5765-32e0-9bc7-eb4002cbce9f",
+          "title": "River of Time",
+          "date": "1989-04-29"
+        },
+        {
+          "mbid": "d75187e4-67e0-3f3f-a8eb-3a729b9038bb",
+          "title": "Wynonna & Naomi",
+          "date": "1984-02"
+        },
+        {
+          "mbid": "d8287d5a-1eca-3d68-8362-b62aa296a5c7",
+          "title": "Why Not Me",
+          "date": "1984"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ae2d4af4-6b37-42f9-80d3-052ee958515b"
+      ],
+      "retrievedAt": "2026-12-11T23:16:24.103Z"
+    },
+    "jamle-thekillers": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+          "name": "The Killers",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "4665e836-2c96-4569-9462-bfea34850b69",
+          "name": "The Killers",
+          "score": 70,
+          "disambiguation": "70s UK punk band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "c2058349-c474-411b-b857-2bbfc10de344",
+          "name": "The Killers",
+          "score": 69,
+          "disambiguation": "60-70's psychedelic rock band from Uruguay",
+          "country": "UY",
+          "type": "Group"
+        },
+        {
+          "mbid": "f77bc5fd-bc59-479f-ba2a-64ab9ceee51c",
+          "name": "The Killers",
+          "score": 68,
+          "disambiguation": "US hardcore band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "995f91a4-82f6-4828-ad49-916c0ecf382a",
+          "name": "The Killers",
+          "score": 68,
+          "disambiguation": "Early band with Bruce Woolley",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "24b4aee8-32ed-4163-98f7-55bae67411ae",
+          "name": "The Killers",
+          "score": 68,
+          "disambiguation": "Australian band",
+          "country": "AU",
+          "type": "Group"
+        },
+        {
+          "mbid": "eb9d89cd-ea04-4fe2-89e8-58d16a42a036",
+          "name": "The Killers",
+          "score": 67,
+          "disambiguation": "US 1980s new wave band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-thekinks": {
+      "status": "discography-review",
+      "mbid": "17b53d9f-5c63-4a09-a593-dde4608e0db9",
+      "aliases": [
+        "Kinks",
+        "Muswell Ravens",
+        "The Bollweevils",
+        "The Boll‐Weevils",
+        "The Ravens"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "beat music",
+        "classic rock",
+        "garage rock",
+        "mod",
+        "pop",
+        "pop rock",
+        "proto-punk",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "119a111c-d7b6-3c11-86a6-43d2954ca699",
+          "title": "Give the People What They Want",
+          "date": "1981-08-15"
+        },
+        {
+          "mbid": "1d86f378-3c70-36c6-92d6-583aab44016b",
+          "title": "Muswell Hillbillies",
+          "date": "1971-11-24"
+        },
+        {
+          "mbid": "28de1848-f994-310d-a070-ecb756b8f885",
+          "title": "Misfits",
+          "date": "1978-05-17"
+        },
+        {
+          "mbid": "4516a30e-939c-3b2b-a8ea-f94ae418d3a6",
+          "title": "The Kinks Are the Village Green Preservation Society",
+          "date": "1968-11-22"
+        },
+        {
+          "mbid": "5aaa37e6-3d5b-3158-8783-644dfe7911fe",
+          "title": "Low Budget",
+          "date": "1979-07-10"
+        },
+        {
+          "mbid": "62fb035e-240b-38e1-af67-3e36950b5b02",
+          "title": "Word of Mouth",
+          "date": "1984-11-19"
+        },
+        {
+          "mbid": "66cc4f28-af7c-3865-b444-8f595e30f84a",
+          "title": "Phobia",
+          "date": "1993-03-29"
+        },
+        {
+          "mbid": "6dc88c11-0184-3f4c-82c9-8203c84ef03c",
+          "title": "Kinkdom",
+          "date": "1965-11"
+        },
+        {
+          "mbid": "7ff726de-2dcd-3615-8a08-8e13a641a859",
+          "title": "Preservation Act 2",
+          "date": "1974-05-08"
+        },
+        {
+          "mbid": "874449ed-f27e-4e1b-923e-9f1aaef4cc06",
+          "title": "Kinks",
+          "date": "1964-10-02"
+        },
+        {
+          "mbid": "9155df1e-e8be-3bb7-a0a1-af86c9057bb8",
+          "title": "The Kink Kontroversy",
+          "date": "1965-11-26"
+        },
+        {
+          "mbid": "9e3bff06-c552-345b-a10b-aeb6061e1a8a",
+          "title": "Face to Face",
+          "date": "1966-10-28"
+        },
+        {
+          "mbid": "a11e0aca-8f31-3a37-9933-064566a513f8",
+          "title": "Think Visual",
+          "date": "1986-11-17"
+        },
+        {
+          "mbid": "a84e8dfd-1492-3377-a6f0-34d324dc49d7",
+          "title": "Lola Versus Powerman and the Moneygoround, Part One",
+          "date": "1970-11-27"
+        },
+        {
+          "mbid": "ab0ea2d3-a273-3d7f-855b-f9930a1395cf",
+          "title": "Something Else by The Kinks",
+          "date": "1967-09-15"
+        },
+        {
+          "mbid": "b108dcfc-da3a-3d7a-b9b8-eb565fcd6f32",
+          "title": "Sleepwalker",
+          "date": "1977-02-12"
+        },
+        {
+          "mbid": "b2ef1eeb-d1f1-3c0e-a1d0-971b4e1c64e7",
+          "title": "Kinks‐Size",
+          "date": "1965-03"
+        },
+        {
+          "mbid": "c638a406-599f-3570-b3ca-f211e6d5c00b",
+          "title": "Everybody’s in Show‐Biz",
+          "date": "1972-08-25"
+        },
+        {
+          "mbid": "c8118529-2bab-436a-b158-69315ee4759b",
+          "title": "Soap Opera",
+          "date": "1975-04-25"
+        },
+        {
+          "mbid": "ca5cb0f2-6d98-3cf9-9b6b-f9d53535c3cc",
+          "title": "Schoolboys in Disgrace",
+          "date": "1975-11-17"
+        },
+        {
+          "mbid": "cd27ba91-162e-3d8a-8042-9451b84aa78e",
+          "title": "Arthur (or The Decline and Fall of the British Empire)",
+          "date": "1969-10-10"
+        },
+        {
+          "mbid": "db8ce5b0-702c-35af-9bce-e4906f0927da",
+          "title": "State of Confusion",
+          "date": "1983-05-24"
+        },
+        {
+          "mbid": "dc334422-61d7-45fb-87d2-9c0d47f97e59",
+          "title": "UK Jive",
+          "date": "1989-10-02"
+        },
+        {
+          "mbid": "f0aeab3c-4084-33c6-a448-e30c6caf0fe0",
+          "title": "Kinda Kinks",
+          "date": "1965-03-05"
+        },
+        {
+          "mbid": "f227498f-7faa-465c-9b3b-a60656034a7d",
+          "title": "Preservation Act 1",
+          "date": "1973-11-16"
+        },
+        {
+          "mbid": "6fea43b1-5192-481c-95f0-45d6c841284c",
+          "title": "Waterloo Sunset",
+          "date": "1994-12-28"
+        },
+        {
+          "mbid": "d50ceb03-f51b-4474-86c1-88217ff476da",
+          "title": "Rare Anthology, Volume Two",
+          "date": "2001"
+        }
+      ],
+      "studioAlbumCountCandidate": 27,
+      "debutYearCandidate": 1964,
+      "latestYearCandidate": 2001,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/17b53d9f-5c63-4a09-a593-dde4608e0db9"
+      ],
+      "retrievedAt": "2026-12-11T23:16:39.871Z"
+    },
+    "jamle-theknack": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "435ccd03-20f6-42aa-97e3-275b82dc2f6f",
+          "name": "The Knack",
+          "score": 100,
+          "disambiguation": "Los Angeles power pop band “My Sharona”",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "12fc46b5-eafc-4a16-bf81-72430f8babc0",
+          "name": "The Knack",
+          "score": 81,
+          "disambiguation": "UK freakbeat and psychedelic rock band from Ilford, aka The Londoners",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "629f404e-0ae9-48f4-a7e8-0c45f6c0b3f4",
+          "name": "The Knack",
+          "score": 79,
+          "disambiguation": "60s US band, formerly The InMates",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "05b9784a-0af0-4fc7-b476-75fb4e80c3b7",
+          "name": "The Knack",
+          "score": 77,
+          "disambiguation": "Dutch 70s band",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "ac045e87-bbe6-442d-981b-7279fd8f483a",
+          "name": "The Knack",
+          "score": 77,
+          "disambiguation": "house, released You Better, alias of Mount Rushmore",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "c781c49a-4e18-4d06-aa3a-0c2d17770e58",
+          "name": "The Knack",
+          "score": 77,
+          "disambiguation": "covered with Mlle Shalala \"Träume Mit Mir\" by Stéphane Eicher",
+          "country": null,
+          "type": null
+        }
+      ]
     }
   }
 }
