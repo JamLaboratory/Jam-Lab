@@ -32586,6 +32586,1732 @@
         "https://musicbrainz.org/artist/2fa0d3ac-b64c-401a-b0a1-4915ba6cc157"
       ],
       "retrievedAt": "2026-12-11T21:06:18.799Z"
+    },
+    "jamle-hanszimmer": {
+      "status": "discography-review",
+      "mbid": "e6de1f3b-6484-491c-88dd-6d619f142abc",
+      "aliases": [
+        "Florian Zimmer",
+        "H. Zimmer",
+        "Hans Florian",
+        "Hans Florian Zimmer",
+        "Hans Zimer",
+        "Hans Zimmer",
+        "Hansel Zimmer",
+        "Hanz Zimmer",
+        "Zimmer",
+        "ジマー",
+        "ハンス・ジマー",
+        "汉斯·季默"
+      ],
+      "countryCode": "US",
+      "originArea": "Frankfurt am Main",
+      "genreCandidates": [
+        "big beat",
+        "breakbeat",
+        "cinematic classical",
+        "classical",
+        "contemporary classical",
+        "electronic",
+        "instrumental",
+        "modern classical",
+        "orchestral"
+      ],
+      "albums": [
+        {
+          "mbid": "0bc7c877-f051-4dc7-b1a5-90601e89af25",
+          "title": "The Best of Hans Zimmer",
+          "date": "2011-02-07"
+        },
+        {
+          "mbid": "2962eb80-ba63-4aac-b898-7a9dfecc55da",
+          "title": "Burgundy Symphony",
+          "date": "2026-11-07"
+        },
+        {
+          "mbid": "3f40d5fc-151b-39a6-be41-8220b96830b2",
+          "title": "Film Music of Hans Zimmer",
+          "date": "2007-06-26"
+        },
+        {
+          "mbid": "468bccd2-45fc-43fb-871f-5e5bd09f9dd9",
+          "title": "Man of Steel (Original Motion Picture Soundtrack) (Deluxe Edition)",
+          "date": "2013-06-01"
+        },
+        {
+          "mbid": "545d860b-44df-4828-9da8-e3400f8982d0",
+          "title": "Music From the Pirates of the Caribbean Trilogy",
+          "date": "2007-08-09"
+        },
+        {
+          "mbid": "625a9ed0-ff33-446c-a7ce-87415dc50e96",
+          "title": "Wielcy Kompozytorzy Filmowi: Hans Zimmer",
+          "date": "2009"
+        },
+        {
+          "mbid": "84fc48fe-77ca-4381-8efa-2d3c7b961b17",
+          "title": "The Best of Hans Zimmer, Volume 1",
+          "date": "2014-11-28"
+        },
+        {
+          "mbid": "cd05bb7f-4932-47f0-9908-7091f47af0aa",
+          "title": "Diamond In The Desert",
+          "date": "2025-10-31"
+        },
+        {
+          "mbid": "f23fb3b0-ee2a-4f42-a54a-6e1b99d118b7",
+          "title": "Across the Lake",
+          "date": "2019-06-07"
+        },
+        {
+          "mbid": "0cdcacb6-fcb1-48f6-9f20-bbb063c7ef61",
+          "title": "The Dream (Outstanding)",
+          "date": "1991"
+        },
+        {
+          "mbid": "d98cfe98-c03a-4469-b640-c91b979f0e6f",
+          "title": "Black Hawk Down Soundtrack (Mogadishu Commemorative Edition)",
+          "date": "2001"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e6de1f3b-6484-491c-88dd-6d619f142abc"
+      ],
+      "retrievedAt": "2026-12-11T21:06:32.350Z"
+    },
+    "jamle-hootietheblowfish": {
+      "status": "discography-review",
+      "mbid": "b3120863-d98d-4bad-a637-8abd8cde6685",
+      "aliases": [
+        "Hootie and the Blowfish"
+      ],
+      "countryCode": "US",
+      "originArea": "Columbia",
+      "genreCandidates": [
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2265bc27-3119-478e-b445-cef35e03bf3e",
+          "title": "Imperfect Circle",
+          "date": "2019-11-01"
+        },
+        {
+          "mbid": "30baadec-86f7-300b-8dd2-6a41a92d1c1a",
+          "title": "Musical Chairs",
+          "date": "1998-09-14"
+        },
+        {
+          "mbid": "49cb202c-fbac-3521-b1df-d54319cd1a92",
+          "title": "Fast Times in Hootieville",
+          "date": null
+        },
+        {
+          "mbid": "5c411048-4d5d-3f80-8eaf-ef20a7089404",
+          "title": "Cracked Rear View",
+          "date": "1994-07-05"
+        },
+        {
+          "mbid": "63f921af-372b-3dff-9b05-f2de9027b570",
+          "title": "Looking for Lucky",
+          "date": "2005-06-17"
+        },
+        {
+          "mbid": "a4e5b5b2-2ef0-3b9f-acde-f1ffe9ce7d5a",
+          "title": "Fairweather Johnson",
+          "date": "1996-04-01"
+        },
+        {
+          "mbid": "bc6d11e7-a117-37fb-918a-a4994b554dd8",
+          "title": "Hootie & the Blowfish",
+          "date": "2003-03-04"
+        },
+        {
+          "mbid": "f2558162-d231-398e-8913-e759c91cd425",
+          "title": "Scattered, Smothered & Covered",
+          "date": "2000-10-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b3120863-d98d-4bad-a637-8abd8cde6685"
+      ],
+      "retrievedAt": "2026-12-11T21:07:00.657Z"
+    },
+    "jamle-hotmulligan": {
+      "status": "discography-review",
+      "mbid": "12a9e259-f7cb-4fca-87b1-a6c5fd38c300",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": null,
+      "genreCandidates": [
+        "emo",
+        "indie rock",
+        "math rock",
+        "midwest emo",
+        "pop punk"
+      ],
+      "albums": [
+        {
+          "mbid": "0d1a2a02-2730-48ac-a9dc-791538686a8e",
+          "title": "you'll be fine",
+          "date": "2020-03-06"
+        },
+        {
+          "mbid": "10fdfa6c-b2c6-4e42-877b-8eb8351750ef",
+          "title": "The Sound a Body Makes When It’s Still",
+          "date": "2025-08-22"
+        },
+        {
+          "mbid": "5afd31ea-3a96-4b99-a477-4d121efaedec",
+          "title": "Why Would I Watch",
+          "date": "2023-05-12"
+        },
+        {
+          "mbid": "ba9aa3c4-3d4e-4cdd-bb6f-163d654b9042",
+          "title": "Pilot",
+          "date": "2018-03-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/12a9e259-f7cb-4fca-87b1-a6c5fd38c300"
+      ],
+      "retrievedAt": "2026-12-11T21:07:11.067Z"
+    },
+    "jamle-howardshore": {
+      "status": "discography-review",
+      "mbid": "9b58672a-e68e-4972-956e-a8985a165a1f",
+      "aliases": [
+        "H. Shore",
+        "Howard Leslie",
+        "Howard Leslie Shore",
+        "Howard Shaw",
+        "Howard Shor",
+        "Howard Shore",
+        "Howard Shoure",
+        "Howerd Shore",
+        "Howord Shore",
+        "Leslie Shore",
+        "Shore",
+        "ショア",
+        "ハワード・ショア"
+      ],
+      "countryCode": "CA",
+      "originArea": "Toronto",
+      "genreCandidates": [
+        "cinematic classical",
+        "classical",
+        "contemporary classical",
+        "instrumental",
+        "orchestral"
+      ],
+      "albums": [
+        {
+          "mbid": "058ff38f-4dad-4a88-9924-9ffbd598ba18",
+          "title": "Music From The Hobbit & The Lord of the Rings",
+          "date": "2013-03-29"
+        },
+        {
+          "mbid": "0b847c30-97a4-4e1e-a980-da6e0e0b62da",
+          "title": "The Lord of the Rings Trilogy",
+          "date": "2004-01-01"
+        },
+        {
+          "mbid": "4ad873c7-7218-4580-a687-3b7f21db41f3",
+          "title": "Howard Shore: A Piano Tribute",
+          "date": "2026-10-16"
+        },
+        {
+          "mbid": "7fdbe80c-d14a-3c7c-827f-bf4fc63eebcf",
+          "title": "Music From The Lord of the Rings Trilogy",
+          "date": "2004-07-13"
+        },
+        {
+          "mbid": "dca68776-5ae7-4e45-8d5f-1d5fed09ac3f",
+          "title": "The Lord of the Rings Symphony: Six Movements for Orchestra & Chorus",
+          "date": "2011-09-13"
+        },
+        {
+          "mbid": "e84e0eec-4a3d-48e8-99fe-d15a91b482e6",
+          "title": "The Hobbit & The Lord of the Rings: Film Music Collection",
+          "date": "2015-04-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9b58672a-e68e-4972-956e-a8985a165a1f"
+      ],
+      "retrievedAt": "2026-12-11T21:07:26.590Z"
+    },
+    "jamle-hozier": {
+      "status": "discography-review",
+      "mbid": "b4691384-50c3-4afd-9988-51d3ec5db65d",
+      "aliases": [
+        "Andrew Hozier‐Byrne",
+        "Andrew John Hozier‐Byrne"
+      ],
+      "countryCode": "IE",
+      "originArea": "Bray",
+      "genreCandidates": [
+        "alternative rock",
+        "blues",
+        "blues rock",
+        "chamber pop",
+        "folk",
+        "folk rock",
+        "indie rock",
+        "pop",
+        "pop rock",
+        "pop soul",
+        "r&b",
+        "rock",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "06af18b0-1f97-4282-8a4d-af53ae8d9377",
+          "title": "Hozier",
+          "date": "2014-05-20"
+        },
+        {
+          "mbid": "29cffbed-9ae1-4e75-be82-6058c7e9e9b4",
+          "title": "Wasteland, Baby!",
+          "date": "2019-03-01"
+        },
+        {
+          "mbid": "7f7d47f8-a97b-420b-b2f8-c3dfd6ca505c",
+          "title": "Unreal Unearth",
+          "date": "2023-08-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b4691384-50c3-4afd-9988-51d3ec5db65d"
+      ],
+      "retrievedAt": "2026-12-11T21:07:42.878Z"
+    },
+    "jamle-hueylewisandthenews": {
+      "status": "discography-review",
+      "mbid": "2be6ae30-d220-4419-80da-2a46813ed872",
+      "aliases": [
+        "Hue Lewis & the News",
+        "Huey Lewis",
+        "Huey Lewis & The American Express",
+        "Huey Lewis & the News",
+        "Huey Lewis & the News",
+        "Huey Lewis and the News"
+      ],
+      "countryCode": "US",
+      "originArea": "San Francisco",
+      "genreCandidates": [
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03c86dd6-d69a-452d-be50-d7b160e94482",
+          "title": "Weather",
+          "date": "2020-02-14"
+        },
+        {
+          "mbid": "08c9620b-db3d-3e2e-aa78-179a342a7e5b",
+          "title": "Sports",
+          "date": "1983-09-13"
+        },
+        {
+          "mbid": "1eb3ae85-0858-306d-b78f-9cb9da4869b1",
+          "title": "Plan B",
+          "date": "2001-07-24"
+        },
+        {
+          "mbid": "9cd2944b-2702-3efc-8307-7b9370eaf867",
+          "title": "Huey Lewis and the News",
+          "date": "1980-06-25"
+        },
+        {
+          "mbid": "a5308434-97ac-31f2-94c7-b7e52fd0bf03",
+          "title": "Small World",
+          "date": "1988-06-10"
+        },
+        {
+          "mbid": "d5bd766e-12f9-3510-8d56-dd1b5c82474d",
+          "title": "Hard at Play",
+          "date": "1991-05-07"
+        },
+        {
+          "mbid": "dd3c4bfd-679b-4ef8-b62c-92f5f1682c99",
+          "title": "Soulsville",
+          "date": "2010-01-02"
+        },
+        {
+          "mbid": "e14d1b63-6dd7-3417-8653-f40ff35c5eea",
+          "title": "Four Chords & Several Years Ago",
+          "date": "1994-05-05"
+        },
+        {
+          "mbid": "f4cc8575-12bd-3617-85ad-5a81fb117abe",
+          "title": "Fore!",
+          "date": "1986-08-20"
+        },
+        {
+          "mbid": "f90957b1-e6b3-3c0a-a89a-cddb36123796",
+          "title": "Picture This",
+          "date": "1982-01-29"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1980,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2be6ae30-d220-4419-80da-2a46813ed872"
+      ],
+      "retrievedAt": "2026-12-11T21:07:52.548Z"
+    },
+    "jamle-iprevail": {
+      "status": "discography-review",
+      "mbid": "1921c28c-ec61-4725-8e35-38dd656f7923",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Southfield",
+      "genreCandidates": [
+        "alternative metal",
+        "hard rock",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "nu metal",
+        "pop rock",
+        "post-hardcore",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "6521fc57-83c5-4361-89bc-673fabeb5691",
+          "title": "Lifelines",
+          "date": "2016-10-21"
+        },
+        {
+          "mbid": "855f48f3-ebcb-4404-a987-238fdce84347",
+          "title": "Violent Nature",
+          "date": "2025-09-19"
+        },
+        {
+          "mbid": "d9924bee-7e07-4e98-943f-1bbe5e4ab348",
+          "title": "TRUE POWER",
+          "date": "2022-08-19"
+        },
+        {
+          "mbid": "e5f9effd-4c4a-4d88-9a6d-6cf18a5ce775",
+          "title": "TRAUMA",
+          "date": "2019-03-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2016,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1921c28c-ec61-4725-8e35-38dd656f7923"
+      ],
+      "retrievedAt": "2026-12-11T21:08:08.696Z"
+    },
+    "jamle-icecube": {
+      "status": "discography-review",
+      "mbid": "1d11e2a1-4531-4d61-a8c7-7b5c6a608fd2",
+      "aliases": [
+        "Ice Cube",
+        "O. Jackson",
+        "O’Shea Jackson",
+        "O’Shea Jackson, Sr."
+      ],
+      "countryCode": "US",
+      "originArea": "Crenshaw",
+      "genreCandidates": [
+        "g-funk",
+        "gangsta rap",
+        "hardcore hip hop",
+        "hip hop",
+        "political hip hop",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "037a99e6-e5a3-4c12-8db0-f8935698c055",
+          "title": "I Am the West",
+          "date": "2010-09-10"
+        },
+        {
+          "mbid": "06a15861-2a3d-4693-b018-6e1c963d6b93",
+          "title": "Man Down",
+          "date": "2024-11-22"
+        },
+        {
+          "mbid": "2e904c43-e060-3a4c-aa6d-7e4cd8f7cde8",
+          "title": "The Predator",
+          "date": "1992-11-17"
+        },
+        {
+          "mbid": "4048035d-3d78-3282-b69a-3b8e5a81b27e",
+          "title": "Raw Footage",
+          "date": "2008-08-19"
+        },
+        {
+          "mbid": "4c2ce99c-bfeb-30d3-bad3-d62c100bf34d",
+          "title": "Lethal Injection",
+          "date": "1993-12-07"
+        },
+        {
+          "mbid": "5e111110-e4af-3487-b498-c7fa44ddf32c",
+          "title": "Death Certificate",
+          "date": "1991-10-29"
+        },
+        {
+          "mbid": "5e620a41-f801-4a18-aca9-f2522c4b9d5b",
+          "title": "Everythangs Corrupt",
+          "date": "2018-12-07"
+        },
+        {
+          "mbid": "7472ac32-1423-40d3-862d-7b43406a8861",
+          "title": "Man Up",
+          "date": "2025-09-12"
+        },
+        {
+          "mbid": "975ba6c5-90c5-3a30-a48e-1c5324c27259",
+          "title": "War & Peace, Vol. 1: The War Disc",
+          "date": "1998-11-17"
+        },
+        {
+          "mbid": "9b08efd6-cf73-35b9-8b66-6d20a0220735",
+          "title": "Laugh Now, Cry Later",
+          "date": "2006-06-06"
+        },
+        {
+          "mbid": "ed00dec4-0ec2-3343-95e3-3854fc2751cc",
+          "title": "War & Peace, Vol. 2: The Peace Disc",
+          "date": "2000-03-21"
+        },
+        {
+          "mbid": "f7e8792d-4aaf-389c-b0e5-a4bbae2bacdf",
+          "title": "AmeriKKKa’s Most Wanted",
+          "date": "1990-05-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1d11e2a1-4531-4d61-a8c7-7b5c6a608fd2"
+      ],
+      "retrievedAt": "2026-12-11T21:08:24.665Z"
+    },
+    "jamle-iceninekills": {
+      "status": "discography-review",
+      "mbid": "d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
+      "aliases": [
+        "INK"
+      ],
+      "countryCode": "US",
+      "originArea": "Boston",
+      "genreCandidates": [
+        "alternative metal",
+        "heavy metal",
+        "melodic metalcore",
+        "metalcore",
+        "post-hardcore"
+      ],
+      "albums": [
+        {
+          "mbid": "116652bf-2ff6-4105-a82e-0463dfa1fa9e",
+          "title": "The Predator Becomes the Prey",
+          "date": "2014-01-21"
+        },
+        {
+          "mbid": "2222da01-9efa-4d05-ad3e-61eb7894079f",
+          "title": "Every Flick in the Book: The Silver Scream 3",
+          "date": "2027"
+        },
+        {
+          "mbid": "39de1be3-8c34-4126-984f-59a4c770cd55",
+          "title": "Safe Is Just a Shadow (Re‐Shadowed and Re‐Recorded)",
+          "date": "2017-01-06"
+        },
+        {
+          "mbid": "685da625-a1cb-4f70-9c49-62974ff75299",
+          "title": "Welcome to Horrorwood: The Silver Scream 2",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "6fd54357-1c89-4702-b1f0-324b985bc1d1",
+          "title": "Every Trick in the Book",
+          "date": "2015-12-04"
+        },
+        {
+          "mbid": "7c198eeb-2521-4516-99e2-7cfb9c776903",
+          "title": "The Silver Scream",
+          "date": "2018-10-05"
+        },
+        {
+          "mbid": "98b5e6ce-67f8-4b6f-a779-1c3592f7eef1",
+          "title": "The Pop-Punk-Ska Years",
+          "date": "2001-09-01"
+        },
+        {
+          "mbid": "996ee873-d5ff-3bbc-a842-30e4e1ff19f7",
+          "title": "Last Chance to Make Amends",
+          "date": "2006-04-20"
+        },
+        {
+          "mbid": "cbd72191-7ed7-4102-a422-2dba13f7e33d",
+          "title": "Safe Is Just a Shadow",
+          "date": "2010-07-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11"
+      ],
+      "retrievedAt": "2026-12-11T21:08:40.997Z"
+    },
+    "jamle-icespice": {
+      "status": "discography-review",
+      "mbid": "6f2c949d-9540-4421-bf02-27ae27e00e33",
+      "aliases": [
+        "Isis Naija Gaston"
+      ],
+      "countryCode": "US",
+      "originArea": "The Bronx",
+      "genreCandidates": [
+        "drill",
+        "east coast hip hop",
+        "hip hop",
+        "jersey club",
+        "jersey drill",
+        "pop rap",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "1aebe4a3-8a4c-4360-bd11-05c33e27a565",
+          "title": "Out My Face (My Baby)",
+          "date": "2026-08-27"
+        },
+        {
+          "mbid": "cb0ee2dc-3b27-49d5-9de8-cccaee96b3bc",
+          "title": "Y2K!",
+          "date": "2024-07-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2024,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6f2c949d-9540-4421-bf02-27ae27e00e33"
+      ],
+      "retrievedAt": "2026-12-11T21:08:44.256Z"
+    },
+    "jamle-iggyazalea": {
+      "status": "discography-review",
+      "mbid": "3a052c99-8c18-484a-8beb-9873b4fb3106",
+      "aliases": [
+        "Amethyst Amelia Kelly",
+        "Iggy Azalea",
+        "イギー・アゼリア"
+      ],
+      "countryCode": "US",
+      "originArea": "Sydney",
+      "genreCandidates": [
+        "hip hop",
+        "pop rap",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "535eff09-ae75-47c2-a783-94769b71b6a5",
+          "title": "Digital Distortion",
+          "date": null
+        },
+        {
+          "mbid": "6aa95062-36d8-42ef-b25c-58e68f014d1c",
+          "title": "The End of an Era",
+          "date": "2021-08-13"
+        },
+        {
+          "mbid": "8fc57341-635e-4638-a1d6-0c7094eaa9ca",
+          "title": "The New Classic",
+          "date": "2014-04-18"
+        },
+        {
+          "mbid": "e16bbab3-5749-45b1-9386-e45a088f8433",
+          "title": "In My Defense",
+          "date": "2019-07-19"
+        },
+        {
+          "mbid": "f748b3d5-1d9d-457e-bf0f-829378839688",
+          "title": "Reclassified",
+          "date": "2014-10-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2014,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3a052c99-8c18-484a-8beb-9873b4fb3106"
+      ],
+      "retrievedAt": "2026-12-11T21:08:54.183Z"
+    },
+    "jamle-iggypop": {
+      "status": "discography-review",
+      "mbid": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+      "aliases": [
+        "IGGY POPP",
+        "James Newell June Osterberg",
+        "James Newell Osterberg, Jr.",
+        "Pop Iggy",
+        "Pop, Iggy",
+        "איגי פופ"
+      ],
+      "countryCode": "US",
+      "originArea": "Muskegon",
+      "genreCandidates": [
+        "classic rock",
+        "garage rock",
+        "hard rock",
+        "proto-punk",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "066b3bbc-13fa-3cbc-939f-6a257fc86fc0",
+          "title": "New Values",
+          "date": "1979-04-20"
+        },
+        {
+          "mbid": "09c88c6d-090e-378d-b104-7966eb5d33d2",
+          "title": "The Idiot",
+          "date": "1977-03-18"
+        },
+        {
+          "mbid": "0e18bb05-c65f-4d2f-a473-3407e99459db",
+          "title": "Loneliness Road",
+          "date": "2017-05-26"
+        },
+        {
+          "mbid": "15dc9ccf-e33b-3f4d-8c81-8346388d0b29",
+          "title": "Lust for Life",
+          "date": "1977-08-29"
+        },
+        {
+          "mbid": "15f4ee38-61ce-469a-9e04-aba9a4407e90",
+          "title": "He's Frank (Slight Return)",
+          "date": "2009-03-08"
+        },
+        {
+          "mbid": "1a5284a8-82df-3025-b770-fdb2d743069d",
+          "title": "Préliminaires",
+          "date": "2009-05-25"
+        },
+        {
+          "mbid": "2181fb4e-348b-3457-be38-bb9a4cb00b88",
+          "title": "American Caesar",
+          "date": "1993-09-07"
+        },
+        {
+          "mbid": "3f38fac4-ad75-36c1-a516-22bb02145945",
+          "title": "Avenue B",
+          "date": "1999-09-29"
+        },
+        {
+          "mbid": "40ba22e6-eff5-4e4a-aef5-793085c88a18",
+          "title": "Real Wild Old Man",
+          "date": "2019"
+        },
+        {
+          "mbid": "4277f167-a71e-46bb-a69e-439dcd5a37e2",
+          "title": "Post Pop Depression",
+          "date": "2016-01-22"
+        },
+        {
+          "mbid": "4d44f673-cfbf-4730-bbe4-a2c8e086a997",
+          "title": "Lust for Live",
+          "date": "2018"
+        },
+        {
+          "mbid": "53605c36-13e3-4b90-94d1-2aae72568b82",
+          "title": "Tough Guys Do Dance",
+          "date": "1994"
+        },
+        {
+          "mbid": "543e2da9-5ecc-3812-a15c-01cf2baeb5db",
+          "title": "Brick by Brick",
+          "date": "1990-06-28"
+        },
+        {
+          "mbid": "6496c3d0-e3e4-4aaf-8d51-0b4dfe607b82",
+          "title": "The Acid Lands",
+          "date": "2020-10-15"
+        },
+        {
+          "mbid": "66533e20-7282-3ddd-aa4c-61a24a06d283",
+          "title": "Skull Ring",
+          "date": "2003-11-04"
+        },
+        {
+          "mbid": "6d7cffc7-cde5-4821-81bc-f497ea973fec",
+          "title": "Après",
+          "date": "2012-05-09"
+        },
+        {
+          "mbid": "7012f87f-73fd-322d-ab59-6d584bd09afa",
+          "title": "Instinct",
+          "date": "1988-07"
+        },
+        {
+          "mbid": "7810ba71-861b-36e0-9963-5c3fc7356264",
+          "title": "Kill City",
+          "date": "1977-11"
+        },
+        {
+          "mbid": "8fa11a60-f7ab-3e34-b816-7f64086ce8c4",
+          "title": "Party",
+          "date": "1981-07"
+        },
+        {
+          "mbid": "9bae7275-d446-38a1-98b5-8b4827238524",
+          "title": "Beat ’Em Up",
+          "date": "2001-06-01"
+        },
+        {
+          "mbid": "b5c4f8a3-9286-47d3-935a-f5a5cd70becc",
+          "title": "Every Loser",
+          "date": "2023-01-06"
+        },
+        {
+          "mbid": "c178a7d0-fc48-44ea-911e-c438f5cdcd3b",
+          "title": "Naughty Little Doggie",
+          "date": "1996"
+        },
+        {
+          "mbid": "c5edcdd1-2235-3c17-9d18-2ab3f5dfcb88",
+          "title": "Soldier",
+          "date": "1980-02"
+        },
+        {
+          "mbid": "cde51524-8d95-404a-9d25-97652717d502",
+          "title": "Free",
+          "date": "2019-07-18"
+        },
+        {
+          "mbid": "ce94516f-2766-3ab3-9c40-094c3cb5eadb",
+          "title": "Blah‐Blah‐Blah",
+          "date": "1986-10-23"
+        },
+        {
+          "mbid": "d45ad700-6a6a-454b-9a3a-9366a8d48f04",
+          "title": "Still Alright",
+          "date": "1994"
+        },
+        {
+          "mbid": "dabaa9ee-f5ec-3d5e-9d4d-4f5d8d40d274",
+          "title": "Zombie Birdhouse",
+          "date": "1982-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 27,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f37b3f31-b1f8-4b88-8cb5-b34f709b17d7"
+      ],
+      "retrievedAt": "2026-12-11T21:09:08.462Z"
+    },
+    "jamle-inflames": {
+      "status": "discography-review",
+      "mbid": "31745282-b1ea-4d62-939f-226b14d68e7c",
+      "aliases": [],
+      "countryCode": "SE",
+      "originArea": "Gothenburg",
+      "genreCandidates": [
+        "death metal",
+        "melodic death metal",
+        "metal"
+      ],
+      "albums": [
+        {
+          "mbid": "007b8b13-b246-3ab4-bd20-d6e3f1fbfc0d",
+          "title": "Whoracle",
+          "date": "1997-10-15"
+        },
+        {
+          "mbid": "088345b2-2604-344d-bf53-0fc1628629b8",
+          "title": "Clayman",
+          "date": "2000-07-03"
+        },
+        {
+          "mbid": "0c259526-5c0d-3f36-9171-04eae5045ffe",
+          "title": "A Sense of Purpose",
+          "date": "2008-03-26"
+        },
+        {
+          "mbid": "1b602777-16aa-3f8a-8234-fe9efdf68434",
+          "title": "Soundtrack to Your Escape",
+          "date": "2004-03-17"
+        },
+        {
+          "mbid": "1e987cd2-c9db-334c-9229-6dbe63f67c41",
+          "title": "The Jester Race",
+          "date": "1996-02-20"
+        },
+        {
+          "mbid": "23294cc0-9570-4e7d-8fd3-2563d55ee4d0",
+          "title": "Battles",
+          "date": "2016-11-11"
+        },
+        {
+          "mbid": "299f707e-ddf1-4edc-8a76-b0e85a31095b",
+          "title": "Foregone",
+          "date": "2023-02-10"
+        },
+        {
+          "mbid": "3f42bf96-37bf-3708-be5a-448bc667d266",
+          "title": "Come Clarity",
+          "date": "2006-02-01"
+        },
+        {
+          "mbid": "41472d56-b66f-4788-8d8e-0a32be8c1c5f",
+          "title": "Siren Charms",
+          "date": "2014-09-05"
+        },
+        {
+          "mbid": "5a3f33e2-3487-3f17-aa91-36395749bc64",
+          "title": "Lunar Strain",
+          "date": "1994-04-01"
+        },
+        {
+          "mbid": "af38df72-f4b7-37c2-ab80-2bc2716f3b39",
+          "title": "Reroute to Remain: Fourteen Songs of Conscious Insanity",
+          "date": "2002-09-02"
+        },
+        {
+          "mbid": "beca80fc-a3a4-499f-afcd-8c8a87be2155",
+          "title": "Sounds of a Playground Fading",
+          "date": "2011-06-15"
+        },
+        {
+          "mbid": "cad68c7a-d07b-355e-8754-611db7b4aa3f",
+          "title": "Colony",
+          "date": "1999-05-21"
+        },
+        {
+          "mbid": "ed375398-6240-4fdb-a1ac-ee6154025d0b",
+          "title": "I, the Mask",
+          "date": "2019-03-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/31745282-b1ea-4d62-939f-226b14d68e7c"
+      ],
+      "retrievedAt": "2026-12-11T21:10:01.284Z"
+    },
+    "jamle-incubus": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e3e0abcd-7671-4482-a9d8-462f5acc9be5",
+          "name": "Incubus",
+          "score": 100,
+          "disambiguation": "US alternative rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9e58d1b4-317f-4ddb-a699-b92c4ee32d97",
+          "name": "Incubus",
+          "score": 79,
+          "disambiguation": "Louisiana death/thrash metal band, now Opprobrium",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "308aea66-5205-4344-b700-319a8dccaa43",
+          "name": "Incubus",
+          "score": 74,
+          "disambiguation": "Dutch techo duo Jayant Edoo & Patrick van Kerckhoven",
+          "country": "NL",
+          "type": "Group"
+        },
+        {
+          "mbid": "d660f9ed-f11b-4698-8058-36a578bf54e0",
+          "name": "Incubus",
+          "score": 73,
+          "disambiguation": "UK (Durham) heavy metal band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "d2a39dc9-91d8-49f1-afa2-693a0e7b7e32",
+          "name": "Incubus",
+          "score": 73,
+          "disambiguation": "Floridian death metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "55a327f7-811a-440e-a509-7350742b3dd6",
+          "name": "Incubus",
+          "score": 73,
+          "disambiguation": "dnb producer Stephen Hannon",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "41532f10-ff52-453d-b1d2-46d2c3f4673f",
+          "name": "Incubus",
+          "score": 72,
+          "disambiguation": "drummer in Inquisition",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-interpol": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b23e8a63-8f47-4882-b55b-df2c92ef400e",
+          "name": "Interpol",
+          "score": 100,
+          "disambiguation": "NYC rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "c44ff8d1-8c81-45c8-abd6-5feefb07b764",
+          "name": "Interpol",
+          "score": 74,
+          "disambiguation": "Thomas Haertel & Guido Schneider",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "cab3cd1a-1238-45b0-896e-6756a2d0de1a",
+          "name": "Interpol",
+          "score": 73,
+          "disambiguation": "German politico‐underground band",
+          "country": "DE",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-inxs": {
+      "status": "discography-review",
+      "mbid": "481bf5f9-2e7c-4c44-b08a-05b32bc7c00d",
+      "aliases": [
+        "I.N.X.S.",
+        "In Excess",
+        "The Farriss Brothers"
+      ],
+      "countryCode": "AU",
+      "originArea": "Sydney",
+      "genreCandidates": [
+        "alternative rock",
+        "classic rock",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "02265dc6-a45e-33b3-ac41-be454b7d4f21",
+          "title": "The Swing",
+          "date": "1984-05"
+        },
+        {
+          "mbid": "1ddd8aa3-ca35-3417-9ca3-d2064e7dd5f6",
+          "title": "Switch",
+          "date": "2005-11-29"
+        },
+        {
+          "mbid": "261ee2c1-2696-3703-b1e1-7a75bdc5ca50",
+          "title": "Underneath the Colours",
+          "date": "1981-10-19"
+        },
+        {
+          "mbid": "33ba064c-70bb-4937-a0c2-ee3202d5c32a",
+          "title": "Original Sin",
+          "date": "2010-10-28"
+        },
+        {
+          "mbid": "7c427905-ca8b-49a4-bd60-d9bac6ada1ed",
+          "title": "Promo CD Single",
+          "date": null
+        },
+        {
+          "mbid": "81b551ef-dfc4-416c-b3fe-b8902df7aaf0",
+          "title": "Sydney 1992",
+          "date": "1993"
+        },
+        {
+          "mbid": "88c235fc-9d12-3109-9d98-9b76d86c359b",
+          "title": "Elegantly Wasted",
+          "date": "1997-04-07"
+        },
+        {
+          "mbid": "8baeedaf-d4d1-3ec4-9639-224ee93c5568",
+          "title": "Listen Like Thieves",
+          "date": "1985-10-14"
+        },
+        {
+          "mbid": "8fd854fa-604f-3106-a9c9-90288687f61e",
+          "title": "X",
+          "date": "1990-09-21"
+        },
+        {
+          "mbid": "b5991059-760d-3e06-bc6f-2b01933da323",
+          "title": "Full Moon, Dirty Hearts",
+          "date": "1993-11-01"
+        },
+        {
+          "mbid": "d0b7bb2d-c91e-345b-a545-a4bf95cd9bff",
+          "title": "Shabooh Shoobah",
+          "date": "1982-10"
+        },
+        {
+          "mbid": "db9d2a73-3ebe-39c7-ba37-f5ae7ec06105",
+          "title": "Welcome to Wherever You Are",
+          "date": "1992-08-04"
+        },
+        {
+          "mbid": "dc7c2f53-36a0-37a6-836e-32807757fea6",
+          "title": "INXS",
+          "date": "1980-10-13"
+        },
+        {
+          "mbid": "ec6bc9d7-01e1-3d58-8e79-960611b26f44",
+          "title": "Kick",
+          "date": "1987-10-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1980,
+      "latestYearCandidate": 2010,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/481bf5f9-2e7c-4c44-b08a-05b32bc7c00d"
+      ],
+      "retrievedAt": "2026-12-11T21:10:35.004Z"
+    },
+    "jamle-ironmaiden": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "ca891d65-d9b0-4258-89f7-e6ba29d83767",
+          "name": "Iron Maiden",
+          "score": 100,
+          "disambiguation": "English heavy metal band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "7c3762a3-51f8-4cf3-8565-1ee26a90efe2",
+          "name": "Iron Maiden",
+          "score": 69,
+          "disambiguation": "late 60s prog rock/doom metal band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-jbalvin": {
+      "status": "discography-review",
+      "mbid": "5bdeb32d-56a5-4b6d-a768-264101fa0a0a",
+      "aliases": [
+        "J. Balvin",
+        "J.Balvin",
+        "José Álvaro Osorio Balvín"
+      ],
+      "countryCode": "CO",
+      "originArea": "Medellín",
+      "genreCandidates": [
+        "hip hop",
+        "latin",
+        "latin pop",
+        "pop",
+        "reggaeton"
+      ],
+      "albums": [
+        {
+          "mbid": "486643f7-d95a-4949-af39-ed09cc2ef76c",
+          "title": "Energía",
+          "date": "2016-06-03"
+        },
+        {
+          "mbid": "54976c04-e3f9-4eac-a8b2-b88d87d7f0e6",
+          "title": "OASIS",
+          "date": "2019-06-28"
+        },
+        {
+          "mbid": "68435647-8d66-4cd5-be34-5079c1b2365a",
+          "title": "Real",
+          "date": "2009"
+        },
+        {
+          "mbid": "996f9707-7b83-48ad-bcf0-a32a789304ea",
+          "title": "La familia",
+          "date": "2013-10-29"
+        },
+        {
+          "mbid": "9cd0edd6-f719-4d83-86cb-a01594885b4f",
+          "title": "OMERTA",
+          "date": "2026-05-08"
+        },
+        {
+          "mbid": "9f3ac5e9-f4f8-4dab-a268-d56ae6e1d38f",
+          "title": "Colores",
+          "date": "2020-03-19"
+        },
+        {
+          "mbid": "a769ee52-f9e4-406e-980f-ade1d9ca64a9",
+          "title": "Vibras",
+          "date": "2018-05-25"
+        },
+        {
+          "mbid": "d6b56544-e382-4518-9d61-e618a30c45be",
+          "title": "Rayo",
+          "date": "2024-08-09"
+        },
+        {
+          "mbid": "ec71825d-bd4b-4c06-adf7-c7fb9ca1f823",
+          "title": "JOSE",
+          "date": "2021-09-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5bdeb32d-56a5-4b6d-a768-264101fa0a0a"
+      ],
+      "retrievedAt": "2026-12-11T21:10:46.133Z"
+    },
+    "jamle-jcole": {
+      "status": "discography-review",
+      "mbid": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+      "aliases": [
+        "J Cole",
+        "Jermaine Cole",
+        "Jermaine L. Cole",
+        "Jermaine Lamarr Cole",
+        "j.cole"
+      ],
+      "countryCode": "US",
+      "originArea": "Frankfurt am Main",
+      "genreCandidates": [
+        "hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "16cc33ac-c71a-4be9-a42d-cdf75995156e",
+          "title": "KOD",
+          "date": "2018-04-19"
+        },
+        {
+          "mbid": "57db9419-f0a0-4060-8003-b7737b9dab4d",
+          "title": "Born Sinner",
+          "date": "2013-06-14"
+        },
+        {
+          "mbid": "5995738d-4b6f-4db6-847b-310a9dc67085",
+          "title": "2014 Forest Hills Drive",
+          "date": "2014-12-09"
+        },
+        {
+          "mbid": "5aadf6f8-bbf7-4675-8b83-771c1e0fb08f",
+          "title": "Cole World: The Sideline Story",
+          "date": "2011-09-26"
+        },
+        {
+          "mbid": "7c79169b-4574-4308-80b2-e34274890cb5",
+          "title": "Reminiscing (Bootleg)",
+          "date": "2016-07-08"
+        },
+        {
+          "mbid": "92c7ce66-2316-4bbf-9d38-cbf842b9507f",
+          "title": "4 Your Eyez Only",
+          "date": "2026-12-11"
+        },
+        {
+          "mbid": "acd4faf8-73c4-41f2-906d-e0d014d7e863",
+          "title": "4 Your Eyez Only",
+          "date": "2016-12-09"
+        },
+        {
+          "mbid": "e3f03ef0-79a1-4636-8266-5d19f214fc37",
+          "title": "The Fall‐Off",
+          "date": "2026-02-06"
+        },
+        {
+          "mbid": "e9ba6755-583a-449a-951f-b42855f5c55e",
+          "title": "The Off‐Season",
+          "date": "2021-05-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/875203e1-8e58-4b86-8dcb-7190faf411c5"
+      ],
+      "retrievedAt": "2026-12-11T21:10:52.875Z"
+    },
+    "jamle-jarule": {
+      "status": "discography-review",
+      "mbid": "b504f625-4ef6-4a5a-81e8-870a61e8dc9c",
+      "aliases": [
+        "Jah",
+        "Jeffrey Atkins",
+        "Jeffrey B. Atkins",
+        "Jeffrey Bruce Atkins",
+        "Jeffrey Bruce Atkins"
+      ],
+      "countryCode": "US",
+      "originArea": "Queens",
+      "genreCandidates": [
+        "east coast hip hop",
+        "gangsta rap",
+        "hardcore hip hop",
+        "hip hop",
+        "pop rap"
+      ],
+      "albums": [
+        {
+          "mbid": "20894f53-0aa1-4939-994b-4d2ebc98e783",
+          "title": "The Rules of Love: Pain is Love",
+          "date": "2026-10-16"
+        },
+        {
+          "mbid": "71515aff-25b1-36f6-b77b-e72d2063df40",
+          "title": "Blood in My Eye",
+          "date": "2003-11-04"
+        },
+        {
+          "mbid": "7cdb5ca5-b039-4ae8-ae88-9b2f202433d0",
+          "title": "Pain Is Love 2",
+          "date": "2012-02-28"
+        },
+        {
+          "mbid": "b5ef21d7-b349-3197-b05d-9a8f0ee1a158",
+          "title": "Pain Is Love",
+          "date": "2001-10-02"
+        },
+        {
+          "mbid": "c2348278-c73f-3247-92e6-1db0a03f8b9b",
+          "title": "The Last Temptation",
+          "date": "2002-11-19"
+        },
+        {
+          "mbid": "d366b434-6697-3a5e-80e2-2bbcc77bab74",
+          "title": "Venni Vetti Vecci",
+          "date": "1999-06-01"
+        },
+        {
+          "mbid": "eba0388a-fed7-302f-a6d6-304607e59cca",
+          "title": "Rule 3:36",
+          "date": "2000-10-09"
+        },
+        {
+          "mbid": "f5f48f6c-2acf-3ad4-a89e-4045f7f09119",
+          "title": "R.U.L.E.",
+          "date": "2004-11-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b504f625-4ef6-4a5a-81e8-870a61e8dc9c"
+      ],
+      "retrievedAt": "2026-12-11T21:10:56.467Z"
+    },
+    "jamle-jackharlow": {
+      "status": "discography-review",
+      "mbid": "134cb0bc-06fa-42f7-8078-b0c858349975",
+      "aliases": [
+        "Jackman Thomas Harlow"
+      ],
+      "countryCode": "US",
+      "originArea": "Louisville",
+      "genreCandidates": [
+        "hip hop",
+        "pop rap"
+      ],
+      "albums": [
+        {
+          "mbid": "651a2fdb-4890-40a4-bba4-02232b3c89fb",
+          "title": "That’s What They All Say",
+          "date": "2020-12-11"
+        },
+        {
+          "mbid": "9ee536ee-60e5-45c4-b3c1-b3e9e9823676",
+          "title": "Monica",
+          "date": "2026-03-13"
+        },
+        {
+          "mbid": "a19650ab-834c-437b-a935-2ad209422a55",
+          "title": "Jackman.",
+          "date": "2023-04-28"
+        },
+        {
+          "mbid": "d0c823fc-ad7c-434d-8555-ad8e7592c33c",
+          "title": "Come Home the Kids Miss You",
+          "date": "2022-05-05"
+        },
+        {
+          "mbid": "d7f05286-eb2f-460e-98b2-ea4d4b21d496",
+          "title": "Sweet Action II",
+          "date": "2026-11-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2020,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/134cb0bc-06fa-42f7-8078-b0c858349975"
+      ],
+      "retrievedAt": "2026-12-11T21:11:24.696Z"
+    },
+    "jamle-jackjohnson": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "ff6e677f-91dd-4986-a174-8db0474b1799",
+          "name": "Jack Johnson",
+          "score": 100,
+          "disambiguation": "singer‐songwriter from Hawaii",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "701c6c9d-1da2-460e-81a2-89b3e38cbda8",
+          "name": "Jack Johnson",
+          "score": 74,
+          "disambiguation": "old-time musician",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "3a126427-4cb6-4064-ac0c-f263f7d3cbce",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "guitarist; Flamin’ Groovies",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "24dff350-8118-4395-b003-47eb10a2b858",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "Blues singer and guitarist, who was recorded by the Library of Congress while an inmate at the State Penitentiary in Huntsville, Texas, in 1934.",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "f48131bd-9178-47dd-bf27-476f4a442cce",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "\"Pirdop\", chillout",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "843bd8fe-7371-4e87-bbbe-9432afa8936e",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "appears on Blackasaurus Rex's track",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "6456a893-c1e9-4e3d-86f7-0008b0a3ac8a",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "Boxer, commenting on 'the big fight'.",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "6f29dddd-e19f-411f-9be1-2f94a9752f45",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "recorded by Joseph S. Hall in 1939",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "19677789-6a1a-48db-8eec-ca60bb62e2f3",
+          "name": "Jack Johnson",
+          "score": 71,
+          "disambiguation": "One half of the American Pop-Rap duo Jack & Jack",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-jackwhite": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "3ae2fb37-8a23-429d-9920-bac811c4fc22",
+          "name": "Jack White",
+          "score": 100,
+          "disambiguation": "rock & blues multi‐instrumentalist, The White Stripes, Third Man Records",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "0d59d6a4-994a-4436-a7e6-1684057d9bb1",
+          "name": "Jack White",
+          "score": 74,
+          "disambiguation": "German producer Horst Nußbaum",
+          "country": "DE",
+          "type": "Person"
+        },
+        {
+          "mbid": "0d8f9ee6-1f4e-4299-9b00-c0af147d6bc7",
+          "name": "Jack White",
+          "score": 73,
+          "disambiguation": "Electronic Musician",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2e33832d-9c5c-47cb-909c-4b6dcd9e925c",
+          "name": "Jack White",
+          "score": 73,
+          "disambiguation": "vocalist circa 1940's",
+          "country": "AU",
+          "type": "Person"
+        },
+        {
+          "mbid": "b367ff7a-d2f4-4cd9-8385-6927c47c6c5f",
+          "name": "Jack White",
+          "score": 73,
+          "disambiguation": "UK dance band leader",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "da8774ee-2a51-4a9a-b4e7-96d33b8de715",
+          "name": "Jack White",
+          "score": 73,
+          "disambiguation": "drummer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "7847329c-5a67-448c-902f-ac88fbe4654f",
+          "name": "Jack White",
+          "score": 73,
+          "disambiguation": "German Rap",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-jacopastorius": {
+      "status": "discography-review",
+      "mbid": "46a6fac0-2e14-4214-b08e-3bdb1cffa5aa",
+      "aliases": [
+        "Jaco",
+        "Jaco Pastorious",
+        "John Francis Anthony Pastorius",
+        "ジャコ・パストリアス"
+      ],
+      "countryCode": "US",
+      "originArea": "Norristown",
+      "genreCandidates": [
+        "funk",
+        "jazz",
+        "jazz fusion"
+      ],
+      "albums": [
+        {
+          "mbid": "04ab3e52-6eac-46db-9322-1ca6d0054abc",
+          "title": "Live Under The Sky Tokyo '84",
+          "date": "2016"
+        },
+        {
+          "mbid": "0d6cd72a-584c-4009-bb40-2c4a19c749eb",
+          "title": "Jaco's First Band",
+          "date": "2008"
+        },
+        {
+          "mbid": "1cead12a-9881-3fb5-8227-6eedafd54d10",
+          "title": "Jazz Street",
+          "date": "1989"
+        },
+        {
+          "mbid": "2fff2c36-e219-346c-9a2c-57c95fac5ea0",
+          "title": "Holiday for Pans",
+          "date": "1993"
+        },
+        {
+          "mbid": "346b2263-a899-3d3e-8b08-84efe58dfe10",
+          "title": "Jaco Pastorius",
+          "date": "1976-05-22"
+        },
+        {
+          "mbid": "36bb2abf-2a4f-41fe-965f-15c70a28650f",
+          "title": "Modern American Music...Period! The Criteria Sessions",
+          "date": "2014-03-09"
+        },
+        {
+          "mbid": "3e059a79-9cf6-3dac-9cf0-6b140ded9fd1",
+          "title": "Broadway Blues & Teresa",
+          "date": "1999"
+        },
+        {
+          "mbid": "4a4ce5f0-f3a9-46a1-9d92-b51f1530935b",
+          "title": "PDB",
+          "date": "1986"
+        },
+        {
+          "mbid": "79b3993e-d4ae-44e1-8365-73c02e7926f3",
+          "title": "Jaco",
+          "date": "1986"
+        },
+        {
+          "mbid": "7afebdc8-9844-36ba-8bf4-2323bf6bd9a9",
+          "title": "Golden Roads",
+          "date": "1997-03-14"
+        },
+        {
+          "mbid": "898e904a-bb1d-47c8-8903-448e4abba236",
+          "title": "Broadway Blues",
+          "date": "1999"
+        },
+        {
+          "mbid": "91569094-ba33-3cdf-b9dc-441146fbd837",
+          "title": "Jaco",
+          "date": "1974"
+        },
+        {
+          "mbid": "9c7ac518-b4e5-42b0-bd38-0986f7bac886",
+          "title": "Tommy Strand & The Upper Hand Featuring Jaco Pastorius (1971)",
+          "date": "2009"
+        },
+        {
+          "mbid": "c1e30138-c53b-3962-9954-3fa8b14dce48",
+          "title": "Stuttgart Aria",
+          "date": "1999"
+        },
+        {
+          "mbid": "c7d8088c-1b62-35b8-a3d9-3e46b2b56b0d",
+          "title": "Word of Mouth",
+          "date": "1981-12"
+        },
+        {
+          "mbid": "cb28e46e-f666-3b07-88d4-aea84ad22b1f",
+          "title": "Trio of Doom",
+          "date": "2007-06-26"
+        },
+        {
+          "mbid": "d1899254-064f-47b1-95a7-83071b1c1458",
+          "title": "Another Side of Jaco Pastorius",
+          "date": "2002"
+        },
+        {
+          "mbid": "d47306a0-b962-4848-96b1-bcf3244a0ba9",
+          "title": "A Good Stitch For Golden Roads",
+          "date": "1997-10-25"
+        },
+        {
+          "mbid": "ee6c92e8-63b2-4893-bc0a-b8609d829bf3",
+          "title": "Blackbird",
+          "date": "1991-09-01"
+        },
+        {
+          "mbid": "f017124f-f9c1-431f-85c5-717cd724d025",
+          "title": "Brian Melvin's Night Food",
+          "date": "1985"
+        },
+        {
+          "mbid": "f5b5ded4-0b4f-4d43-9ac3-331bf532f8fa",
+          "title": "Natural",
+          "date": "1985"
+        },
+        {
+          "mbid": "fb8f5f05-099c-3ba6-aeaa-94525a6bffad",
+          "title": "Last Flight",
+          "date": "1984"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/46a6fac0-2e14-4214-b08e-3bdb1cffa5aa"
+      ],
+      "retrievedAt": "2026-12-11T21:12:38.954Z"
+    },
+    "jamle-jakeowen": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "508f4f83-26dc-4d21-98d9-1a8c04d5ad4a",
+          "name": "Jake Owen",
+          "score": 100,
+          "disambiguation": "country singer, songwriter & actor",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "28cc7e33-1b1b-43a4-94aa-c53b65e9967b",
+          "name": "Jake Owen",
+          "score": 84,
+          "disambiguation": "Austin, TX producer & guitarist",
+          "country": null,
+          "type": "Person"
+        }
+      ]
     }
   }
 }
