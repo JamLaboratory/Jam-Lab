@@ -66413,6 +66413,1765 @@
         "https://musicbrainz.org/artist/f6e61750-a6b7-4d88-979b-052345cd0e4a"
       ],
       "retrievedAt": "2026-12-11T22:56:38.510Z"
+    },
+    "jamle-smokeyrobinson": {
+      "status": "discography-review",
+      "mbid": "c19ff12b-058f-44a8-b245-b0efb4752925",
+      "aliases": [
+        "Bill “Smokey” Robinson",
+        "William Robinson",
+        "William Robinson Jr.",
+        "William Robinson Jr.",
+        "William Robinson, Jr.",
+        "スモーキー・ロビンソン"
+      ],
+      "countryCode": "US",
+      "originArea": "Detroit",
+      "genreCandidates": [
+        "ballad",
+        "pop soul",
+        "quiet storm",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "00e11d96-f8c5-4c35-9640-d0d241a080af",
+          "title": "Deep in My Soul",
+          "date": "1977"
+        },
+        {
+          "mbid": "0f35c48b-5d27-4b63-a702-5538df8dfcdb",
+          "title": "Essar",
+          "date": "1984-05-21"
+        },
+        {
+          "mbid": "134a1a8e-f04c-4007-811f-1857fae02e30",
+          "title": "Yes It's You Lady",
+          "date": "1982-01"
+        },
+        {
+          "mbid": "1d4ccc21-ba33-4199-8569-00c3afc8dac1",
+          "title": "Food For The Spirit",
+          "date": "2004-04-20"
+        },
+        {
+          "mbid": "21432729-acb0-3b48-94b2-1df56176ea6a",
+          "title": "A Quiet Storm",
+          "date": "1975-03-26"
+        },
+        {
+          "mbid": "269c772a-e6bd-36d2-ab5f-8a41aae4984d",
+          "title": "Timeless Love",
+          "date": "2006"
+        },
+        {
+          "mbid": "28c2b05b-d6b5-350b-81f5-bf3581c54ab1",
+          "title": "Being With You",
+          "date": "1981-02-17"
+        },
+        {
+          "mbid": "2e444fb2-4f3e-449b-9079-019d682134ae",
+          "title": "Love Breeze",
+          "date": "1978"
+        },
+        {
+          "mbid": "36181140-b01e-43c3-a058-4393d666ea7e",
+          "title": "Smokey's Family Robinson",
+          "date": "1976"
+        },
+        {
+          "mbid": "38cdd0be-3806-4605-9963-141bd5d3f244",
+          "title": "Gasms",
+          "date": "2023-04-28"
+        },
+        {
+          "mbid": "3e8d5213-56f7-4d91-b047-bc9833c8ed3d",
+          "title": "Smokey & Friends",
+          "date": "2014-08-19"
+        },
+        {
+          "mbid": "4f5bf8d8-5c02-36a0-bb28-2d9af4dee60b",
+          "title": "One Heartbeat",
+          "date": "1987-02-24"
+        },
+        {
+          "mbid": "5a990706-7c66-4f96-80e1-fa3989334303",
+          "title": "Intimate",
+          "date": "1999"
+        },
+        {
+          "mbid": "7c03739d-10c8-435d-8287-c97b81ba083f",
+          "title": "Christmas Everyday",
+          "date": "2017-11-10"
+        },
+        {
+          "mbid": "9bb75d8d-389e-4d44-8ed4-59d5eebb8bc9",
+          "title": "What the World Needs Now",
+          "date": "2025-04-25"
+        },
+        {
+          "mbid": "a8c9abdb-7e10-4503-880a-f4969de02a83",
+          "title": "Touch the Sky",
+          "date": "1983-01"
+        },
+        {
+          "mbid": "ac278424-5b4d-4948-8bea-75e5ab7ec65f",
+          "title": "Big Time - Original Music Score From the Motion Picture",
+          "date": "1977-07"
+        },
+        {
+          "mbid": "af5a1170-d9ef-4e78-83fe-a31e5ec9a23b",
+          "title": "Love Songs",
+          "date": "2009"
+        },
+        {
+          "mbid": "b9bb0d76-a091-3c79-8700-0ceda44539ca",
+          "title": "Pure Smokey",
+          "date": "1974-03-15"
+        },
+        {
+          "mbid": "bb6c1343-bbb7-32fb-8fd8-5bcbd4674fc1",
+          "title": "Where There's Smoke...",
+          "date": "1979-05-22"
+        },
+        {
+          "mbid": "c5dfb17c-a137-33a2-9a0b-85c7cc1ba784",
+          "title": "Smokey",
+          "date": "1973-06-19"
+        },
+        {
+          "mbid": "d1d207e2-ae6c-3a5d-8828-82b5daeb37b2",
+          "title": "Love, Smokey",
+          "date": "1990"
+        },
+        {
+          "mbid": "d77e6fae-4790-45b1-9eeb-7a344ef86bcc",
+          "title": "Smoke Signals",
+          "date": "1986"
+        },
+        {
+          "mbid": "d79e4b60-9820-3221-9584-7c40aadb4ec2",
+          "title": "Double Good Everything",
+          "date": "1991-10-22"
+        },
+        {
+          "mbid": "df813716-e7df-412f-a41a-13125fe1583c",
+          "title": "Warm Thoughts",
+          "date": "1980"
+        },
+        {
+          "mbid": "e451ed81-4eef-4871-9e67-3d1819316a3e",
+          "title": "Time Flies When You're Having Fun",
+          "date": "2009-11-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1973,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c19ff12b-058f-44a8-b245-b0efb4752925"
+      ],
+      "retrievedAt": "2026-12-11T22:56:52.381Z"
+    },
+    "jamle-snowpatrol": {
+      "status": "discography-review",
+      "mbid": "a66999a7-ae5c-460e-ba94-1a01143ae847",
+      "aliases": [],
+      "countryCode": "GB",
+      "originArea": "Dundee",
+      "genreCandidates": [
+        "alternative rock",
+        "indie rock",
+        "noise pop",
+        "pop rock",
+        "post-britpop",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2d53108e-17c3-37cd-864a-319440ce6a21",
+          "title": "Eyes Open",
+          "date": "2006-04-26"
+        },
+        {
+          "mbid": "44a4f9dd-1cfb-4d57-903b-b3ea56158b67",
+          "title": "The Forest Is the Path",
+          "date": "2024-09-06"
+        },
+        {
+          "mbid": "6003de83-89f5-34d6-b6c9-60d7526c2923",
+          "title": "A Hundred Million Suns",
+          "date": "2008-10-24"
+        },
+        {
+          "mbid": "9e12348a-1771-428f-bb2a-b6685ee8cf24",
+          "title": "Fallen Empires",
+          "date": "2011-11-11"
+        },
+        {
+          "mbid": "a789b87c-5727-4380-9868-ee8595d360c0",
+          "title": "Wildness",
+          "date": "2018-05-25"
+        },
+        {
+          "mbid": "b602ca3e-0f62-38af-9eed-6343123803f4",
+          "title": "When It’s All Over We Still Have to Clear Up",
+          "date": "2001-03-05"
+        },
+        {
+          "mbid": "c2e575cb-f367-31d9-82dc-a7178d449145",
+          "title": "Songs for Polarbears",
+          "date": "1998-08-30"
+        },
+        {
+          "mbid": "eefd9e7b-d805-3e47-935f-9157dc72ae2a",
+          "title": "Final Straw",
+          "date": "2003-08-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a66999a7-ae5c-460e-ba94-1a01143ae847"
+      ],
+      "retrievedAt": "2026-12-11T22:57:08.526Z"
+    },
+    "jamle-soundgarden": {
+      "status": "discography-review",
+      "mbid": "153c9281-268f-4cf3-8938-f5a4593e5df4",
+      "aliases": [
+        "Sound Garden"
+      ],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "psychedelic rock",
+        "sludge metal"
+      ],
+      "albums": [
+        {
+          "mbid": "3813786b-db5a-369c-83b5-41d68b981d7c",
+          "title": "Down on the Upside",
+          "date": "1996-05-13"
+        },
+        {
+          "mbid": "8300fe9c-0022-3c55-8a3e-8dc61f282e8c",
+          "title": "Superunknown",
+          "date": "1994-03-07"
+        },
+        {
+          "mbid": "85766188-9484-333e-b8ae-a5cab5e5167b",
+          "title": "Badmotorfinger",
+          "date": "1991-09-24"
+        },
+        {
+          "mbid": "b1b362fa-21e6-4f35-94fa-f593087dc7ba",
+          "title": "Gardenheads",
+          "date": "1994"
+        },
+        {
+          "mbid": "e0c68e83-bc36-3146-af81-7d595e146b14",
+          "title": "Louder Than Love",
+          "date": "1989-09-05"
+        },
+        {
+          "mbid": "e825adf8-14e0-4778-837f-afbc6ad60540",
+          "title": "King Animal",
+          "date": "2012-11-09"
+        },
+        {
+          "mbid": "ea22eb82-c3b2-32c6-84cf-10f7e28b0230",
+          "title": "Ultramega OK",
+          "date": "1988-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 2012,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/153c9281-268f-4cf3-8938-f5a4593e5df4"
+      ],
+      "retrievedAt": "2026-12-11T22:57:24.686Z"
+    },
+    "jamle-steelydan": {
+      "status": "discography-review",
+      "mbid": "e01c3376-15fa-40d7-b747-5f219bdefdd7",
+      "aliases": [
+        "スティーリー・ダン"
+      ],
+      "countryCode": "US",
+      "originArea": "Annandale-on-Hudson",
+      "genreCandidates": [
+        "jazz pop",
+        "jazz rock",
+        "pop rock",
+        "rock",
+        "soft rock",
+        "sophisti-pop",
+        "yacht rock"
+      ],
+      "albums": [
+        {
+          "mbid": "33726877-dd41-301b-9f1e-498ebbadc7d8",
+          "title": "Countdown to Ecstasy",
+          "date": "1973-07"
+        },
+        {
+          "mbid": "586013b7-6cb0-39d4-b3cc-702b665fd830",
+          "title": "The Royal Scam",
+          "date": "1976-05"
+        },
+        {
+          "mbid": "5c938587-b4cd-3d6c-9f9e-a87492a2c9de",
+          "title": "Pretzel Logic",
+          "date": "1974-03-02"
+        },
+        {
+          "mbid": "74ef9e8a-3d90-4d66-9bf0-95d2cb93d599",
+          "title": "Magdalenian Pries: Katy Lied Demos and Outtakes",
+          "date": null
+        },
+        {
+          "mbid": "8588c5a5-b491-37a4-8d51-2227346a072e",
+          "title": "Aja",
+          "date": "1977-09-23"
+        },
+        {
+          "mbid": "953426ac-0f78-3845-a968-87140cb6db17",
+          "title": "Gaucho",
+          "date": "1980-11-21"
+        },
+        {
+          "mbid": "9d73a864-2976-3286-b6c1-8aabc7407737",
+          "title": "Can’t Buy a Thrill",
+          "date": "1972-10"
+        },
+        {
+          "mbid": "a2aa2d2c-1082-4257-9c79-91fdb84df027",
+          "title": "The Broadcast Collection 1974 – 1996",
+          "date": "2023-03-24"
+        },
+        {
+          "mbid": "a5b292d7-f237-386e-a25e-fa30916544f1",
+          "title": "Katy Lied",
+          "date": "1975-03"
+        },
+        {
+          "mbid": "a7f2a278-6e34-3bf4-9fb5-2fc3bf074236",
+          "title": "Everything Must Go",
+          "date": "2003-06-09"
+        },
+        {
+          "mbid": "a85483f7-99ad-4a2d-a541-951911be6471",
+          "title": "The lost gaucho",
+          "date": "2022"
+        },
+        {
+          "mbid": "d8b5fa5e-0bbd-3764-829c-7f340648ce59",
+          "title": "Two Against Nature",
+          "date": "2000-02-29"
+        },
+        {
+          "mbid": "de010bce-b670-46b6-9b48-5a2f2ede7c82",
+          "title": "In Concert",
+          "date": "2008-04"
+        },
+        {
+          "mbid": "f458aec9-2a5a-44ec-b5f1-3520faf28f33",
+          "title": "The Royal Scam Sessions",
+          "date": "2021-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1972,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e01c3376-15fa-40d7-b747-5f219bdefdd7"
+      ],
+      "retrievedAt": "2026-12-11T22:57:40.829Z"
+    },
+    "jamle-styx": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a",
+          "name": "Styx",
+          "score": 100,
+          "disambiguation": "rock band from Chicago",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "36031ac5-0976-4efd-93cc-0cba2eaaa9cd",
+          "name": "Styx",
+          "score": 72,
+          "disambiguation": "Cor Bolten & Roel Funcken",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "8ad5c16f-9c43-4e9d-a0d4-2136a970b941",
+          "name": "Styx",
+          "score": 71,
+          "disambiguation": "French rapper",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "1e85397d-2265-4f6b-8772-1713cdda89b4",
+          "name": "Styx",
+          "score": 71,
+          "disambiguation": "German jazz group",
+          "country": "DE",
+          "type": "Group"
+        },
+        {
+          "mbid": "fd2f57df-b2f7-4de2-a435-7fcd14755cf1",
+          "name": "Styx",
+          "score": 71,
+          "disambiguation": "UK folk rock drummer",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "11f8f623-d365-4c71-972c-fb8a0008b936",
+          "name": "Styx",
+          "score": 71,
+          "disambiguation": "Austrian black metal musician",
+          "country": "AT",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-sublime": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "95f5b748-d370-47fe-85bd-0af2dc450bc0",
+          "name": "Sublime",
+          "score": 100,
+          "disambiguation": "ska punk",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "0545e834-eca1-471d-b929-89d575904aaa",
+          "name": "Sublime",
+          "score": 74,
+          "disambiguation": "mid 90s prog house/techno collab on Limbo Records",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "c845a592-222e-4e0d-b441-9ad5516087fd",
+          "name": "Sublime",
+          "score": 74,
+          "disambiguation": "Japan–based French female singer",
+          "country": "JP",
+          "type": "Person"
+        },
+        {
+          "mbid": "a9050494-2916-4fe1-92c9-b4d01d50fe95",
+          "name": "Sublime",
+          "score": 74,
+          "disambiguation": "Lo-Fi artist who has worked with lonelyboy",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "b5b4613e-d986-4fc3-b5c7-6f0346371bbc",
+          "name": "Sublime",
+          "score": 72,
+          "disambiguation": "late 00s hard house/NRG, key track \"The Rain\"",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "dc39fca5-3b00-45b7-a8f7-1ec47d1433ff",
+          "name": "Sublime",
+          "score": 71,
+          "disambiguation": "French rapper",
+          "country": "FR",
+          "type": "Group"
+        },
+        {
+          "mbid": "9ba64536-b5a6-4dea-8769-534eeee52b1d",
+          "name": "Sublime",
+          "score": 71,
+          "disambiguation": "99/00 hard house, Beechwood Music, key track \"Catch Me\"",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "c460aa10-87a0-4971-b742-7de0e3c7c2ca",
+          "name": "Sublime",
+          "score": 71,
+          "disambiguation": "Graham Drinnan & Matthew Brown",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "81216e07-e0db-4022-a385-e41dca2b9cd9",
+          "name": "Sublime",
+          "score": 71,
+          "disambiguation": "no information provided on spotify",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "415bf8cf-3ff6-4197-9b12-a0e188dd1cf2",
+          "name": "Sublime",
+          "score": 71,
+          "disambiguation": "brony artist",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-sum41": {
+      "status": "discography-review",
+      "mbid": "f2eef649-a6d5-4114-afba-e50ab26254d2",
+      "aliases": [
+        "Sum-41",
+        "Sum41"
+      ],
+      "countryCode": "CA",
+      "originArea": "Ajax",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "melodic hardcore",
+        "pop punk",
+        "punk",
+        "punk rock",
+        "rock",
+        "skate punk"
+      ],
+      "albums": [
+        {
+          "mbid": "256762ad-6a8c-40b4-969e-c7721a3bf794",
+          "title": "Heaven :x: Hell",
+          "date": "2024-03-29"
+        },
+        {
+          "mbid": "27de34e7-47e1-4b63-971f-c9f4ac07bd56",
+          "title": "13 Voices",
+          "date": "2016-10-07"
+        },
+        {
+          "mbid": "3ebc1782-e140-3a1a-971e-17826ddf462d",
+          "title": "Does This Look Infected?",
+          "date": "2002-11-25"
+        },
+        {
+          "mbid": "3f60a89c-d911-4f2b-b28c-afca80f06ed5",
+          "title": "Diamonds of the Night: Vol. 1",
+          "date": "2027-03-19"
+        },
+        {
+          "mbid": "54a346b3-6851-481f-8f25-96c1895a9d6a",
+          "title": "Order in Decline",
+          "date": "2019-07-19"
+        },
+        {
+          "mbid": "c572a075-fdef-3bab-998b-44282fd573bb",
+          "title": "Chuck",
+          "date": "2004-09-29"
+        },
+        {
+          "mbid": "d342f01e-da96-30e1-8daf-7fb66c281648",
+          "title": "Underclass Hero",
+          "date": "2007-01-01"
+        },
+        {
+          "mbid": "dd2c168f-41a6-37f5-a727-6e188bf22c6e",
+          "title": "All Killer No Filler",
+          "date": "2001-05-08"
+        },
+        {
+          "mbid": "f74392c9-8c26-4f80-979a-e7bc46e24cd1",
+          "title": "Screaming Bloody Murder",
+          "date": "2011-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f2eef649-a6d5-4114-afba-e50ab26254d2"
+      ],
+      "retrievedAt": "2026-12-11T22:57:56.143Z"
+    },
+    "jamle-supertramp": {
+      "status": "discography-review",
+      "mbid": "d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8",
+      "aliases": [
+        "Daddy",
+        "Supetramp",
+        "スーパートランプ",
+        "슈퍼트램프"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "art pop",
+        "art rock",
+        "classic rock",
+        "crossover prog",
+        "pop rock",
+        "progressive pop",
+        "progressive rock",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "3a30fbc9-f118-3e8c-98a3-c9283f1c8f7a",
+          "title": "Supertramp",
+          "date": "1970-08-10"
+        },
+        {
+          "mbid": "50fa1bf7-cee9-3bc9-951b-19121c789744",
+          "title": "Free as a Bird",
+          "date": "1987-10-23"
+        },
+        {
+          "mbid": "51e2b9c7-d95d-3054-83be-8910ef6b9c4e",
+          "title": "“…Famous Last Words…”",
+          "date": "1982-10"
+        },
+        {
+          "mbid": "610138b1-1d41-3c54-9ef3-652734586f21",
+          "title": "Slow Motion",
+          "date": "2002-03-25"
+        },
+        {
+          "mbid": "7155e424-2bf4-30de-b997-fe2a352a494b",
+          "title": "Crisis? What Crisis?",
+          "date": "1975-11-10"
+        },
+        {
+          "mbid": "c3749af5-0d0c-3ed1-b1c0-8b4a8f6c3436",
+          "title": "Crime of the Century",
+          "date": "1974-09-13"
+        },
+        {
+          "mbid": "c4b68591-5d85-393e-9c97-d42a0d89900c",
+          "title": "Even in the Quietest Moments…",
+          "date": "1977-04-03"
+        },
+        {
+          "mbid": "d584f7e7-55b4-39a1-87e9-af3b86773132",
+          "title": "Breakfast in America",
+          "date": "1979-03-16"
+        },
+        {
+          "mbid": "e6cc181c-42a0-35c1-a412-35b8d96e92b7",
+          "title": "Some Things Never Change",
+          "date": "1997-04-21"
+        },
+        {
+          "mbid": "ee113645-7a6c-377c-91ac-e5cae75315d0",
+          "title": "Brother Where You Bound",
+          "date": "1985-05-14"
+        },
+        {
+          "mbid": "f81825b3-69cc-37ff-b409-fd138d47b013",
+          "title": "Indelibly Stamped",
+          "date": "1971"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2002,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8"
+      ],
+      "retrievedAt": "2026-12-11T22:58:06.104Z"
+    },
+    "jamle-survivor": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "55ef024a-6cc0-49ed-8ce2-2e12193c0f46",
+          "name": "Survivor",
+          "score": 100,
+          "disambiguation": "band of “Eye of the Tiger” fame",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "a2990172-a061-4e59-a840-6f3e3c41ac71",
+          "name": "Survivor",
+          "score": 77,
+          "disambiguation": "Shreveport, LA hard rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "dfb4d41d-36a4-42d9-b8fd-12384d50fac2",
+          "name": "Survivor",
+          "score": 76,
+          "disambiguation": "French rapper",
+          "country": "FR",
+          "type": "Person"
+        },
+        {
+          "mbid": "c2d07926-0501-4d89-9a2f-ffb90240da60",
+          "name": "Survivor",
+          "score": 76,
+          "disambiguation": "NWOBHM",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "dded11f4-f525-4e81-b41f-4bfdf27ccf3d",
+          "name": "Survivor",
+          "score": 76,
+          "disambiguation": "South African artist",
+          "country": "ZA",
+          "type": null
+        }
+      ]
+    },
+    "jamle-swedishhousemafia": {
+      "status": "discography-review",
+      "mbid": "99075985-0d80-4692-a15e-b16f78831792",
+      "aliases": [
+        "Swedish House Maffia",
+        "Sweedish House Mafia",
+        "スウェディッシュ・ハウス・マフィア"
+      ],
+      "countryCode": "SE",
+      "originArea": "Stockholm",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "edm",
+        "electro",
+        "electro house",
+        "electronic",
+        "electronica",
+        "electropop",
+        "festival progressive house",
+        "house",
+        "progressive house"
+      ],
+      "albums": [
+        {
+          "mbid": "64b7dc31-c48b-4654-981e-4dced3d8d5fb",
+          "title": "Paradise Again",
+          "date": "2022-04-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 1,
+      "debutYearCandidate": 2022,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/99075985-0d80-4692-a15e-b16f78831792"
+      ],
+      "retrievedAt": "2026-12-11T22:58:39.403Z"
+    },
+    "jamle-switchfoot": {
+      "status": "discography-review",
+      "mbid": "ff865aa0-4603-4f79-ae8b-8735332e2cfa",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "San Diego",
+      "genreCandidates": [
+        "alternative rock",
+        "christian rock",
+        "contemporary christian",
+        "indie rock",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "066ae533-0f5a-4116-bd19-33d31452f947",
+          "title": "Vice Verses",
+          "date": "2011-09-11"
+        },
+        {
+          "mbid": "27cb2305-3b4a-3235-88f5-76ea28983972",
+          "title": "Nothing Is Sound",
+          "date": "2005-09-13"
+        },
+        {
+          "mbid": "2df52aa9-2c47-4f18-88da-82e8633a21eb",
+          "title": "this is our Christmas album",
+          "date": "2022-11-04"
+        },
+        {
+          "mbid": "2e97052f-8fe4-4579-ad73-67055b309907",
+          "title": "The Beautiful Letdown (Our Version)",
+          "date": "2023-05-05"
+        },
+        {
+          "mbid": "5851bad9-1cd3-38f8-a558-16ef826e95bc",
+          "title": "New Way to Be Human",
+          "date": "1999-03-23"
+        },
+        {
+          "mbid": "882960ee-21d5-31ce-8826-b5ece5b16e5d",
+          "title": "Oh! Gravity.",
+          "date": "2006-12-26"
+        },
+        {
+          "mbid": "93f6d8b3-d683-40b2-9be1-8da6a6a873f7",
+          "title": "Hello Hurricane",
+          "date": "2009-11-03"
+        },
+        {
+          "mbid": "993ff972-55f0-378f-baff-183552748555",
+          "title": "The Beautiful Letdown",
+          "date": "2003-02-25"
+        },
+        {
+          "mbid": "a1bb4020-a618-4a54-a754-78539f4d5f6b",
+          "title": "Native Tongue",
+          "date": "2019-01-18"
+        },
+        {
+          "mbid": "adfe9142-cd47-4437-b706-3aaa48182595",
+          "title": "interrobang",
+          "date": "2021-08-20"
+        },
+        {
+          "mbid": "b3b2fae8-f495-3fd7-babc-c078c56cb46f",
+          "title": "The Legend of Chin",
+          "date": "1997-06-17"
+        },
+        {
+          "mbid": "d703cd5a-e2cb-49dc-be42-5eeac64c3b28",
+          "title": "Forever Now",
+          "date": "2026-06-26"
+        },
+        {
+          "mbid": "eb071827-ecd2-4187-9277-c4eeee06fd8f",
+          "title": "Where the Light Shines Through",
+          "date": "2016-07-08"
+        },
+        {
+          "mbid": "f130a9b8-dc74-3e83-9bc5-df17d0b0684c",
+          "title": "Learning to Breathe",
+          "date": "2000-09-26"
+        },
+        {
+          "mbid": "f1d4a8f1-ac33-41bf-a665-dd6cdf20ebce",
+          "title": "Fading West",
+          "date": "2013"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ff865aa0-4603-4f79-ae8b-8735332e2cfa"
+      ],
+      "retrievedAt": "2026-12-11T22:58:54.785Z"
+    },
+    "jamle-sylosis": {
+      "status": "discography-review",
+      "mbid": "114f8840-8704-4b70-9673-904d60ecadc8",
+      "aliases": [],
+      "countryCode": "GB",
+      "originArea": "Reading",
+      "genreCandidates": [
+        "death metal",
+        "metalcore",
+        "progressive metal",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "1963e06f-d504-40d6-8402-f32eeab398a2",
+          "title": "A Sign of Things to Come",
+          "date": "2023-09-08"
+        },
+        {
+          "mbid": "9a33e5b7-4b98-42c2-b287-55ed3d82912d",
+          "title": "Monolith",
+          "date": "2012-10-03"
+        },
+        {
+          "mbid": "b77e182c-df72-46d0-9b8f-b6b5c409225d",
+          "title": "Cycle of Suffering",
+          "date": "2020-02-07"
+        },
+        {
+          "mbid": "bab21758-062d-39ea-9706-9f5e912ae91a",
+          "title": "Conclusion of an Age",
+          "date": "2008-10-24"
+        },
+        {
+          "mbid": "bd68ca99-c1ae-4fdb-8dd9-0cf047c67b79",
+          "title": "The New Flesh",
+          "date": "2026-02-20"
+        },
+        {
+          "mbid": "c482622a-1fe3-4620-91ec-8853a2edb2ec",
+          "title": "Edge of the Earth",
+          "date": "2011-03-11"
+        },
+        {
+          "mbid": "ec7d31fa-17c0-44aa-b100-2651dca27543",
+          "title": "Dormant Heart",
+          "date": "2015-01-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/114f8840-8704-4b70-9673-904d60ecadc8"
+      ],
+      "retrievedAt": "2026-12-11T22:59:10.992Z"
+    },
+    "jamle-symphonyx": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b669c53e-5a1f-4adc-80be-755e64e8115e",
+          "name": "Symphony X",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "59313e8a-445a-436b-bae8-7b705aa5df8c",
+          "name": "Symphony X",
+          "score": 79,
+          "disambiguation": "AI project pretending to be American metal band",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-systemofadown": {
+      "status": "discography-review",
+      "mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+      "aliases": [
+        "S.O.A.D.",
+        "SOAD",
+        "SoaD",
+        "Soil",
+        "System Of Down",
+        "System of a Down",
+        "システム・オブ・ア・ダウン"
+      ],
+      "countryCode": "US",
+      "originArea": "Glendale",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "heavy metal",
+        "nu metal"
+      ],
+      "albums": [
+        {
+          "mbid": "3351730c-7853-38f3-8d56-1bf627de4523",
+          "title": "Steal This Album!",
+          "date": "2002-10-26"
+        },
+        {
+          "mbid": "72035143-d6ec-308b-8ee5-070b8703902a",
+          "title": "Hypnotize",
+          "date": "2005-11-18"
+        },
+        {
+          "mbid": "8d18c070-adea-353f-a089-cbd2543342dd",
+          "title": "Mezmerize",
+          "date": "2005-05-16"
+        },
+        {
+          "mbid": "97f37409-b91a-3495-8e70-56fd9f7658c2",
+          "title": "System of a Down",
+          "date": "1998-06-30"
+        },
+        {
+          "mbid": "f50fbcb4-bfcd-3784-b4c9-44f4793e66b2",
+          "title": "Toxicity",
+          "date": "2001-08-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2005,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/cc0b7089-c08d-4c10-b6b0-873582c17fd6"
+      ],
+      "retrievedAt": "2026-12-11T22:59:18.886Z"
+    },
+    "jamle-sza": {
+      "status": "discography-review",
+      "mbid": "272989c8-5535-492d-a25c-9f58803e027f",
+      "aliases": [
+        "Solana Rowe",
+        "Solána Imani Rowe"
+      ],
+      "countryCode": "US",
+      "originArea": "St. Louis",
+      "genreCandidates": [
+        "alternative r&b",
+        "contemporary r&b",
+        "electronic",
+        "hip hop soul",
+        "neo soul",
+        "pop",
+        "r&b",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "1646286a-d0ad-4288-bfab-34b0fb7b22c1",
+          "title": "SOS",
+          "date": "2022-12-09"
+        },
+        {
+          "mbid": "8f892c1b-0709-4cf4-9711-493892a9eb9b",
+          "title": "Ctrl",
+          "date": "2017-06-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/272989c8-5535-492d-a25c-9f58803e027f"
+      ],
+      "retrievedAt": "2026-12-11T22:59:22.441Z"
+    },
+    "jamle-tpain": {
+      "status": "discography-review",
+      "mbid": "ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+      "aliases": [
+        "Faheem Najim",
+        "Faheem Najm",
+        "Faheem Rashad Najm",
+        "T Pain",
+        "T.Pain",
+        "TPain",
+        "Tallahassee Pain",
+        "Teddi Verseti",
+        "Teddy Pain",
+        "Teddy Penderazdoun",
+        "Teddy Verseti",
+        "Teddy Versetti",
+        "Tee Pain",
+        "Tpain",
+        "T‐Pain"
+      ],
+      "countryCode": "US",
+      "originArea": "Tallahassee",
+      "genreCandidates": [
+        "contemporary r&b",
+        "electropop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "r&b",
+        "southern hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "00a5ac29-ce17-441c-ba72-fc5ec3c55574",
+          "title": "OBLiViON",
+          "date": "2017-11-17"
+        },
+        {
+          "mbid": "1c85d5e6-f4aa-4a8f-bc74-47286846640b",
+          "title": "The Bluez Brothaz",
+          "date": null
+        },
+        {
+          "mbid": "2fa4692e-994c-414f-950b-b47613019711",
+          "title": "REVOLVEЯ",
+          "date": "2011-12-05"
+        },
+        {
+          "mbid": "5bf80a1e-cb9d-3498-9d6f-1a123cf04052",
+          "title": "Thr33 Ringz",
+          "date": "2008-11-11"
+        },
+        {
+          "mbid": "67e605d5-74c4-37f7-b657-e4d2396e8c50",
+          "title": "Rappa Ternt Sanga",
+          "date": "2005-12-06"
+        },
+        {
+          "mbid": "a941583d-4004-3a11-8d8d-f145575937d7",
+          "title": "Epiphany",
+          "date": "2007-06-05"
+        },
+        {
+          "mbid": "b742c23c-998a-4c64-83f5-3a2d9d891e18",
+          "title": "1UP",
+          "date": "2019-02-26"
+        },
+        {
+          "mbid": "d66dea31-9ca0-47e1-a3c3-086c3b3fd245",
+          "title": "Everything Must Go, Vol. 1",
+          "date": "2018-08-17"
+        },
+        {
+          "mbid": "e17bc9a2-7fc4-4027-93ea-aed6a65ef8ed",
+          "title": "On Top of The Covers",
+          "date": "2023-03-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ce55e49a-32f4-4757-9849-bf04d06d5fcc"
+      ],
+      "retrievedAt": "2026-12-11T22:59:29.196Z"
+    },
+    "jamle-trex": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c842d29f-a297-48cd-bb71-4f77fd672b16",
+          "name": "T. Rex",
+          "score": 100,
+          "disambiguation": "UK band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "6616f765-1fac-4a6b-962d-c1703d54d99f",
+          "name": "T-Rex",
+          "score": 69,
+          "disambiguation": "Portuguese rapper",
+          "country": "PT",
+          "type": "Person"
+        },
+        {
+          "mbid": "74d8186f-da1d-485c-82d5-aa6c1ab140a7",
+          "name": "T-Rex",
+          "score": 66,
+          "disambiguation": "rapper",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "a0c29564-8f0b-4d6a-8fc4-d0eb3b7445f5",
+          "name": "T-Rex",
+          "score": 65,
+          "disambiguation": "Italodance project: Marco Carmassi and the singer Antonella Massaro",
+          "country": "IT",
+          "type": "Group"
+        },
+        {
+          "mbid": "5e5cae10-ed1e-4915-86e1-5b2405fe1154",
+          "name": "T-Rex",
+          "score": 65,
+          "disambiguation": "italian bass player",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-ti": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f7ba7fbe-c6bd-4ac0-bee9-c25c558d7d62",
+          "name": "T.I.",
+          "score": 100,
+          "disambiguation": "Atlanta US rapper & producer Clifford Harris",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "3b6fd9fe-34ad-4571-8a3c-bcb396eef4ec",
+          "name": "Ti",
+          "score": 76,
+          "disambiguation": "Serbian psychedelic electro pop duo",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "317d6e34-d885-4369-bb77-cc2743ad65f5",
+          "name": "Ti",
+          "score": 75,
+          "disambiguation": "sports alias",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "bdba892d-29d5-45b1-b826-2e653998796c",
+          "name": "T.I.",
+          "score": 74,
+          "disambiguation": "appears on Clap Cognac's track",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-taiocruz": {
+      "status": "discography-review",
+      "mbid": "ba7d2626-38ce-4859-8495-bdb5732715c4",
+      "aliases": [
+        "Adetayo Ayowale Onile-Ere",
+        "Jacob Milan Taio Cruz",
+        "Taio Cruz feat. Kylie Minogue",
+        "Tayo Onile-Ere",
+        "Trio Cruz"
+      ],
+      "countryCode": "GB",
+      "originArea": "Brent",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "electropop",
+        "pop",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "551b55f4-0203-3ddb-901c-b1a826640961",
+          "title": "Departure",
+          "date": "2008-01-01"
+        },
+        {
+          "mbid": "674bc989-5a65-4645-aee4-fe52407771a2",
+          "title": "TY.O",
+          "date": "2011-12-02"
+        },
+        {
+          "mbid": "f4fc9067-305b-412e-b507-c01ab34f4c2c",
+          "title": "Rokstarr",
+          "date": "2009-10-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2008,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ba7d2626-38ce-4859-8495-bdb5732715c4"
+      ],
+      "retrievedAt": "2026-12-11T23:00:03.575Z"
+    },
+    "jamle-tajmahal": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "4f48167c-29b8-4bde-a749-6803ce0a3922",
+          "name": "Taj Mahal",
+          "score": 100,
+          "disambiguation": "US blues musician",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "31c3d2e1-da2c-455c-9319-1bdcc22741a7",
+          "name": "Taj Mahal",
+          "score": 76,
+          "disambiguation": "rapper",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2440c49d-eedf-445b-a032-58b670a88015",
+          "name": "Taj Mahal",
+          "score": 75,
+          "disambiguation": "producer, engineer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "322e26d1-7a78-4f6e-8c0e-d9a8632d7cd7",
+          "name": "Taj Mahal",
+          "score": 75,
+          "disambiguation": "90s– Montpellier French hip hop Dj/composer / Design",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-takingbacksunday": {
+      "status": "discography-review",
+      "mbid": "350bce49-c21b-4137-b50a-0766ded07e4d",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Rockville Centre",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "pop punk",
+        "post-hardcore",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03fd5fa4-3647-37a9-8313-71f65ea86ae1",
+          "title": "New Again",
+          "date": "2009-05-29"
+        },
+        {
+          "mbid": "58fbc33d-5168-40e1-97d1-f9591d55dc07",
+          "title": "Happiness Is",
+          "date": "2014-03-18"
+        },
+        {
+          "mbid": "734eaae5-d96d-3b94-b6a6-167da219179a",
+          "title": "Louder Now",
+          "date": "2006-04-21"
+        },
+        {
+          "mbid": "753c1e50-f4ca-39c4-be5f-09e10bd17cd4",
+          "title": "Where You Want to Be",
+          "date": "2004-07-27"
+        },
+        {
+          "mbid": "a04cccd8-9d65-4ad8-b8fe-39e3b8c3ea2e",
+          "title": "Taking Back Sunday",
+          "date": "2011-06-28"
+        },
+        {
+          "mbid": "a6aef274-daa6-4d9a-a6c4-dfc7b57f511a",
+          "title": "152",
+          "date": "2023-10-27"
+        },
+        {
+          "mbid": "c7c7d1b8-775b-430b-a59d-c1db416f4f03",
+          "title": "Tidal Wave",
+          "date": "2016-09-16"
+        },
+        {
+          "mbid": "ef77620a-39e5-3e9b-9c1c-f276ae31182c",
+          "title": "Tell All Your Friends",
+          "date": "2002-03-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/350bce49-c21b-4137-b50a-0766ded07e4d"
+      ],
+      "retrievedAt": "2026-12-11T23:00:11.079Z"
+    },
+    "jamle-talkingheads": {
+      "status": "discography-review",
+      "mbid": "a94a7155-c79d-4409-9fcf-220cb0e4dc3a",
+      "aliases": [
+        "토킹 헤즈"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "art pop",
+        "art punk",
+        "art rock",
+        "funk rock",
+        "new wave",
+        "pop rock",
+        "post-punk",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0dcd717b-d652-3da5-99bd-f32c5fd42a7d",
+          "title": "Naked",
+          "date": "1988-03-15"
+        },
+        {
+          "mbid": "2cecb2c0-cac3-3c55-8083-577308746230",
+          "title": "More Songs About Buildings and Food",
+          "date": "1978-05-23"
+        },
+        {
+          "mbid": "49fb1a99-4638-42a1-ab02-7132bb19cd1e",
+          "title": "Greek Theatre",
+          "date": "1991"
+        },
+        {
+          "mbid": "57e52e6a-548c-4255-89a1-806c49e14432",
+          "title": "True Stories",
+          "date": "1986-10-07"
+        },
+        {
+          "mbid": "720d659f-aa7a-40e9-95d0-6971aa93d3f9",
+          "title": "The Archives: Classic Broadcast Recordings",
+          "date": "2017"
+        },
+        {
+          "mbid": "8a7a9db3-f87b-37d5-96a6-67485a8792e6",
+          "title": "Speaking in Tongues",
+          "date": "1983-06-01"
+        },
+        {
+          "mbid": "8d8aadcd-fcd6-3e0f-b17e-3ec2d88e65d3",
+          "title": "Little Creatures",
+          "date": "1985-06-10"
+        },
+        {
+          "mbid": "d99084ee-de04-3ba1-8203-5f1a7e5355ee",
+          "title": "Talking Heads: 77",
+          "date": "1977-09-16"
+        },
+        {
+          "mbid": "f378dcb1-841b-3be1-9d96-779036562de1",
+          "title": "Fear of Music",
+          "date": "1979-08-03"
+        },
+        {
+          "mbid": "f6b1b900-6108-32f0-abbd-2855af9151eb",
+          "title": "Remain in Light",
+          "date": "1980-10-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a94a7155-c79d-4409-9fcf-220cb0e4dc3a"
+      ],
+      "retrievedAt": "2026-12-11T23:00:29.196Z"
+    },
+    "jamle-tameimpala": {
+      "status": "discography-review",
+      "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+      "aliases": [],
+      "countryCode": "AU",
+      "originArea": "Sydney",
+      "genreCandidates": [
+        "alternative dance",
+        "alternative rock",
+        "dream pop",
+        "indie rock",
+        "indietronica",
+        "leftfield",
+        "neo-psychedelia",
+        "pop",
+        "psychedelic",
+        "psychedelic pop",
+        "psychedelic rock",
+        "rock",
+        "space rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "08aa7a6c-3e43-4459-87b2-e47faf3a088a",
+          "title": "Currents",
+          "date": "2015-07-15"
+        },
+        {
+          "mbid": "0cfdeff7-4aa7-4df4-918d-88c9421cc512",
+          "title": "Innerspeaker",
+          "date": "2010-05-21"
+        },
+        {
+          "mbid": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+          "title": "Deadbeat",
+          "date": "2025-10-17"
+        },
+        {
+          "mbid": "a79c939d-f7d0-41bd-8418-fba20e2ba74d",
+          "title": "Live at Lowlands, September 9, 2015",
+          "date": "2016-10-08"
+        },
+        {
+          "mbid": "b0864c80-2726-4761-bf66-a97610162a2c",
+          "title": "Lonerism",
+          "date": "2012-10-05"
+        },
+        {
+          "mbid": "c6fc678e-e987-45c5-811c-e2bd09c8b902",
+          "title": "The Slow Rush",
+          "date": "2020-02-14"
+        },
+        {
+          "mbid": "feab7dcb-f8f8-4d56-9983-8b446ebe7cf0",
+          "title": "A Transparent Night",
+          "date": "2013"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      ],
+      "retrievedAt": "2026-12-11T23:00:39.052Z"
+    },
+    "jamle-tammywynette": {
+      "status": "discography-review",
+      "mbid": "26fe36eb-fd75-4799-bf0f-fa502a7bcfe8",
+      "aliases": [
+        "Tammy Winette",
+        "Tmmy Wynette",
+        "タミー・ウィネット"
+      ],
+      "countryCode": "US",
+      "originArea": "Tremont",
+      "genreCandidates": [
+        "classic country",
+        "country",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "00af1ac4-619d-37ed-bcf0-f64be5b5fa12",
+          "title": "The Ways to Love a Man",
+          "date": "1970-01-26"
+        },
+        {
+          "mbid": "0adaa3eb-cc9f-40e5-8b51-ea975e685f2f",
+          "title": "The First Lady",
+          "date": "1970"
+        },
+        {
+          "mbid": "10147e23-d5c2-43da-818e-d1841dee3418",
+          "title": "Tammy Wynette",
+          "date": "1970"
+        },
+        {
+          "mbid": "17264666-b4f5-48b8-90ca-ecba2ae7713d",
+          "title": "We Go Together",
+          "date": "1971"
+        },
+        {
+          "mbid": "2220b2cf-47df-49d2-98ab-18c34498421f",
+          "title": "You and Me",
+          "date": "1976"
+        },
+        {
+          "mbid": "24d5bfb3-6618-3138-8002-d15d1db0ffe1",
+          "title": "Your Good Girl’s Gonna Go Bad",
+          "date": "1967"
+        },
+        {
+          "mbid": "3c70633f-8fd6-4123-a8ab-d2f147279764",
+          "title": "Tammy’s Touch",
+          "date": "1970-04"
+        },
+        {
+          "mbid": "42b32303-072e-41be-b5af-81b765c87601",
+          "title": "’Til I Can Make It on My Own",
+          "date": "1976-03-08"
+        },
+        {
+          "mbid": "49bee4fa-9a27-4f13-ad06-de89ee4bcb0f",
+          "title": "Even the Strong Get Lonely",
+          "date": "1983"
+        },
+        {
+          "mbid": "4e8e2982-9057-385c-88b7-5c5f188bd1fb",
+          "title": "Without Walls",
+          "date": "1994-10-18"
+        },
+        {
+          "mbid": "5cf6b11b-fc56-484f-bc33-8034f5bcc804",
+          "title": "Only Lonely Sometimes",
+          "date": "1980"
+        },
+        {
+          "mbid": "61a135ad-8a2e-49e4-b656-f8ccaa85482c",
+          "title": "Womanhood",
+          "date": "1978"
+        },
+        {
+          "mbid": "70c2f188-9d0e-4e9a-b3e7-03a37337b60c",
+          "title": "One of a Kind",
+          "date": "1977"
+        },
+        {
+          "mbid": "90701699-edcb-4a2a-a582-ce779ab29592",
+          "title": "Soft Touch",
+          "date": "1982"
+        },
+        {
+          "mbid": "962575d8-083b-45c5-b53c-125a11a1f52a",
+          "title": "Let’s Get Together",
+          "date": "1977-05-01"
+        },
+        {
+          "mbid": "9a113423-dd34-396c-91ad-08e0e2415303",
+          "title": "D-I-V-O-R-C-E",
+          "date": "1968"
+        },
+        {
+          "mbid": "9bac39a9-5f49-45ed-a9c2-1f9f0578b18c",
+          "title": "Bedtime Story",
+          "date": "1972"
+        },
+        {
+          "mbid": "9be4bf8b-119d-4c71-a6b8-f3b26222746a",
+          "title": "Take Me to Your World / I Don’t Want Play House",
+          "date": "1968-01"
+        },
+        {
+          "mbid": "a3056e88-9a2e-474b-a45c-de6a14182695",
+          "title": "We Sure Can Love Each Other",
+          "date": "1971"
+        },
+        {
+          "mbid": "a5ec70e0-0bbe-4110-8a21-b6b276973533",
+          "title": "Another Lonely Song",
+          "date": "1974"
+        },
+        {
+          "mbid": "ad1919c1-b669-3e81-a5d0-95a7050b2051",
+          "title": "Stand by Your Man",
+          "date": "1969-01-13"
+        },
+        {
+          "mbid": "b5d6a649-0cdf-4388-8e31-085367481696",
+          "title": "Woman to Woman",
+          "date": "1974"
+        },
+        {
+          "mbid": "b730be5c-edc6-3b60-aa3c-e92d0e300146",
+          "title": "Honky Tonk Angels",
+          "date": "1993-11-02"
+        },
+        {
+          "mbid": "b8f54b85-de60-491e-8a04-f473df930f5d",
+          "title": "Next to You",
+          "date": "1989"
+        },
+        {
+          "mbid": "c240d55d-5da5-442f-81ee-a14f086e5094",
+          "title": "Heart Over Mind",
+          "date": "1990"
+        },
+        {
+          "mbid": "c9807d2c-92df-4566-bdbc-9e93a6534838",
+          "title": "Solid Gold Country (Tammy Wynette Birthday Salute)",
+          "date": "1988"
+        },
+        {
+          "mbid": "d4828a8f-8109-3142-9a20-739b6197b068",
+          "title": "My Elusive Dreams",
+          "date": "1967"
+        },
+        {
+          "mbid": "d4cd63f8-f12d-41e8-a419-71c388256c31",
+          "title": "Sometimes When We Touch",
+          "date": "1985"
+        },
+        {
+          "mbid": "da29b798-e7fc-4478-a92c-4230b2c924d3",
+          "title": "Higher Ground",
+          "date": "1987"
+        },
+        {
+          "mbid": "daff4887-06e3-463d-9a06-d70462ed1054",
+          "title": "Good Love & Heartbreak",
+          "date": "1982"
+        },
+        {
+          "mbid": "e3b8ce92-ecc2-4dfa-b1e6-53577d66efa2",
+          "title": "I Still Believe in Fairy Tales",
+          "date": "1975"
+        },
+        {
+          "mbid": "e5969b54-ed00-455d-a898-729760506a22",
+          "title": "Inspiration",
+          "date": "1969"
+        },
+        {
+          "mbid": "f1d009d2-f42c-3dec-8b24-f222d9771a4f",
+          "title": "Christmas With Tammy",
+          "date": "1970"
+        },
+        {
+          "mbid": "f20105c0-ac9f-3be9-8ebc-61718d9073c3",
+          "title": "My Man",
+          "date": "1972-09-25"
+        },
+        {
+          "mbid": "ffc076c3-eac2-4262-a23d-4d9fd3493cef",
+          "title": "Just Tammy",
+          "date": "1979"
+        }
+      ],
+      "studioAlbumCountCandidate": 35,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 1994,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/26fe36eb-fd75-4799-bf0f-fa502a7bcfe8"
+      ],
+      "retrievedAt": "2026-12-11T23:00:47.191Z"
+    },
+    "jamle-tatemcrae": {
+      "status": "discography-review",
+      "mbid": "f9133869-f87c-459c-9aa7-2f176cda7e06",
+      "aliases": [
+        "Tate Rosner McRae",
+        "t8"
+      ],
+      "countryCode": "CA",
+      "originArea": "Calgary",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "pop",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "248271da-8240-450e-9959-b2f05fefb988",
+          "title": "i used to think i could fly",
+          "date": "2022-05-27"
+        },
+        {
+          "mbid": "288a3904-31a9-4465-b4e3-26d408c9fa71",
+          "title": "The One Day LP",
+          "date": "2021-01-27"
+        },
+        {
+          "mbid": "3607f069-61cb-4e4a-b450-863ad0cf7f95",
+          "title": "So Close to What",
+          "date": "2025-02-21"
+        },
+        {
+          "mbid": "6e924cee-9945-4a1b-b4c6-3445f846c01f",
+          "title": "THINK LATER",
+          "date": "2023-12-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2021,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f9133869-f87c-459c-9aa7-2f176cda7e06"
+      ],
+      "retrievedAt": "2026-12-11T23:00:50.702Z"
     }
   }
 }
