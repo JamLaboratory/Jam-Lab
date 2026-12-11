@@ -3,6 +3,40 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "the-war-and-treaty-hearts-town",
+  "artist": "The War and Treaty",
+  "album": "Hearts Town",
+  "year": 2020,
+  "genre": "Americana / Soul / Country / Blues / Roots Rock / Gospel / Southern Soul",
+  "genres": [
+    "Americana",
+    "Soul",
+    "Country",
+    "Blues",
+    "Roots Rock",
+    "Gospel",
+    "Southern Soul"
+  ],
+  "published": "2026-12-10",
+  "cover": "https://artwork.jamlaboratory.com/uploads/53bf7c2f-c359-412b-aa8c-580ac0a565b2.jpg",
+  "scores": {
+    "composition": 4,
+    "writing": 7,
+    "performance": 8.5,
+    "production": 2,
+    "intangibles": 4
+  },
+  "body": [
+    "Blending a beautiful mix of country, soul, gospel, and blues, The War and Treaty released the album *Hearts Town* in 2020. This comes a few releases into their career, following their scorching entrance onto the scene to critical and commercial success.",
+    "The highlight is the vocal interplay between husband and wife, Michael and Tanya Trotter, who inject harmonies, call and response, and trade-off vocal work throughout the record. Their voices are phenomenal, and this record captures the strength and diversity of their sound, as well as the grit and intensity that each vocalist can deliver. This is key, as it is clearly the intent of the record.",
+    "From a musical and compositional standpoint, there are moments of excellence. In particular, “Jubilee” features beautiful harmonies, great songwriting, and intelligent simplicity. “Five More Minutes” is another great track with a lot of emotional intensity and strong writing.",
+    "A lot of this is based on blues and gospel skeletons, which already give the songs a strong musical direction. However, oftentimes this can limit the creativity involved, though I will say I don’t think the effort here is to create something extremely novel.",
+    "Some of the composition is a little weaker than I would have liked. Songs like “Jealousy” and “Liquid Lies” feel a little weaker and are fairly forgettable.",
+    "Overall, I don’t think the production creates enough distinction between the sonic elements of the songs. Everything feels overlaid on itself—the guitars are almost lost entirely in the production. The solos feel boring and stale rather than large and emotional. I find this to be an issue with a lot of modern blues and gospel music, which loses its raw feeling through overproduction and technology.",
+    "Overall, this is an enjoyable listen, and there are clearly gallons of talent spilled all over the record, albeit tempered by a poorly structured soundscape and a number of filler tracks."
+  ]
+},{
+
   "slug": "toe-for-long-tomorrow",
   "artist": "toe",
   "album": "For Long Tomorrow",
