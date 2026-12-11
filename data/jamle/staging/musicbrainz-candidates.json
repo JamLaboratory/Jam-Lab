@@ -81960,6 +81960,129 @@
         "https://musicbrainz.org/artist/f5dfa020-ad69-41cd-b3d4-fd7af0414e94"
       ],
       "retrievedAt": "2026-12-11T23:51:38.024Z"
+    },
+    "jamle-zztop": {
+      "status": "discography-review",
+      "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1",
+      "aliases": [
+        "Z Z Top",
+        "ZZTop"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "blues rock",
+        "boogie rock",
+        "classic rock",
+        "hard rock",
+        "rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "00d9b03b-0d58-32bb-a271-fec858bd89c5",
+          "title": "Antenna",
+          "date": "1993"
+        },
+        {
+          "mbid": "0db78744-4f5a-3c50-9d57-9b799bcf0de6",
+          "title": "Recycler",
+          "date": "1990-03-23"
+        },
+        {
+          "mbid": "2037fa24-0878-3a86-8dec-d336563f5c26",
+          "title": "Mescalero",
+          "date": "2003-09-09"
+        },
+        {
+          "mbid": "2a60f586-74c9-332f-ab2b-06a3622b8099",
+          "title": "XXX",
+          "date": "1999-09-28"
+        },
+        {
+          "mbid": "2e72bcfa-4aa3-4d62-81ed-c2e86bd10098",
+          "title": "The Best Blues & Ballads",
+          "date": "2004"
+        },
+        {
+          "mbid": "3aee7fe4-813e-3f04-8280-8d25f066f143",
+          "title": "Tres hombres",
+          "date": "1973-07-26"
+        },
+        {
+          "mbid": "4afdb4b3-5204-3624-a15c-081c3143c0ff",
+          "title": "El loco",
+          "date": "1981-10-01"
+        },
+        {
+          "mbid": "50196017-7002-378a-918b-653efd010c5e",
+          "title": "Fandango!",
+          "date": "1975-04-18"
+        },
+        {
+          "mbid": "6095c9dd-38e0-4332-9e55-b032fd61ec0f",
+          "title": "La futura",
+          "date": "2012-09-07"
+        },
+        {
+          "mbid": "6d8d4a77-3d5d-3f05-ab54-42890f26ba55",
+          "title": "Tejas",
+          "date": "1976-11-29"
+        },
+        {
+          "mbid": "7f5c9df6-5626-3b5c-bef9-fc012bd04824",
+          "title": "Rio Grande Mud",
+          "date": "1972-04-04"
+        },
+        {
+          "mbid": "934c439d-00d0-4609-a200-b5b9b57b1e99",
+          "title": "Beer, Beards and Moore",
+          "date": "2002"
+        },
+        {
+          "mbid": "a009b151-0186-3db8-9dda-e0c4af23afab",
+          "title": "Afterburner",
+          "date": "1985-10-28"
+        },
+        {
+          "mbid": "aa4ba59c-ba79-4f65-a753-1075e00cbfc3",
+          "title": "Ultimate Collection",
+          "date": "2008-12-16"
+        },
+        {
+          "mbid": "b9bc44a2-5666-3862-b7f7-209c3022d9f9",
+          "title": "ZZ Top’s First Album",
+          "date": "1970"
+        },
+        {
+          "mbid": "c58b50f0-d7a4-322c-b281-d86ebe3b8acf",
+          "title": "Eliminator",
+          "date": "1983-03-23"
+        },
+        {
+          "mbid": "df025b4e-14ac-41a4-a528-a198eae4bba8",
+          "title": "ZZ Top’s Worldwide Texas Tour",
+          "date": "1976"
+        },
+        {
+          "mbid": "e1fffc30-79cb-39cb-a5ab-ff9d11022978",
+          "title": "Rhythmeen",
+          "date": "1996-09-04"
+        },
+        {
+          "mbid": "eb3680db-48e2-3397-9ff7-3a28c9ed3e64",
+          "title": "Degüello",
+          "date": "1979-08-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2012,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a81259a0-a2f5-464b-866e-71220f2739f1"
+      ],
+      "retrievedAt": "2026-12-11T23:52:38.675Z"
     }
   }
 }
