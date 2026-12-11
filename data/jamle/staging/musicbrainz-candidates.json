@@ -44232,6 +44232,3121 @@
         "https://musicbrainz.org/artist/498f2581-be21-4eef-8756-fbb89d79b1c0"
       ],
       "retrievedAt": "2026-12-11T21:39:16.938Z"
+    },
+    "jamle-korn": {
+      "status": "discography-review",
+      "mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
+      "aliases": [
+        "KoRn",
+        "KoЯn"
+      ],
+      "countryCode": "US",
+      "originArea": "Bakersfield",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "nu metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "06781e27-b69a-4433-ac84-937d66b42e8a",
+          "title": "The Serenity of Suffering",
+          "date": "2016-10-21"
+        },
+        {
+          "mbid": "4041334a-fdca-3a73-878e-8513b464a88d",
+          "title": "Untouchables",
+          "date": "2002-06-10"
+        },
+        {
+          "mbid": "422408b0-79cb-4361-920b-f1442a4ba04f",
+          "title": "The Path of Totality",
+          "date": null
+        },
+        {
+          "mbid": "4ec3458d-09bf-4fe9-bdcd-ecac918a625e",
+          "title": "The Paradigm Shift",
+          "date": "2013-10-04"
+        },
+        {
+          "mbid": "4ee42fb0-056a-38bf-8a89-e4cf8e4a57ed",
+          "title": "[untitled]",
+          "date": "2007-07-30"
+        },
+        {
+          "mbid": "8edd5f42-7849-4ba1-b26a-80565565c126",
+          "title": "Korn III: Remember Who You Are",
+          "date": "2010-07-07"
+        },
+        {
+          "mbid": "aa08a002-2777-39cf-a554-e0988fc68030",
+          "title": "Korn",
+          "date": "1994-10-11"
+        },
+        {
+          "mbid": "ace09cf0-cbc0-33a9-b07a-3e2d8a28cf65",
+          "title": "See You on the Other Side",
+          "date": "2005-12-02"
+        },
+        {
+          "mbid": "aea64c24-26b8-4035-af8b-d0ccac6fd3ab",
+          "title": "The Nothing",
+          "date": "2019-09-13"
+        },
+        {
+          "mbid": "bca3ad60-807d-3577-a9d9-2b1cc70c7d48",
+          "title": "Take a Look in the Mirror",
+          "date": "2003-11-21"
+        },
+        {
+          "mbid": "c7497ce4-c746-3a75-946e-daa8ab117c47",
+          "title": "Issues",
+          "date": "1999-11-15"
+        },
+        {
+          "mbid": "cf8b5296-fcc4-4ddd-9a47-05246395448b",
+          "title": "The Path of Totality",
+          "date": "2011-02-05"
+        },
+        {
+          "mbid": "d8bb23aa-1955-43bc-a60c-c767f65d3f54",
+          "title": "Requiem",
+          "date": "2022-02-04"
+        },
+        {
+          "mbid": "e47ad139-89f6-39e8-aa84-fe84c45aeb7d",
+          "title": "Follow the Leader",
+          "date": "1998-08-12"
+        },
+        {
+          "mbid": "e958aac9-4f24-3077-96de-117ec44d4dbb",
+          "title": "Life Is Peachy",
+          "date": "1996-10-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ac865b2e-bba8-4f5a-8756-dd40d5e39f46"
+      ],
+      "retrievedAt": "2026-12-11T21:39:32.588Z"
+    },
+    "jamle-liluzivert": {
+      "status": "discography-review",
+      "mbid": "8837b875-3689-4646-b3fd-d8b53815c7a8",
+      "aliases": [
+        "Baby Pluto",
+        "LUV",
+        "Lil Uzi",
+        "Lil Uzi Vert",
+        "Renji",
+        "Sealab Vertical",
+        "Symere Bysil Woods",
+        "Uzi London",
+        "Uzi Vert",
+        "Σάιμιρ Γούντς",
+        "Лил Узи Верт",
+        "Лил Узи Верт",
+        "Ліл Узі Верт",
+        "Саймер Вудс",
+        "Саймир Вудс",
+        "Սայմիր Վուդս",
+        "ליל אוזי ורט",
+        "סיימיר וודס",
+        "سايمير بايسل وودز",
+        "ليل أوزي فيرت",
+        "لیل اوزی فیرت",
+        "لیل اوزی ورت",
+        "サイミア・ウッズ",
+        "リル・ウージー・ヴァート",
+        "利尔·乌兹·弗特",
+        "小乌兹",
+        "릴 우지 버트",
+        "사이미어 우즈"
+      ],
+      "countryCode": "US",
+      "originArea": "Francisville",
+      "genreCandidates": [
+        "cloud rap",
+        "east coast hip hop",
+        "emo rap",
+        "hip hop",
+        "pop rap",
+        "rage",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "0218232d-4b51-4315-a830-8fb91bd6e2c4",
+          "title": "Luv Is Rage 2",
+          "date": "2017-08-25"
+        },
+        {
+          "mbid": "137b963f-2cc6-479d-9f8e-b571e3b22faf",
+          "title": "Pink Tape (V3)",
+          "date": "2023"
+        },
+        {
+          "mbid": "4af6999f-2bb0-4ee1-848b-3da5fedf3784",
+          "title": "The Perfect LUV Tape 2",
+          "date": "2021-07-31"
+        },
+        {
+          "mbid": "4e60f08e-4b53-4139-a8c8-5bd81fad0d62",
+          "title": "Eternal Atake",
+          "date": "2020-03-06"
+        },
+        {
+          "mbid": "4fc5b424-43f0-482a-b8ad-948fcfcebb2d",
+          "title": "Pink Tape",
+          "date": "2023-06-30"
+        },
+        {
+          "mbid": "6a08acf4-216c-401c-8370-c9f6dfc9d459",
+          "title": "Red * White",
+          "date": "2026-03-04"
+        },
+        {
+          "mbid": "ba869de3-196f-4ccb-8458-a35912f17516",
+          "title": "Eternal Atake 2",
+          "date": "2024-11-01"
+        },
+        {
+          "mbid": "e9d946c0-2c1f-4de8-aa21-e9811f3d81c5",
+          "title": "Pluto × Baby Pluto",
+          "date": "2020-11-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8837b875-3689-4646-b3fd-d8b53815c7a8"
+      ],
+      "retrievedAt": "2026-12-11T21:39:38.447Z"
+    },
+    "jamle-lilwayne": {
+      "status": "discography-review",
+      "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+      "aliases": [
+        "D. Carter",
+        "Dwayne Carter",
+        "Dwayne Michael Carter, Jr.",
+        "Dwayne “The President” Carter",
+        "Lil’ Wayne",
+        "リル・ウェイン"
+      ],
+      "countryCode": "US",
+      "originArea": "New Orleans",
+      "genreCandidates": [
+        "gangsta rap",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "r&b",
+        "rap rock",
+        "rock",
+        "southern hip hop",
+        "trap",
+        "underground hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "0dded7b2-1353-4879-b83d-7e7487d04da2",
+          "title": "I Am Not a Human Being II",
+          "date": "2013-03-22"
+        },
+        {
+          "mbid": "2a46685d-1b1a-3354-bc92-29eb479502d8",
+          "title": "500 Degreez",
+          "date": "2002-01-01"
+        },
+        {
+          "mbid": "2c9dd579-d187-4c0a-a31f-ad9edcc97ab5",
+          "title": "FWA",
+          "date": "2015-07-04"
+        },
+        {
+          "mbid": "32ee4338-474b-4d56-bbc8-fdfe5d6dda51",
+          "title": "Tha Carter V",
+          "date": "2018-09-27"
+        },
+        {
+          "mbid": "46022767-d88e-464b-ba27-10cd30f181b8",
+          "title": "Funeral",
+          "date": "2020-01-31"
+        },
+        {
+          "mbid": "510e1b2a-a243-463f-ae4b-5d6a561eb75e",
+          "title": "The Squad",
+          "date": null
+        },
+        {
+          "mbid": "5d79140b-66a9-4897-a364-0aa86eec190a",
+          "title": "Rebirth",
+          "date": "2009-12"
+        },
+        {
+          "mbid": "75609bd7-cf30-3a00-a4f7-34698dfe5c04",
+          "title": "Lights Out",
+          "date": "2000-12-19"
+        },
+        {
+          "mbid": "75fb59d5-4880-4f39-a447-5e0f81bf4448",
+          "title": "Tha Carter IV",
+          "date": "2011-03-08"
+        },
+        {
+          "mbid": "85f995e2-1b87-450c-802d-784b23c94cd6",
+          "title": "Tha Carter VI",
+          "date": "2025-06-06"
+        },
+        {
+          "mbid": "99cd8f1a-86ef-46d9-811b-731ec9b90829",
+          "title": "I Am Not a Human Being",
+          "date": "2010-09-27"
+        },
+        {
+          "mbid": "9b465ebe-b9db-43f0-9931-ddb58502bab4",
+          "title": "Rare & Unreleased",
+          "date": null
+        },
+        {
+          "mbid": "be8d2d6a-1542-3c02-a466-d23a1fbb97b8",
+          "title": "Tha Carter",
+          "date": "2004-06-22"
+        },
+        {
+          "mbid": "cb688885-74b2-4e9b-a18c-6102866151f2",
+          "title": "Tha Carter III",
+          "date": "2008-06-09"
+        },
+        {
+          "mbid": "ccdf9833-7ec7-4b98-a6b0-1818c9615867",
+          "title": "Welcome 2 Collegrove",
+          "date": "2023-11-17"
+        },
+        {
+          "mbid": "cdbd52ba-f2f1-4965-bced-2db78b67bf7b",
+          "title": "Tha Carter III (Instrumentals)",
+          "date": "2008-06-27"
+        },
+        {
+          "mbid": "d97d9f3b-3dc1-3330-a240-b84b74e62044",
+          "title": "Tha Carter II",
+          "date": "2005-12-06"
+        },
+        {
+          "mbid": "e4ea1d57-c9bb-337e-8d1d-a1bcfef4cfeb",
+          "title": "Like Father, Like Son",
+          "date": "2006-10-31"
+        },
+        {
+          "mbid": "e732121e-cb32-4e95-8f8e-6f65af4d4184",
+          "title": "When The North & South Collide Unloaded",
+          "date": "2007-05-22"
+        },
+        {
+          "mbid": "ec7584a8-cf78-4d36-b18b-d0f4e23ae686",
+          "title": "Happy Fathers Day",
+          "date": "2008"
+        },
+        {
+          "mbid": "f44528e5-b8b6-44dc-8eb2-30cd19581cd0",
+          "title": "Alien",
+          "date": "2013"
+        },
+        {
+          "mbid": "f9192795-8b2c-396f-8f6c-b9c00964f680",
+          "title": "Tha Block Is Hot",
+          "date": "1999-11-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ac9a487a-d9d2-4f27-bb23-0f4686488345"
+      ],
+      "retrievedAt": "2026-12-11T21:39:49.474Z"
+    },
+    "jamle-linkinpark": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+          "name": "Linkin Park",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "dd07eac1-d363-4560-9e89-d20b73c65d5a",
+          "name": "Linkin Park",
+          "score": 70,
+          "disambiguation": "parody",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-lionelrichie": {
+      "status": "discography-review",
+      "mbid": "3cb25fb2-5547-4b05-adec-1a5e37830d46",
+      "aliases": [
+        "Lionel Brockman Richie, Jr.",
+        "Lionel Riche",
+        "Lionel Ritchie",
+        "ライオネル・リッチー"
+      ],
+      "countryCode": "US",
+      "originArea": "Tuskegee",
+      "genreCandidates": [
+        "contemporary r&b",
+        "country pop",
+        "disco",
+        "pop",
+        "pop soul",
+        "r&b",
+        "smooth soul",
+        "soft rock",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0da827b5-0d14-382c-ba26-9db0c3591c14",
+          "title": "Dancing on the Ceiling",
+          "date": "1985"
+        },
+        {
+          "mbid": "36f85f65-e7c3-39fd-8586-467437dfc480",
+          "title": "Louder Than Words",
+          "date": "1996-04-03"
+        },
+        {
+          "mbid": "761fa4d1-5a9d-32da-b126-9384b51468be",
+          "title": "Renaissance",
+          "date": "2000-10-16"
+        },
+        {
+          "mbid": "7f0b457e-1c1f-48dc-be2b-000ac89e2416",
+          "title": "Live & Alive",
+          "date": "1995"
+        },
+        {
+          "mbid": "80a39002-b172-34dc-8a87-93287d18720d",
+          "title": "Lionel Richie",
+          "date": "1982-10-06"
+        },
+        {
+          "mbid": "83285c5d-2e87-3bb6-aeaf-c54e6a588c38",
+          "title": "Just for You",
+          "date": "2003"
+        },
+        {
+          "mbid": "86cb6f94-3bb5-44c7-8324-e328ed177b97",
+          "title": "Tuskegee",
+          "date": "2012-03-05"
+        },
+        {
+          "mbid": "b1332748-3cc5-3dd2-8d2a-7c3e3c669aaf",
+          "title": "Just Go",
+          "date": "2009-03-13"
+        },
+        {
+          "mbid": "cccdb1a1-333d-30e1-9486-81b8113e608a",
+          "title": "Can’t Slow Down",
+          "date": "1983-10-11"
+        },
+        {
+          "mbid": "ece9f651-cc83-3850-8fe3-7feedffcfcc9",
+          "title": "Coming Home",
+          "date": "2006-09-11"
+        },
+        {
+          "mbid": "f776556e-cdd2-3f30-807b-0751b5f559d4",
+          "title": "Time",
+          "date": "1998-06-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2012,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3cb25fb2-5547-4b05-adec-1a5e37830d46"
+      ],
+      "retrievedAt": "2026-12-11T21:40:19.062Z"
+    },
+    "jamle-littlebigtown": {
+      "status": "discography-review",
+      "mbid": "76e78b58-f301-4975-8058-7f84d8360738",
+      "aliases": [
+        "LBT"
+      ],
+      "countryCode": "US",
+      "originArea": "Homewood",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop"
+      ],
+      "albums": [
+        {
+          "mbid": "00b9e6dc-1542-441c-a5de-28432c0f105e",
+          "title": "It’s a Dying Art",
+          "date": "2026-08-28"
+        },
+        {
+          "mbid": "05358d56-89e7-4a46-a491-196179efbeb0",
+          "title": "Nightfall",
+          "date": "2020-01-17"
+        },
+        {
+          "mbid": "2b6b842b-9124-3025-8e5a-1875ca50a2b0",
+          "title": "The Road to Here",
+          "date": "2005-10-04"
+        },
+        {
+          "mbid": "30e87288-3259-4ddb-9bf4-d37b0b538e22",
+          "title": "The Breaker",
+          "date": "2017-02-24"
+        },
+        {
+          "mbid": "336c2bc1-6c11-467a-8bd2-75a7505b25ec",
+          "title": "Pain Killer",
+          "date": "2014-10-21"
+        },
+        {
+          "mbid": "387e6780-83fd-4143-a989-7fa7b690daf9",
+          "title": "The Christmas Record",
+          "date": "2024-10-04"
+        },
+        {
+          "mbid": "431879c9-ae52-496c-9d03-c508d65545f3",
+          "title": "The Reason Why",
+          "date": "2010-08-20"
+        },
+        {
+          "mbid": "750620de-fcdd-3f92-9489-3f547d3a72f3",
+          "title": "A Place to Land",
+          "date": "2007-11-06"
+        },
+        {
+          "mbid": "92bbaeeb-f4d4-40b8-a973-d4eadd02ba29",
+          "title": "Tornado",
+          "date": "2012-09-07"
+        },
+        {
+          "mbid": "a9bd8efd-6d48-4919-87b4-0ae6fc2f949f",
+          "title": "Mr. Sun",
+          "date": "2022-09-16"
+        },
+        {
+          "mbid": "c3c6e002-36c6-432f-adc6-7c46779edebc",
+          "title": "Wanderlust",
+          "date": "2016-06-10"
+        },
+        {
+          "mbid": "c5103d4c-c656-3c74-b507-944260c4bde1",
+          "title": "Little Big Town",
+          "date": "2002-05-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/76e78b58-f301-4975-8058-7f84d8360738"
+      ],
+      "retrievedAt": "2026-12-11T21:40:35.017Z"
+    },
+    "jamle-littlemix": {
+      "status": "discography-review",
+      "mbid": "38f59974-2f4d-4bfa-b2e3-d2696de1b675",
+      "aliases": [
+        "Rhythmix"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "pop",
+        "pop rap",
+        "r&b",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "1a06adad-a1f9-4c1f-8a99-8ad2ea5be289",
+          "title": "Confetti",
+          "date": "2020-11-06"
+        },
+        {
+          "mbid": "1db3aa29-cb7e-486e-bf6b-46cfe9585d88",
+          "title": "LM5",
+          "date": "2018-11-16"
+        },
+        {
+          "mbid": "1fcd4cfe-5aee-4de2-bf6a-09772d53edee",
+          "title": "Get Weird",
+          "date": "2015-11-06"
+        },
+        {
+          "mbid": "5438474e-1cba-457e-920d-d54abaae76a6",
+          "title": "Salute",
+          "date": "2013-11-08"
+        },
+        {
+          "mbid": "5f4251cf-80bf-4967-9b0e-a6eac6f8fcca",
+          "title": "Glory Days",
+          "date": "2016-11-18"
+        },
+        {
+          "mbid": "bdcc74ed-710e-4a26-8e40-963c3e604fee",
+          "title": "DNA",
+          "date": "2012-11-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/38f59974-2f4d-4bfa-b2e3-d2696de1b675"
+      ],
+      "retrievedAt": "2026-12-11T21:40:44.948Z"
+    },
+    "jamle-littlerichard": {
+      "status": "discography-review",
+      "mbid": "95c2339b-8277-49a6-9aaf-08d8eeeaa0be",
+      "aliases": [
+        "Littla Richard",
+        "Little Richard and the Royal Company",
+        "Richard Penniman",
+        "Richard W. Penniman",
+        "Richard Wayne Penniman",
+        "リトル・リチャード"
+      ],
+      "countryCode": "US",
+      "originArea": "Macon",
+      "genreCandidates": [
+        "funk",
+        "new orleans r&b",
+        "pop",
+        "r&b",
+        "rock",
+        "rock and roll",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "05ce37e4-abe9-4aa2-a4ca-9d9ec4ff0f7e",
+          "title": "Little Richard",
+          "date": "1958-07"
+        },
+        {
+          "mbid": "0d5a941c-2ee4-47ab-ae78-dc0d23e0806b",
+          "title": "Little Richard Meets Masayoshi Takanaka",
+          "date": "1992-08-05"
+        },
+        {
+          "mbid": "309abd82-bdcd-4ec9-b84c-f2cf68bbb82f",
+          "title": "Little Richard Is Back (and There’s a Whole Lotta Shakin’ Goin’ On!)",
+          "date": "1964-11"
+        },
+        {
+          "mbid": "335263d4-f9a2-4646-add2-73e070114f02",
+          "title": "The Second Coming",
+          "date": "1972-10"
+        },
+        {
+          "mbid": "3f0b5d2c-4e7f-429c-9c34-f6277acc2a97",
+          "title": "Tutti Frutti Reloaded",
+          "date": "2009-04-17"
+        },
+        {
+          "mbid": "455b20ad-af01-4db4-a496-399da1ccc0d0",
+          "title": "God’s Beautiful City",
+          "date": "1979-03"
+        },
+        {
+          "mbid": "50c3dfd0-8fae-490f-aec7-d276c3a57bd3",
+          "title": "Pray Along With Little Richard Vol. 2: I Believe...",
+          "date": "1960"
+        },
+        {
+          "mbid": "530b61aa-e5e3-4d74-ab49-768a840431c0",
+          "title": "Lifetime Friend",
+          "date": "1986"
+        },
+        {
+          "mbid": "5db3c8c4-bb03-4760-8488-950f00780ed5",
+          "title": "Little Richard, the Most Dynamic Entertainer of the Generation: His Greatest Hits",
+          "date": "1965"
+        },
+        {
+          "mbid": "673d9757-a10b-4ee7-9d14-e5668e8ca166",
+          "title": "Little Richard Sings",
+          "date": "1964"
+        },
+        {
+          "mbid": "80e16e42-74db-4bfe-a2cd-fcf1959e5d15",
+          "title": "The Explosive Little Richard",
+          "date": "1967-01"
+        },
+        {
+          "mbid": "815fcdcc-0ace-3a66-bcf7-086c71ec1065",
+          "title": "Shake It All About",
+          "date": "1992-10-09"
+        },
+        {
+          "mbid": "81698e85-2e87-379f-b7fa-6474672d1f45",
+          "title": "The Rill Thing",
+          "date": "1970-08"
+        },
+        {
+          "mbid": "864f6b3c-f027-4443-b913-477a18d6adb1",
+          "title": "Mr. Big",
+          "date": "1971-06"
+        },
+        {
+          "mbid": "8a77d0d0-124e-4221-9c48-6f05656950e1",
+          "title": "Pray Along With Little Richard Vol. 1: I’ll Never Walk Alone",
+          "date": "1960"
+        },
+        {
+          "mbid": "9e14918b-5dfb-40bb-bdb4-b26188468cf8",
+          "title": "20 Super Hits",
+          "date": "1976"
+        },
+        {
+          "mbid": "a987042b-4fe0-35bb-9cca-7ff44b1ff5b4",
+          "title": "Here’s Little Richard",
+          "date": "1957-03"
+        },
+        {
+          "mbid": "ac86db3f-5aea-4e42-a851-d75769faa4d4",
+          "title": "Well Alright!",
+          "date": "1971"
+        },
+        {
+          "mbid": "b46e657e-1c9d-41f3-9fd9-1b9b77a03b0a",
+          "title": "King of Rock and Roll",
+          "date": "1971-09"
+        },
+        {
+          "mbid": "ba1b9b0a-28b1-42a2-bc8c-0d5cff6f95e8",
+          "title": "Right Now!",
+          "date": "1973"
+        },
+        {
+          "mbid": "d9021c1f-cad0-4fbe-939e-4e95ae8c4b06",
+          "title": "The Wild & Frantic Little Richard",
+          "date": "1966"
+        },
+        {
+          "mbid": "df3cec67-f1cf-49a1-b0d4-6eed2b2ccb97",
+          "title": "The Wildest!",
+          "date": "1992"
+        },
+        {
+          "mbid": "e2d4eb3a-d428-44e8-91bc-f76121d605a3",
+          "title": "It's Real: The King of the Gospel Singers",
+          "date": "1961"
+        },
+        {
+          "mbid": "e7227c5e-bfd5-44d5-913d-bb2890d7c03e",
+          "title": "Little Richard",
+          "date": "1958-03"
+        },
+        {
+          "mbid": "fddd841e-5284-4544-bf9c-db4866e547c2",
+          "title": "Southern Child",
+          "date": "2020-11-27"
+        },
+        {
+          "mbid": "ffb3431c-655e-4a1d-96dd-39365ac656d4",
+          "title": "The Fabulous Little Richard",
+          "date": "1958"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1957,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/95c2339b-8277-49a6-9aaf-08d8eeeaa0be"
+      ],
+      "retrievedAt": "2026-12-11T21:41:06.653Z"
+    },
+    "jamle-littleriverband": {
+      "status": "discography-review",
+      "mbid": "0b5df3f3-7f4c-4ffb-9279-dbab6cd9bea5",
+      "aliases": [
+        "LRB"
+      ],
+      "countryCode": "AU",
+      "originArea": "Melbourne",
+      "genreCandidates": [
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "071dd20b-f770-3125-8324-28534e73b149",
+          "title": "First Under the Wire",
+          "date": "1979-07"
+        },
+        {
+          "mbid": "1b7e4f59-9e09-35cc-9f53-5de71517aceb",
+          "title": "After Hours",
+          "date": "1976"
+        },
+        {
+          "mbid": "1c802bd3-0271-4915-82da-1f3a7518520d",
+          "title": "Cuts Like a Diamond",
+          "date": "2013-08-24"
+        },
+        {
+          "mbid": "20764ca1-1643-3c69-b717-3201644031d9",
+          "title": "No Reins",
+          "date": "1986"
+        },
+        {
+          "mbid": "227c6452-7eae-39b3-aadc-2026a514da94",
+          "title": "Sleeper Catcher",
+          "date": "1978"
+        },
+        {
+          "mbid": "26b277c6-fa14-30c3-bad7-f46b588b9163",
+          "title": "Little River Band",
+          "date": "1975"
+        },
+        {
+          "mbid": "30428a67-2a17-3d4a-afd1-233dcb073125",
+          "title": "Get Lucky",
+          "date": "1990"
+        },
+        {
+          "mbid": "46b98e96-2df9-49f0-823d-b1deeb7f49a4",
+          "title": "Rearranged",
+          "date": "2006"
+        },
+        {
+          "mbid": "4a55b7fa-5d65-447c-a0a4-02d7a757df7c",
+          "title": "Window To The World",
+          "date": "2024-10-25"
+        },
+        {
+          "mbid": "a3e45abc-2f57-3457-b190-08b3ffae9816",
+          "title": "Diamantina Cocktail",
+          "date": "1977"
+        },
+        {
+          "mbid": "aad28c53-76b6-3f72-b855-ce1c1c6b80a5",
+          "title": "Test of Time",
+          "date": "2004"
+        },
+        {
+          "mbid": "abdef0ab-5e16-49a9-b348-6255b8d76cfc",
+          "title": "Black Tie",
+          "date": "2020-05-15"
+        },
+        {
+          "mbid": "b9861d15-1899-38ce-8366-eb006d60c509",
+          "title": "The Net",
+          "date": "1983"
+        },
+        {
+          "mbid": "bce24be7-ee6d-3aef-bf8c-9bfcfd13cc04",
+          "title": "Monsoon",
+          "date": "1988-06"
+        },
+        {
+          "mbid": "c846f70f-5d52-3aac-b768-db6c06422305",
+          "title": "Time Exposure",
+          "date": "1981"
+        },
+        {
+          "mbid": "ce80ca8e-041f-358c-abc3-5765ebb24d55",
+          "title": "Where We Started From",
+          "date": "2000"
+        },
+        {
+          "mbid": "d0dcc204-1c2b-4ff6-b0d3-1d5dfc7f7041",
+          "title": "We Call It Christmas",
+          "date": "2007"
+        },
+        {
+          "mbid": "d55ffd82-e0b7-41be-b83c-b3e3f574712a",
+          "title": "Your Personal Introduction to the Little River Band",
+          "date": "1976"
+        },
+        {
+          "mbid": "e30864db-0658-3739-ace4-58baf6abc10e",
+          "title": "Playing to Win",
+          "date": "1984"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1975,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0b5df3f3-7f4c-4ffb-9279-dbab6cd9bea5"
+      ],
+      "retrievedAt": "2026-12-11T21:41:16.554Z"
+    },
+    "jamle-live": {
+      "status": "discography-review",
+      "mbid": "cba77ba2-862d-4cee-a8f6-d3f9daf7211c",
+      "aliases": [
+        "Live",
+        "Līve"
+      ],
+      "countryCode": "US",
+      "originArea": "York",
+      "genreCandidates": [
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0007a8c6-1c8d-356e-bb80-adad2b150894",
+          "title": "The Distance to Here",
+          "date": "1999-10-04"
+        },
+        {
+          "mbid": "00553ea8-4e8d-3917-9378-641658e5ec18",
+          "title": "Mental Jewelry",
+          "date": "1991-12-31"
+        },
+        {
+          "mbid": "2eb2544b-ed6e-3700-95b0-326faecc4e3c",
+          "title": "Songs From Black Mountain",
+          "date": "2006-04-03"
+        },
+        {
+          "mbid": "648c3b66-b51d-46d0-829d-d1803c6a2ecd",
+          "title": "Unwired & Wired",
+          "date": null
+        },
+        {
+          "mbid": "8af3eff2-97d8-3efb-9034-045b8e889dcb",
+          "title": "V",
+          "date": "2001-06-15"
+        },
+        {
+          "mbid": "8bdac4af-a4ff-4577-91c3-0282dc2d4e3b",
+          "title": "The Turn",
+          "date": "2014-10-27"
+        },
+        {
+          "mbid": "9f31404b-49d0-365e-935d-cb040b762abf",
+          "title": "Throwing Copper",
+          "date": "1994-04-19"
+        },
+        {
+          "mbid": "b3bc5f6a-b5c4-3c32-b551-df0fa4af20e5",
+          "title": "Birds of Pray",
+          "date": "2003-05-20"
+        },
+        {
+          "mbid": "e05b9f28-1400-4280-940a-d870b0df0b24",
+          "title": "Throwing COpper",
+          "date": "1994-04-26"
+        },
+        {
+          "mbid": "f0fda51c-b78c-4918-b86d-1ebac6c24019",
+          "title": "The Distance to Den Haag",
+          "date": "1999"
+        },
+        {
+          "mbid": "f6afdc8e-90e5-3b94-8bf0-c0fe58056c64",
+          "title": "Secret Samadhi",
+          "date": "1997-02-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2014,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/cba77ba2-862d-4cee-a8f6-d3f9daf7211c"
+      ],
+      "retrievedAt": "2026-12-11T21:41:23.517Z"
+    },
+    "jamle-livingcolour": {
+      "status": "discography-review",
+      "mbid": "dc6f8c1f-626b-42b0-9115-7e66ae4cecd6",
+      "aliases": [
+        "Living Color",
+        "Living Colour",
+        "Vernon Reid’s Living Colour"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "alternative metal",
+        "funk metal",
+        "funk rock",
+        "hard rock",
+        "pop rock",
+        "rap rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0e387246-90c9-4388-94bb-788b5fc96ee4",
+          "title": "The Chair in the Doorway",
+          "date": "2009-09-15"
+        },
+        {
+          "mbid": "1bce6120-93d2-32a5-8d9d-1f3b8565e357",
+          "title": "Collideøscope",
+          "date": "2003-10-06"
+        },
+        {
+          "mbid": "1f50b7bd-376f-3c1f-b739-fc8217fa7757",
+          "title": "Time’s Up",
+          "date": "1990-08"
+        },
+        {
+          "mbid": "816fbd17-b2f4-47ac-bb3b-155ca2a6dfc2",
+          "title": "Shade",
+          "date": "2017-09-08"
+        },
+        {
+          "mbid": "8ce498ba-26f5-3ea9-b499-9007212ae269",
+          "title": "Vivid",
+          "date": "1988-05-02"
+        },
+        {
+          "mbid": "c15e4dc8-0b99-3987-b4e3-7247ee12eb90",
+          "title": "Stain",
+          "date": "1993-02-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/dc6f8c1f-626b-42b0-9115-7e66ae4cecd6"
+      ],
+      "retrievedAt": "2026-12-11T21:41:33.453Z"
+    },
+    "jamle-llcoolj": {
+      "status": "discography-review",
+      "mbid": "a4dd0e77-83b8-4e92-89b7-effb0e47fd8c",
+      "aliases": [
+        "J.T. Smith",
+        "James T. Smith",
+        "James Todd Smith",
+        "L. L. Cool J",
+        "L.L. Cool J",
+        "L.L.Cool J.",
+        "LL Cool J & The Dream",
+        "LL Cool J.",
+        "Ladies Love Cool James",
+        "Todd Smith",
+        "エルエル・クール・ジェイ"
+      ],
+      "countryCode": "US",
+      "originArea": "Bay Shore",
+      "genreCandidates": [
+        "east coast hip hop",
+        "hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "0b3296f5-4445-3e8c-aef5-edfb65979234",
+          "title": "Todd Smith",
+          "date": "2006-04-11"
+        },
+        {
+          "mbid": "1510944a-3476-354b-83ae-4d8cc0dcbd45",
+          "title": "10",
+          "date": "2002-10-15"
+        },
+        {
+          "mbid": "31e242cf-faaa-300e-8178-3f7b4948a02d",
+          "title": "Phenomenon",
+          "date": "1997-10-13"
+        },
+        {
+          "mbid": "32511a9b-a392-35ce-8173-b4b262229fc4",
+          "title": "Radio",
+          "date": "1985-11-18"
+        },
+        {
+          "mbid": "46448099-b14d-36b7-a2fb-5b59588048d7",
+          "title": "G.O.A.T. Featuring James T. Smith: The Greatest of All Time",
+          "date": "2000-09-11"
+        },
+        {
+          "mbid": "6f8c92de-6217-314b-84d9-28857f831a34",
+          "title": "Mr. Smith",
+          "date": "1995-11-20"
+        },
+        {
+          "mbid": "7acef7c8-34fe-3eae-8c1e-7264a7f12675",
+          "title": "14 Shots to the Dome",
+          "date": "1993-03-30"
+        },
+        {
+          "mbid": "9a43e713-767b-3d96-8e3c-378b7a45c096",
+          "title": "THE DEFinition",
+          "date": "2004-08-25"
+        },
+        {
+          "mbid": "a1440823-4a3f-38c3-8649-a346a86fe1ec",
+          "title": "Mama Said Knock You Out",
+          "date": "1990-09-18"
+        },
+        {
+          "mbid": "bd117669-6fb9-38f5-9265-e3f3681f8ee1",
+          "title": "Exit 13",
+          "date": "2008-01-01"
+        },
+        {
+          "mbid": "c1952092-24a2-3a1e-8597-0dad68d7ab51",
+          "title": "Bigger and Deffer",
+          "date": "1987-07-01"
+        },
+        {
+          "mbid": "dd26925b-dabb-4245-8c7d-683c1e9eb92a",
+          "title": "Authentic",
+          "date": "2013-01-01"
+        },
+        {
+          "mbid": "e16023f3-4c69-38b7-9988-047a8b96dfcf",
+          "title": "Walking With a Panther",
+          "date": "1989-06-13"
+        },
+        {
+          "mbid": "e22e9cc4-87c5-46db-9c95-c6e7db9e68f2",
+          "title": "The FORCE",
+          "date": "2024-09-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a4dd0e77-83b8-4e92-89b7-effb0e47fd8c"
+      ],
+      "retrievedAt": "2026-12-11T21:41:43.482Z"
+    },
+    "jamle-lmfao": {
+      "status": "discography-review",
+      "mbid": "ed5d9086-e8cd-473a-b96c-d81ad6c98f0d",
+      "aliases": [
+        "Laughing My Freaking Ass Off",
+        "Laughing My Fucking Ass Off",
+        "エルエムエフエーオー"
+      ],
+      "countryCode": "US",
+      "originArea": "Pacific Palisades",
+      "genreCandidates": [
+        "club",
+        "comedy hip hop",
+        "dance-pop",
+        "edm",
+        "electro",
+        "electro hop",
+        "electro house",
+        "electropop",
+        "hip hop",
+        "hip house",
+        "pop",
+        "pop rap",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "3be839a3-1d35-4846-aa64-9d1532648799",
+          "title": "Sorry for Party Rocking",
+          "date": "2011-06-17"
+        },
+        {
+          "mbid": "9ab402b6-8bf5-4eb9-827c-6e04b28d994b",
+          "title": "Party Rock",
+          "date": "2009-07-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ed5d9086-e8cd-473a-b96c-d81ad6c98f0d"
+      ],
+      "retrievedAt": "2026-12-11T21:41:54.965Z"
+    },
+    "jamle-logic": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "713e751f-3ddb-4b77-b3b1-9e6f2e953ad5",
+          "name": "Logic",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "20104c4d-cba0-4371-ab77-2f9d544674be",
+          "name": "Logic",
+          "score": 82,
+          "disambiguation": "UK rapper in “People’s Army”",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "358beee9-a1dc-4124-b2ad-528b155906d2",
+          "name": "Logic",
+          "score": 81,
+          "disambiguation": "house collab, key tracks “The Warning”, “Blues for You”",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-lorde": {
+      "status": "discography-review",
+      "mbid": "8e494408-8620-4c6a-82c2-c2ca4a1e4f12",
+      "aliases": [
+        "Ella Maria Lani Yelich‐O’Connor",
+        "Ella Yelich O’Connor",
+        "Lorde",
+        "eeeeyyyoooooo",
+        "ロード"
+      ],
+      "countryCode": "NZ",
+      "originArea": "Takapuna",
+      "genreCandidates": [
+        "alternative pop",
+        "alternative rock",
+        "art pop",
+        "dance-pop",
+        "dream pop",
+        "electronica",
+        "folk pop",
+        "indie pop",
+        "indietronica",
+        "pop",
+        "singer-songwriter",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "668e80e0-b35e-4471-9788-0a3d797fe42c",
+          "title": "Melodrama",
+          "date": "2017-06-16"
+        },
+        {
+          "mbid": "8e8a1db7-1d43-44d3-9796-fd69f12730cb",
+          "title": "Pure Heroine",
+          "date": "2013-09-27"
+        },
+        {
+          "mbid": "a3734ef9-80a8-40e0-8718-9eb39860ff4a",
+          "title": "Virgin",
+          "date": "2025-06-27"
+        },
+        {
+          "mbid": "c274479c-df3f-4566-b09f-04a82063219c",
+          "title": "Solar Power",
+          "date": "2021-08-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8e494408-8620-4c6a-82c2-c2ca4a1e4f12"
+      ],
+      "retrievedAt": "2026-12-11T21:42:11.250Z"
+    },
+    "jamle-lorettalynn": {
+      "status": "discography-review",
+      "mbid": "613260c3-d620-4645-94cd-33cd55f29b1e",
+      "aliases": [
+        "Loretta Webb",
+        "Lorettal Lynn",
+        "Lorette Lynn"
+      ],
+      "countryCode": "US",
+      "originArea": "Butcher Hollow",
+      "genreCandidates": [
+        "country",
+        "folk",
+        "honky tonk",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "01d2f49d-97e3-4dba-9301-4ee34f75f8f6",
+          "title": "You’re Lookin’ at Country",
+          "date": "1971-09-13"
+        },
+        {
+          "mbid": "07640f6f-c4db-45cc-9037-1c32feeb6b46",
+          "title": "Fist City",
+          "date": "1968-04-29"
+        },
+        {
+          "mbid": "0a2042ba-26ea-3215-8afc-1e2f37476241",
+          "title": "Still Country",
+          "date": "2000-09-12"
+        },
+        {
+          "mbid": "0e8a4fd3-9d91-45ba-9d23-8c26cd1daf3e",
+          "title": "Out of My Head and Back in My Bed",
+          "date": "1978-02-13"
+        },
+        {
+          "mbid": "0ede74a1-2223-4052-83a9-0d687ecff0bd",
+          "title": "Lookin’ Good",
+          "date": "1980-10"
+        },
+        {
+          "mbid": "1ec94c37-7313-3c13-a47f-a478e88623ea",
+          "title": "God Bless America Again",
+          "date": "1972-06-05"
+        },
+        {
+          "mbid": "24a8e507-8e2e-4a06-b965-c56789a9d1a3",
+          "title": "If We Put Our Heads Together",
+          "date": "1969"
+        },
+        {
+          "mbid": "2a06a5ba-32fb-40bb-b354-8bdc33338beb",
+          "title": "Here I Am Again…",
+          "date": "1972-10-02"
+        },
+        {
+          "mbid": "2ef21cdc-6e64-4d72-834a-7714628f2edf",
+          "title": "I Remember Patsy",
+          "date": "1977-04-04"
+        },
+        {
+          "mbid": "30322992-df83-4a7a-abe8-4f9aec00f5c3",
+          "title": "One’s on the Way",
+          "date": "1972-02-28"
+        },
+        {
+          "mbid": "3afd727f-8d55-4571-b4e9-f0c6447691f1",
+          "title": "I Like ’Em Country",
+          "date": "1966-03-28"
+        },
+        {
+          "mbid": "3b7d30ea-29f7-460b-b218-4b93b5bbd831",
+          "title": "Who Says God Is Dead!",
+          "date": "1968-02-14"
+        },
+        {
+          "mbid": "3c0a5ecb-ed2d-4c47-a843-747d7abcb60a",
+          "title": "Singin’ Again",
+          "date": "1967-06-12"
+        },
+        {
+          "mbid": "493c5abf-5897-4f41-946d-2172b6aa1a40",
+          "title": "Wouldn’t It Be Great",
+          "date": "2018-09-28"
+        },
+        {
+          "mbid": "4ba8b8c5-e417-3862-b718-0eae1cd4b212",
+          "title": "Don’t Come Home a Drinkin’ (With Lovin’ on Your Mind)",
+          "date": "1967-02-13"
+        },
+        {
+          "mbid": "532cfe0a-ca28-4c94-a417-6d5330dd1c17",
+          "title": "Songs From My Heart",
+          "date": "1965-02-15"
+        },
+        {
+          "mbid": "57e34e0a-335f-4a55-bbb5-4d0b7b98680b",
+          "title": "United Talent",
+          "date": "1976-06-07"
+        },
+        {
+          "mbid": "59127535-2450-3766-98cf-f52d620e1e0d",
+          "title": "You Ain’t Woman Enough",
+          "date": "1966-09-10"
+        },
+        {
+          "mbid": "5abff6cd-13f8-30a7-9cac-80286223e497",
+          "title": "Hymns",
+          "date": "1965-11-15"
+        },
+        {
+          "mbid": "5bacd651-0314-42d8-86ce-435920b63967",
+          "title": "Making Love From Memory",
+          "date": "1982-09"
+        },
+        {
+          "mbid": "5ea4baaa-5c2f-4207-8402-baf03d9ab627",
+          "title": "White Christmas Blue",
+          "date": "2016-10-07"
+        },
+        {
+          "mbid": "62c93db0-3645-3041-a4dd-2e54eb430287",
+          "title": "Who Was That Stranger",
+          "date": "1988-04"
+        },
+        {
+          "mbid": "665b5738-bb5c-47fa-96b0-a5a50414aece",
+          "title": "Just a Woman",
+          "date": "1985-07"
+        },
+        {
+          "mbid": "668c63cc-0ecf-4cf3-992d-53bfa5eea457",
+          "title": "Full Circle",
+          "date": "2016-03-04"
+        },
+        {
+          "mbid": "69c295bf-616c-40e5-894b-0871553198af",
+          "title": "We’ve Come a Long Way, Baby",
+          "date": "1979-01-19"
+        },
+        {
+          "mbid": "6a0d46f9-9e6e-4bef-84a6-ce98145332d2",
+          "title": "Loretta Lynn Sings",
+          "date": "1963-12-16"
+        },
+        {
+          "mbid": "6b725cf8-5976-372a-b608-2c51aee170ea",
+          "title": "Loretta Lynn Sings Gospel",
+          "date": "1999"
+        },
+        {
+          "mbid": "74ff2757-28ae-43c8-a540-ff94daf04cd8",
+          "title": "Dynamic Duo",
+          "date": "1977"
+        },
+        {
+          "mbid": "7eca7b98-92b5-4149-a4f4-9d9ef4c6b5fc",
+          "title": "Van Lear Rose (2026 Expanded Remaster)",
+          "date": "2026-11-13"
+        },
+        {
+          "mbid": "80f17a04-deeb-430d-8cf9-a4bc87a5b712",
+          "title": "Singin’ With Feelin’",
+          "date": "1967-10-16"
+        },
+        {
+          "mbid": "822c4e8c-3e0b-3d76-8cae-3cce973f707d",
+          "title": "Country Christmas",
+          "date": "1966-10-10"
+        },
+        {
+          "mbid": "876704d5-b0ab-48d5-9da9-dc89924f4ceb",
+          "title": "I Lie",
+          "date": "1981-12"
+        },
+        {
+          "mbid": "88d7ab92-206c-460e-84a3-f5181e488c10",
+          "title": "Still Woman Enough",
+          "date": "2021-03-19"
+        },
+        {
+          "mbid": "8a464daa-32ca-4dd3-afdc-c92476895879",
+          "title": "Before I’m Over You",
+          "date": "1964-06-15"
+        },
+        {
+          "mbid": "919decd4-a558-4e1f-8ab5-7aa3b997a104",
+          "title": "They Don’t Make ’Em Like My Daddy",
+          "date": "1974-09-03"
+        },
+        {
+          "mbid": "969d2b62-3feb-4e9f-8bb3-cdc3d9aa9a7c",
+          "title": "Diamond Duet",
+          "date": "1979"
+        },
+        {
+          "mbid": "98d16c75-816f-4149-a810-c79e1ac8315a",
+          "title": "Home",
+          "date": "1975-08-11"
+        },
+        {
+          "mbid": "9a1bddfb-2af0-4648-b499-d56a515eefa2",
+          "title": "Somebody Somewhere",
+          "date": "1976-10-04"
+        },
+        {
+          "mbid": "a0713acc-5d83-4ac4-9ae9-edff3d4783ab",
+          "title": "All Time Gospel Favorites",
+          "date": "1997"
+        },
+        {
+          "mbid": "a4eb9f54-ecff-4c06-bc69-2ff786365740",
+          "title": "Entertainer of the Year",
+          "date": "1973-02-26"
+        },
+        {
+          "mbid": "a98e27b3-ea45-40e3-9bce-609c3c741169",
+          "title": "Back to the Country",
+          "date": "1975-02-03"
+        },
+        {
+          "mbid": "abfe96d8-0807-4e3c-8ee5-c5caf50e4028",
+          "title": "Country Partners",
+          "date": "1974-06-10"
+        },
+        {
+          "mbid": "b05f6798-83f7-45a4-9578-a8baaa167d1b",
+          "title": "We Only Make Believe",
+          "date": "1971-01-02"
+        },
+        {
+          "mbid": "b500e096-6b70-4b8c-a2bb-eba02ce66400",
+          "title": "I Wanna Be Free",
+          "date": "1971-05-03"
+        },
+        {
+          "mbid": "b730be5c-edc6-3b60-aa3c-e92d0e300146",
+          "title": "Honky Tonk Angels",
+          "date": "1993-11-02"
+        },
+        {
+          "mbid": "bfd03c16-34cb-433c-a6be-994be6982a0a",
+          "title": "When the Tingle Becomes a Chill",
+          "date": "1976-02-20"
+        },
+        {
+          "mbid": "c0c152e8-991d-4a1d-ba9f-4c12cc933f1e",
+          "title": "Making More Memories",
+          "date": "1994-03-21"
+        },
+        {
+          "mbid": "ca002b71-56c9-4ef0-8cc7-3da5483b8f68",
+          "title": "Your Squaw Is on the Warpath",
+          "date": "1969-02-24"
+        },
+        {
+          "mbid": "da5c1d8b-9a6d-48cd-a239-fff0c96518a9",
+          "title": "The Very Best of Loretta Lynn",
+          "date": "1988"
+        },
+        {
+          "mbid": "dc8968e0-2520-4fcb-bc14-71d0cc34073b",
+          "title": "Blue Kentucky Girl",
+          "date": "1965-06-14"
+        },
+        {
+          "mbid": "e0bddf7f-a2d3-3d66-bc44-b9e95589c87c",
+          "title": "Two’s a Party",
+          "date": "1981-02-02"
+        },
+        {
+          "mbid": "e431d074-c219-4f44-a66e-5053e851e177",
+          "title": "Mr. And Mrs. Used to Be",
+          "date": "1965-08-19"
+        },
+        {
+          "mbid": "e6d2293c-5d19-40c7-b21a-3eacbbfbb705",
+          "title": "Feelins’",
+          "date": "1975"
+        },
+        {
+          "mbid": "e799a031-bcfa-4b14-b6df-1d3d6aba881d",
+          "title": "Love Is the Foundation",
+          "date": "1973-08-13"
+        },
+        {
+          "mbid": "ecef8660-5f7b-4218-957b-9970d07230e8",
+          "title": "Wings Upon Your Horns",
+          "date": "1970-01-05"
+        },
+        {
+          "mbid": "ed7ea6bf-cda9-35cc-95ee-907279b0266e",
+          "title": "Van Lear Rose",
+          "date": "2004-04-27"
+        },
+        {
+          "mbid": "ed9444e2-f478-445d-ac89-fe64ae8e78a0",
+          "title": "Honky Tonk Heroes",
+          "date": "1978"
+        },
+        {
+          "mbid": "edca17e1-d696-3fc8-a22a-06d232f1f48f",
+          "title": "Coal Miner’s Daughter",
+          "date": "1970-12-28"
+        },
+        {
+          "mbid": "ef3bb050-a737-4736-8648-97583d888158",
+          "title": "Louisiana Woman, Mississippi Man",
+          "date": "1973-07-09"
+        },
+        {
+          "mbid": "ef90e7cf-d513-4cfc-8ad1-33fd759fe8cf",
+          "title": "Woman of the World / To Make a Man",
+          "date": "1969-06-13"
+        },
+        {
+          "mbid": "f1ec714f-71d7-45b7-854f-56347bf843e0",
+          "title": "Loretta",
+          "date": "1980-02"
+        },
+        {
+          "mbid": "f8d52b91-422c-409d-a183-3fcffe8dcb84",
+          "title": "Lyin’, Cheatin’, Woman Chasin’, Honky Tonkin’, Whiskey Drinkin’ You",
+          "date": "1983-06"
+        },
+        {
+          "mbid": "fbefb9ba-89d8-44ea-b958-032e92eb7c14",
+          "title": "Lead Me On",
+          "date": "1971-01-03"
+        },
+        {
+          "mbid": "fffad6f7-ef33-4e65-8fa0-64a7308d54dc",
+          "title": "Cookin’ Up Lovin’",
+          "date": "2024-04-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 64,
+      "debutYearCandidate": 1963,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/613260c3-d620-4645-94cd-33cd55f29b1e"
+      ],
+      "retrievedAt": "2026-12-11T21:42:28.558Z"
+    },
+    "jamle-lornashore": {
+      "status": "discography-review",
+      "mbid": "e86fc1f5-d632-44b2-8aea-38f83aadffe8",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Warren County",
+      "genreCandidates": [
+        "death metal",
+        "deathcore"
+      ],
+      "albums": [
+        {
+          "mbid": "23e4074b-16fd-4208-83bd-adfb7c4e9264",
+          "title": "Psalms",
+          "date": "2015-06-09"
+        },
+        {
+          "mbid": "3f74c6e4-d990-49c3-9b28-0b33d82fb0d7",
+          "title": "I Feel the Everblack Festering Within Me",
+          "date": "2025-09-11"
+        },
+        {
+          "mbid": "4fbaf076-bffe-4013-8068-09bf35602747",
+          "title": "Pain Remains",
+          "date": "2022-10-14"
+        },
+        {
+          "mbid": "a1c3af43-ad90-43ee-ac49-b42303391c29",
+          "title": "Immortal",
+          "date": "2020-01-31"
+        },
+        {
+          "mbid": "ea258f35-e1d4-4d7d-92d1-dc7fde29d378",
+          "title": "Flesh Coffin",
+          "date": "2017-02-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e86fc1f5-d632-44b2-8aea-38f83aadffe8"
+      ],
+      "retrievedAt": "2026-12-11T21:42:35.659Z"
+    },
+    "jamle-loureed": {
+      "status": "discography-review",
+      "mbid": "9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+      "aliases": [
+        "Lewis Allen Reed",
+        "Lewis Reed",
+        "Lou Read",
+        "Lou Red",
+        "Lou Ree",
+        "Reed",
+        "Reed, Lou"
+      ],
+      "countryCode": "US",
+      "originArea": "Brooklyn",
+      "genreCandidates": [
+        "art rock",
+        "glam rock",
+        "hard rock",
+        "noise",
+        "pop rock",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "001c2db4-68d0-34ba-80e0-992628859eba",
+          "title": "Ecstasy",
+          "date": "2000-04-03"
+        },
+        {
+          "mbid": "21405612-346a-395a-8684-2bccfcf9b88e",
+          "title": "Growing Up in Public",
+          "date": "1980"
+        },
+        {
+          "mbid": "38d1077e-c270-49a8-92ca-87e7eb8d9fe4",
+          "title": "Lulu",
+          "date": "2011-10-31"
+        },
+        {
+          "mbid": "63174695-db15-33e7-babc-c98e590a5e2d",
+          "title": "New Sensations",
+          "date": "1984-04"
+        },
+        {
+          "mbid": "6c8345df-f822-33af-b64a-eff2e46941b9",
+          "title": "Transformer",
+          "date": "1972-11-08"
+        },
+        {
+          "mbid": "6e8ee4ff-ba4d-346d-b289-5b630c8c9ae4",
+          "title": "Set the Twilight Reeling",
+          "date": "1996-02-20"
+        },
+        {
+          "mbid": "752ba621-0a8a-3ee0-ae10-5850d3f5c631",
+          "title": "Legendary Hearts",
+          "date": "1983-03"
+        },
+        {
+          "mbid": "79dbe4c9-5ebb-303a-86b9-64d214c5600c",
+          "title": "Rock and Roll Heart",
+          "date": "1976"
+        },
+        {
+          "mbid": "865bba17-7198-369f-ac67-d9cd71f74683",
+          "title": "Metal Machine Music",
+          "date": "1975-07"
+        },
+        {
+          "mbid": "8a317972-c157-3584-b44a-cd2cb138c14e",
+          "title": "Hudson River Wind Meditations",
+          "date": "2007-04-11"
+        },
+        {
+          "mbid": "97d100a8-e42c-38ff-8ae5-eb31331fd82b",
+          "title": "Songs for Drella",
+          "date": "1990-04-11"
+        },
+        {
+          "mbid": "99f7c49e-cc46-3f29-95f1-93008fd9307e",
+          "title": "The Blue Mask",
+          "date": "1982-02"
+        },
+        {
+          "mbid": "9ee88042-a19e-36dd-8123-0c99f6349d3b",
+          "title": "Lou Reed",
+          "date": "1972-07"
+        },
+        {
+          "mbid": "aa1d5332-25d3-32e5-99e1-f52f5421cd45",
+          "title": "The Bells",
+          "date": "1979-04-20"
+        },
+        {
+          "mbid": "b8c43339-0001-3889-875c-aa9b314f6687",
+          "title": "Mistrial",
+          "date": "1986"
+        },
+        {
+          "mbid": "bf543d9f-f0de-3f46-87b4-f9cddf58806b",
+          "title": "New York",
+          "date": "1989-01-10"
+        },
+        {
+          "mbid": "c517ee05-356e-3944-b13f-8d505a4012cb",
+          "title": "Coney Island Baby",
+          "date": "1975-12"
+        },
+        {
+          "mbid": "c6190069-644f-3b41-92aa-1e771e451036",
+          "title": "Berlin",
+          "date": "1973-10"
+        },
+        {
+          "mbid": "dc2c5ff6-b0a1-3fbf-8c70-91619cd59304",
+          "title": "Magic and Loss",
+          "date": "1992-01-13"
+        },
+        {
+          "mbid": "e288b7b4-1e64-32ca-b7ad-494e9b294415",
+          "title": "The Raven",
+          "date": "2003-01-28"
+        },
+        {
+          "mbid": "e4ba363a-c837-3a09-8838-23c3d84e1bf9",
+          "title": "Sally Can’t Dance",
+          "date": "1974"
+        },
+        {
+          "mbid": "eee74a21-7c13-35fb-93a1-5ccca994383e",
+          "title": "Street Hassle",
+          "date": "1978"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1972,
+      "latestYearCandidate": 2011,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9d1ebcfe-4c15-4d18-95d3-d919898638a1"
+      ],
+      "retrievedAt": "2026-12-11T21:42:43.750Z"
+    },
+    "jamle-louisarmstrong": {
+      "status": "discography-review",
+      "mbid": "eea8a864-fcda-4602-9569-38ab446decd6",
+      "aliases": [
+        "Armstrong",
+        "Armstrong Louis",
+        "Armstrong, Louis",
+        "Armstrong, Louis (Satchmo)",
+        "Loius Armstrong",
+        "Loouis Aemstrong",
+        "Louie Armstrong",
+        "Louis Amstrong",
+        "Louis Armostrong",
+        "Louis Armstrong & The Commanders",
+        "Louis Armstrong and His Friends",
+        "Louis Armstrong with The Commanders",
+        "Louis Armstrong: Satchmo",
+        "Louis Arnstrong",
+        "Louis Daniel Armstrong",
+        "Louise Armstrong",
+        "Luis Armstrong",
+        "アームストロング",
+        "ルイ・アームストロング"
+      ],
+      "countryCode": "US",
+      "originArea": "New Orleans",
+      "genreCandidates": [
+        "blues",
+        "dixieland",
+        "gospel",
+        "jazz",
+        "pop",
+        "soul",
+        "swing",
+        "traditional pop",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "0435d127-cf55-3c6e-b487-e764ebd8cc24",
+          "title": "Hello, Dolly!",
+          "date": "1964"
+        },
+        {
+          "mbid": "15f9bf69-c8f9-4f34-8fbc-f113116c388f",
+          "title": "The Definitive Album by Louis Armstrong",
+          "date": "1970"
+        },
+        {
+          "mbid": "2cd03f5b-d935-326f-9368-f34583f46570",
+          "title": "Louis Armstrong Meets Oscar Peterson",
+          "date": "1957"
+        },
+        {
+          "mbid": "399a036d-da20-4ab1-b64d-f873569652e5",
+          "title": "Louie and the Dukes of Dixieland",
+          "date": "1960"
+        },
+        {
+          "mbid": "3c6e5005-cad2-4444-825f-71e4b8324d51",
+          "title": "Louis Armstrong Plays W.C. Handy",
+          "date": "1954"
+        },
+        {
+          "mbid": "3ec03a80-1a71-4296-b117-c23cd22474e3",
+          "title": "I Will Wait for You",
+          "date": "1968"
+        },
+        {
+          "mbid": "4739083b-1616-42b3-8dfb-9d3778f96bb0",
+          "title": "Bamboo Bridge",
+          "date": "2015-01-28"
+        },
+        {
+          "mbid": "631cf627-391c-474a-af29-bce5f083f623",
+          "title": "Paris 1934",
+          "date": "1947"
+        },
+        {
+          "mbid": "69d2e187-60c8-4a93-bd01-336953004119",
+          "title": "Satchmo in Style",
+          "date": "1958"
+        },
+        {
+          "mbid": "6a8ec885-544e-3b31-859a-a73289a01421",
+          "title": "Ella and Louis",
+          "date": "1956"
+        },
+        {
+          "mbid": "6e35f9b7-fdbe-4571-8984-d7ef2d9294bf",
+          "title": "I’ve Got the World on a String",
+          "date": "1960"
+        },
+        {
+          "mbid": "7108712f-b350-310b-9419-232dceaaba00",
+          "title": "Ella and Louis Again",
+          "date": "1957-10-11"
+        },
+        {
+          "mbid": "71b61f0f-2875-3771-a759-ca9112a21c88",
+          "title": "Disney Songs the Satchmo Way",
+          "date": "1968"
+        },
+        {
+          "mbid": "769e79f6-c24f-43b8-bc92-e207802eeae5",
+          "title": "Louis Armstrong and His Friends",
+          "date": "1970"
+        },
+        {
+          "mbid": "95a6a9de-094e-3234-bca2-b7a6918b1d95",
+          "title": "Porgy & Bess",
+          "date": "1957-08"
+        },
+        {
+          "mbid": "a2a439e6-35b8-4be8-ac40-e7794e402091",
+          "title": "Recording Together for the First Time",
+          "date": "1961"
+        },
+        {
+          "mbid": "ad407935-f42b-419b-b4e2-6f63dfb7cfdf",
+          "title": "Louis and Earl",
+          "date": "1941"
+        },
+        {
+          "mbid": "adfee37a-06ca-342d-b6b9-60eb2b02ceab",
+          "title": "The Great Reunion",
+          "date": "1963"
+        },
+        {
+          "mbid": "ba1287c4-205d-4f02-ad7b-337676beb013",
+          "title": "Louis Under the Stars",
+          "date": "1958"
+        },
+        {
+          "mbid": "c2638429-cadb-388d-9003-8aa22f7f7d86",
+          "title": "Louis and the Good Book",
+          "date": "1958"
+        },
+        {
+          "mbid": "c4071ae1-e82b-4cb1-b4a8-f7bf5d39e6be",
+          "title": "Louis and the Angels",
+          "date": "1957"
+        },
+        {
+          "mbid": "d3ea90bb-ffda-48b5-a3f3-18b2967c0dff",
+          "title": "when the saints go marchin' in",
+          "date": "1996"
+        },
+        {
+          "mbid": "de4dfc70-cf26-37dc-a6d0-5ab56e7fa338",
+          "title": "Bing & Satchmo",
+          "date": "1960"
+        },
+        {
+          "mbid": "e67a8008-e2a1-3df0-95d5-81c30c319175",
+          "title": "Satch Plays Fats: A Tribute to the Immortal Fats Waller",
+          "date": "1955"
+        },
+        {
+          "mbid": "e93e8424-4144-4a77-ac60-7c9a1671a1e6",
+          "title": "Louis ‘Country & Western’ Armstrong",
+          "date": "1970"
+        },
+        {
+          "mbid": "ead21b33-dc38-32da-95ba-99dc5247189a",
+          "title": "What a Wonderful World",
+          "date": "1968"
+        },
+        {
+          "mbid": "31c1f835-ae2a-4eab-bc55-4a0f9d90917b",
+          "title": "Jazz do it",
+          "date": "1995"
+        }
+      ],
+      "studioAlbumCountCandidate": 27,
+      "debutYearCandidate": 1941,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/eea8a864-fcda-4602-9569-38ab446decd6"
+      ],
+      "retrievedAt": "2026-12-11T21:43:17.263Z"
+    },
+    "jamle-lucianopavarotti": {
+      "status": "discography-review",
+      "mbid": "705076ef-a0c5-472f-bebd-3e72174fcaf4",
+      "aliases": [
+        "Luciano Pavarotti",
+        "Luciano Paveretti",
+        "Luciano Paverotti",
+        "Luciano Pavoratti",
+        "Pavarati",
+        "Pavarotti",
+        "Pavarotti Luciano",
+        "Pavoratti",
+        "パヴァロッティ",
+        "ルチアーノ・パヴァロッティ"
+      ],
+      "countryCode": "IT",
+      "originArea": "Modena",
+      "genreCandidates": [
+        "classical",
+        "opera"
+      ],
+      "albums": [
+        {
+          "mbid": "0519ebdd-54e4-47e2-861b-c7eb2cd2bc92",
+          "title": "Nessun dorma",
+          "date": "2000-02-22"
+        },
+        {
+          "mbid": "05a5fc9a-cf03-4671-a6e8-cd0b1634f5d4",
+          "title": "Mattinata",
+          "date": "1990"
+        },
+        {
+          "mbid": "06d73c49-d013-42b3-97d5-46257fcb251c",
+          "title": "Mefistofele",
+          "date": "1985-04"
+        },
+        {
+          "mbid": "06ed0837-169b-42de-9895-80792b5f3f0c",
+          "title": "Verismo Arias · Airs · Arien",
+          "date": "1980"
+        },
+        {
+          "mbid": "110c59a9-9423-4382-8dc9-45adf418efcc",
+          "title": "An Evening With Pavarotti",
+          "date": "1995"
+        },
+        {
+          "mbid": "156edec1-5db3-4caa-8ffd-352168eae91a",
+          "title": "La traviata",
+          "date": "1992"
+        },
+        {
+          "mbid": "197c0ea5-773f-4138-bd42-d97e777b5361",
+          "title": "Requiem",
+          "date": "1987"
+        },
+        {
+          "mbid": "1ce81f02-f655-3e3e-930a-f975a6ecb74e",
+          "title": "O sole mio - The Recital",
+          "date": "1999"
+        },
+        {
+          "mbid": "21c0e9c0-a8a7-4071-a758-56ad3c32b260",
+          "title": "Pavarotti - Freni",
+          "date": "1990-04-09"
+        },
+        {
+          "mbid": "23dbb92b-98e4-4b75-8d44-5d8035b06a2d",
+          "title": "Luciano Pavarotti Greatest Hits",
+          "date": "1990"
+        },
+        {
+          "mbid": "25be3a5a-ce5e-48db-825d-b83bcef870e0",
+          "title": "Norma",
+          "date": "1988"
+        },
+        {
+          "mbid": "261b884c-b560-4cb1-bc3c-de192a3d6f69",
+          "title": "O Holy Night",
+          "date": "1976"
+        },
+        {
+          "mbid": "28ef279c-2889-38e7-a782-4eca100b6568",
+          "title": "La traviata",
+          "date": "1982"
+        },
+        {
+          "mbid": "2c0c0020-a54c-4066-963a-5fa66f98f639",
+          "title": "As Mais Belas Canções Napolitanas",
+          "date": "1988"
+        },
+        {
+          "mbid": "2e524680-b53d-479f-b811-a87b30763e24",
+          "title": "Tenor Masterpieces, Vol. 1",
+          "date": "1994"
+        },
+        {
+          "mbid": "3011ed7a-2db4-4820-8e8e-57332f9c6426",
+          "title": "In His Glory",
+          "date": "1997"
+        },
+        {
+          "mbid": "30b3fc5f-021d-4d3f-a79b-98c8e1e736dd",
+          "title": "Live Recordings 1964/67, Vol. 1",
+          "date": "1990"
+        },
+        {
+          "mbid": "3622a0c4-5078-4269-bb38-c7fb99585c5e",
+          "title": "Christmas With Pavarotti",
+          "date": "1999"
+        },
+        {
+          "mbid": "3676cf43-e731-4a11-89fb-8d34f9dfe5a0",
+          "title": "Luciano Pavarotti: Opera Arias – Vol. 1",
+          "date": "1998"
+        },
+        {
+          "mbid": "3e5940ee-5cad-400f-aaa6-ba1a0e605508",
+          "title": "Cavalleria Rusticana",
+          "date": "1996"
+        },
+        {
+          "mbid": "4297f49e-0d9c-3fe5-8c07-6cb7a5c356e8",
+          "title": "La bohème",
+          "date": "1973"
+        },
+        {
+          "mbid": "43e74a0e-7902-46d5-bc75-2b83d0d25b7a",
+          "title": "Manon Lescaut",
+          "date": "1993"
+        },
+        {
+          "mbid": "487e9b01-0f6b-4569-8909-33df3fbe6c0d",
+          "title": "Maria Stuarda",
+          "date": "1990"
+        },
+        {
+          "mbid": "4a78aba4-c66f-4082-866f-0c25d47343e7",
+          "title": "Luciano Pavarotti",
+          "date": "1995"
+        },
+        {
+          "mbid": "502b141c-1753-4403-ba0a-3d412f10c025",
+          "title": "La favorita",
+          "date": "1999-03-25"
+        },
+        {
+          "mbid": "5071f183-5def-4f00-a844-76b56ad426f0",
+          "title": "Gala Concert at the Royal Albert Hall",
+          "date": "1983"
+        },
+        {
+          "mbid": "53f8d23b-88b9-47f2-a15e-f54a0742add1",
+          "title": "Guglielmo Tell",
+          "date": "1986"
+        },
+        {
+          "mbid": "586e5afe-a61a-32cb-8d2b-b7ef70e71d74",
+          "title": "Andrea Chénier",
+          "date": "1984"
+        },
+        {
+          "mbid": "5abf567a-f956-3f42-aa28-0996c6ce3da5",
+          "title": "Un ballo in maschera",
+          "date": "1985-08-20"
+        },
+        {
+          "mbid": "5bf50de8-c6d7-4205-bbed-8e7548b42038",
+          "title": "Romeo and Juliet",
+          "date": "1994"
+        },
+        {
+          "mbid": "5dfd58d2-ff12-43ec-8d1b-547dfb566f69",
+          "title": "Tu Tu Amore: Puccini's Greatest Love Songs",
+          "date": "1999-09-14"
+        },
+        {
+          "mbid": "5e440697-3585-46fc-8507-be9d73e1c7b5",
+          "title": "King of the High Cs",
+          "date": "1989"
+        },
+        {
+          "mbid": "5f3c6123-18de-3461-a20c-c5636d36486a",
+          "title": "Passione",
+          "date": "1985"
+        },
+        {
+          "mbid": "60ebe4b6-2c0c-4503-8181-9d0347ca31cc",
+          "title": "Idomeneo",
+          "date": "1988"
+        },
+        {
+          "mbid": "61d3301a-6479-44b2-b402-82206af3d20f",
+          "title": "Pavarotti Magic: An Exclusive Recital",
+          "date": "1997-08-05"
+        },
+        {
+          "mbid": "62e115d8-9175-4c8b-82ce-ee8ac213002b",
+          "title": "Il trovatore",
+          "date": "1986"
+        },
+        {
+          "mbid": "645d6a1f-dcbb-4a14-ab17-1106c160fcc4",
+          "title": "For The Children Of Bosnia",
+          "date": "1996"
+        },
+        {
+          "mbid": "667213da-5da9-4a1e-992b-b393b92683c4",
+          "title": "Tosca",
+          "date": "1979"
+        },
+        {
+          "mbid": "6865c9b3-b2c1-4e7b-9a43-d99e8d1cfa19",
+          "title": "Tosca",
+          "date": "1993"
+        },
+        {
+          "mbid": "69a2131d-d088-4a13-baf1-43d2807615f1",
+          "title": "The Greatest Opera Arias",
+          "date": "2000"
+        },
+        {
+          "mbid": "6afdeb0c-ddb0-32c4-a264-b2f1006eb386",
+          "title": "I Lombardi",
+          "date": "1997"
+        },
+        {
+          "mbid": "717923dc-79d1-3f24-a836-531c5541638f",
+          "title": "La traviata",
+          "date": "1992"
+        },
+        {
+          "mbid": "730bcfdf-926c-3224-bd04-6f906d6c0f55",
+          "title": "Amore: Romantic Italian Love Songs",
+          "date": "1992-09-15"
+        },
+        {
+          "mbid": "73934309-4378-42d5-ae14-15be428ad82a",
+          "title": "Christmas With Pavarotti",
+          "date": "1995"
+        },
+        {
+          "mbid": "74acf9fe-df98-4c95-a50d-0e73350dda86",
+          "title": "Rigoletto",
+          "date": "2000"
+        },
+        {
+          "mbid": "74f5eb1c-20bf-44ae-9363-73d59c1be2af",
+          "title": "Live",
+          "date": "1994"
+        },
+        {
+          "mbid": "7539334c-1563-4184-9e3c-93043d3e4aff",
+          "title": "Donizetti",
+          "date": "1987"
+        },
+        {
+          "mbid": "78b8f47c-0fd5-434b-846b-5f8551dfa29c",
+          "title": "Pagliacci",
+          "date": "1996"
+        },
+        {
+          "mbid": "7cca41d3-f2f8-4ecc-8038-9f630706da62",
+          "title": "Hits From Lincoln Center",
+          "date": "1978"
+        },
+        {
+          "mbid": "7d04e879-f84f-4322-87a4-5eeeb47fb85d",
+          "title": "Beatrice di Tenda",
+          "date": "1966"
+        },
+        {
+          "mbid": "7f69c907-1692-3915-95dc-e7865cb6c204",
+          "title": "Luisa Miller",
+          "date": "1988"
+        },
+        {
+          "mbid": "80021db3-af4c-4ef9-8ce8-e96fc25f102b",
+          "title": "Requiem / Quattro Pezzi Sacri",
+          "date": "1968"
+        },
+        {
+          "mbid": "80802146-0110-4e68-99df-16bd3b50e3b9",
+          "title": "Requiem / Overtures: Le Corsaire / Benvenuto Cellini / Le Carnaval romain",
+          "date": "1992-10-13"
+        },
+        {
+          "mbid": "8085b1c7-6535-4bc5-ac08-56d5c8a8e42a",
+          "title": "Luciano Pavarotti - The Best",
+          "date": "1997-09-30"
+        },
+        {
+          "mbid": "80f889cf-9644-4502-8ff8-af72b0d5458f",
+          "title": "Pavarotti Plus",
+          "date": "1995"
+        },
+        {
+          "mbid": "82113fa2-b60a-3428-bb67-175ace4a814c",
+          "title": "Mamma",
+          "date": "1984"
+        },
+        {
+          "mbid": "82d98f7e-9bd8-49d6-a4a5-9e4430b4fda4",
+          "title": "Il Grande Pavarotti: Verdi Requiem",
+          "date": "1995"
+        },
+        {
+          "mbid": "83b44e70-c70b-3381-b0de-eb7b7bf140d3",
+          "title": "Rigoletto",
+          "date": "1974"
+        },
+        {
+          "mbid": "84cddc02-3167-4a1b-9e76-779ec3af7d11",
+          "title": "Sublime Pavarotti",
+          "date": "1996"
+        },
+        {
+          "mbid": "8b6d15af-df42-3d97-8912-11e884f773cf",
+          "title": "Live on Stage",
+          "date": "1996"
+        },
+        {
+          "mbid": "8db57638-69b6-4916-822b-8ae6bc52c3d0",
+          "title": "Verdi and Donizetti Arias",
+          "date": "1968"
+        },
+        {
+          "mbid": "8e706ad5-0944-44d7-800b-ac3efccad085",
+          "title": "Un ballo in maschera",
+          "date": "1971"
+        },
+        {
+          "mbid": "94f7705a-9ab0-4032-8da7-e0170fd013bf",
+          "title": "Luciano Pavarotti, Vol. 2",
+          "date": "1993"
+        },
+        {
+          "mbid": "9603725f-2410-4500-9123-68c433595a1b",
+          "title": "Tosca – Highlights",
+          "date": "1988"
+        },
+        {
+          "mbid": "9dcf68a6-a05e-49a0-a643-64add9d4302d",
+          "title": "Rigoletto",
+          "date": "1989"
+        },
+        {
+          "mbid": "9f00162b-3687-4087-a12c-d8ae21e32df3",
+          "title": "Idomeneo",
+          "date": "1999"
+        },
+        {
+          "mbid": "a2d3a234-42ae-44ac-a0aa-50c58e3398df",
+          "title": "Ernani",
+          "date": "1998"
+        },
+        {
+          "mbid": "a36af279-501a-30bd-93ab-8406b8643d02",
+          "title": "Lucia di Lammermoor",
+          "date": "1973"
+        },
+        {
+          "mbid": "a719a74d-f73d-417c-8eec-8726adf69e61",
+          "title": "Christmas Favorites From The World's Favorite Tenors",
+          "date": "1993"
+        },
+        {
+          "mbid": "a87f5968-a2ca-49f0-b144-8904e23f82d4",
+          "title": "La Bohème",
+          "date": "2000"
+        },
+        {
+          "mbid": "a8c9345b-f4a2-46d7-965f-c342e97f6a17",
+          "title": "Classical Treasures: The Great Luciano Pavarotti",
+          "date": "1997"
+        },
+        {
+          "mbid": "ab9dff52-9fc1-4075-ad31-c7a830191250",
+          "title": "Petite Messe solennelle",
+          "date": "1989"
+        },
+        {
+          "mbid": "ac66e627-8de6-3c73-b8c0-97f8d1c4a064",
+          "title": "I puritani",
+          "date": "1987-11-13"
+        },
+        {
+          "mbid": "ad908d8b-3e8b-3822-8630-be0a3fd4c714",
+          "title": "L’elisir d’amore",
+          "date": "1990"
+        },
+        {
+          "mbid": "aeb969c5-83e7-4160-9981-33991d54b991",
+          "title": "Turandot",
+          "date": "1973"
+        },
+        {
+          "mbid": "b056faa5-8446-429b-af45-f4c36a52785c",
+          "title": "Three Famous Tenors",
+          "date": "2000"
+        },
+        {
+          "mbid": "b66136ab-1d04-35e7-9342-1e72af83c19e",
+          "title": "La sonnambula",
+          "date": "1982"
+        },
+        {
+          "mbid": "bb2aac07-8033-4ef6-98dc-acddfb97d031",
+          "title": "The World of Verdi",
+          "date": "1992"
+        },
+        {
+          "mbid": "c1a38d07-d064-4657-9973-a886c76031ef",
+          "title": "La bohème: Pavarotti's sensational debut, 1961",
+          "date": "1994"
+        },
+        {
+          "mbid": "c289ec62-94a0-31e2-9893-0f1c17bfad48",
+          "title": "Love Songs",
+          "date": "1999"
+        },
+        {
+          "mbid": "c5cfd4d4-3a51-47ca-b939-208d29326735",
+          "title": "Great Opera Duets",
+          "date": "1998"
+        },
+        {
+          "mbid": "c778c263-6a32-45d3-a64b-19453a31cc31",
+          "title": "Rigoletto",
+          "date": "1988"
+        },
+        {
+          "mbid": "c80d7364-2a9a-4d89-b2ba-486bd9ef62ab",
+          "title": "The Voice",
+          "date": "1997"
+        },
+        {
+          "mbid": "c9c79307-1810-4b78-aebf-2469a7e567f8",
+          "title": "Aida",
+          "date": "1989-10-02"
+        },
+        {
+          "mbid": "c9c96954-4b99-37c1-b84f-0dc35c26ceb5",
+          "title": "Mascagni: Cavalleria rusticana / Leoncavallo: Pagliacci",
+          "date": "1988-09"
+        },
+        {
+          "mbid": "cbe5b811-bf66-41c9-ab62-6126d4d3754c",
+          "title": "Audio News Collection Volume 9 - Ópera Gala",
+          "date": "1995"
+        },
+        {
+          "mbid": "d2c2743f-0572-4414-99a2-0bfd9ec3eaae",
+          "title": "L’amico Fritz",
+          "date": "1987"
+        },
+        {
+          "mbid": "d6f4b27f-ed6b-4ba7-8de4-31c052875e3e",
+          "title": "Italian Wedding Favorites",
+          "date": "2000-05-23"
+        },
+        {
+          "mbid": "d9c8ca95-23bb-42f2-b2c8-29039627f767",
+          "title": "Il Grande Pavarotti: La favorita",
+          "date": "1995"
+        },
+        {
+          "mbid": "daa86547-e042-3193-a23f-739868c0478e",
+          "title": "Pavarotti Plus",
+          "date": "1995"
+        },
+        {
+          "mbid": "e139f8b2-8e8a-4ba4-b8e4-9755c57dc29e",
+          "title": "Un ballo in maschera",
+          "date": "1999"
+        },
+        {
+          "mbid": "e1eca341-f8b6-4c6b-93d6-059958c07d0c",
+          "title": "Legendary Tenors - Essential Gold",
+          "date": "2000"
+        },
+        {
+          "mbid": "e6e55458-ce76-45fd-ad3a-fb46d87a33ed",
+          "title": "Donizetti: Requiem",
+          "date": "1992"
+        },
+        {
+          "mbid": "e9ea486d-b366-475c-963d-f2bd439d33a2",
+          "title": "Greatest Hits - Vincerò",
+          "date": "1995"
+        },
+        {
+          "mbid": "eb4fa280-5748-4a4a-9474-75c7e2edc2ac",
+          "title": "La Gioconda",
+          "date": "1999-10-01"
+        },
+        {
+          "mbid": "ec72c2bc-ea11-383d-9f04-711691602e82",
+          "title": "L’elisir d’amore",
+          "date": "1985"
+        },
+        {
+          "mbid": "ee87d8a4-1c6d-391a-a09d-f4b8e2095b7a",
+          "title": "Madama Butterfly",
+          "date": "1974"
+        },
+        {
+          "mbid": "f510ad47-018e-34fc-9892-41009cc44beb",
+          "title": "Pavarotti Songbook",
+          "date": "1991-09-12"
+        },
+        {
+          "mbid": "fd04028d-2673-4c32-9e9b-9be51a63aeed",
+          "title": "Stabat Mater",
+          "date": "1988"
+        },
+        {
+          "mbid": "ff368d09-ce6b-4954-a87e-13651270d64e",
+          "title": "Il trovatore",
+          "date": "1995-10-17"
+        },
+        {
+          "mbid": "03d00d0d-dbb4-436a-bd3b-31e6e7b905c9",
+          "title": "Legendary Tenors",
+          "date": null
+        },
+        {
+          "mbid": "071ce91e-9235-4ab1-b165-4f7b8b1dc38b",
+          "title": "Voices of the Century: Live at the Sydney Opera House",
+          "date": null
+        },
+        {
+          "mbid": "0ebcdfcc-b8be-4c9f-b8f5-f24bb20a9935",
+          "title": "Nessun dorma | Berühmte Tenor‐Arien & Lieder",
+          "date": "2009-03-09"
+        },
+        {
+          "mbid": "12762462-fff1-42ee-91e9-0b333267402c",
+          "title": "Encore",
+          "date": null
+        },
+        {
+          "mbid": "1ffe16e7-f4c7-4aeb-8a95-b4d305b726e0",
+          "title": "A Christmas Celebration",
+          "date": "2001-10-22"
+        },
+        {
+          "mbid": "2453feba-47c7-480c-9e8e-e08f126b34e4",
+          "title": "An Evening with Luciano Pavarotti",
+          "date": null
+        },
+        {
+          "mbid": "28b03c1b-5c4c-4a34-a616-ef130d485d7b",
+          "title": "Luciano Pavarotti Sings the Great Operas - I Capulete E I Montecchi",
+          "date": null
+        },
+        {
+          "mbid": "2f35ff4c-6ba0-4e77-94ee-1ad68cec17aa",
+          "title": "La Favorita",
+          "date": "2014-05-19"
+        },
+        {
+          "mbid": "361e47f4-5d45-4829-9cd4-7e4403e62bb6",
+          "title": "Superstar Christmas",
+          "date": "2006"
+        },
+        {
+          "mbid": "3fa65aa7-0ba5-387b-87b3-36907b2807aa",
+          "title": "Luciano Pavarotti",
+          "date": null
+        },
+        {
+          "mbid": "3fc44984-aa18-40b0-a0ca-541b64b36574",
+          "title": "I Lombardi alla prima crociata",
+          "date": "2001"
+        },
+        {
+          "mbid": "4db175f0-bf9f-423d-b7cd-55fc5680fe8b",
+          "title": "La Donna E Mobile",
+          "date": null
+        },
+        {
+          "mbid": "59537cf8-4d2f-4ee9-a378-3933ea721681",
+          "title": "40th Anniversary Recital",
+          "date": "2001"
+        },
+        {
+          "mbid": "64dc156f-031e-3ce4-8c20-b4a4a30cac9d",
+          "title": "Mefistofele",
+          "date": "2005"
+        },
+        {
+          "mbid": "65055a4b-035c-4c48-a688-0f435a1c1634",
+          "title": "Luciano Pavarotti, Vol. 2",
+          "date": "2007"
+        },
+        {
+          "mbid": "66620683-2102-3b2a-ad31-eef26e6bbfff",
+          "title": "Live Recordings 1961 - 1967",
+          "date": null
+        },
+        {
+          "mbid": "800243d2-e24f-30c6-ac13-0e9f4b23ebee",
+          "title": "A Night at the Opera",
+          "date": null
+        },
+        {
+          "mbid": "879f0278-debc-3027-bc23-f595d4284229",
+          "title": "The Three Tenors Series 1",
+          "date": null
+        },
+        {
+          "mbid": "89b3c21e-cd13-3a15-a2b6-4535cec43c03",
+          "title": "Three Legends in One Collection",
+          "date": null
+        },
+        {
+          "mbid": "8cf14f2d-d402-4bec-b5a0-121793677dff",
+          "title": "The People's Tenor",
+          "date": "2017-09-17"
+        },
+        {
+          "mbid": "910aa2ae-15af-334c-af8a-7cb29e69c868",
+          "title": "I grandi successi di Pavarotti",
+          "date": null
+        },
+        {
+          "mbid": "9921678e-77b5-4a7f-a57f-38f6c146195c",
+          "title": "私の太陽-O Sole Mio",
+          "date": null
+        },
+        {
+          "mbid": "a05eeb51-56ed-327d-a0ca-f24a5139d099",
+          "title": "Special Edition",
+          "date": null
+        },
+        {
+          "mbid": "aa9dbf10-bd61-4b31-9e75-fa13ab84b0ab",
+          "title": "Nessun Dorma!",
+          "date": null
+        },
+        {
+          "mbid": "ade9495f-c6e7-30dd-a22f-2f709126784c",
+          "title": "Christmas With Pavarotti & Carreras",
+          "date": null
+        },
+        {
+          "mbid": "b62d2543-1df1-4ff5-a87d-0fa1eadadd38",
+          "title": "Don Carlo",
+          "date": "2006"
+        },
+        {
+          "mbid": "c2184d70-997b-4a80-8753-200c0e6c9120",
+          "title": "The Best Of Luciano Pavarotti",
+          "date": "2004"
+        },
+        {
+          "mbid": "c8473d99-b614-498a-b6f2-35387c95a60d",
+          "title": "Romantic Tenors",
+          "date": "2002"
+        },
+        {
+          "mbid": "ce44d1a1-25df-4845-801d-4e35edc7ae67",
+          "title": "Luciano Pavarotti singt Verdi",
+          "date": "2010"
+        },
+        {
+          "mbid": "d3bfb4fe-439d-4e59-b84a-99c0a1d586ad",
+          "title": "La figlia del reggimento",
+          "date": null
+        },
+        {
+          "mbid": "d47319df-7206-4e94-96d1-78a7fd06785c",
+          "title": "La traviata (Highlights)",
+          "date": null
+        },
+        {
+          "mbid": "d4978083-463a-4529-88f4-6da5497ae1b2",
+          "title": "Perfection in Singing",
+          "date": "2025-02-28"
+        },
+        {
+          "mbid": "e4576754-fe13-4cbc-8a18-7f56d352b14e",
+          "title": "Favourite Italian Arias",
+          "date": null
+        },
+        {
+          "mbid": "eb1bb6b5-d005-3ca2-a54c-b5eb10db0290",
+          "title": "A Portrait of Pavarotti: Highlights from The Pavarotti Edition",
+          "date": "2001-09-18"
+        },
+        {
+          "mbid": "efa7f8fd-545f-4b89-8f50-8525a09304bc",
+          "title": "Favourite Italian Arias Plus Bonus Tracks",
+          "date": null
+        },
+        {
+          "mbid": "f196e490-68d3-379b-ae5b-cfdf8f15f531",
+          "title": "Notte d'amore: Popular Italian Love Songs",
+          "date": null
+        },
+        {
+          "mbid": "f5c429d6-5a49-4dca-89ad-50f2109652a5",
+          "title": "Lucia di Lammermoor (highlights)",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 137,
+      "debutYearCandidate": 1966,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/705076ef-a0c5-472f-bebd-3e72174fcaf4"
+      ],
+      "retrievedAt": "2026-12-11T21:43:55.226Z"
+    },
+    "jamle-ludacris": {
+      "status": "discography-review",
+      "mbid": "0638ba22-040f-438d-83a5-9b670c4adaf5",
+      "aliases": [
+        "C. Bridges",
+        "Chris Brian Bridges",
+        "Christopher Brian Bridges",
+        "Christopher Bridges",
+        "Lucacris",
+        "Luda",
+        "Ludacris",
+        "Ludicrous",
+        "Ludicrus"
+      ],
+      "countryCode": "US",
+      "originArea": "Champaign",
+      "genreCandidates": [
+        "crunk",
+        "dirty south",
+        "gangsta rap",
+        "hip hop",
+        "pop rap",
+        "southern hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "051851cb-d955-3d41-86a9-a43df7d518a4",
+          "title": "Chicken-N-Beer",
+          "date": "2003-10-06"
+        },
+        {
+          "mbid": "280243c1-f6e1-3a57-8ed9-cda8373def33",
+          "title": "Back for the First Time",
+          "date": "2000-10-17"
+        },
+        {
+          "mbid": "53319b86-2bac-4e89-b311-be36f53c1500",
+          "title": "Battle of the Sexes",
+          "date": "2010-03-09"
+        },
+        {
+          "mbid": "64fd9d46-df1c-30b9-9d56-29c2c40607a6",
+          "title": "The Red Light District",
+          "date": "2004-12-07"
+        },
+        {
+          "mbid": "6c622874-8df9-36db-b1b4-49d45b07de99",
+          "title": "Release Therapy",
+          "date": "2006-01-01"
+        },
+        {
+          "mbid": "6d2d9bc2-e46c-367f-9d67-3adbb85ab8d2",
+          "title": "Incognegro",
+          "date": "2000-05-16"
+        },
+        {
+          "mbid": "c9e448eb-58a0-455d-b615-4bb4910f54c6",
+          "title": "Ludaversal",
+          "date": "2015-03-31"
+        },
+        {
+          "mbid": "cc045269-3953-3c30-aef8-2092524ad8f3",
+          "title": "Theater of the Mind",
+          "date": "2008-11-24"
+        },
+        {
+          "mbid": "ebc3e2cf-a96a-3bb6-aa3d-282d35155518",
+          "title": "Word of Mouf",
+          "date": "2001-11-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0638ba22-040f-438d-83a5-9b670c4adaf5"
+      ],
+      "retrievedAt": "2026-12-11T21:44:23.670Z"
+    },
+    "jamle-luisfonsi": {
+      "status": "discography-review",
+      "mbid": "d68fda90-ab8d-4799-be56-317ba4ae700f",
+      "aliases": [
+        "Luis Alfonso Rodríguez López-Cepero"
+      ],
+      "countryCode": "PR",
+      "originArea": "San Juan",
+      "genreCandidates": [
+        "ballad",
+        "dance",
+        "latin",
+        "latin pop",
+        "pop",
+        "reggaeton"
+      ],
+      "albums": [
+        {
+          "mbid": "021bf6db-0946-37c8-a804-ca953e55ac40",
+          "title": "Comenzaré",
+          "date": "1998-09-15"
+        },
+        {
+          "mbid": "0ed6042e-f853-3d55-a717-8512e587d2c0",
+          "title": "Amor secreto",
+          "date": "2002-03-12"
+        },
+        {
+          "mbid": "13e08b8f-0151-4bca-9de6-7ae03512ace1",
+          "title": "Ley de gravedad",
+          "date": "2022-03-11"
+        },
+        {
+          "mbid": "1b5aa855-6db5-418e-b6eb-c48d37cd175d",
+          "title": "El viaje",
+          "date": "2024-05-17"
+        },
+        {
+          "mbid": "4faf5037-6a55-4b38-be7c-5ffb9e8a63ab",
+          "title": "8",
+          "date": "2014-05-19"
+        },
+        {
+          "mbid": "55798b30-be35-3145-a732-e87caf47a034",
+          "title": "Abrazar la vida",
+          "date": "2003"
+        },
+        {
+          "mbid": "5f7c25fb-8c31-313a-9a77-09e7510fbf50",
+          "title": "Palabras del silencio",
+          "date": "2008-08-26"
+        },
+        {
+          "mbid": "b0c458fd-8df3-386d-a150-7dcac06fe313",
+          "title": "Eterno",
+          "date": "2000-06-20"
+        },
+        {
+          "mbid": "d03545cc-046c-4b8e-b942-8cd1001fe4b5",
+          "title": "Vida",
+          "date": "2019-02-01"
+        },
+        {
+          "mbid": "d2fa065b-05a8-461c-bd2a-ac43ab21f988",
+          "title": "Tierra firme",
+          "date": "2011-06-28"
+        },
+        {
+          "mbid": "ee5322ee-b7b0-3b91-a309-c55344a40c1c",
+          "title": "Paso a paso",
+          "date": "2005-01-01"
+        },
+        {
+          "mbid": "f75e660c-a608-4afc-b320-7bd398526795",
+          "title": "Fight the Feeling",
+          "date": "2002-07-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d68fda90-ab8d-4799-be56-317ba4ae700f"
+      ],
+      "retrievedAt": "2026-12-11T21:44:27.095Z"
+    },
+    "jamle-lukecombs": {
+      "status": "discography-review",
+      "mbid": "c20ee61f-071f-4e65-9c81-45ee931a54ce",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Charlotte",
+      "genreCandidates": [
+        "americana",
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock"
+      ],
+      "albums": [
+        {
+          "mbid": "287cb6a8-4c0c-441f-88f1-f93549436579",
+          "title": "Fathers & Sons",
+          "date": "2024-06-14"
+        },
+        {
+          "mbid": "4dd05327-b70f-4d7b-b950-367ecdd29b66",
+          "title": "Gettin’ Old",
+          "date": "2023-03-24"
+        },
+        {
+          "mbid": "5e359856-3d25-42e5-80e4-91fac3db6ce0",
+          "title": "Growin’ Up",
+          "date": "2022-06-24"
+        },
+        {
+          "mbid": "8f93287a-bdfd-4c47-9d13-7f354d239b92",
+          "title": "The Way I Am",
+          "date": "2026-03-20"
+        },
+        {
+          "mbid": "c2418821-b690-4cb8-9944-592386299150",
+          "title": "This One’s for You",
+          "date": "2016-06-18"
+        },
+        {
+          "mbid": "e9fc93bc-1a36-4725-9f7c-10d920b7cbed",
+          "title": "What You See Is What You Get",
+          "date": "2019-11-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2016,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c20ee61f-071f-4e65-9c81-45ee931a54ce"
+      ],
+      "retrievedAt": "2026-12-11T21:45:20.258Z"
+    },
+    "jamle-lynyrdskynyrd": {
+      "status": "discography-review",
+      "mbid": "c544ed4d-2390-4442-a83e-1ea2883b09c8",
+      "aliases": [
+        "Lenhard Skinnerd",
+        "Leonard Skinner",
+        "Leonard Skinnerd",
+        "Lynard Skynard",
+        "Lynard Skynyrd",
+        "Lyndyrd Skynyrd",
+        "Lynrd Skynrd",
+        "Lynrd Skynyrd",
+        "Lynryd Skynyrd",
+        "Lynyrd Shynyrd",
+        "Lynyrd Skynard",
+        "Lynyrd Skynrd",
+        "Lynyrd Skynyd",
+        "Lynyrd Skynyurd"
+      ],
+      "countryCode": "US",
+      "originArea": "Jacksonville",
+      "genreCandidates": [
+        "acoustic rock",
+        "blues rock",
+        "boogie rock",
+        "classic rock",
+        "country",
+        "country rock",
+        "hard rock",
+        "rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0174d5c3-5c7a-330f-aafe-ac7f0eef58d5",
+          "title": "Nuthin’ Fancy",
+          "date": "1975-03-24"
+        },
+        {
+          "mbid": "075d9516-7725-3e61-bf57-a22053ae9948",
+          "title": "Twenty",
+          "date": "1997-04-22"
+        },
+        {
+          "mbid": "0b005a62-a0e3-48db-8500-871932733219",
+          "title": "Karaoke in the Style of Lynyrd Skynyrd",
+          "date": null
+        },
+        {
+          "mbid": "33446893-8c9f-30b6-aa73-d719df371430",
+          "title": "(pronounced ’lĕh-’nérd ’skin-’nérd)",
+          "date": "1973-08-13"
+        },
+        {
+          "mbid": "4401bb2f-ca47-3091-9655-b5494a9b891b",
+          "title": "Gimme Back My Bullets",
+          "date": "1976-02-02"
+        },
+        {
+          "mbid": "54509acd-3e77-48da-ab6b-32875576ac71",
+          "title": "God & Guns",
+          "date": "2009-09-21"
+        },
+        {
+          "mbid": "58aa943d-1acd-3df6-8df0-ecd28e116530",
+          "title": "Christmas Time Again",
+          "date": "2000-09-12"
+        },
+        {
+          "mbid": "69d38d03-61b3-34ea-baf1-3b44dfe79c07",
+          "title": "The Last Rebel",
+          "date": "1993-02-16"
+        },
+        {
+          "mbid": "91ed07ef-f1c7-3fa7-8235-608cdb13c0b1",
+          "title": "Endangered Species",
+          "date": "1994-08-09"
+        },
+        {
+          "mbid": "9e07e583-4e1d-3efc-85e8-60ed0f15afda",
+          "title": "1991",
+          "date": "1991-06-11"
+        },
+        {
+          "mbid": "aa9b21e4-dc12-424f-89f2-9ab63b5e619c",
+          "title": "Last of a Dyin’ Breed",
+          "date": "2012-08-17"
+        },
+        {
+          "mbid": "ad845b39-e68c-3ddc-8938-1ce0f2304226",
+          "title": "Vicious Cycle",
+          "date": "2003-05-19"
+        },
+        {
+          "mbid": "b4592c16-10ff-38b1-8d56-16db4c0c0627",
+          "title": "Street Survivors",
+          "date": "1977-10-17"
+        },
+        {
+          "mbid": "cbff20dc-1ed7-3579-9a60-c705e88bdf19",
+          "title": "Second Helping",
+          "date": "1974-04-15"
+        },
+        {
+          "mbid": "ce139d5a-012a-3091-a1af-5f44909eaf72",
+          "title": "Edge of Forever",
+          "date": "1999-08-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1973,
+      "latestYearCandidate": 2012,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c544ed4d-2390-4442-a83e-1ea2883b09c8"
+      ],
+      "retrievedAt": "2026-12-11T21:45:31.176Z"
+    },
+    "jamle-m83": {
+      "status": "discography-review",
+      "mbid": "6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
+      "aliases": [],
+      "countryCode": "FR",
+      "originArea": "Antibes",
+      "genreCandidates": [
+        "ambient",
+        "ambient pop",
+        "dance",
+        "dream pop",
+        "electro",
+        "electronic",
+        "electronic rock",
+        "electronica",
+        "indietronica",
+        "new wave",
+        "pop",
+        "post-rock",
+        "shoegaze",
+        "synth-pop",
+        "synthwave",
+        "tech house",
+        "techno"
+      ],
+      "albums": [
+        {
+          "mbid": "08f2cc79-3817-44c5-a3bd-7b901588ed81",
+          "title": "DSVII",
+          "date": "2019-09-20"
+        },
+        {
+          "mbid": "33384986-2021-43fc-b4ba-b9d55acc2712",
+          "title": "I Wrote You a Letter",
+          "date": "2026-09-25"
+        },
+        {
+          "mbid": "3e84bc0f-17fc-329a-a95f-7115d30f691c",
+          "title": "Digital Shades [vol. I]",
+          "date": "2007-08-31"
+        },
+        {
+          "mbid": "528afc2e-39d4-3e78-bb88-40aeb08bd122",
+          "title": "Dead Cities, Red Seas & Lost Ghosts",
+          "date": "2003-04"
+        },
+        {
+          "mbid": "5f898a60-acc5-48fc-a11b-2926084c0924",
+          "title": "Hurry Up, We’re Dreaming",
+          "date": "2011-10-14"
+        },
+        {
+          "mbid": "81fa7a0e-451f-3e51-8bc8-b8ab2b599bf0",
+          "title": "Saturdays = Youth",
+          "date": "2008-04-14"
+        },
+        {
+          "mbid": "b17c34e8-0f3a-4c85-9592-106b203ac09b",
+          "title": "Junk",
+          "date": "2016-04-08"
+        },
+        {
+          "mbid": "b1d19fbd-0840-3b90-ba0c-64832ba9838d",
+          "title": "M83",
+          "date": "2001-04-18"
+        },
+        {
+          "mbid": "ddaa2d4d-314e-3e7c-b1d0-f6d207f5aa2f",
+          "title": "Before the Dawn Heals Us",
+          "date": "2005-01-24"
+        },
+        {
+          "mbid": "f9f36abd-2bb7-4586-b422-26ae2287eb4a",
+          "title": "Fantasy",
+          "date": "2023-03-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6d7b7cd4-254b-4c25-83f6-dd20f98ceacd"
+      ],
+      "retrievedAt": "2026-12-11T21:45:41.024Z"
     }
   }
 }
