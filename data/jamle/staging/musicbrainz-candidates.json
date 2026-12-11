@@ -81823,6 +81823,143 @@
         "https://musicbrainz.org/artist/7c09d8af-895a-4337-bb46-b4b6dcabff10"
       ],
       "retrievedAt": "2026-12-11T23:51:23.995Z"
+    },
+    "jamle-wizkhalifa": {
+      "status": "discography-review",
+      "mbid": "f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+      "aliases": [
+        "Cameron Jibril Thomaz"
+      ],
+      "countryCode": "US",
+      "originArea": "Minot",
+      "genreCandidates": [
+        "east coast hip hop",
+        "hardcore hip hop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "underground hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "07d40d42-7f60-4728-93c4-bf63a9b2b47f",
+          "title": "blog era boyz",
+          "date": "2026-05-22"
+        },
+        {
+          "mbid": "109be6c2-35f6-40be-99ba-bee0d3b71695",
+          "title": "Wiz Got Wings",
+          "date": "2021-12-10"
+        },
+        {
+          "mbid": "121cf094-db64-476b-a05b-833d8a38bf68",
+          "title": "Deal or No Deal",
+          "date": "2009-11-24"
+        },
+        {
+          "mbid": "26a8ba16-b5ab-4427-b416-c787303212f9",
+          "title": "Cool",
+          "date": "2026-11-13"
+        },
+        {
+          "mbid": "3072b6cc-d13a-4a66-84a4-6bc7ea6b0d93",
+          "title": "Khaotic",
+          "date": "2026-01-16"
+        },
+        {
+          "mbid": "337db0d4-a53f-4092-a290-720df3d09d9f",
+          "title": "Blacc Hollywood",
+          "date": "2014-08-19"
+        },
+        {
+          "mbid": "3517c650-def0-43b1-a5a4-25a53ac1d683",
+          "title": "O.N.I.F.C.",
+          "date": "2012-12-04"
+        },
+        {
+          "mbid": "3a1b17d0-83b0-4ccf-a70b-e31901fb5094",
+          "title": "Roofless Records for Drop Tops: Disc 1",
+          "date": "2026-04-02"
+        },
+        {
+          "mbid": "3b5ea904-9ec1-4379-bb6a-791ae96ac662",
+          "title": "Multiverse",
+          "date": "2022-07-29"
+        },
+        {
+          "mbid": "3e872b5d-fe15-448d-bf69-5eb7f4084481",
+          "title": "TGOD Mafia: Rude Awakening",
+          "date": "2016-06-03"
+        },
+        {
+          "mbid": "3eadc76a-e088-4c24-8e94-0228c4ce9e76",
+          "title": "English Sounds",
+          "date": "2021-11-26"
+        },
+        {
+          "mbid": "4b1d0560-be67-4286-a8bf-46d6fcab82ff",
+          "title": "Cabin Fever 3",
+          "date": "2015-12-15"
+        },
+        {
+          "mbid": "50d23e3b-a194-4e54-9719-df8c28b9e97d",
+          "title": "Stoner's Night",
+          "date": "2022-02-11"
+        },
+        {
+          "mbid": "68e6ad16-d83c-4731-b305-87b0d530500e",
+          "title": "Full Court Press",
+          "date": "2022-04-08"
+        },
+        {
+          "mbid": "6e989558-7e33-42fb-ad88-b4ca222bbe2b",
+          "title": "2009",
+          "date": "2019-02-08"
+        },
+        {
+          "mbid": "78c4271f-a733-41e3-85bc-5cc7f38bc8dc",
+          "title": "Rolling Papers",
+          "date": "2011-03-28"
+        },
+        {
+          "mbid": "a1a30260-96ed-4ded-9001-78559bd452e4",
+          "title": "Rolling Papers II",
+          "date": "2018-07-12"
+        },
+        {
+          "mbid": "a454c639-6023-43cb-acbf-b3ccdf2d5250",
+          "title": "Girls Love Horses",
+          "date": "2026-02-27"
+        },
+        {
+          "mbid": "d7e1e15f-a860-3738-bf40-c88878173107",
+          "title": "Show and Prove",
+          "date": "2006-09-05"
+        },
+        {
+          "mbid": "d7fc83ca-9dcd-4e56-8db9-86a8df34486d",
+          "title": "Kush + Orange Juice 2",
+          "date": "2025-04-18"
+        },
+        {
+          "mbid": "daabae5f-6d14-43f0-a56d-04918f28f714",
+          "title": "How Fly",
+          "date": "2009-08-09"
+        },
+        {
+          "mbid": "ecaa1829-74e7-4b88-bd3b-71cc7f6689b9",
+          "title": "Roofless Records for Drop Tops: Disc 2",
+          "date": "2026-04-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f5dfa020-ad69-41cd-b3d4-fd7af0414e94"
+      ],
+      "retrievedAt": "2026-12-11T23:51:38.024Z"
     }
   }
 }
