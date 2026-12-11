@@ -60739,6 +60739,1406 @@
         "https://musicbrainz.org/artist/0bbbc496-c7b5-4b3f-bb6d-bd312827d6e5"
       ],
       "retrievedAt": "2026-12-11T22:37:45.127Z"
+    },
+    "jamle-rem": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "1b5218fd-c2cb-4385-a9a6-225fa9daf276",
+          "name": "Rem",
+          "score": 66,
+          "disambiguation": "Malaysian singer",
+          "country": "MY",
+          "type": "Person"
+        },
+        {
+          "mbid": "45395a29-49d7-4b17-876c-208bafb6429c",
+          "name": "Rém",
+          "score": 63,
+          "disambiguation": "Hungarian raw black metal",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "2b2413b0-b855-4e51-80be-96aca0f3acd9",
+          "name": "REM",
+          "score": 63,
+          "disambiguation": "Japanese vocalist",
+          "country": "JP",
+          "type": "Person"
+        },
+        {
+          "mbid": "65747fba-aed4-4fb7-adc0-f61203e9e753",
+          "name": "Rem",
+          "score": 63,
+          "disambiguation": "Swiss rapper from Bern",
+          "country": "CH",
+          "type": "Person"
+        },
+        {
+          "mbid": "3c753fb5-67a6-48d0-9c39-011149278a0f",
+          "name": "R.E.M.",
+          "score": 63,
+          "disambiguation": "Italo-disco",
+          "country": "IT",
+          "type": "Group"
+        },
+        {
+          "mbid": "44f3f712-1e66-4bc1-88e5-a31135e69b17",
+          "name": "Rem",
+          "score": 62,
+          "disambiguation": "United States comic artist",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-radiohead": {
+      "status": "discography-review",
+      "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+      "aliases": [
+        "Radio Head",
+        "Radiohead",
+        "Radiohead & Thom Yorke",
+        "r/head",
+        "レディオヘッド",
+        "电台司令"
+      ],
+      "countryCode": "GB",
+      "originArea": "Abingdon-on-Thames",
+      "genreCandidates": [
+        "alternative rock",
+        "ambient pop",
+        "art pop",
+        "art rock",
+        "britpop",
+        "chamber pop",
+        "crossover prog",
+        "electronic",
+        "electronic rock",
+        "electronica",
+        "experimental",
+        "experimental rock",
+        "idm",
+        "indie rock",
+        "indietronica",
+        "post-britpop",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+          "title": "Hail to the Thief",
+          "date": "2003-05-26"
+        },
+        {
+          "mbid": "6e335887-60ba-38f0-95af-fae7774336bf",
+          "title": "In Rainbows",
+          "date": "2007-10-10"
+        },
+        {
+          "mbid": "899b6d09-807e-4c18-a6d4-3642e00d6a3d",
+          "title": "The King of Limbs",
+          "date": "2011-02-18"
+        },
+        {
+          "mbid": "b1392450-e666-3926-a536-22c65f834433",
+          "title": "OK Computer",
+          "date": "1997-05-21"
+        },
+        {
+          "mbid": "b8048f24-c026-3398-b23a-b5e50716cbc7",
+          "title": "The Bends",
+          "date": "1994-11-29"
+        },
+        {
+          "mbid": "bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
+          "title": "A Moon Shaped Pool",
+          "date": "2016-05-08"
+        },
+        {
+          "mbid": "bca9280e-28b4-327f-8fe0-fd918579e486",
+          "title": "Amnesiac",
+          "date": "2001-05-30"
+        },
+        {
+          "mbid": "cd76f76b-ff15-3784-a71d-4da3078a6851",
+          "title": "Pablo Honey",
+          "date": "1993-02-22"
+        },
+        {
+          "mbid": "e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
+          "title": "Kid A",
+          "date": "2000-08-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a74b1b7f-71a5-4011-9441-d0b5e4122711"
+      ],
+      "retrievedAt": "2026-12-11T22:38:13.353Z"
+    },
+    "jamle-raylamontagne": {
+      "status": "discography-review",
+      "mbid": "b5c4ffa2-82e1-4b72-b7f3-c60afb74b860",
+      "aliases": [
+        "LaMontagne",
+        "Raycharles LaMontagne"
+      ],
+      "countryCode": "US",
+      "originArea": "Nashua",
+      "genreCandidates": [
+        "acoustic rock",
+        "contemporary folk",
+        "folk",
+        "folk rock",
+        "indie folk",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0acf01a9-83bc-3c11-a37b-45a02e2a121a",
+          "title": "One Lonesome Saddle",
+          "date": "2002"
+        },
+        {
+          "mbid": "1e5ee424-fb61-3df1-b64c-908d69452947",
+          "title": "Trouble",
+          "date": "2004-08-15"
+        },
+        {
+          "mbid": "2469f70b-46fa-438b-ba1a-d3d492064d8b",
+          "title": "Supernova",
+          "date": "2014-04-29"
+        },
+        {
+          "mbid": "351b38f3-b847-4dbd-ac4b-90639706a808",
+          "title": "Part of the Light",
+          "date": "2018-05-18"
+        },
+        {
+          "mbid": "36e1bc7d-8995-44bd-9772-2ac67e430e0a",
+          "title": "MONOVISION",
+          "date": "2020-06-26"
+        },
+        {
+          "mbid": "3f6dcbee-176d-4993-ab24-8c40422e3352",
+          "title": "Ouroboros",
+          "date": "2016-03-04"
+        },
+        {
+          "mbid": "43bb88ea-9310-4fa5-a577-75e403d32429",
+          "title": "Long Way Home",
+          "date": "2024-08-16"
+        },
+        {
+          "mbid": "5dc8d6e7-16fb-397e-a8d6-9d39d58838ee",
+          "title": "Introducing Raycharles Lamontagne",
+          "date": "2002"
+        },
+        {
+          "mbid": "6f87c917-f6b5-4fef-b923-3ba2196b97ec",
+          "title": "Raycharles LaMontagne",
+          "date": "1999"
+        },
+        {
+          "mbid": "acbd15f9-bb18-3b08-b7ec-0a7ff6e15426",
+          "title": "Till the Sun Turns Black",
+          "date": "2006-08-29"
+        },
+        {
+          "mbid": "b00dcba5-d7c3-4466-8847-7f7795cc2603",
+          "title": "OLS Sessions",
+          "date": null
+        },
+        {
+          "mbid": "b2e1e37c-2aa9-3e46-ad9e-0ad229279679",
+          "title": "Gossip in the Grain",
+          "date": "2008-10-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b5c4ffa2-82e1-4b72-b7f3-c60afb74b860"
+      ],
+      "retrievedAt": "2026-12-11T22:38:23.252Z"
+    },
+    "jamle-rickross": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "13bcb2bb-db37-4397-baf5-e0f085be2d64",
+          "name": "Rick Ross",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "3310a639-6cb3-4c03-bc25-d083f0a8266d",
+          "name": "Rick Ross",
+          "score": 77,
+          "disambiguation": "acoustic country blues",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "3813b7cf-5550-42bb-a23f-3d6977f7943e",
+          "name": "Rick Ross",
+          "score": 77,
+          "disambiguation": "indie southern/christian soft rock artist",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-rodstewart": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402",
+          "name": "Rod Stewart",
+          "score": 100,
+          "disambiguation": null,
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "b081e735-3729-4fad-8243-f03e811bb18b",
+          "name": "Rod Stewart",
+          "score": 66,
+          "disambiguation": "photography",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-rosalia": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+          "name": "ROSALÍA",
+          "score": 100,
+          "disambiguation": "Spanish singer",
+          "country": "ES",
+          "type": "Person"
+        },
+        {
+          "mbid": "ac0ee862-a6ca-4d39-a7a4-d8460534ba30",
+          "name": "Rosalía",
+          "score": 84,
+          "disambiguation": "60s pop singer",
+          "country": "ES",
+          "type": "Person"
+        },
+        {
+          "mbid": "2ffc92fa-e51e-45ed-8a90-fa494aab50de",
+          "name": "Rosalía",
+          "score": 83,
+          "disambiguation": "Not to be confused with ROSALÍA. Mexican actress, singer, songwriter and guitarist who came to fame in 2003 through La Academia, a musical reality show.",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "3e666715-f92a-4b68-8314-cceb5cd98861",
+          "name": "ROSALIA",
+          "score": 83,
+          "disambiguation": "Japanese girl band",
+          "country": "JP",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-royalblood": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "aa62b28e-b6d4-4086-91d4-e5fac1ed56f3",
+          "name": "Royal Blood",
+          "score": 100,
+          "disambiguation": "Brighton UK two piece rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "95ee8d6d-07b8-4588-a405-c64cef1d05b3",
+          "name": "Royal Blood",
+          "score": 85,
+          "disambiguation": "90’s metal band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "aadee541-1990-41df-b8a9-38ac679435ec",
+          "name": "Royal Blood",
+          "score": 85,
+          "disambiguation": "Group of 2 young djs and producers. Nogiard + Shade K",
+          "country": "ES",
+          "type": "Group"
+        },
+        {
+          "mbid": "52c2b5d4-8f0e-4423-ab4d-ace68227ad44",
+          "name": "Royal Blood",
+          "score": 83,
+          "disambiguation": "Part of Jason Leach's \"House of Fix\" dance collective",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "8da4e9aa-b758-4ebe-9c65-5e5bbb6b35e2",
+          "name": "Royal Blood",
+          "score": 83,
+          "disambiguation": "1990's reggae duo Paulette & Annette Morris",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "e4f49361-04a0-4710-ac1e-849f8f7d4559",
+          "name": "Royal Blood",
+          "score": 83,
+          "disambiguation": "Boston, MA rock band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-rundmc": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-sabaton": {
+      "status": "discography-review",
+      "mbid": "39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+      "aliases": [],
+      "countryCode": "SE",
+      "originArea": "Falun",
+      "genreCandidates": [
+        "heavy metal",
+        "metal",
+        "pop metal",
+        "power metal",
+        "speed metal"
+      ],
+      "albums": [
+        {
+          "mbid": "25d3f2f9-837e-4e0b-8132-4d660cb235e4",
+          "title": "The War to End All Wars",
+          "date": "2022-03-04"
+        },
+        {
+          "mbid": "2f2e59d1-1836-4802-a3f4-269bfc8ddfdf",
+          "title": "The Great War",
+          "date": "2019-07-19"
+        },
+        {
+          "mbid": "6d2e2846-1140-4c5d-9cf6-6dd3fa2aa126",
+          "title": "Carolus Rex",
+          "date": "2012-05-22"
+        },
+        {
+          "mbid": "8248dbf5-9735-3e7a-972a-b0d71cf1e72f",
+          "title": "Metalizer",
+          "date": "2007-03-16"
+        },
+        {
+          "mbid": "907ba613-4896-4ece-9844-e0b1d32dade8",
+          "title": "Heroes",
+          "date": "2014-05-16"
+        },
+        {
+          "mbid": "9ca804b8-afbe-3599-b581-e3a3238961a0",
+          "title": "Attero Dominatus",
+          "date": "2006-07-28"
+        },
+        {
+          "mbid": "9fbe40d4-929d-41b1-8db7-d95cc8e5989a",
+          "title": "Coat of Arms",
+          "date": "2010-05-21"
+        },
+        {
+          "mbid": "c178c4e1-49af-44a5-9cb6-2182a5a42820",
+          "title": "The Last Stand",
+          "date": "2016-08-18"
+        },
+        {
+          "mbid": "d3a4af03-80b0-4bc3-8949-b9d1de9b88a1",
+          "title": "Legends",
+          "date": "2025-10-17"
+        },
+        {
+          "mbid": "e621d007-031d-331a-8aea-fe81d2b8b853",
+          "title": "The Art of War",
+          "date": "2008-05-30"
+        },
+        {
+          "mbid": "f0732bd0-c1ea-3aee-8e11-8b3d67910bb6",
+          "title": "Primo Victoria",
+          "date": "2005-03-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/39a31de6-763d-48b6-a45c-f7cfad58ffd8"
+      ],
+      "retrievedAt": "2026-12-11T22:39:40.772Z"
+    },
+    "jamle-sabrinacarpenter": {
+      "status": "discography-review",
+      "mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+      "aliases": [
+        "Sabrina Annlynn Carpenter",
+        "サブリナ・カーペンター"
+      ],
+      "countryCode": "US",
+      "originArea": "Bucks County",
+      "genreCandidates": [
+        "country",
+        "dance-pop",
+        "electropop",
+        "freestyle",
+        "pop",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "098b431c-7e67-42ff-841a-ca79cac99a09",
+          "title": "Eyes Wide Open",
+          "date": "2015-04-14"
+        },
+        {
+          "mbid": "192a95dc-d993-4768-9f77-4496b6460400",
+          "title": "Man’s Best Friend",
+          "date": "2025-08-29"
+        },
+        {
+          "mbid": "5fbab65e-737a-4883-8162-850eae076393",
+          "title": "Singular: Act II",
+          "date": "2019-07-19"
+        },
+        {
+          "mbid": "6bbcb652-6188-4a5c-9125-b745d16e1f27",
+          "title": "emails i can’t send",
+          "date": "2022-07-15"
+        },
+        {
+          "mbid": "c8bea388-c195-4177-bf9b-7469f6e695a1",
+          "title": "Short n’ Sweet",
+          "date": "2024-08-23"
+        },
+        {
+          "mbid": "d3b429d5-e066-4e4a-8729-49c60a041425",
+          "title": "EVOLution",
+          "date": "2016-10-14"
+        },
+        {
+          "mbid": "f2f2f9fe-f3ee-479b-99c3-f63f3b8230d2",
+          "title": "Singular: Act I",
+          "date": "2018-11-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1882fe91-cdd9-49c9-9956-8e06a3810bd4"
+      ],
+      "retrievedAt": "2026-12-11T22:39:50.685Z"
+    },
+    "jamle-samcooke": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "6c8fd0be-d961-454c-aee0-4366a6dbc993",
+          "name": "Sam Cooke",
+          "score": 100,
+          "disambiguation": "American singer and songwriter, “King of Soul”",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "322b53cc-e459-4aa8-a2af-3f576f765bfc",
+          "name": "Sam Cooke",
+          "score": 69,
+          "disambiguation": "design",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-samhunt": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b27229bb-5669-4e98-b4ce-0158b2451fe8",
+          "name": "Sam Hunt",
+          "score": 100,
+          "disambiguation": "US country singer‐songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "be9a991d-319c-4a58-b115-ee3f4bb3613d",
+          "name": "Sam Hunt",
+          "score": 93,
+          "disambiguation": "New Zealand poet",
+          "country": "NZ",
+          "type": "Person"
+        },
+        {
+          "mbid": "70423998-1f1d-40b1-a0c2-c9a1b6ef9280",
+          "name": "Sam Hunt",
+          "score": 87,
+          "disambiguation": "producer and audio engineer",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-samsmith": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
+          "name": "Sam Smith",
+          "score": 100,
+          "disambiguation": "English singer‐songwriter",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "15ac6aa0-6e65-47db-8448-32eb506df40a",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "Contemporary Australian artist",
+          "country": "AU",
+          "type": "Person"
+        },
+        {
+          "mbid": "08837896-1219-4746-823b-20c20ae5f7b2",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "engineer and musician",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "1a9862e3-0dda-473f-a9d7-0302e8840b23",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "Richard Smith Guitar Trio",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "8e664855-8bb1-44c0-9683-78287fadf909",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "a.k.a. Ploy & Samuel",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "015fbe24-dcbe-4507-86ed-5936c3170a02",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "Violin & viola player",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "20cf3c61-80f8-45c9-b258-57ce60321682",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "plays with Jim Boyes",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "10ea95cf-b825-4599-b4fe-bf937dcd0cbd",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "trombone",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "1645c3fd-581c-4f23-a15b-d831fda76f7d",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "US drummer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "2b0641e8-c900-41e0-8498-6145aa4c1d32",
+          "name": "Sam Smith",
+          "score": 71,
+          "disambiguation": "Nashville based graphic artist",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-sarabareilles": {
+      "status": "discography-review",
+      "mbid": "e54be6b7-5c26-4b47-bb3f-c137429b9b55",
+      "aliases": [
+        "Sara Barielles",
+        "Sarah Bareilles"
+      ],
+      "countryCode": "US",
+      "originArea": "Eureka",
+      "genreCandidates": [
+        "pop",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "3c3f46ac-aa24-4fb0-9933-4dbdb17635d3",
+          "title": "Kaleidoscope Heart",
+          "date": "2010-09-07"
+        },
+        {
+          "mbid": "4303b9ab-e19a-4511-9523-9652f7927323",
+          "title": "What’s Inside: Songs from Waitress",
+          "date": "2015-06-11"
+        },
+        {
+          "mbid": "6387134c-f559-4048-8084-c27b169bb769",
+          "title": "The Blessed Unrest",
+          "date": "2013-07-16"
+        },
+        {
+          "mbid": "6f99e567-9730-4cc1-8247-913b28b7d8ac",
+          "title": "Amidst the Chaos",
+          "date": "2019-04-05"
+        },
+        {
+          "mbid": "a8257432-408f-36fe-86ce-abd332f196a0",
+          "title": "Careful Confessions",
+          "date": "2004-01-20"
+        },
+        {
+          "mbid": "ba030f21-2937-4b00-a6e4-e9f5c7050127",
+          "title": "Good Grief",
+          "date": "2026-08-28"
+        },
+        {
+          "mbid": "c9b76206-b134-3ba8-a1de-265999104ec2",
+          "title": "Little Voice",
+          "date": "2007-07-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e54be6b7-5c26-4b47-bb3f-c137429b9b55"
+      ],
+      "retrievedAt": "2026-12-11T22:42:00.910Z"
+    },
+    "jamle-sarahmclachlan": {
+      "status": "discography-review",
+      "mbid": "ce58d854-7430-4231-aa44-97f0144b3372",
+      "aliases": [
+        "McLachlan, Sarah",
+        "S. McLachlan",
+        "Sara McLachlan - Vox single",
+        "Sara Mclachlan",
+        "Sarah Ann McLachlan",
+        "Sarah Mc. Laughin",
+        "Sarah McLauchlan",
+        "Sarah McLaughlan",
+        "Sarah Mcglaughlin",
+        "サラ・マクラクラン"
+      ],
+      "countryCode": "CA",
+      "originArea": "Halifax",
+      "genreCandidates": [
+        "christmas music",
+        "easy listening",
+        "folk pop",
+        "pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1ee8381a-f536-3f29-97e3-27881c1c88e7",
+          "title": "Wintersong",
+          "date": "2006-10-17"
+        },
+        {
+          "mbid": "2cf8a03c-fada-387e-9094-c4df96361481",
+          "title": "Afterglow",
+          "date": "2003-11-04"
+        },
+        {
+          "mbid": "3d453820-9c19-3f21-a310-26657ac55e73",
+          "title": "Surfacing",
+          "date": "1997-07-15"
+        },
+        {
+          "mbid": "4a2d4feb-6aa3-4ee5-9ea6-56f3c1e3553d",
+          "title": "Better Broken",
+          "date": "2025-09-19"
+        },
+        {
+          "mbid": "7eab53c3-8d6e-3649-84f1-e6fe64d4e71f",
+          "title": "Touch",
+          "date": "1988-09-28"
+        },
+        {
+          "mbid": "9973afda-7673-3ff5-ba91-8accb25216d2",
+          "title": "Retrospective",
+          "date": "2004-03-04"
+        },
+        {
+          "mbid": "9d08f291-26a6-4077-b72e-5c7ed071cca9",
+          "title": "Wonderland",
+          "date": "2016-10-21"
+        },
+        {
+          "mbid": "c1c4277c-69fa-30f7-9266-308754365d60",
+          "title": "Fumbling Towards Ecstasy",
+          "date": "1993-10-22"
+        },
+        {
+          "mbid": "d96d309e-f994-4f21-a804-50684dcc3291",
+          "title": "Laws of Illusion",
+          "date": "2010-06-05"
+        },
+        {
+          "mbid": "f19000b0-df63-39a7-be8d-6344e31f065b",
+          "title": "Solace",
+          "date": "1991-01-28"
+        },
+        {
+          "mbid": "fe050f34-5114-451e-8ddd-feb3961a7a3d",
+          "title": "Shine On",
+          "date": "2014-05-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ce58d854-7430-4231-aa44-97f0144b3372"
+      ],
+      "retrievedAt": "2026-12-11T22:42:10.850Z"
+    },
+    "jamle-scorpions": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c3cceeed-3332-4cf0-8c4c-bbde425147b6",
+          "name": "Scorpions",
+          "score": 100,
+          "disambiguation": "German rock band",
+          "country": "DE",
+          "type": "Group"
+        },
+        {
+          "mbid": "5dc3d829-9131-4732-839a-432c9cd35c38",
+          "name": "Scorpions",
+          "score": 65,
+          "disambiguation": "South African choral group",
+          "country": "ZA",
+          "type": "Group"
+        },
+        {
+          "mbid": "8c09f187-15cf-4b10-858b-27a403852836",
+          "name": "Scorpions",
+          "score": 65,
+          "disambiguation": "Guinea artist",
+          "country": "GN",
+          "type": null
+        }
+      ]
+    },
+    "jamle-scottymccreery": {
+      "status": "discography-review",
+      "mbid": "2294c553-58e4-425b-8bab-bee01f2d477a",
+      "aliases": [
+        "Scott Cooke McCreery",
+        "Scott McCreery"
+      ],
+      "countryCode": "US",
+      "originArea": null,
+      "genreCandidates": [
+        "contemporary country",
+        "country"
+      ],
+      "albums": [
+        {
+          "mbid": "0ef01457-a316-4e9b-897d-f9948027a99b",
+          "title": "Christmas with Scotty McCreery",
+          "date": "2012-10-16"
+        },
+        {
+          "mbid": "19d6e36a-41cb-4bb1-9ac1-737627fc1a13",
+          "title": "See You Tonight",
+          "date": "2013-10-14"
+        },
+        {
+          "mbid": "1e97b529-181e-4f5c-8bdd-06b69c340a3d",
+          "title": "Same Truck",
+          "date": "2021-09-17"
+        },
+        {
+          "mbid": "21394199-15de-4337-be12-18bb271d51fc",
+          "title": "Seasons Change",
+          "date": "2018-03-16"
+        },
+        {
+          "mbid": "610b6aac-8271-4d2a-871e-264e542a91be",
+          "title": "The Soundcheck Sessions",
+          "date": null
+        },
+        {
+          "mbid": "79aeaa8d-62e3-4d3b-8b96-348948e05713",
+          "title": "Clear as Day",
+          "date": "2011-10-04"
+        },
+        {
+          "mbid": "891df341-22ab-47a7-a668-151f96ab7016",
+          "title": "Rise & Fall",
+          "date": "2024-05-10"
+        },
+        {
+          "mbid": "e1aa8697-3fe9-445b-beb0-2213bd58a2f0",
+          "title": "Scotty McCreery – American Idol Season 10",
+          "date": "2011-05-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2294c553-58e4-425b-8bab-bee01f2d477a"
+      ],
+      "retrievedAt": "2026-12-11T22:42:43.448Z"
+    },
+    "jamle-seal": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f053ae01-dae6-4aae-9883-e8c279fdbef4",
+          "name": "Seal",
+          "score": 100,
+          "disambiguation": "English‐born singer and songwriter",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "b0ce33e6-9110-4f9d-add0-85246526ea20",
+          "name": "SEAL",
+          "score": 72,
+          "disambiguation": "tokyo based punk band",
+          "country": "JP",
+          "type": "Group"
+        },
+        {
+          "mbid": "f1e06e1c-5669-4d1a-81e7-41c9e1b3b3b9",
+          "name": "SEAL*",
+          "score": 71,
+          "disambiguation": "j-core",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-seankingston": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "f7eb3be3-1065-4a53-94d4-e2d0c15c0b33",
+          "name": "Sean Kingston",
+          "score": 100,
+          "disambiguation": "Jamaican-American rapper, singer, composer & record producer",
+          "country": "JM",
+          "type": "Person"
+        },
+        {
+          "mbid": "342e68d4-770c-484a-ba61-b41a2bde173c",
+          "name": "Sean Kingston",
+          "score": 82,
+          "disambiguation": "Natalie Autumn",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-seanpaul": {
+      "status": "discography-review",
+      "mbid": "c3da3346-2643-48a7-93cd-011f6834b3d7",
+      "aliases": [
+        "Henriques",
+        "Henriquez",
+        "P. Henriques",
+        "Paul Ryan Francis \"Sean Paul\"",
+        "S Henriques",
+        "S Henriquez",
+        "S, Henriques",
+        "S. Enriques",
+        "S. Enriquez",
+        "S. Hanriques",
+        "S. Hendriques",
+        "S. Heneriques",
+        "S. Henrique",
+        "S. Henriques",
+        "S. Henriques",
+        "S. Henriques",
+        "S. Henriquez",
+        "S. P. Henriques",
+        "S. Paul Henriques",
+        "S.Henriques",
+        "S.P. Henriques",
+        "SP Henriques",
+        "Samuel Henriques",
+        "Sean Henrique",
+        "Sean Henriques",
+        "Sean Henriquez",
+        "Sean Paul Francis Henriques",
+        "Sean Paul Henriques",
+        "Sean Paul Ryan Francis Henriques"
+      ],
+      "countryCode": "JM",
+      "originArea": "Kingston",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "dancehall",
+        "electropop",
+        "hip hop",
+        "pop",
+        "ragga",
+        "reggae"
+      ],
+      "albums": [
+        {
+          "mbid": "0c741b76-0cf3-48a3-bdb0-16f738cc174c",
+          "title": "Imperial Blaze",
+          "date": "2009-08-14"
+        },
+        {
+          "mbid": "555e1b3c-cf89-415f-a352-5db7192041b4",
+          "title": "Full Frequency",
+          "date": "2014-02-21"
+        },
+        {
+          "mbid": "58aef3a3-d4be-4e46-a295-6af12dce2802",
+          "title": "Mad Love: The Prequel",
+          "date": "2018-06-29"
+        },
+        {
+          "mbid": "933de667-eeca-4781-8fb7-7d17f0be0611",
+          "title": "Live N Livin",
+          "date": "2021-03-12"
+        },
+        {
+          "mbid": "b0fcf625-47f0-4e48-9e21-7644effd506a",
+          "title": "Tomahawk Technique",
+          "date": "2012-01-24"
+        },
+        {
+          "mbid": "b7769a1d-f1d9-3657-bd7e-af597c9b61ed",
+          "title": "Dutty Rock",
+          "date": "2002-11-12"
+        },
+        {
+          "mbid": "c29be412-d20a-4dab-bb92-ab826f0bba47",
+          "title": "The Trinity",
+          "date": "2005-09-26"
+        },
+        {
+          "mbid": "d0f620e3-2021-495d-9193-5a071b020e25",
+          "title": "Scorcha",
+          "date": "2022-05-27"
+        },
+        {
+          "mbid": "f00668c1-ba40-3552-b5bb-84e4d8ad702c",
+          "title": "Stage One",
+          "date": "2000-03-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c3da3346-2643-48a7-93cd-011f6834b3d7"
+      ],
+      "retrievedAt": "2026-12-11T22:42:55.838Z"
+    },
+    "jamle-seether": {
+      "status": "discography-review",
+      "mbid": "fbcd7b29-455f-49e6-9c4f-8249d20a055e",
+      "aliases": [
+        "Saron Gas"
+      ],
+      "countryCode": "US",
+      "originArea": "Pretoria",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "082a1e9b-50ff-4783-8ee8-8da279c16ec7",
+          "title": "Finding Beauty in Negative Spaces",
+          "date": "2007-10-23"
+        },
+        {
+          "mbid": "3f1b7957-99b8-4a52-ada1-b42edc2d5f84",
+          "title": "Holding Onto Strings Better Left to Fray",
+          "date": "2011-05-17"
+        },
+        {
+          "mbid": "46adf644-eb10-4242-8605-127e8ed32e7e",
+          "title": "The Surface Seems So Far",
+          "date": "2024-09-20"
+        },
+        {
+          "mbid": "574091cd-0e20-4e60-8cec-9bbda21cc9b8",
+          "title": "Isolate and Medicate",
+          "date": "2014-06-27"
+        },
+        {
+          "mbid": "6ecbc7aa-66ef-46b3-9313-5ebeb8467076",
+          "title": "Poison the Parish",
+          "date": "2017-05-12"
+        },
+        {
+          "mbid": "a39ffd6f-eaab-32ec-9fd6-20241d661c72",
+          "title": "Disclaimer II",
+          "date": "2004-06-08"
+        },
+        {
+          "mbid": "db23ed1e-c841-3ce5-a4ed-d3a0ab80ddf5",
+          "title": "Karma and Effect",
+          "date": "2005-05-24"
+        },
+        {
+          "mbid": "e20365c7-6b99-37b7-8897-0d8248e3bf61",
+          "title": "Disclaimer",
+          "date": "2002-08-20"
+        },
+        {
+          "mbid": "e622dff6-2708-493f-801b-1b3979eae259",
+          "title": "Si Vis Pacem, Para Bellum",
+          "date": "2020-08-27"
+        },
+        {
+          "mbid": "e7682032-bb26-4753-a922-617aefa8ef80",
+          "title": "Fragile",
+          "date": "2000-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/fbcd7b29-455f-49e6-9c4f-8249d20a055e"
+      ],
+      "retrievedAt": "2026-12-11T22:42:59.364Z"
+    },
+    "jamle-selenagomez": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+          "name": "Selena Gomez",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1955a769-7d18-4256-95f0-75c12eb046e5",
+          "name": "Selena Gomez",
+          "score": 75,
+          "disambiguation": "Bangladeshi band",
+          "country": "BD",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-semisonic": {
+      "status": "discography-review",
+      "mbid": "3037bd18-0079-4e4b-9ce1-758689e210d8",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Minneapolis",
+      "genreCandidates": [
+        "alternative rock",
+        "pop rock",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "494fdcac-6093-314e-ae4b-8e18233a80fa",
+          "title": "All About Chemistry",
+          "date": "2001-02-23"
+        },
+        {
+          "mbid": "aa68f711-02af-4eb2-891d-4e4fd4d30138",
+          "title": "Little Bit of Sun",
+          "date": "2023-11-03"
+        },
+        {
+          "mbid": "cf1e1037-810a-302b-bc8b-298348faf74d",
+          "title": "Feeling Strangely Fine",
+          "date": "1998-03-24"
+        },
+        {
+          "mbid": "ddc37d91-b04f-3cfe-a96f-acc7c4b64056",
+          "title": "Great Divide",
+          "date": "1996-04-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3037bd18-0079-4e4b-9ce1-758689e210d8"
+      ],
+      "retrievedAt": "2026-12-11T22:43:19.922Z"
+    },
+    "jamle-sepultura": {
+      "status": "discography-review",
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "aliases": [
+        "Sepeltura"
+      ],
+      "countryCode": "BR",
+      "originArea": "Belo Horizonte",
+      "genreCandidates": [
+        "alternative metal",
+        "death metal",
+        "groove metal",
+        "heavy metal",
+        "metal",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "06c41147-e3ea-413d-95f4-ac1fc4ea5017",
+          "title": "The Mediator Between Head and Hands Must Be the Heart",
+          "date": "2013-10-25"
+        },
+        {
+          "mbid": "0cbc9d22-1a97-4930-8a95-b936cdaaa751",
+          "title": "Quadra",
+          "date": "2020-02-07"
+        },
+        {
+          "mbid": "19d97fc6-d551-3f3a-8194-962ec2901fa4",
+          "title": "Against",
+          "date": "1998-10-05"
+        },
+        {
+          "mbid": "1f0c2ccb-60ec-4a86-a5b0-3a5e6c15352e",
+          "title": "Machine Messiah",
+          "date": "2017-01-13"
+        },
+        {
+          "mbid": "2f3367ab-820f-3788-b7f3-d729b69efc83",
+          "title": "Morbid Visions",
+          "date": "1986-11-10"
+        },
+        {
+          "mbid": "3531f7dd-5748-3f09-9549-47ae6f53b97c",
+          "title": "Schizophrenia",
+          "date": "1987-10-30"
+        },
+        {
+          "mbid": "4f0dabc1-98a5-40d5-9a11-b918103e5cfe",
+          "title": "Século X.X. / Bestial Devastation",
+          "date": "1985-12"
+        },
+        {
+          "mbid": "65679f26-8680-3922-9b49-9365e27b1fd4",
+          "title": "Nation",
+          "date": "2001-03-02"
+        },
+        {
+          "mbid": "6580cca2-e797-3fc0-b911-1695510aa2dd",
+          "title": "Roorback",
+          "date": "2003-05-12"
+        },
+        {
+          "mbid": "6d9c2a90-603d-34b5-b855-dd20e61971b7",
+          "title": "Beneath the Remains",
+          "date": "1989-11-05"
+        },
+        {
+          "mbid": "6d9ffabb-233a-3cc1-9ac3-d2a8e4c99cdd",
+          "title": "Arise",
+          "date": "1991-02"
+        },
+        {
+          "mbid": "926122c8-5a26-3d42-9dd8-2de1055125d8",
+          "title": "Dante XXI",
+          "date": "2006-03-14"
+        },
+        {
+          "mbid": "b53fdd53-f70c-3580-ad92-04f7fe77b254",
+          "title": "Chaos A.D.",
+          "date": "1993-09-01"
+        },
+        {
+          "mbid": "d0624e76-739f-37db-92f8-fa47257042ce",
+          "title": "A-Lex",
+          "date": "2009-01-23"
+        },
+        {
+          "mbid": "d5a2ca6d-9e7b-4d11-b44a-64d44eeb9394",
+          "title": "Kairos",
+          "date": "2011-06-24"
+        },
+        {
+          "mbid": "f625cd30-9427-360b-b63d-e294d23b1980",
+          "title": "Roots",
+          "date": "1996-02-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1985,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1d93c839-22e7-4f76-ad84-d27039efc048"
+      ],
+      "retrievedAt": "2026-12-11T22:43:29.837Z"
+    },
+    "jamle-sevendust": {
+      "status": "discography-review",
+      "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Atlanta",
+      "genreCandidates": [
+        "alternative metal",
+        "hard rock",
+        "heavy metal",
+        "nu metal"
+      ],
+      "albums": [
+        {
+          "mbid": "07f19c84-63e9-3ccc-8cd5-d9c2d9a94215",
+          "title": "Sevendust",
+          "date": "1997-04-15"
+        },
+        {
+          "mbid": "1f1ea5ae-f28b-3ba2-ae6f-0fd9490ca323",
+          "title": "Animosity",
+          "date": "2001-11-13"
+        },
+        {
+          "mbid": "303ca825-af38-4669-b4b7-76715c9604bd",
+          "title": "All I See Is War",
+          "date": "2018-05-11"
+        },
+        {
+          "mbid": "331be5c4-5a4a-4568-b29e-f5dec90e798a",
+          "title": "Truth Killer",
+          "date": "2023-07-28"
+        },
+        {
+          "mbid": "38db7a17-5a29-41c1-972a-e9c4c8769e2d",
+          "title": "Blood & Stone",
+          "date": "2020-10-23"
+        },
+        {
+          "mbid": "3ba6fe49-d8c9-30b7-aa81-95d3dae4a809",
+          "title": "Next",
+          "date": "2005-10-10"
+        },
+        {
+          "mbid": "6d683595-7214-3722-b1a0-971ccf4a5f73",
+          "title": "Alpha",
+          "date": "2007-03-05"
+        },
+        {
+          "mbid": "76403e52-cad8-485e-886b-042fd7d6d178",
+          "title": "Black Out the Sun",
+          "date": "2013-03-26"
+        },
+        {
+          "mbid": "79f9ba02-3661-317f-af56-fc2b84e8cfc0",
+          "title": "Chapter VII: Hope & Sorrow",
+          "date": "2008-04-01"
+        },
+        {
+          "mbid": "bc9e53ea-2b6b-4df7-9bc5-9703817d7ac4",
+          "title": "Kill the Flaw",
+          "date": "2015-10-02"
+        },
+        {
+          "mbid": "d54d5abd-244a-39eb-83a6-907614e9de50",
+          "title": "Seasons",
+          "date": "2003-10-07"
+        },
+        {
+          "mbid": "df5bc437-7d16-4e3b-84ea-c7fe1f30b8d7",
+          "title": "Cold Day Memory",
+          "date": "2010-04-20"
+        },
+        {
+          "mbid": "f1ab2145-c2c3-420c-9734-846d908911cf",
+          "title": "Time Travelers & Bonfires",
+          "date": "2014-04-01"
+        },
+        {
+          "mbid": "f5b385b7-3d73-3232-ac30-6e3072abf61f",
+          "title": "Home",
+          "date": "1999-08-24"
+        },
+        {
+          "mbid": "fde4eee4-552c-418e-bdff-1fbf840da28e",
+          "title": "ONE",
+          "date": "2026-05-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/52b9e109-44a0-45eb-a197-226c4abab232"
+      ],
+      "retrievedAt": "2026-12-11T22:43:39.800Z"
     }
   }
 }
