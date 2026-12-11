@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-11",
+  "coverage": "partial",
+  "artists": [
+    {
+      "id": "mb:5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Nirvana",
+      "aliases": [],
+      "primaryGenre": "Rock",
+      "subgenre": "Grunge",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 1989,
+      "latestYear": 1993,
+      "studioAlbumCount": 3,
+      "monthlyListeners": 37970112,
+      "worldRank": 143,
+      "reviewStatus": "reviewed",
+      "listenerSource": "https://kworb.net/spotify/listeners.html",
+      "metadataSources": [
+        "https://musicbrainz.org/artist/5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+        "https://www.nirvana.com/music/",
+        "https://www.soundpedia.com/artist/nirvana"
+      ]
+    },
+    {
+      "id": "jamle:tool",
+      "name": "TOOL",
+      "aliases": [],
+      "primaryGenre": "Metal",
+      "subgenre": "Progressive metal",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 1993,
+      "latestYear": 2019,
+      "studioAlbumCount": 5,
+      "monthlyListeners": 7986121,
+      "worldRank": 1791,
+      "reviewStatus": "reviewed",
+      "listenerSource": "https://kworb.net/spotify/listeners.html",
+      "metadataSources": [
+        "https://www.allmusic.com/artist/mn0000790820",
+        "https://www.soundpedia.com/artist/tool",
+        "https://www.metalmusicarchives.com/artist/tool"
+      ]
+    },
+    {
+      "id": "mb:cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+      "name": "Adele",
+      "aliases": [],
+      "primaryGenre": "Pop",
+      "subgenre": "Blue-eyed soul",
+      "pool": "other",
+      "country": "United Kingdom",
+      "debutYear": 2008,
+      "latestYear": 2021,
+      "studioAlbumCount": 4,
+      "monthlyListeners": 60489206,
+      "worldRank": null,
+      "listenerObservedDate": "2026-12-10",
+      "reviewStatus": "reviewed",
+      "listenerSource": "https://musicdataverse.com/artist/adele/discography",
+      "metadataSources": [
+        "https://www.biography.com/musicians/adele",
+        "https://www.allmusic.com/artist/adele-mn0000503460",
+        "https://www.soundpedia.com/artist/adele"
+      ]
+    }
+  ]
+}
