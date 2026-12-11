@@ -47347,6 +47347,1742 @@
         "https://musicbrainz.org/artist/6d7b7cd4-254b-4c25-83f6-dd20f98ceacd"
       ],
       "retrievedAt": "2026-12-11T21:45:41.024Z"
+    },
+    "jamle-lukebryan": {
+      "status": "discography-review",
+      "mbid": "aab35942-f176-4f77-bbf9-1d6aa98ccf3f",
+      "aliases": [
+        "Thomas Luther Bryan"
+      ],
+      "countryCode": "US",
+      "originArea": "Leesburg",
+      "genreCandidates": [
+        "bro-country",
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03c9caee-ee5c-4741-8dd6-eed2c2883b40",
+          "title": "Kill the Lights",
+          "date": "2015-08-07"
+        },
+        {
+          "mbid": "220d30b0-35a4-39ad-aca8-f3f9771a3897",
+          "title": "I'll Stay Me",
+          "date": "2007-08-14"
+        },
+        {
+          "mbid": "23fffff0-5311-4b9f-b131-150a7ab60a55",
+          "title": "Tailgates & Tanlines",
+          "date": "2011-08-09"
+        },
+        {
+          "mbid": "3bf470b9-f943-4c19-9232-06670129b89b",
+          "title": "Born Here Live Here Die Here",
+          "date": "2020-08-07"
+        },
+        {
+          "mbid": "6733a1b9-037b-4113-9ca6-bc7f31b3c5e0",
+          "title": "Signs",
+          "date": "2026-09-18"
+        },
+        {
+          "mbid": "77cacaee-0339-4b4e-8caa-a0a255e686ec",
+          "title": "What Makes You Country",
+          "date": "2017-12-08"
+        },
+        {
+          "mbid": "b6365c06-343f-4532-a5b5-fabbc7e0a310",
+          "title": "Mind of a Country Boy",
+          "date": "2024-09-27"
+        },
+        {
+          "mbid": "c79e67ea-fdb4-49b9-9ee0-5a229235e6e6",
+          "title": "Introducing Luke Bryan",
+          "date": "2006"
+        },
+        {
+          "mbid": "cc8ec26e-0f98-421d-8c1b-e849a017c5fc",
+          "title": "Doin’ My Thing",
+          "date": "2009-10-06"
+        },
+        {
+          "mbid": "f758ae7a-7eb0-4986-8b23-62631016f1bc",
+          "title": "Crash My Party",
+          "date": "2013-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2006,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/aab35942-f176-4f77-bbf9-1d6aa98ccf3f"
+      ],
+      "retrievedAt": "2026-12-11T21:45:51.731Z"
+    },
+    "jamle-macmiller": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a0e8a1b1-5f8f-475a-a253-17415c17d0ff",
+          "name": "Mac Miller",
+          "score": 100,
+          "disambiguation": "American rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "0358e7c7-bb2f-4f32-bcc7-ab565ca5e0a6",
+          "name": "Mac Miller",
+          "score": 75,
+          "disambiguation": "punk vocalist from United States",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-machinegunkelly": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8d9315a4-ee01-427f-92ae-53162e008c51",
+          "name": "Machine Gun Kelly",
+          "score": 100,
+          "disambiguation": "Italian hard rock band from Savona",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "0335653b-5e86-4781-ab35-f362bc2ff2be",
+          "name": "Machine Gun Kelly",
+          "score": 96,
+          "disambiguation": "French band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "21415cfd-b183-4ba0-8e50-ab93717fc3e0",
+          "name": "Machine Gun Kelly",
+          "score": 96,
+          "disambiguation": "US band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-machinehead": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "22a1f4d7-81ff-4216-ac06-3387da6bc118",
+          "name": "Machine Head",
+          "score": 100,
+          "disambiguation": "US thrash metal band from Oakland, CA",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "a294e8f8-f008-484f-a7b4-3b5ee39d0eb8",
+          "name": "Machine Head",
+          "score": 76,
+          "disambiguation": "electronic music by Stephen Dewey",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "ccd57217-fe4b-406d-8e20-567d25120338",
+          "name": "MACHINE HEAD",
+          "score": 75,
+          "disambiguation": "Japanese video game composer Akira Yamaoka",
+          "country": "JP",
+          "type": "Person"
+        },
+        {
+          "mbid": "b689cf66-a474-490f-b4d5-597568229918",
+          "name": "Machine Head",
+          "score": 75,
+          "disambiguation": "from VA release",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "1c5c0565-a7f9-4b49-8306-a32ce5feed75",
+          "name": "Machine Head",
+          "score": 74,
+          "disambiguation": "melodic rock from south west Germany",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-macklemore": {
+      "status": "discography-review",
+      "mbid": "b6d7ec94-830c-44dd-b699-ce66556b7e55",
+      "aliases": [
+        "Ben Haggerty",
+        "Benjamin Hammond Haggerty",
+        "Macklemore",
+        "Professor Macklemore"
+      ],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "alternative hip hop",
+        "comedy hip hop",
+        "conscious hip hop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "12df2e23-ecda-4e26-9c8d-0242401a2518",
+          "title": "Ben",
+          "date": "2023-03-03"
+        },
+        {
+          "mbid": "6132cb47-2735-3d2b-ab4c-0561ec51efe4",
+          "title": "The Language of My World",
+          "date": "2005-10-10"
+        },
+        {
+          "mbid": "99d93c5c-840e-4e35-9581-ef78d53a77c2",
+          "title": "Gemini",
+          "date": "2017-09-22"
+        },
+        {
+          "mbid": "ae6967c7-4027-4358-966a-22eec39cebac",
+          "title": "Love Not War",
+          "date": "2015"
+        },
+        {
+          "mbid": "c0a57c9d-dff1-48b3-9900-deda7e409c9c",
+          "title": "For My People",
+          "date": "2014"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b6d7ec94-830c-44dd-b699-ce66556b7e55"
+      ],
+      "retrievedAt": "2026-12-11T21:46:17.752Z"
+    },
+    "jamle-macklemoreryanlewis": {
+      "status": "discography-review",
+      "mbid": "97b226c8-7140-4da3-91ac-15e62e131a81",
+      "aliases": [
+        "Macklemore and Ryan Lewis"
+      ],
+      "countryCode": "US",
+      "originArea": "Seattle",
+      "genreCandidates": [
+        "hip hop",
+        "pop rap"
+      ],
+      "albums": [
+        {
+          "mbid": "22315cdd-4ed9-427c-9492-560cf4afed58",
+          "title": "The Heist",
+          "date": "2012-10-09"
+        },
+        {
+          "mbid": "e46f5d60-17be-4523-9cb9-9030aea25c20",
+          "title": "This Unruly Mess I’ve Made",
+          "date": "2016-02-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 2,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/97b226c8-7140-4da3-91ac-15e62e131a81"
+      ],
+      "retrievedAt": "2026-12-11T21:46:27.748Z"
+    },
+    "jamle-madisonbeer": {
+      "status": "discography-review",
+      "mbid": "749ef494-8518-4b49-b685-63d8e728d25c",
+      "aliases": [
+        "Madison Elle Beer"
+      ],
+      "countryCode": "US",
+      "originArea": "Nassau County",
+      "genreCandidates": [
+        "alternative pop",
+        "dance-pop",
+        "indie pop",
+        "pop",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "19384c11-2bfa-432b-a53a-561d934a4f01",
+          "title": "Life Support",
+          "date": "2021-02-26"
+        },
+        {
+          "mbid": "2a240439-f360-4464-b416-b46712abd93b",
+          "title": "locket",
+          "date": "2026-01-16"
+        },
+        {
+          "mbid": "ac480f67-49f5-4cc7-85f7-bfd6993052f2",
+          "title": "Locket (Outtakes)",
+          "date": null
+        },
+        {
+          "mbid": "b1355eaa-674c-41f4-a7de-8cc65ad022f3",
+          "title": "Life Support (Outtakes)",
+          "date": null
+        },
+        {
+          "mbid": "b65c057a-1290-4873-af8c-c6d5b4591db6",
+          "title": "Silence Between Songs",
+          "date": "2023-09-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2021,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/749ef494-8518-4b49-b685-63d8e728d25c"
+      ],
+      "retrievedAt": "2026-12-11T21:46:31.332Z"
+    },
+    "jamle-madonna": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "79239441-bfd5-4981-a70c-55c3f15c1287",
+          "name": "Madonna",
+          "score": 100,
+          "disambiguation": "“Queen of Pop”",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "3fd13140-6857-489a-9e53-a4e112b8354b",
+          "name": "Madonna",
+          "score": 64,
+          "disambiguation": "Lebanese singer",
+          "country": "LB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-majorlazer": {
+      "status": "discography-review",
+      "mbid": "75be165a-ad83-4d12-bd28-f589a15c479f",
+      "aliases": [
+        "Major Laser",
+        "Major Lazor",
+        "メジャー・レイザー"
+      ],
+      "countryCode": "JM",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "art pop",
+        "dance",
+        "dance-pop",
+        "dancehall",
+        "dub",
+        "edm",
+        "electro",
+        "electronic",
+        "electropop",
+        "jungle terror",
+        "moombahton",
+        "ragga",
+        "reggae"
+      ],
+      "albums": [
+        {
+          "mbid": "15e5b406-44be-45f5-a456-1091cf898f31",
+          "title": "Music Is the Weapon",
+          "date": "2020-10-23"
+        },
+        {
+          "mbid": "924327d2-b64d-4759-b382-905e6cd417c0",
+          "title": "Free the Universe",
+          "date": "2013-04-10"
+        },
+        {
+          "mbid": "9adbc8fd-b77d-4e99-8951-8c43cfe4897b",
+          "title": "Peace Is the Mission",
+          "date": "2015-05-29"
+        },
+        {
+          "mbid": "eea2c848-9780-45ac-b31f-b8e869954255",
+          "title": "Piano Republik",
+          "date": "2023-03-22"
+        },
+        {
+          "mbid": "efd1ad4c-f916-44d8-89d3-54b626a6bf3d",
+          "title": "Guns Don’t Kill People… Lazers Do",
+          "date": "2009-06-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/75be165a-ad83-4d12-bd28-f589a15c479f"
+      ],
+      "retrievedAt": "2026-12-11T21:47:04.095Z"
+    },
+    "jamle-maluma": {
+      "status": "discography-review",
+      "mbid": "e8979f75-9110-4df8-ac70-898898d080d1",
+      "aliases": [
+        "Juan Luis Londoño Arias"
+      ],
+      "countryCode": "CO",
+      "originArea": "Medellín",
+      "genreCandidates": [
+        "latin",
+        "latin pop",
+        "pop rock",
+        "reggaeton",
+        "trap latino"
+      ],
+      "albums": [
+        {
+          "mbid": "30f05897-7c3d-457d-bb1f-dbfe6ce3c28c",
+          "title": "Pretty Boy, Dirty Boy",
+          "date": "2015-10-30"
+        },
+        {
+          "mbid": "3e4f1b0a-7487-424f-9e4f-39e04ecd57ab",
+          "title": "Magia",
+          "date": "2012-08-07"
+        },
+        {
+          "mbid": "7a4f6e7c-f016-4513-89d6-2bd692fdeb2b",
+          "title": "Loco x volver",
+          "date": "2026-05-15"
+        },
+        {
+          "mbid": "8d1bb6b2-6dca-4d30-8c67-738aec581be3",
+          "title": "Don Juan",
+          "date": "2023-08-25"
+        },
+        {
+          "mbid": "b185d81b-2897-4f80-9c8d-7ff7251f1842",
+          "title": "The Love & Sex Tape",
+          "date": "2022-06-10"
+        },
+        {
+          "mbid": "bacd344a-44e6-4b0f-8545-57d633e48e0a",
+          "title": "F.A.M.E.",
+          "date": "2018-05-18"
+        },
+        {
+          "mbid": "cb6b1b5b-466c-4801-9a5a-defce77e04a9",
+          "title": "#7DJ (7 días en Jamaica)",
+          "date": "2021-01-28"
+        },
+        {
+          "mbid": "e80f4868-8c4f-4518-955e-15d1a62ced43",
+          "title": "PAPI JUANCHO",
+          "date": "2020-08-21"
+        },
+        {
+          "mbid": "ffdb6ffe-5aa7-4fa9-a2c8-edcff9e11716",
+          "title": "11:11",
+          "date": "2019-05-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e8979f75-9110-4df8-ac70-898898d080d1"
+      ],
+      "retrievedAt": "2026-12-11T21:47:13.892Z"
+    },
+    "jamle-marcanthony": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "25607613-aceb-445a-8519-83a2ee0f8402",
+          "name": "Marc Anthony",
+          "score": 100,
+          "disambiguation": "Marco Antonio Muñiz, salsa and latin pop singer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "cc1cac7b-f129-4861-a6ec-576723b7b81c",
+          "name": "Marc Anthony",
+          "score": 79,
+          "disambiguation": "vieille",
+          "country": "FR",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-marenmorris": {
+      "status": "discography-review",
+      "mbid": "109357f0-eb37-4672-9697-dca8c83a61b5",
+      "aliases": [
+        "Maren Larae Morris"
+      ],
+      "countryCode": "US",
+      "originArea": "Arlington",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "folk rock"
+      ],
+      "albums": [
+        {
+          "mbid": "375b4952-4d06-4582-9792-800b65bba39a",
+          "title": "Humble Quest: In Rare Form",
+          "date": "2022-11-04"
+        },
+        {
+          "mbid": "76e82f8f-da9f-44a8-a24d-da61b989e31d",
+          "title": "GIRL",
+          "date": "2019-03-08"
+        },
+        {
+          "mbid": "8cb25e20-b3bc-4626-80b3-16b095f165b8",
+          "title": "All That It Takes",
+          "date": "2007-10-23"
+        },
+        {
+          "mbid": "94c9361c-4dc8-45e8-9b2c-0aa0cfd720e4",
+          "title": "Humble Quest",
+          "date": "2022-03-25"
+        },
+        {
+          "mbid": "bd47e83e-fa21-446d-95fd-37ac93b5f435",
+          "title": "HERO",
+          "date": "2016-06-03"
+        },
+        {
+          "mbid": "c57410ff-36c8-49b5-a865-198aba02ecd5",
+          "title": "Live Wire",
+          "date": "2011"
+        },
+        {
+          "mbid": "d269d8e5-b40d-4369-8f64-c441090a06aa",
+          "title": "D R E A M S I C L E",
+          "date": "2025-05-08"
+        },
+        {
+          "mbid": "fea4e038-71fb-4651-8332-e0b327c3d2fd",
+          "title": "Walk On",
+          "date": "2004"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/109357f0-eb37-4672-9697-dca8c83a61b5"
+      ],
+      "retrievedAt": "2026-12-11T21:47:24.276Z"
+    },
+    "jamle-mariahcarey": {
+      "status": "discography-review",
+      "mbid": "494e8d09-f85b-4543-892f-a5096aed1cd4",
+      "aliases": [
+        "M. Carey",
+        "Mariah",
+        "Mariah Carey",
+        "Mariah Carrey",
+        "Mariah-Carey",
+        "マライア・キャリー",
+        "머라이어 캐리"
+      ],
+      "countryCode": "US",
+      "originArea": "Huntington",
+      "genreCandidates": [
+        "christmas music",
+        "contemporary r&b",
+        "dance",
+        "dance-pop",
+        "easy listening",
+        "hip hop",
+        "pop",
+        "pop soul",
+        "quiet storm",
+        "r&b",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "1746a028-cb05-39db-9249-f2e58331fd23",
+          "title": "Emotions",
+          "date": "1991-09-01"
+        },
+        {
+          "mbid": "1ea6ffaa-df4f-31cc-955f-0fc57a9cf864",
+          "title": "Butterfly",
+          "date": "1997-09-10"
+        },
+        {
+          "mbid": "235619d9-3dc8-3126-8af6-d77c6b5c1a97",
+          "title": "Charmbracelet",
+          "date": "2002-12-03"
+        },
+        {
+          "mbid": "2391debf-38aa-3a90-888e-51f857131e98",
+          "title": "The Emancipation of Mimi",
+          "date": "2005-04-04"
+        },
+        {
+          "mbid": "3e1ef971-24c7-3a9b-ba7b-f40bc0462c38",
+          "title": "E=MC²",
+          "date": "2008-01-01"
+        },
+        {
+          "mbid": "4509577f-ee12-3e4f-bf50-730264301d31",
+          "title": "Rainbow",
+          "date": "1999-10-15"
+        },
+        {
+          "mbid": "52584b35-309d-4d0b-895b-a7d215a1e673",
+          "title": "Caution",
+          "date": "2018-11-16"
+        },
+        {
+          "mbid": "57696575-b91f-45d1-ac7a-f2c80185b22a",
+          "title": "Memoirs of an Imperfect Angel",
+          "date": "2009-09-29"
+        },
+        {
+          "mbid": "67cd8314-bdfc-3023-b4d0-46a0b06ff819",
+          "title": "Mariah Carey",
+          "date": "1990-08-22"
+        },
+        {
+          "mbid": "7625cb89-79a6-3a00-bc38-d44552add611",
+          "title": "Music Box",
+          "date": "1993-08-31"
+        },
+        {
+          "mbid": "7894fb13-3d22-47be-a710-d213adc99cb0",
+          "title": "Merry Christmas II You",
+          "date": "2010-11-02"
+        },
+        {
+          "mbid": "9af46078-2bef-47c2-9239-571d71932f88",
+          "title": "Here for It All",
+          "date": "2025-09-26"
+        },
+        {
+          "mbid": "be041a02-cb71-4f77-965c-048d85c86978",
+          "title": "Me. I Am Mariah…The Elusive Chanteuse",
+          "date": "2014-05-23"
+        },
+        {
+          "mbid": "bf0126a1-b79c-3c9c-a892-f4bf4fac2bb0",
+          "title": "Daydream",
+          "date": "1995-09-28"
+        },
+        {
+          "mbid": "ea885664-bf25-3e52-8ce0-15a84aed4a83",
+          "title": "Merry Christmas",
+          "date": "1994-10-29"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/494e8d09-f85b-4543-892f-a5096aed1cd4"
+      ],
+      "retrievedAt": "2026-12-11T21:47:31.071Z"
+    },
+    "jamle-marilynmanson": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "5dfdca28-9ddc-4853-933c-8bc97d87beec",
+          "name": "Marilyn Manson",
+          "score": 100,
+          "disambiguation": "the band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "80cadd99-f560-41e3-babd-16292bbd248a",
+          "name": "Marilyn Manson",
+          "score": 72,
+          "disambiguation": "the person",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-maroon5": {
+      "status": "discography-review",
+      "mbid": "0ab49580-c84f-44d4-875f-d83760ea2cfe",
+      "aliases": [
+        "Kara’s Flowers",
+        "M5",
+        "Maroon 5",
+        "Maroon Five",
+        "Maroon5",
+        "marron 5",
+        "マルーン５",
+        "마룬 5",
+        "마룬5"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "dance",
+        "dance-pop",
+        "electropop",
+        "funk",
+        "funk rock",
+        "grunge",
+        "indie rock",
+        "neo-psychedelia",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "power pop",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0a8d9c8b-1447-43de-bcd0-4da5e0814a55",
+          "title": "It Won’t Be Soon Before Long",
+          "date": "2007-05-16"
+        },
+        {
+          "mbid": "0c411d58-8a78-4a4b-9f4c-3147903a6c59",
+          "title": "Call And Respond: Remix LP Sampler",
+          "date": "2008"
+        },
+        {
+          "mbid": "1af666ac-5a5d-4088-bde8-7df3f8ca4cad",
+          "title": "The B-Side Collection",
+          "date": "2007"
+        },
+        {
+          "mbid": "241adeae-3ad2-41f5-a4ac-cf7fe9724782",
+          "title": "It Won’t Be Soon Long Before + Hands All Over",
+          "date": null
+        },
+        {
+          "mbid": "2976f2d8-1bb5-4bc5-8850-e736e49fc6dd",
+          "title": "Call My Name / Payphone",
+          "date": "2012"
+        },
+        {
+          "mbid": "3622c71c-c674-46bc-8fc2-24d182f7684a",
+          "title": "V",
+          "date": "2014-09-02"
+        },
+        {
+          "mbid": "3d157f2a-4f81-4f0b-ba1b-f08ee749ef48",
+          "title": "Will Be Loved EP",
+          "date": "2024"
+        },
+        {
+          "mbid": "439ad35c-ed79-4e5a-944d-0aa634a4428d",
+          "title": "Love Is Like",
+          "date": "2025-06-23"
+        },
+        {
+          "mbid": "4c1fb392-28ec-4cd5-9dff-e20820368b82",
+          "title": "Coffret Collector - Red Pill Blues + Singles",
+          "date": "2018"
+        },
+        {
+          "mbid": "568eed6c-ab05-4c81-a76e-7fe24ba7f56a",
+          "title": "Hands All Over + Friday The 13th (Live)",
+          "date": "2013"
+        },
+        {
+          "mbid": "65b3c17e-c78e-3b7f-9407-2724dcec9828",
+          "title": "Stagg Street Recordings",
+          "date": "1999"
+        },
+        {
+          "mbid": "66fcbe73-28e9-3929-90f9-8db69b415891",
+          "title": "My Blue Ocean",
+          "date": null
+        },
+        {
+          "mbid": "68eaa043-224f-4db2-a1d0-5cdffdde0a59",
+          "title": "B-Side Selections From Maroon 5",
+          "date": "2008"
+        },
+        {
+          "mbid": "6ff6df2c-9019-3e4e-a61b-2d4c5184c1b8",
+          "title": "The Fourth World",
+          "date": "1997-08-19"
+        },
+        {
+          "mbid": "79051793-64b9-4123-88ed-6b0b014a7032",
+          "title": "Wake Up Call",
+          "date": "2007"
+        },
+        {
+          "mbid": "7c90180e-a622-4e04-9377-f58ec9dd2b6b",
+          "title": "Hand All Over - Best Sampler",
+          "date": "2010"
+        },
+        {
+          "mbid": "7ed5ba22-98c6-4688-8ab9-2099bac4dffe",
+          "title": "JORDI",
+          "date": "2021-06-11"
+        },
+        {
+          "mbid": "8dac7847-5dc7-4b8c-a4ae-1b025c9ea18d",
+          "title": "…We Like Digging?",
+          "date": "1994-09-16"
+        },
+        {
+          "mbid": "93d5a1d1-73c0-34d3-b7f1-49473c48face",
+          "title": "Songs About Jane",
+          "date": "2002-06-25"
+        },
+        {
+          "mbid": "998ce3ec-79c0-4c13-8113-712cd8ec3f36",
+          "title": "Special Sampler",
+          "date": "2005"
+        },
+        {
+          "mbid": "a003de6d-0da9-4f75-8619-77d8f64c5fd9",
+          "title": "Live From Le Cabaret",
+          "date": "2008"
+        },
+        {
+          "mbid": "a097ca51-85d5-4109-8e0f-55189a70cb9b",
+          "title": "Hands All Over",
+          "date": "2010-09-15"
+        },
+        {
+          "mbid": "b8747770-c74d-4faf-9462-2c1a53b38c12",
+          "title": "Hands All Over + Overexposed",
+          "date": "2012"
+        },
+        {
+          "mbid": "baa91b44-e8aa-421a-9585-2fa5ab9b38d7",
+          "title": "From Songs About Jane... To Overexposed",
+          "date": "2013"
+        },
+        {
+          "mbid": "bc92f8f0-fc75-40eb-ad92-8b2683242637",
+          "title": "Live From SoHo",
+          "date": "2008"
+        },
+        {
+          "mbid": "be1b7858-1c6a-4efc-b1c5-738f53c8a766",
+          "title": "Wal-Mart Soundcheck",
+          "date": "2007"
+        },
+        {
+          "mbid": "c9522fd9-a84f-49ed-9746-f5d18319b631",
+          "title": "Live - Friday The 13th",
+          "date": "2005"
+        },
+        {
+          "mbid": "dc0ce783-917d-464e-9b30-fffaa01460af",
+          "title": "Compact Best",
+          "date": "2010"
+        },
+        {
+          "mbid": "dca8490e-2128-435b-a31d-07b94efd25dc",
+          "title": "Maroon 5",
+          "date": "2010"
+        },
+        {
+          "mbid": "ed3c55b6-e49d-4d4e-a338-62b823b1e2d4",
+          "title": "Overexposed",
+          "date": "2012-06-20"
+        },
+        {
+          "mbid": "f3611515-4150-49a1-82cd-26938f0d5bc3",
+          "title": "Red Pill Blues",
+          "date": "2017-11-01"
+        },
+        {
+          "mbid": "f939c355-fc40-4df2-bfd9-1745dccc440f",
+          "title": "Sunday Morning / She Will Be Loved",
+          "date": "2004"
+        }
+      ],
+      "studioAlbumCountCandidate": 32,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0ab49580-c84f-44d4-875f-d83760ea2cfe"
+      ],
+      "retrievedAt": "2026-12-11T21:47:42.244Z"
+    },
+    "jamle-marshmello": {
+      "status": "discography-review",
+      "mbid": "301b45a4-b8b9-410e-8344-4b4eaf96691a",
+      "aliases": [
+        "Marshmellow"
+      ],
+      "countryCode": "US",
+      "originArea": "Philadelphia",
+      "genreCandidates": [
+        "dance",
+        "edm",
+        "electronic",
+        "future bass",
+        "hip hop",
+        "house",
+        "pop",
+        "progressive house",
+        "trap",
+        "trap edm"
+      ],
+      "albums": [
+        {
+          "mbid": "2e5aa2f8-1ae9-4b4e-9606-76c00e8e20a8",
+          "title": "Joytime",
+          "date": "2016-01-08"
+        },
+        {
+          "mbid": "58d6dd36-546e-4d2a-a2cd-86a25436d5b7",
+          "title": "Joytime III",
+          "date": "2019-07-03"
+        },
+        {
+          "mbid": "60824925-094b-4318-af3f-a576b9c6148c",
+          "title": "Joytime II",
+          "date": "2018-06-22"
+        },
+        {
+          "mbid": "99bea2e1-bf22-46bc-9df1-61c550eacab0",
+          "title": "Sugar Papi",
+          "date": "2023-11-03"
+        },
+        {
+          "mbid": "cacb8172-8f63-4713-b198-8c77aad43f24",
+          "title": "Shockwave",
+          "date": "2021-06-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2016,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/301b45a4-b8b9-410e-8344-4b4eaf96691a"
+      ],
+      "retrievedAt": "2026-12-11T21:47:52.017Z"
+    },
+    "jamle-martinamcbride": {
+      "status": "discography-review",
+      "mbid": "b0a55bd8-60c7-45c1-b78e-f20e4c8adba1",
+      "aliases": [
+        "Martina Mariea McBride",
+        "Martina Mariea Schiff",
+        "Martina McBridge"
+      ],
+      "countryCode": "US",
+      "originArea": "Sharon",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "3cf0df2f-05b3-3853-82f8-68617e76ebb8",
+          "title": "Shine",
+          "date": "2009-03-24"
+        },
+        {
+          "mbid": "42de308b-f252-32b6-8580-b9205ff36be2",
+          "title": "Wild Angels",
+          "date": "1995-09-26"
+        },
+        {
+          "mbid": "4aa0c8f1-4704-39fc-93ad-c0da6674aefc",
+          "title": "Timeless",
+          "date": "2005-10-18"
+        },
+        {
+          "mbid": "4ddba4db-5cce-4603-9a74-e59ca95991b8",
+          "title": "Reckless",
+          "date": "2016-04-29"
+        },
+        {
+          "mbid": "7a64b276-5d65-41e2-ba97-7aa83974fa7d",
+          "title": "It’s the Holiday Season",
+          "date": "2018-10-19"
+        },
+        {
+          "mbid": "7b458195-72ab-361f-8248-9445cdb6e0ad",
+          "title": "The Way That I Am",
+          "date": "1993-09-14"
+        },
+        {
+          "mbid": "9b04e9ee-d05b-4672-a5cb-a802c24c1bac",
+          "title": "Everlasting",
+          "date": "2014-04-08"
+        },
+        {
+          "mbid": "9d1ffdc0-6bc0-3f97-8b95-e2519d772611",
+          "title": "Martina",
+          "date": "2003-09-30"
+        },
+        {
+          "mbid": "9e1ac129-fb7c-3292-831b-0d4c5f7c3b31",
+          "title": "Waking Up Laughing",
+          "date": "2007-04-03"
+        },
+        {
+          "mbid": "a3468ffe-eb2d-329d-a7f7-2b0ae9a1cb84",
+          "title": "Emotion",
+          "date": "1999-09-14"
+        },
+        {
+          "mbid": "b815a406-0686-32e5-b8e1-fa965f99c212",
+          "title": "White Christmas",
+          "date": "1998-08-29"
+        },
+        {
+          "mbid": "bc63001d-f562-37b9-889a-fc24635ed4cf",
+          "title": "The Time Has Come",
+          "date": "1992-05-12"
+        },
+        {
+          "mbid": "c8ccd56b-a614-32f1-972b-06b9ced439dc",
+          "title": "Evolution",
+          "date": "1997-08-26"
+        },
+        {
+          "mbid": "dd70e144-adac-4b18-8723-eaa47a2c840e",
+          "title": "Eleven",
+          "date": "2011-10-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b0a55bd8-60c7-45c1-b78e-f20e4c8adba1"
+      ],
+      "retrievedAt": "2026-12-11T21:48:01.989Z"
+    },
+    "jamle-marvingaye": {
+      "status": "discography-review",
+      "mbid": "afdb7919-059d-43c1-b668-ba1d265e7e42",
+      "aliases": [
+        "Marvin Gay",
+        "Marvin P. Gaye",
+        "Marvin Pentz Gay, Jr.",
+        "Marvine Gaye",
+        "Marving Gaye"
+      ],
+      "countryCode": "US",
+      "originArea": "Washington, D.C.",
+      "genreCandidates": [
+        "contemporary r&b",
+        "funk",
+        "motown",
+        "pop soul",
+        "progressive soul",
+        "r&b",
+        "smooth soul",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "069ee10c-f694-36d9-91b0-2e1f405a9708",
+          "title": "United",
+          "date": "1967-08-29"
+        },
+        {
+          "mbid": "0797dfe0-a424-39b8-b6c9-59a2661ce2a1",
+          "title": "Hello Broadway",
+          "date": "1964-11-12"
+        },
+        {
+          "mbid": "0a816761-2560-3a9f-a101-c6b89ef48f29",
+          "title": "Romantically Yours",
+          "date": "1985"
+        },
+        {
+          "mbid": "0a838480-5f37-36f4-8ba1-7ca600f5e3b3",
+          "title": "That’s the Way Love Is",
+          "date": "1970-01-08"
+        },
+        {
+          "mbid": "0ffad470-d1e3-3988-8e3b-1a644495b964",
+          "title": "Midnight Love",
+          "date": "1982"
+        },
+        {
+          "mbid": "120c822e-3cd2-3652-975c-d687256a7931",
+          "title": "Let’s Get It On",
+          "date": "1973-08-28"
+        },
+        {
+          "mbid": "162983ce-ba26-3f25-b0a0-db73dfb8d60b",
+          "title": "In Our Lifetime",
+          "date": "1981-01-15"
+        },
+        {
+          "mbid": "18257379-85bf-3412-b0df-8e2916ee896e",
+          "title": "I Want You",
+          "date": "1976-03"
+        },
+        {
+          "mbid": "225a6648-d4d2-3b89-986b-6e515e7a94f0",
+          "title": "Here, My Dear",
+          "date": "1978-12"
+        },
+        {
+          "mbid": "49640732-b798-3337-8525-fdc5d9f3808f",
+          "title": "Take Two",
+          "date": "1966-08-25"
+        },
+        {
+          "mbid": "4c37e5f7-4e2a-305c-87b5-83b4623cb2eb",
+          "title": "In the Groove",
+          "date": "1968-08-26"
+        },
+        {
+          "mbid": "59ff2770-c9cf-3b4c-bdbc-67e0b39aff76",
+          "title": "Easy",
+          "date": "1969-09-16"
+        },
+        {
+          "mbid": "5c7b7c0b-a62c-33b6-8e99-2dafc0328032",
+          "title": "That Stubborn Kinda’ Fellow",
+          "date": "1963-01-31"
+        },
+        {
+          "mbid": "6e95c314-580c-3968-a468-ec4c3fe249fb",
+          "title": "M.P.G.",
+          "date": "1969-04-30"
+        },
+        {
+          "mbid": "71433357-ec97-3f57-af23-c37a254b3e40",
+          "title": "You’re All I Need",
+          "date": "1968-08"
+        },
+        {
+          "mbid": "79476b44-4177-394c-b71e-d29ab182f526",
+          "title": "Vulnerable",
+          "date": "1997-04-22"
+        },
+        {
+          "mbid": "82a4f23b-df64-4f3f-be50-ea3c8f6b5fcd",
+          "title": "You’re the Man",
+          "date": "2019-03-29"
+        },
+        {
+          "mbid": "8f85f6bd-fc06-3e31-bea3-d5b34b64015e",
+          "title": "The Soulful Moods of Marvin Gaye",
+          "date": "1961"
+        },
+        {
+          "mbid": "8fc2b2d5-a945-39c6-aa85-a89ebb064059",
+          "title": "Diana & Marvin",
+          "date": "1973-10-26"
+        },
+        {
+          "mbid": "9c1d3f44-61da-3ee7-b240-492021693d7c",
+          "title": "How Sweet It Is to Be Loved by You",
+          "date": "1965"
+        },
+        {
+          "mbid": "b703c155-cf7e-3087-ad2e-12c51d4f754d",
+          "title": "A Tribute to the Great Nat King Cole",
+          "date": "1965-11-01"
+        },
+        {
+          "mbid": "c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90",
+          "title": "What’s Going On",
+          "date": "1971-05-20"
+        },
+        {
+          "mbid": "c3726949-bc72-3266-8807-3fe3428e9ac4",
+          "title": "Moods of Marvin Gaye",
+          "date": "1966-05-23"
+        },
+        {
+          "mbid": "dc1fb531-35ce-3349-ba4f-72ffc8fd811e",
+          "title": "Dream of a Lifetime",
+          "date": "1985"
+        },
+        {
+          "mbid": "debbe38b-fbed-30bb-adbc-daa370037f8c",
+          "title": "When I’m Alone I Cry",
+          "date": "1964-04-01"
+        },
+        {
+          "mbid": "e3cb0ae6-cecd-3b91-b5cd-f5c38eefabcd",
+          "title": "Together",
+          "date": "1964-04-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1961,
+      "latestYearCandidate": 2019,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/afdb7919-059d-43c1-b668-ba1d265e7e42"
+      ],
+      "retrievedAt": "2026-12-11T21:48:11.009Z"
+    },
+    "jamle-maryjblige": {
+      "status": "discography-review",
+      "mbid": "db76c5ca-d555-4f09-b1db-baa1b713d875",
+      "aliases": [
+        "Blidge, Mary J.",
+        "Mary J Blige",
+        "Mary J. Blige & Friends",
+        "Mary J. Blige.",
+        "Mary J.Blidge",
+        "Mary J.Blige",
+        "Mary Jane Blige",
+        "May J. Blige"
+      ],
+      "countryCode": "US",
+      "originArea": "The Bronx",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "hip hop",
+        "hip hop soul",
+        "new jack swing",
+        "pop",
+        "r&b",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "18b2f604-ce57-3950-88c3-76d4a4fd5668",
+          "title": "Love & Life",
+          "date": "2003-08-22"
+        },
+        {
+          "mbid": "3b158502-4f45-309f-9624-818d7ff613ce",
+          "title": "No More Drama",
+          "date": "2001-08-18"
+        },
+        {
+          "mbid": "453d1b44-bd15-4594-bd1c-7afc675ee84a",
+          "title": "Good Morning Gorgeous",
+          "date": "2022-02-11"
+        },
+        {
+          "mbid": "49acb129-7958-3132-988c-bb85955b1c3c",
+          "title": "My Life",
+          "date": "1994-11-29"
+        },
+        {
+          "mbid": "4f024258-40d4-3275-a22f-b10ca95e57ea",
+          "title": "The Breakthrough",
+          "date": "2005-12-09"
+        },
+        {
+          "mbid": "60cb8192-3c7a-35b9-9c0c-cac2af16fb3b",
+          "title": "Growing Pains",
+          "date": "2007-12-18"
+        },
+        {
+          "mbid": "61bd00e5-b463-4301-a68d-2e99debb26a6",
+          "title": "My Life II…The Journey Continues (Act 1)",
+          "date": "2011-11-21"
+        },
+        {
+          "mbid": "6490cb98-f735-4fca-b0a9-c76e12f80784",
+          "title": "Gratitude",
+          "date": "2024-11-15"
+        },
+        {
+          "mbid": "74e75c5e-bf34-48ed-b139-75191fd32315",
+          "title": "Strength of a Woman",
+          "date": "2017-04-28"
+        },
+        {
+          "mbid": "8b42398d-4eca-31a8-babc-c68c392324ce",
+          "title": "Mary",
+          "date": "1999-08-17"
+        },
+        {
+          "mbid": "8debe6e5-7fd1-35ee-9d3f-96523536b9f8",
+          "title": "What’s the 411?",
+          "date": "1992-07-28"
+        },
+        {
+          "mbid": "9ccbab65-17e4-430b-ad88-21faac0f6660",
+          "title": "The London Sessions",
+          "date": "2014-11-24"
+        },
+        {
+          "mbid": "a377dc9a-b168-4f40-bdc2-8ceb5497c2c7",
+          "title": "A Mary Christmas",
+          "date": "2013-10-15"
+        },
+        {
+          "mbid": "b79461e7-9f10-30fb-a095-bb455d196db6",
+          "title": "Share My World",
+          "date": "1997-04-22"
+        },
+        {
+          "mbid": "c4afb855-9171-4282-a300-b3f6df7c60df",
+          "title": "Stronger With Each Tear",
+          "date": "2009-01-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/db76c5ca-d555-4f09-b1db-baa1b713d875"
+      ],
+      "retrievedAt": "2026-12-11T21:48:17.838Z"
+    },
+    "jamle-mastodon": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+          "name": "Mastodon",
+          "score": 100,
+          "disambiguation": "American heavy metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "e41ca3b3-318b-41a7-93c9-717dae50dc23",
+          "name": "Mastodon",
+          "score": 76,
+          "disambiguation": "appears on Drunken Arseholes’ track",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "b5b8f907-ba4d-4419-9e24-ddc8468bd9d5",
+          "name": "Mastodon",
+          "score": 76,
+          "disambiguation": "solo project of Rick Rodney",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-matchboxtwenty": {
+      "status": "discography-review",
+      "mbid": "75af9d25-cf32-49c0-9192-60bd8e9784e6",
+      "aliases": [
+        "Matchbox 20",
+        "Matchbox20",
+        "matchboxtwenty",
+        "mb20"
+      ],
+      "countryCode": "US",
+      "originArea": "Orlando",
+      "genreCandidates": [
+        "alternative rock",
+        "pop",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1b6c629c-9920-4678-a578-8f78bb5558f6",
+          "title": "North",
+          "date": "2012-08-28"
+        },
+        {
+          "mbid": "8eda03d5-8934-3657-bebe-9b231380b299",
+          "title": "Mad Season",
+          "date": "2000-05-23"
+        },
+        {
+          "mbid": "950010c6-8504-4e35-84c4-09b02e939c8e",
+          "title": "Where the Light Goes",
+          "date": "2023-05-26"
+        },
+        {
+          "mbid": "a13e9013-0d60-3013-8d57-c48539c9dfea",
+          "title": "More Than You Think You Are",
+          "date": "2002-11-12"
+        },
+        {
+          "mbid": "dbb71f1a-f9cb-3586-ba93-94150398368d",
+          "title": "Yourself or Someone Like You",
+          "date": "1996-10-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/75af9d25-cf32-49c0-9192-60bd8e9784e6"
+      ],
+      "retrievedAt": "2026-12-11T21:48:25.744Z"
+    },
+    "jamle-maydayparade": {
+      "status": "discography-review",
+      "mbid": "39076047-fce8-44cc-a388-4f6baba4acb4",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Tallahassee",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "emo pop",
+        "indie rock",
+        "pop punk",
+        "power pop"
+      ],
+      "albums": [
+        {
+          "mbid": "07aa3b50-d2fe-4440-804a-9017e0cfa4b5",
+          "title": "Black Lines",
+          "date": "2015-10-09"
+        },
+        {
+          "mbid": "1df367a2-97b8-42ba-af50-d4faaf9c02ad",
+          "title": "Sweet",
+          "date": "2025-04-18"
+        },
+        {
+          "mbid": "225a15ac-5957-4dec-81fd-6bdb9ce1dbee",
+          "title": "Sugar",
+          "date": "2026-07-24"
+        },
+        {
+          "mbid": "7fccdb96-6776-4ba9-825f-f21c3df2e499",
+          "title": "What It Means to Fall Apart",
+          "date": "2021-11-19"
+        },
+        {
+          "mbid": "bea3a4ff-b0fa-45d5-9ca6-24051179eeb9",
+          "title": "Sad",
+          "date": "2025-10-03"
+        },
+        {
+          "mbid": "cdc19447-044b-4d02-9004-3cce53edae03",
+          "title": "Anywhere but Here",
+          "date": "2009-10-06"
+        },
+        {
+          "mbid": "d1ed713e-11ae-4fcc-9ddc-bb4679dc98ba",
+          "title": "Sunnyland",
+          "date": "2018-06-15"
+        },
+        {
+          "mbid": "d246a1e0-14bc-4833-9c78-9037b639f414",
+          "title": "Mayday Parade",
+          "date": "2011-10-03"
+        },
+        {
+          "mbid": "d8961df1-1f18-48df-a171-ddaa18877018",
+          "title": "Monsters in the Closet",
+          "date": "2013-10-08"
+        },
+        {
+          "mbid": "fb0aed39-bcb9-3252-bdf1-d49be4caa72b",
+          "title": "A Lesson in Romantics",
+          "date": "2007-07-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/39076047-fce8-44cc-a388-4f6baba4acb4"
+      ],
+      "retrievedAt": "2026-12-11T21:48:41.809Z"
+    },
+    "jamle-mazzystar": {
+      "status": "discography-review",
+      "mbid": "c48d4327-8122-4286-af66-05e1ee6ac4d8",
+      "aliases": [
+        "Mazy Star",
+        "Mazzy Starr"
+      ],
+      "countryCode": "US",
+      "originArea": "Santa Monica",
+      "genreCandidates": [
+        "alternative country",
+        "alternative rock",
+        "dream pop",
+        "indie pop",
+        "indie rock",
+        "neo-psychedelia",
+        "paisley underground",
+        "psychedelic folk",
+        "rock",
+        "shoegaze",
+        "slowcore"
+      ],
+      "albums": [
+        {
+          "mbid": "2863caa0-14e9-3016-83e4-4f0cdab55f4f",
+          "title": "So Tonight That I Might See",
+          "date": "1993-09-27"
+        },
+        {
+          "mbid": "328f73a5-37d1-35cc-8538-f880f4f18520",
+          "title": "She Hangs Brightly",
+          "date": "1990-05-21"
+        },
+        {
+          "mbid": "966a02cf-fc62-3abc-8560-c60ce115efed",
+          "title": "Among My Swan",
+          "date": "1996-10-29"
+        },
+        {
+          "mbid": "e073708a-d2f6-412a-8d35-817be8794bed",
+          "title": "Seasons of Your Day",
+          "date": "2013-09-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c48d4327-8122-4286-af66-05e1ee6ac4d8"
+      ],
+      "retrievedAt": "2026-12-11T21:48:57.888Z"
+    },
+    "jamle-meatloaf": {
+      "status": "discography-review",
+      "mbid": "b134d1bf-c7c7-4427-93ac-9fdbc2b59ef1",
+      "aliases": [
+        "Marvin Lee",
+        "Marvin Lee Aday",
+        "Meat Loaf Aday",
+        "Meat Loaf and Friends",
+        "Meatloaf",
+        "Michael Lee Aday",
+        "ミート・ローフ"
+      ],
+      "countryCode": "US",
+      "originArea": "Dallas",
+      "genreCandidates": [
+        "aor",
+        "classic rock",
+        "hard rock",
+        "pop rock",
+        "progressive rock",
+        "rock",
+        "rock opera",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1c1841d3-2f62-3acd-a1ad-50c0b4a5e9fd",
+          "title": "Couldn’t Have Said It Better",
+          "date": "2003-03-31"
+        },
+        {
+          "mbid": "442f2979-6643-4691-b63e-3e1a474b692d",
+          "title": "Hell in a Handbasket",
+          "date": "2011-12-02"
+        },
+        {
+          "mbid": "47616c4c-5d4b-30f6-83bc-60e1c696b099",
+          "title": "Bat Out of Hell",
+          "date": "1977-10-21"
+        },
+        {
+          "mbid": "4dc75e61-8f66-4d91-9e10-687d299e63b2",
+          "title": "What You See Is What You Get: The Motown Recordings",
+          "date": "2023-03-17"
+        },
+        {
+          "mbid": "5b1726ac-f594-478a-82a4-91ce87465c84",
+          "title": "Live at the Bottom Line 1985",
+          "date": "2016-11-01"
+        },
+        {
+          "mbid": "5ba37b98-40d5-4a70-b0f9-615d5c2f9c68",
+          "title": "Love and Death and an American Guitar",
+          "date": "2015"
+        },
+        {
+          "mbid": "758d7dc5-4aa2-3731-b970-549251a98232",
+          "title": "Bat Out of Hell II: Back Into Hell…",
+          "date": "1993-09-06"
+        },
+        {
+          "mbid": "81c07ee0-e1fc-3607-a00b-971eac4d657e",
+          "title": "Midnight at the Lost and Found",
+          "date": "1983-05-17"
+        },
+        {
+          "mbid": "a04414c4-090b-4e68-ab29-8c46d2028631",
+          "title": "Braver Than We Are",
+          "date": "2016-09-09"
+        },
+        {
+          "mbid": "a65547b4-619d-3167-a981-06f3cba486d0",
+          "title": "Bad Attitude",
+          "date": "1984"
+        },
+        {
+          "mbid": "b5a26622-a5fc-33a6-b4d3-57e9ce53b444",
+          "title": "Bat Out of Hell III: The Monster Is Loose",
+          "date": "2006-10-20"
+        },
+        {
+          "mbid": "b7cb5cb0-c8b1-4ca1-8b5b-b99b82cca923",
+          "title": "Hang Cool Teddy Bear",
+          "date": "2010-04-19"
+        },
+        {
+          "mbid": "bfc8beb3-dc20-3bc4-a22f-5ccb405d0791",
+          "title": "Dead Ringer",
+          "date": "1981-09-04"
+        },
+        {
+          "mbid": "d178d8e8-4d36-3e9c-8303-2f83075d4941",
+          "title": "Welcome to the Neighbourhood",
+          "date": "1995-10-30"
+        },
+        {
+          "mbid": "e5b55a3a-5c56-4e22-82ef-6068f80806ae",
+          "title": "Bat Out Of Hell",
+          "date": "1994"
+        },
+        {
+          "mbid": "f82b701f-65fc-3f43-8780-41b98cd54d33",
+          "title": "Blind Before I Stop",
+          "date": "1986-10-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b134d1bf-c7c7-4427-93ac-9fdbc2b59ef1"
+      ],
+      "retrievedAt": "2026-12-11T21:49:07.809Z"
+    },
+    "jamle-meekmill": {
+      "status": "discography-review",
+      "mbid": "31bcadcc-e1da-4cad-bec8-2f4f1d41b095",
+      "aliases": [
+        "Meek Millz",
+        "Robert Rihmeek Williams"
+      ],
+      "countryCode": "US",
+      "originArea": "Philadelphia",
+      "genreCandidates": [
+        "east coast hip hop",
+        "electronic",
+        "gangsta rap",
+        "hip hop",
+        "trap",
+        "uk garage",
+        "underground hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "1ee607e7-a246-46c2-bab9-b3041fcff0ab",
+          "title": "I Run My City",
+          "date": "2012"
+        },
+        {
+          "mbid": "2fc017b5-5144-4326-9e5d-735b7048be77",
+          "title": "Flamerz 5",
+          "date": "2022"
+        },
+        {
+          "mbid": "32677e4d-58af-4c78-ba0e-deb360ae32bc",
+          "title": "Dreams and Nightmares",
+          "date": "2012-10-26"
+        },
+        {
+          "mbid": "55627359-51e6-477d-a401-4953c408a1c3",
+          "title": "Expensive Pain",
+          "date": "2021-10-01"
+        },
+        {
+          "mbid": "86d5d73d-b3f7-48c5-bccc-6422412bf8ac",
+          "title": "Too Good To Be True",
+          "date": "2023-11-10"
+        },
+        {
+          "mbid": "c1420334-160d-4680-9f7b-d3e2c6e0e920",
+          "title": "Unreleased Killadelphia Muzik",
+          "date": "2014-10-27"
+        },
+        {
+          "mbid": "c68f63be-004b-41a4-828a-9e34bd8dfc35",
+          "title": "Championships 2",
+          "date": "2020"
+        },
+        {
+          "mbid": "d2cd09e8-28e1-430b-bc21-c0f9b6831f58",
+          "title": "Wins & Losses",
+          "date": "2017-07-21"
+        },
+        {
+          "mbid": "dc439085-b4fb-4213-9b0d-5bd762d35890",
+          "title": "Dreams Worth More Than Money",
+          "date": "2015-06-29"
+        },
+        {
+          "mbid": "ed2044c6-15a8-4f13-95bb-4d9fa39e6d36",
+          "title": "Championships",
+          "date": "2018-11-29"
+        },
+        {
+          "mbid": "f5aa9fdb-4b3c-4c51-a82b-24e1f9ae074d",
+          "title": "The Freestyles (DJ Trigga & Grz Tapez Present)",
+          "date": "2012-08-13"
+        },
+        {
+          "mbid": "f6b8c5ea-3ccf-4ead-ba31-f91e3ed3a6bf",
+          "title": "First Come First Serve",
+          "date": "2015-09-02"
+        },
+        {
+          "mbid": "fea6aebe-de92-4365-bcdb-1999788d85aa",
+          "title": "Cream",
+          "date": "2015-07-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/31bcadcc-e1da-4cad-bec8-2f4f1d41b095"
+      ],
+      "retrievedAt": "2026-12-11T21:49:23.877Z"
     }
   }
 }
