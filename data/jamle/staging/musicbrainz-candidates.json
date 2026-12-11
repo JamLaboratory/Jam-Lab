@@ -74902,6 +74902,1586 @@
           "type": null
         }
       ]
+    },
+    "jamle-theverve": {
+      "status": "discography-review",
+      "mbid": "d4d17620-fd97-4574-92a8-a2cb7e72ce42",
+      "aliases": [
+        "Verve",
+        "ザ・ヴァーヴ"
+      ],
+      "countryCode": "GB",
+      "originArea": "Wigan",
+      "genreCandidates": [
+        "alternative rock",
+        "britpop",
+        "neo-psychedelia",
+        "post-britpop",
+        "rock",
+        "shoegaze",
+        "space rock revival"
+      ],
+      "albums": [
+        {
+          "mbid": "2e65b39d-405f-3b59-84ec-5f3e8e660b95",
+          "title": "A Northern Soul",
+          "date": "1995-07-03"
+        },
+        {
+          "mbid": "362b7ad8-f0db-30bf-a68e-0b1ec56c6190",
+          "title": "A Storm in Heaven",
+          "date": "1993-06-15"
+        },
+        {
+          "mbid": "3dd0c8e4-af53-3605-9c20-f27c7635fb60",
+          "title": "Urban Hymns",
+          "date": "1997-09-29"
+        },
+        {
+          "mbid": "a0fcb9a4-f495-3069-a24c-44558181b215",
+          "title": "Forth",
+          "date": "2008-08-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2008,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d4d17620-fd97-4574-92a8-a2cb7e72ce42"
+      ],
+      "retrievedAt": "2026-12-11T23:30:37.053Z"
+    },
+    "jamle-thinlizzy": {
+      "status": "discography-review",
+      "mbid": "6a726ac6-019e-455c-8bbb-571a77bed52e",
+      "aliases": [
+        "Phil Lynott & Thin Lizzy",
+        "Thin Lizzie"
+      ],
+      "countryCode": "IE",
+      "originArea": "Dublin",
+      "genreCandidates": [
+        "celtic rock",
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "pop rock",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0765ba50-a1d4-3fa7-a663-07fe12ea405a",
+          "title": "Chinatown",
+          "date": "1980-10"
+        },
+        {
+          "mbid": "086cc7d5-455d-377f-8dfe-81360cee62ac",
+          "title": "Renegade",
+          "date": "1981-11-20"
+        },
+        {
+          "mbid": "0e50cfc6-0830-3e6b-a443-d39237b1d34c",
+          "title": "Black Rose: A Rock Legend",
+          "date": "1979-04-13"
+        },
+        {
+          "mbid": "3e0381e9-56e2-36ea-8d7b-5b024be09594",
+          "title": "Nightlife",
+          "date": "1974"
+        },
+        {
+          "mbid": "4defa408-6966-4c9a-b1d6-f26dd5cccb06",
+          "title": "Live Rarities",
+          "date": "2024-08-23"
+        },
+        {
+          "mbid": "4e9fb94d-ae5f-3b08-ac89-bf8d2489a7b2",
+          "title": "Black Rose Sessions",
+          "date": null
+        },
+        {
+          "mbid": "5644f7d6-9c27-3740-829f-47d4167c84ac",
+          "title": "Thin Lizzy",
+          "date": "1971-04"
+        },
+        {
+          "mbid": "58d9e7fb-3186-3fd6-b7f3-32784179c855",
+          "title": "Bad Reputation",
+          "date": "1977-09-02"
+        },
+        {
+          "mbid": "5ad79fbc-05c7-3e37-896b-23dfc553ef94",
+          "title": "Vagabonds of the Western World",
+          "date": "1973"
+        },
+        {
+          "mbid": "634a7c5f-b10b-3634-9261-eef34ad03eaf",
+          "title": "Fighting",
+          "date": "1975-09-12"
+        },
+        {
+          "mbid": "90870709-5bb3-4a8a-b784-29049f6ff32f",
+          "title": "Studio Sessions 1974",
+          "date": "1974"
+        },
+        {
+          "mbid": "cdf7a087-0cd4-3eb3-aef9-4f8986325600",
+          "title": "Johnny the Fox",
+          "date": "1976-10-16"
+        },
+        {
+          "mbid": "d55dae0d-835d-3756-8805-196e41bacc2f",
+          "title": "Jailbreak",
+          "date": "1976"
+        },
+        {
+          "mbid": "d563a202-d242-3906-80fe-31e66fb948ba",
+          "title": "Shades of a Blue Orphanage",
+          "date": "1972-03-10"
+        },
+        {
+          "mbid": "fe48fbb7-8462-3ff2-b50d-bf3ea6d7c2b4",
+          "title": "Thunder and Lightning",
+          "date": "1983-03-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6a726ac6-019e-455c-8bbb-571a77bed52e"
+      ],
+      "retrievedAt": "2026-12-11T23:30:48.165Z"
+    },
+    "jamle-threedaysgrace": {
+      "status": "discography-review",
+      "mbid": "fabb37f8-eb2a-4cc1-a72a-b56935bbb72d",
+      "aliases": [
+        "3 Days Grace",
+        "3 Days Grave"
+      ],
+      "countryCode": "CA",
+      "originArea": "Norwood",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "059ce793-fb36-4e3d-8b6c-0c4b395fb91a",
+          "title": "Human",
+          "date": "2015-03-27"
+        },
+        {
+          "mbid": "15565416-abe2-4493-9750-0b8ea4c4855c",
+          "title": "Outsider",
+          "date": "2018-03-09"
+        },
+        {
+          "mbid": "183509e8-137b-4e8b-8f76-381432094ae8",
+          "title": "Transit of Venus",
+          "date": "2012-10-02"
+        },
+        {
+          "mbid": "2a179acf-f380-3c1e-9b5d-ceda98b5fcf2",
+          "title": "Three Days Grace",
+          "date": "2003-07-22"
+        },
+        {
+          "mbid": "43b01374-b5d5-41cf-98fd-88ea371fcf73",
+          "title": "EXPLOSIONS",
+          "date": "2022-05-06"
+        },
+        {
+          "mbid": "62b5b07f-d348-4f1e-98eb-2b0bccc772ae",
+          "title": "Life Starts Now",
+          "date": "2009-09-22"
+        },
+        {
+          "mbid": "78f87423-509c-4280-b37f-2d34f1e9435b",
+          "title": "One‐X",
+          "date": "2006"
+        },
+        {
+          "mbid": "be475d52-1eb0-3d96-91b0-f5a19a462ed7",
+          "title": "One-X",
+          "date": "2006-06-13"
+        },
+        {
+          "mbid": "da16ad23-ab57-4817-bef7-ab164ec8f387",
+          "title": "Alienation",
+          "date": "2025-08-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/fabb37f8-eb2a-4cc1-a72a-b56935bbb72d"
+      ],
+      "retrievedAt": "2026-12-11T23:30:54.926Z"
+    },
+    "jamle-tobykeith": {
+      "status": "discography-review",
+      "mbid": "2f951906-5629-4fef-a260-5033151c162a",
+      "aliases": [
+        "Keith Toby",
+        "Toby Keith Covel",
+        "Toky Keith"
+      ],
+      "countryCode": "US",
+      "originArea": "Clinton",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "pop",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "14437009-3202-305b-afab-574b4771ad5f",
+          "title": "White Tra$h With Money",
+          "date": "2006-04-11"
+        },
+        {
+          "mbid": "18c37288-0f9e-4f1e-8d8b-a5d5cb9cd99e",
+          "title": "Drinks After Work",
+          "date": "2013-10-29"
+        },
+        {
+          "mbid": "1914f5e4-13e6-34f3-8441-0d29a3ca1bd0",
+          "title": "Toby Keith",
+          "date": "1993-04-20"
+        },
+        {
+          "mbid": "1ff7f5ec-d522-3866-81a2-68feaec74ad0",
+          "title": "Shock’n Y’all",
+          "date": "2003-11-04"
+        },
+        {
+          "mbid": "3f3fd084-2cf8-4d15-bbdc-9ab57b4c7984",
+          "title": "A Classic Christmas",
+          "date": "2007-10-23"
+        },
+        {
+          "mbid": "43f91428-abcf-3d8b-9ab3-faf47ecf72ad",
+          "title": "Dream Walkin’",
+          "date": "1997-06-04"
+        },
+        {
+          "mbid": "52e2e595-0751-3d12-8259-de609454d4df",
+          "title": "Unleashed",
+          "date": "2002-07-23"
+        },
+        {
+          "mbid": "5a488308-38ec-385a-8b03-4f6db84e385c",
+          "title": "Boomtown",
+          "date": "1994"
+        },
+        {
+          "mbid": "5f758338-7493-428a-aa5c-c61e5e8d6648",
+          "title": "Clancy’s Tavern",
+          "date": "2011-10-21"
+        },
+        {
+          "mbid": "6ac38805-61f3-3680-97af-996755a28fd7",
+          "title": "Christmas to Christmas",
+          "date": "1995-10-17"
+        },
+        {
+          "mbid": "70407690-0953-42f0-b4a7-4c58c901e3ff",
+          "title": "35 mph Town",
+          "date": "2015-10-09"
+        },
+        {
+          "mbid": "75a2d216-f6f9-35df-bf29-2515f23ab6d8",
+          "title": "Honkytonk University",
+          "date": "2005-05-17"
+        },
+        {
+          "mbid": "77d0a308-23b9-3650-8e33-c212ca47a1ec",
+          "title": "Big Dog Daddy",
+          "date": "2007-06-12"
+        },
+        {
+          "mbid": "91666fac-0e8a-35fa-b34c-92c3839c3a6f",
+          "title": "That Don’t Make Me a Bad Guy",
+          "date": "2008-10-28"
+        },
+        {
+          "mbid": "9178b346-9603-469b-b001-22910903a5f5",
+          "title": "Hope on the Rocks",
+          "date": "2012-10-30"
+        },
+        {
+          "mbid": "917b5c5b-e55f-3856-9a61-07c8da1a1bc4",
+          "title": "How Do You Like Me Now?!",
+          "date": "1999-11-02"
+        },
+        {
+          "mbid": "91ee0332-07d8-438d-8c05-a08fde15007b",
+          "title": "Peso in My Pocket",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "94306982-9653-4b25-8d8c-85d1da68a5b3",
+          "title": "Bullets in the Gun",
+          "date": "2010-10-04"
+        },
+        {
+          "mbid": "b57eb239-ec48-4530-9cf2-755f27425085",
+          "title": "American Ride",
+          "date": "2009-10-06"
+        },
+        {
+          "mbid": "b5be6731-04f7-3110-9334-3555bf2fb74e",
+          "title": "A Toby Keith Classic Christmas Volume Two",
+          "date": "2007-10-23"
+        },
+        {
+          "mbid": "d8f02615-6e0a-3103-b433-df8a01313ba7",
+          "title": "Pull My Chain",
+          "date": "2001-08-10"
+        },
+        {
+          "mbid": "e35c3ed9-3b22-3f9b-b2eb-3cd6b8642fbc",
+          "title": "Blue Moon",
+          "date": "1996-04"
+        },
+        {
+          "mbid": "e3efefdb-5527-4ea0-8926-c1281f48d22b",
+          "title": "The Bus Songs",
+          "date": "2017-09-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1993,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2f951906-5629-4fef-a260-5033151c162a"
+      ],
+      "retrievedAt": "2026-12-11T23:32:37.108Z"
+    },
+    "jamle-tomjones": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "57c6f649-6cde-48a7-8114-2a200247601a",
+          "name": "Tom Jones",
+          "score": 100,
+          "disambiguation": "Welsh pop singer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "79d26f81-e2ff-4708-b5db-459c280c9eec",
+          "name": "Tom Jones",
+          "score": 67,
+          "disambiguation": "musical theatre lyricist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1e0366bb-c014-4ddd-bf90-35fe24813f85",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "featured on “Something Has Happened” by Blake Alan",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2a3389c5-baf4-41d7-abc0-0108207cfe73",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "\"Tuff\"",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2213de3f-6361-46e3-9bc8-84a114690111",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "Welsh drummer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "28f93803-c136-45be-8c62-c1f4a8a6e58e",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "Australian DJ",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "46dd0911-d34b-480f-982c-797749fe3dcb",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "saxophone, blues",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "341378cb-a1aa-4f9b-b968-a9217da1e89e",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "jazz drummer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "54675365-7b06-411b-883d-4e3fcc7a7272",
+          "name": "Tom Jones",
+          "score": 64,
+          "disambiguation": "guitar player",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-tompettyandtheheartbreakers": {
+      "status": "discography-review",
+      "mbid": "f93dbc64-6f08-4033-bcc7-8a0bb4689849",
+      "aliases": [
+        "Tom Petty",
+        "Tom Petty & the Heartbreakers"
+      ],
+      "countryCode": "US",
+      "originArea": "Gainesville",
+      "genreCandidates": [
+        "classic rock",
+        "heartland rock",
+        "pop rock",
+        "power pop",
+        "rock",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0eb944b6-917e-3040-ab90-47becbdc369a",
+          "title": "The Last DJ",
+          "date": "2002-10-08"
+        },
+        {
+          "mbid": "0f0eefa6-de67-3af9-8587-1e51c6768ace",
+          "title": "Hard Promises",
+          "date": "1981-05-05"
+        },
+        {
+          "mbid": "44ac43fc-165c-4f49-965e-e81a5bc7318b",
+          "title": "The Homecoming Concert",
+          "date": "1994"
+        },
+        {
+          "mbid": "481e8a61-e018-3f09-9f2e-273774d90688",
+          "title": "Let Me Up (I’ve Had Enough)",
+          "date": "1987-04-27"
+        },
+        {
+          "mbid": "59cb1d59-e0c8-37f0-a2af-9bc8df64f6cd",
+          "title": "Tom Petty and the Heartbreakers",
+          "date": "1976-11-09"
+        },
+        {
+          "mbid": "5d0f84d9-c4e3-4ce0-92ca-b695d4f7f18a",
+          "title": "The 1985 Rehearsal Tape",
+          "date": "2016"
+        },
+        {
+          "mbid": "5da20715-5feb-4a02-a349-df5fd82f440a",
+          "title": "2006‐09‐21: PBS Soundstage, Stephan C. O’Connell Center, Gainesville, FL",
+          "date": "2025-08-09"
+        },
+        {
+          "mbid": "635898ec-81c7-4b28-90cf-e1ea9e83251b",
+          "title": "Hypnotic Eye",
+          "date": "2014-07-28"
+        },
+        {
+          "mbid": "6ee82fe8-09ba-31b1-a6af-715e7428058a",
+          "title": "Echo",
+          "date": "1999-04-13"
+        },
+        {
+          "mbid": "75f6f410-73e6-485b-898d-6fdaea4c0266",
+          "title": "Mojo",
+          "date": "2010-04-21"
+        },
+        {
+          "mbid": "84c5eeb2-5278-35cb-96d5-85297ca5d964",
+          "title": "Into the Great Wide Open",
+          "date": "1991-07-02"
+        },
+        {
+          "mbid": "871631b9-651c-3c2e-88ae-3a2491d9eb6b",
+          "title": "Damn the Torpedoes",
+          "date": "1979-10-19"
+        },
+        {
+          "mbid": "8ce9a914-7016-37e9-ad80-659a07bd4783",
+          "title": "Southern Accents",
+          "date": "1985-04"
+        },
+        {
+          "mbid": "bafdb320-ed58-30f5-aba0-865dda905594",
+          "title": "You’re Gonna Get It!",
+          "date": "1978-05-02"
+        },
+        {
+          "mbid": "c66bed04-8035-379b-a72e-e526a4a764cf",
+          "title": "Long After Dark",
+          "date": "1982-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1976,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f93dbc64-6f08-4033-bcc7-8a0bb4689849"
+      ],
+      "retrievedAt": "2026-12-11T23:32:52.456Z"
+    },
+    "jamle-tonybennett": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8be0594f-8c13-46bb-ab06-f93ffba5c776",
+          "name": "Tony Bennett",
+          "score": 100,
+          "disambiguation": "US jazz/standards vocalist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "7268ff55-3ac2-4546-a0cf-d7273840472f",
+          "name": "Tony Bennett",
+          "score": 65,
+          "disambiguation": "house/electro artist aka Tony B!",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-tool": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2",
+          "name": "Tool",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "bbfa1e12-8b61-4ed8-bc6e-52d2298f41a2",
+          "name": "Tool",
+          "score": 72,
+          "disambiguation": "90s trance DJ Thomas Büttner, aka DJ Tool",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "2e0ebdf9-e280-4900-b0f9-b5494dc9e960",
+          "name": "Tool",
+          "score": 70,
+          "disambiguation": "Seattle band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "00544554-02d1-4784-a5b3-899e8aba8d68",
+          "name": "Tool",
+          "score": 69,
+          "disambiguation": "Psychedelic Rock",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "789f860b-78e1-4c3d-a641-00e2943e9cc5",
+          "name": "Tool",
+          "score": 69,
+          "disambiguation": "Psytrance artists Oliver Gerth & Thomas Wilmering",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "22c94bce-544f-49ba-afdc-026beac4fd3e",
+          "name": "Tool",
+          "score": 69,
+          "disambiguation": "Pete Ax",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "c5918f40-d8b1-41e7-9f78-405fb6b90e17",
+          "name": "TooL",
+          "score": 69,
+          "disambiguation": "Japanese DJ",
+          "country": "JP",
+          "type": null
+        },
+        {
+          "mbid": "62926c7a-d855-4805-918d-d7e2ab924076",
+          "name": "Tool",
+          "score": 69,
+          "disambiguation": "has song \"Don't Be Cool\"",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-tootsandthemaytals": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-tracychapman": {
+      "status": "discography-review",
+      "mbid": "1129817c-488a-4096-80c1-77fc1b107c93",
+      "aliases": [
+        "Chapman, Tracy",
+        "Tracey Chapman",
+        "Tracy Chapman",
+        "Tracy L. Chapman"
+      ],
+      "countryCode": "US",
+      "originArea": "Cleveland",
+      "genreCandidates": [
+        "alternative folk",
+        "blues rock",
+        "contemporary folk",
+        "folk",
+        "folk pop",
+        "folk rock",
+        "pop",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "431724dd-2d26-3487-8197-1b7815420ba0",
+          "title": "Our Bright Future",
+          "date": "2008-11-07"
+        },
+        {
+          "mbid": "5b9a28ec-b1a8-3d9d-9eb8-204211cfbee5",
+          "title": "Let It Rain",
+          "date": "2002-10-14"
+        },
+        {
+          "mbid": "770495f5-b362-3c1e-9f50-b2fbded55174",
+          "title": "Crossroads",
+          "date": "1989-09-29"
+        },
+        {
+          "mbid": "9bdfd7c4-19f6-3d27-9f7a-e3d96b4fe0fc",
+          "title": "New Beginning",
+          "date": "1995-11-10"
+        },
+        {
+          "mbid": "9c1a6326-eb31-3a5e-904a-59709fb6471d",
+          "title": "Matters of the Heart",
+          "date": "1992-04-28"
+        },
+        {
+          "mbid": "a738bdf1-f610-30aa-9ae7-9a4f90d6f2d7",
+          "title": "Tracy Chapman",
+          "date": "1988-04-05"
+        },
+        {
+          "mbid": "b4825622-15a1-33e7-a085-78c99f140074",
+          "title": "Where You Live",
+          "date": "2005-09-05"
+        },
+        {
+          "mbid": "c76c4af9-03c4-3bbc-b5aa-7cb52f6e7972",
+          "title": "Telling Stories",
+          "date": "2000-01-18"
+        },
+        {
+          "mbid": "f155ee44-3a08-44ca-a15a-891e97a3d78c",
+          "title": "4 Years Selection",
+          "date": "2021-05-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 2021,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1129817c-488a-4096-80c1-77fc1b107c93"
+      ],
+      "retrievedAt": "2026-12-11T23:34:16.568Z"
+    },
+    "jamle-traffic": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9fadfba9-ecae-4383-a4d8-47b043cea19a",
+          "name": "Traffic",
+          "score": 100,
+          "disambiguation": "English rock band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "e5a87eb9-44ae-4910-8dc2-aa74020c0b0d",
+          "name": "Traffic",
+          "score": 78,
+          "disambiguation": "Estonian poprock band",
+          "country": "EE",
+          "type": "Group"
+        },
+        {
+          "mbid": "9ab85f6a-4db3-4e87-817f-737d8727e6f8",
+          "name": "Traffic",
+          "score": 74,
+          "disambiguation": "US rapper, ScHoolboy Q associate",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "aff26838-3808-4cde-a1fb-803da2134eb7",
+          "name": "Traffic",
+          "score": 73,
+          "disambiguation": "Russian drum & bass artist; Yuri Fedotov",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d055addc-c4c0-4aab-91c1-617272edb81c",
+          "name": "Traffic",
+          "score": 73,
+          "disambiguation": "Spanish hip hop",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "213e4fbd-7516-4c02-b615-6b4912cdc3ce",
+          "name": "Traffic",
+          "score": 72,
+          "disambiguation": "graphic design agency",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-trampledbyturtles": {
+      "status": "discography-review",
+      "mbid": "c6a5a49b-9885-42e6-9fb5-ccaaec05f753",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Duluth",
+      "genreCandidates": [
+        "bluegrass",
+        "folk rock",
+        "progressive bluegrass",
+        "progressive folk"
+      ],
+      "albums": [
+        {
+          "mbid": "338d8f7f-429f-4228-a232-945e5db3d406",
+          "title": "Stars and Satellites",
+          "date": "2012-04-10"
+        },
+        {
+          "mbid": "362ed38b-fe61-363e-a81a-c8a9a007888c",
+          "title": "Trouble",
+          "date": "2007-03-19"
+        },
+        {
+          "mbid": "3cf22731-764a-3d98-83a3-2d8836527df1",
+          "title": "Songs From a Ghost Town",
+          "date": "2004-10-05"
+        },
+        {
+          "mbid": "638c1852-3e9c-419f-b147-62790530138e",
+          "title": "Life Is Good on the Open Road",
+          "date": "2018-05-04"
+        },
+        {
+          "mbid": "6906f35a-3b9c-4d92-8576-3341098a39c6",
+          "title": "Always Here / Always Now",
+          "date": "2024-12-06"
+        },
+        {
+          "mbid": "6c669c32-3366-440e-91ba-3e8a0658cfab",
+          "title": "Good Dogs",
+          "date": "2026-11-20"
+        },
+        {
+          "mbid": "8906e2a1-3b7a-328f-9ded-ba46e3912a90",
+          "title": "Duluth",
+          "date": "2008"
+        },
+        {
+          "mbid": "b5156768-c7e9-447e-a15b-61282708da9d",
+          "title": "Wild Animals",
+          "date": "2014-07-15"
+        },
+        {
+          "mbid": "c96edca0-b45a-3e22-a3fa-cd08ba6d45a0",
+          "title": "Blue Sky and the Devil",
+          "date": "2005-04-20"
+        },
+        {
+          "mbid": "cbbdd0c5-10aa-429a-b3ed-621f2cf49c04",
+          "title": "Alan Sparhawk With Trampled by Turtles",
+          "date": "2025-05-30"
+        },
+        {
+          "mbid": "d55d0f68-88a7-4972-bda0-63e179d228d1",
+          "title": "Palomino",
+          "date": "2010-04-09"
+        },
+        {
+          "mbid": "e9eaf17e-31dd-41e9-b8f5-4682b765e4b5",
+          "title": "Alpenglow",
+          "date": "2022-10-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2004,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c6a5a49b-9885-42e6-9fb5-ccaaec05f753"
+      ],
+      "retrievedAt": "2026-12-11T23:35:35.137Z"
+    },
+    "jamle-travisscott": {
+      "status": "discography-review",
+      "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+      "aliases": [
+        "Jacques Berman Webster II",
+        "Jacques Bermon Webster II",
+        "Jacques Webster",
+        "T. Scott",
+        "Travi$ Scot",
+        "Travi$ Scott",
+        "Travi$ scott",
+        "Travis $cott",
+        "トラヴィス・スコット",
+        "特拉维斯·斯科特"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "experimental hip hop",
+        "hip hop",
+        "pop rap",
+        "southern hip hop",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "2d87c53b-5e6b-40c6-9c37-d7fe7bec08bd",
+          "title": "Birds in the Trap Sing McKnight",
+          "date": "2016-09-02"
+        },
+        {
+          "mbid": "2df67d00-a6cc-4b05-bc05-aea3a9a4be73",
+          "title": "Days Before Astroworld",
+          "date": "2017-08-15"
+        },
+        {
+          "mbid": "c0704c7d-dc5b-43cd-b372-8056a3bf7bb2",
+          "title": "ASTROWORLD",
+          "date": "2018-08-03"
+        },
+        {
+          "mbid": "d472e7a0-d266-49ac-bce9-fc9e5741cbfa",
+          "title": "XX",
+          "date": "2013"
+        },
+        {
+          "mbid": "e6c9fd37-0211-48a2-8927-d7ef284218c4",
+          "title": "Rodeo",
+          "date": "2015-09-04"
+        },
+        {
+          "mbid": "eac07d92-86b1-4fa7-906d-ec3177f8ebc2",
+          "title": "UTOPIA",
+          "date": "2023-07-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e4a51f17-a57b-47b1-b37b-f552d0f8e9e6"
+      ],
+      "retrievedAt": "2026-12-11T23:35:51.223Z"
+    },
+    "jamle-travistritt": {
+      "status": "discography-review",
+      "mbid": "615caab0-9cc2-4c24-9667-f46894be726e",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Marietta",
+      "genreCandidates": [
+        "country"
+      ],
+      "albums": [
+        {
+          "mbid": "0fd71bb7-0314-3eed-b0a9-cda302f07ae6",
+          "title": "The Restless Kind",
+          "date": "1996-08-27"
+        },
+        {
+          "mbid": "42934f39-ea6b-3926-b8b9-b163d51de34b",
+          "title": "No More Looking Over My Shoulder",
+          "date": "1998-10-13"
+        },
+        {
+          "mbid": "8460391f-9ccb-385f-a19d-dd600dc7b146",
+          "title": "The Storm",
+          "date": "2007-08-21"
+        },
+        {
+          "mbid": "85d4f56f-c307-303a-aadd-b6aa8a46522b",
+          "title": "Strong Enough",
+          "date": "2002-09-24"
+        },
+        {
+          "mbid": "9ad24d04-52d7-37ed-9497-23642f0dc79b",
+          "title": "Ten Feet Tall and Bulletproof",
+          "date": "1994-05-10"
+        },
+        {
+          "mbid": "a3dfa78f-15d9-4795-8f05-d9efcf1cd28e",
+          "title": "Set in Stone",
+          "date": "2021-05-07"
+        },
+        {
+          "mbid": "ab434540-02f2-4133-9da0-ef1af4ec3bdf",
+          "title": "Country Chapel",
+          "date": "2023"
+        },
+        {
+          "mbid": "c970cc50-e957-4cc1-8384-b72dcc36dad6",
+          "title": "Proud of the Country",
+          "date": "1987"
+        },
+        {
+          "mbid": "d0fd5330-f961-3140-8385-1c9264791a19",
+          "title": "T‐R‐O‐U‐B‐L‐E",
+          "date": "1992-08-18"
+        },
+        {
+          "mbid": "d6896814-47b5-3711-848d-6faaa4017436",
+          "title": "My Honky Tonk History",
+          "date": "2004-08-17"
+        },
+        {
+          "mbid": "e5e8569b-1006-43e8-9729-a2d2a207e7db",
+          "title": "Rare Tracks Compilation",
+          "date": "2011"
+        },
+        {
+          "mbid": "e8d1b84c-3035-3c6c-ae4e-d7246877e4a0",
+          "title": "Country Club",
+          "date": "1990-02-22"
+        },
+        {
+          "mbid": "eae917d9-c014-3a60-bf15-bd026e0751ab",
+          "title": "Down the Road I Go",
+          "date": "2000-10-03"
+        },
+        {
+          "mbid": "ef3385f4-450c-332d-ad93-e2419a141bd3",
+          "title": "A Travis Tritt Christmas: A Loving Time of Year",
+          "date": "1992-09-29"
+        },
+        {
+          "mbid": "f91cd421-0cec-3260-bf39-00088757fb8a",
+          "title": "It’s All About to Change",
+          "date": "1991-05-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1987,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/615caab0-9cc2-4c24-9667-f46894be726e"
+      ],
+      "retrievedAt": "2026-12-11T23:36:01.541Z"
+    },
+    "jamle-treatyoakrevival": {
+      "status": "discography-review",
+      "mbid": "3ed833d2-c293-4fd7-9786-f5e8c19268e1",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Odessa",
+      "genreCandidates": [
+        "country rock",
+        "red dirt",
+        "southern rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2d389b34-4b1e-41b6-86c5-c93b918fd51f",
+          "title": "Have a Nice Day",
+          "date": "2023-11-24"
+        },
+        {
+          "mbid": "77ee65f2-6e53-44ce-b461-fda27a6ea798",
+          "title": "The Talco Tapes (Explicit)",
+          "date": "2025-05-23"
+        },
+        {
+          "mbid": "8a069d00-822c-494a-bc0b-3e0929f897de",
+          "title": "No Vacancy",
+          "date": "2021-01-29"
+        },
+        {
+          "mbid": "9c6f06bf-c442-40c6-96e2-e132c3849153",
+          "title": "West Texas Degenerate",
+          "date": "2025-11-28"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2021,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3ed833d2-c293-4fd7-9786-f5e8c19268e1"
+      ],
+      "retrievedAt": "2026-12-11T23:36:17.275Z"
+    },
+    "jamle-tremonti": {
+      "status": "discography-review",
+      "mbid": "a06adf47-5d72-43ce-ad0b-d1e92707f133",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "United States",
+      "genreCandidates": [
+        "alternative metal",
+        "hard rock",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "03375ade-2e85-4ee0-a432-7d1052c63736",
+          "title": "Marching in Time",
+          "date": "2021-09-24"
+        },
+        {
+          "mbid": "1ed1d288-a213-4a4c-9b65-b15e6402e0ae",
+          "title": "Dust",
+          "date": "2016-04-29"
+        },
+        {
+          "mbid": "3ce614b9-3501-4729-b114-71bd569ddef4",
+          "title": "All I Was",
+          "date": "2012-07-16"
+        },
+        {
+          "mbid": "72f14d4a-72df-44e7-aaea-076ab54801e8",
+          "title": "The End Will Show Us How",
+          "date": "2025-01-10"
+        },
+        {
+          "mbid": "77ab3ec8-29b2-4d3b-b9c6-8e3497968b16",
+          "title": "Cauterize",
+          "date": "2015-06-09"
+        },
+        {
+          "mbid": "7a823c60-3cdd-4e94-8a24-3ad5cbe3a676",
+          "title": "A Dying Machine",
+          "date": "2018-06-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a06adf47-5d72-43ce-ad0b-d1e92707f133"
+      ],
+      "retrievedAt": "2026-12-11T23:36:33.354Z"
+    },
+    "jamle-trivium": {
+      "status": "discography-review",
+      "mbid": "1f5ff245-2837-4d4a-a609-e93e544478c3",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Orlando",
+      "genreCandidates": [
+        "heavy metal",
+        "melodic metalcore",
+        "metalcore",
+        "progressive metal",
+        "thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "0808245a-6ec5-3036-9bb0-7e225a719034",
+          "title": "The Crusade",
+          "date": "2006-10-04"
+        },
+        {
+          "mbid": "0b9cf904-2c08-4739-b552-21f5d6986350",
+          "title": "The Sin and the Sentence",
+          "date": "2017-10-20"
+        },
+        {
+          "mbid": "0e5bd95a-e94a-32f0-a29e-0857f11a2d06",
+          "title": "Ember to Inferno",
+          "date": "2003-09-29"
+        },
+        {
+          "mbid": "0eeb7101-2117-4d1b-a20a-ef0349449cc8",
+          "title": "Vengeance Falls",
+          "date": "2013-10-09"
+        },
+        {
+          "mbid": "2803e437-51cc-305e-a8fe-2daba8901eac",
+          "title": "Shogun",
+          "date": "2008-09-24"
+        },
+        {
+          "mbid": "54b8b44e-4153-3fc2-af0a-70c9c72ab9d3",
+          "title": "Ascendancy",
+          "date": "2005-03-13"
+        },
+        {
+          "mbid": "61fa3366-d19f-4e36-aeb6-5bd36edaf898",
+          "title": "In Waves",
+          "date": "2011-08-02"
+        },
+        {
+          "mbid": "6ae53f0e-0436-475a-8406-2b422d4adcd9",
+          "title": "What the Dead Men Say",
+          "date": "2020-04-24"
+        },
+        {
+          "mbid": "83d51a09-0748-49f3-820e-f56e21fe22b0",
+          "title": "Silence in the Snow",
+          "date": "2015-10-02"
+        },
+        {
+          "mbid": "b1183c53-78c8-44dd-8344-6de01ad473c2",
+          "title": "Crown in the Grave",
+          "date": "2026-11-20"
+        },
+        {
+          "mbid": "b9f9612d-fb59-4bf3-b0dc-d6bd3aa76245",
+          "title": "In the Court of the Dragon",
+          "date": "2021-10-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2003,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1f5ff245-2837-4d4a-a609-e93e544478c3"
+      ],
+      "retrievedAt": "2026-12-11T23:36:43.267Z"
+    },
+    "jamle-troyesivan": {
+      "status": "discography-review",
+      "mbid": "e5712ceb-c37a-4c49-a11c-ccf4e21852d4",
+      "aliases": [
+        "Troye Sivan",
+        "Troye Sivan Mellet",
+        "トロイ・シヴァン",
+        "트로이",
+        "트로이 시반"
+      ],
+      "countryCode": "AU",
+      "originArea": "Johannesburg",
+      "genreCandidates": [
+        "electropop",
+        "indie pop",
+        "pop",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0f9accd1-44bd-4e4c-ba80-dd6a0c0a6ddf",
+          "title": "Blue Neighbourhood",
+          "date": "2015-12-04"
+        },
+        {
+          "mbid": "511dbc31-340f-49f0-ae9f-94c77acec645",
+          "title": "She’s the Best",
+          "date": "2026-10-09"
+        },
+        {
+          "mbid": "5c0e582c-c6e4-4125-9f94-1f9270b6d7fd",
+          "title": "Bloom",
+          "date": "2018-08-31"
+        },
+        {
+          "mbid": "cbf8fc77-e2f0-4e73-9740-19cd6c0624a4",
+          "title": "Something to Give Each Other",
+          "date": "2023-10-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e5712ceb-c37a-4c49-a11c-ccf4e21852d4"
+      ],
+      "retrievedAt": "2026-12-11T23:36:59.360Z"
+    },
+    "jamle-tupacshakur": {
+      "status": "discography-review",
+      "mbid": "98b5a1d4-3f58-412f-950c-ee9d82743705",
+      "aliases": [
+        "2Pac",
+        "Lesane Parish Crooks",
+        "T. Shakur",
+        "Tupac Amaru Shakur",
+        "Tupac Shakur"
+      ],
+      "countryCode": "US",
+      "originArea": "East Harlem",
+      "genreCandidates": [
+        "conscious hip hop",
+        "gangsta rap",
+        "hip hop",
+        "west coast hip hop"
+      ],
+      "albums": [],
+      "studioAlbumCountCandidate": 0,
+      "debutYearCandidate": null,
+      "latestYearCandidate": null,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/98b5a1d4-3f58-412f-950c-ee9d82743705"
+      ],
+      "retrievedAt": "2026-12-11T23:37:15.454Z"
+    },
+    "jamle-turnover": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "3a4c8052-7c20-473f-8b41-c3a081cbeb13",
+          "name": "Turnover",
+          "score": 100,
+          "disambiguation": "rock band from Virginia Beach, Virginia",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "2e9da893-bea9-4e20-9fca-dcf09abfeae9",
+          "name": "TURNOVER",
+          "score": 86,
+          "disambiguation": "Mike Stocksdale",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-turnpiketroubadours": {
+      "status": "discography-review",
+      "mbid": "607edb17-d439-48db-8482-da92167e4a59",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Tahlequah",
+      "genreCandidates": [
+        "americana",
+        "country folk",
+        "country rock",
+        "folk rock",
+        "neo-traditional country",
+        "red dirt",
+        "roots rock"
+      ],
+      "albums": [
+        {
+          "mbid": "06725742-38d0-49d6-93fe-cff0da9e49f9",
+          "title": "Bossier City",
+          "date": "2007-12-07"
+        },
+        {
+          "mbid": "1c68e548-5c9d-4faa-9542-d5d6de63338f",
+          "title": "The Turnpike Troubadours",
+          "date": "2015-09-18"
+        },
+        {
+          "mbid": "4841688e-9fdb-4f47-af98-905242d88792",
+          "title": "Diamonds & Gasoline",
+          "date": "2009"
+        },
+        {
+          "mbid": "85bf2bad-79e7-4bd7-841f-9a90664a5b07",
+          "title": "Goodbye Normal Street",
+          "date": "2012-05-08"
+        },
+        {
+          "mbid": "b86b4cc4-de42-4aaf-a227-5c79135c3ed8",
+          "title": "A Cat in the Rain",
+          "date": "2023-08-25"
+        },
+        {
+          "mbid": "be5ee23a-d046-4b3a-977d-565f0195e869",
+          "title": "A Long Way From Your Heart",
+          "date": "2017-10-20"
+        },
+        {
+          "mbid": "e8d0c18b-d37f-4451-af6b-94261651a21f",
+          "title": "The Price of Admission",
+          "date": "2025-04-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/607edb17-d439-48db-8482-da92167e4a59"
+      ],
+      "retrievedAt": "2026-12-11T23:37:23.384Z"
+    },
+    "jamle-turnstile": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "7b748dac-f5ce-45a7-9b95-c1d8b5b013ed",
+          "name": "Turnstile",
+          "score": 100,
+          "disambiguation": "US hardcore punk band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "936a1d22-e8c4-4940-876e-09b47190d571",
+          "name": "TURNSTiLE",
+          "score": 87,
+          "disambiguation": "US modern rock band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "351bee54-3ee7-449d-b68e-c94da6798b97",
+          "name": "Turnstile",
+          "score": 86,
+          "disambiguation": "Spanish punk-rock band",
+          "country": "ES",
+          "type": "Group"
+        },
+        {
+          "mbid": "effbdb1d-1aac-4d8c-ad7c-bb6203edee87",
+          "name": "Turnstile",
+          "score": 85,
+          "disambiguation": "Dutch band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-twentyonepilots": {
+      "status": "discography-review",
+      "mbid": "a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+      "aliases": [
+        "21 Pilots",
+        "TWENTY ØNE PILØTS",
+        "twenty | one | pilots",
+        "twenty øne piløts"
+      ],
+      "countryCode": "US",
+      "originArea": "Columbus",
+      "genreCandidates": [
+        "alternative hip hop",
+        "alternative pop",
+        "alternative rock",
+        "electropop",
+        "hip hop",
+        "indie pop",
+        "indietronica",
+        "piano rock",
+        "pop rap",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0e8469e3-f23f-46f7-b3a3-236cffc99bf1",
+          "title": "Twenty One Pilots: Ohio Stadium",
+          "date": "2026-10-17"
+        },
+        {
+          "mbid": "480b2f67-7ad6-4e5e-a308-d243cb61f664",
+          "title": "Twenty One Pilots",
+          "date": "2009-12-29"
+        },
+        {
+          "mbid": "56a58213-5784-44d3-859c-8ae84e4f47cc",
+          "title": "Scaled and Icy",
+          "date": "2021-05-21"
+        },
+        {
+          "mbid": "71304780-1d90-4c34-bf5b-84935d8348bc",
+          "title": "Vessel",
+          "date": "2012-12-26"
+        },
+        {
+          "mbid": "7d1a547f-e58e-4601-b682-300e39a4aa18",
+          "title": "Breach",
+          "date": "2025-09-12"
+        },
+        {
+          "mbid": "b2460e22-8948-441a-b894-f031b57d4231",
+          "title": "Trench",
+          "date": "2018-10-05"
+        },
+        {
+          "mbid": "c64314d9-f071-4632-bd96-af53730ef0d0",
+          "title": "Regional at Best",
+          "date": "2011-07-08"
+        },
+        {
+          "mbid": "cf556b32-6f0c-4d32-9cbb-cc219a20566f",
+          "title": "Blurryface",
+          "date": "2015-05-15"
+        },
+        {
+          "mbid": "dbecf03e-18ab-4d35-8371-a30c1dc356ba",
+          "title": "Clancy",
+          "date": "2024-05-24"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a6c6897a-7415-4f8d-b5a5-3a5e05f3be67"
+      ],
+      "retrievedAt": "2026-12-11T23:37:40.675Z"
+    },
+    "jamle-twistedsister": {
+      "status": "discography-review",
+      "mbid": "c6122fee-089f-41c4-a34f-e5f7e5607b05",
+      "aliases": [
+        "Twisted Sister feat. Sebastian Bach",
+        "Twisted Sisters"
+      ],
+      "countryCode": "US",
+      "originArea": "Ho-Ho-Kus",
+      "genreCandidates": [
+        "glam",
+        "glam metal",
+        "glam rock",
+        "hard rock",
+        "heavy metal",
+        "metal"
+      ],
+      "albums": [
+        {
+          "mbid": "35c7a395-0204-340b-9770-f8c6a5d6898d",
+          "title": "Love Is for Suckers",
+          "date": "1987-07-29"
+        },
+        {
+          "mbid": "46ab7885-1a30-4b08-9ca5-3c47c75ac26e",
+          "title": "Come Out and Play",
+          "date": "1985-11-09"
+        },
+        {
+          "mbid": "52e6e299-c51a-3537-ac0a-8c1978acc54a",
+          "title": "Under the Blade",
+          "date": "1982"
+        },
+        {
+          "mbid": "82a42ad0-03fd-3281-bd28-648354344eab",
+          "title": "Still Hungry",
+          "date": "2004-08-24"
+        },
+        {
+          "mbid": "864bf5b7-bd42-3e95-9a31-729e2e9ea0e9",
+          "title": "You Can’t Stop Rock ’n’ Roll",
+          "date": "1983"
+        },
+        {
+          "mbid": "ce11e17f-1c1f-345e-9c41-e5f0010c3b53",
+          "title": "Stay Hungry",
+          "date": "1984-05-10"
+        },
+        {
+          "mbid": "dbd9c0ab-9746-3d51-a695-dc1ea112f112",
+          "title": "A Twisted Christmas",
+          "date": "2006-10-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2006,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c6122fee-089f-41c4-a34f-e5f7e5607b05"
+      ],
+      "retrievedAt": "2026-12-11T23:37:47.509Z"
+    },
+    "jamle-twodoorcinemaclub": {
+      "status": "discography-review",
+      "mbid": "6f1de078-6684-4792-820d-2ffad64c15ed",
+      "aliases": [],
+      "countryCode": "GB",
+      "originArea": "Bangor",
+      "genreCandidates": [
+        "alternative rock",
+        "indie pop",
+        "indie rock",
+        "indietronica",
+        "new rave",
+        "new wave",
+        "post-punk revival",
+        "rock",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "1f57f5fc-d0f7-4522-ab98-b7d6e6148c22",
+          "title": "Keep on Smiling",
+          "date": "2022-09-02"
+        },
+        {
+          "mbid": "38d45b9a-922c-4f3a-b1a7-0fcfb3ee8cfd",
+          "title": "Beacon",
+          "date": "2012-08-02"
+        },
+        {
+          "mbid": "559acc17-63ab-46f0-a055-104a1644379b",
+          "title": "Gameshow",
+          "date": "2016-10-14"
+        },
+        {
+          "mbid": "615513d5-1604-414f-a110-34d7d14663f2",
+          "title": "False Alarm",
+          "date": "2019-06-21"
+        },
+        {
+          "mbid": "a3597f45-b9d9-4c8a-803e-0a7d0d4d4e9b",
+          "title": "Tourist History",
+          "date": "2010-02-17"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6f1de078-6684-4792-820d-2ffad64c15ed"
+      ],
+      "retrievedAt": "2026-12-11T23:37:51.024Z"
     }
   }
 }
