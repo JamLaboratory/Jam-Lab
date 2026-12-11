@@ -58624,6 +58624,2121 @@
         "https://musicbrainz.org/artist/5c6acb91-4b9b-4245-b92f-e817295c4ed0"
       ],
       "retrievedAt": "2026-12-11T22:29:41.831Z"
+    },
+    "jamle-pussycatdolls": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-rkelly": {
+      "status": "discography-review",
+      "mbid": "c2d25856-a09a-4d15-b404-77dd19c19e63",
+      "aliases": [
+        "Kelly, R.",
+        "R Kelly",
+        "R-Kelly",
+        "R. Kellly",
+        "R.Kelly",
+        "Robert Kelly",
+        "Robert S. Kelly",
+        "Robert Sylvester Kelly"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "deep house",
+        "disco",
+        "future bass",
+        "gospel",
+        "hip hop",
+        "hip hop soul",
+        "house",
+        "neo soul",
+        "new jack swing",
+        "pop",
+        "pop rap",
+        "pop soul",
+        "quiet storm",
+        "r&b",
+        "soul",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "07afb00a-d227-43c4-b0e3-5674b326df70",
+          "title": "The Buffet",
+          "date": "2015-12-11"
+        },
+        {
+          "mbid": "09268006-0e47-49ec-908c-fc02258c7bd2",
+          "title": "Black Panties",
+          "date": "2013-12-06"
+        },
+        {
+          "mbid": "154926a8-2280-3f2a-a52c-34db07fa1398",
+          "title": "TP.3 Reloaded",
+          "date": "2005-07-05"
+        },
+        {
+          "mbid": "15a67f76-8bdd-30a3-be95-14cad96beb76",
+          "title": "Chocolate Factory",
+          "date": "2003-02-17"
+        },
+        {
+          "mbid": "1a5a6bcb-2be5-40cc-b24e-14ba52a6ebaa",
+          "title": "Write Me Back",
+          "date": "2012-06-25"
+        },
+        {
+          "mbid": "1b97fe26-be57-3589-9138-1bd3611d166c",
+          "title": "Unfinished Business",
+          "date": "2004-10-26"
+        },
+        {
+          "mbid": "2778cc20-1e50-41d5-b598-7af4c17812fb",
+          "title": "Untitled",
+          "date": "2009-11-30"
+        },
+        {
+          "mbid": "2b8f18e1-ab3e-4eed-8188-9e81afa7f568",
+          "title": "Love Letter",
+          "date": "2010-12-14"
+        },
+        {
+          "mbid": "41d1ba18-ef50-35f8-a2ab-b95f3886f2ab",
+          "title": "TP‐2.com",
+          "date": "2000-11-06"
+        },
+        {
+          "mbid": "457e7f29-7b07-38ce-87f0-82999409566f",
+          "title": "Double Up",
+          "date": "2007-05-25"
+        },
+        {
+          "mbid": "4a95db7b-c2c2-3596-b73f-9191c51ccf4c",
+          "title": "Love Land",
+          "date": "2002"
+        },
+        {
+          "mbid": "4e831689-56c0-38fa-9d0f-966341dae8b9",
+          "title": "R. Kelly",
+          "date": "1995-11-14"
+        },
+        {
+          "mbid": "ab707828-0ec1-32ef-aada-fd1bc503da52",
+          "title": "The Best of Both Worlds",
+          "date": "2002-01-01"
+        },
+        {
+          "mbid": "bac6df6f-bd3f-381b-a372-bb0350b4d236",
+          "title": "Born Into the ’90s",
+          "date": "1992"
+        },
+        {
+          "mbid": "bec5a775-907b-34e3-b15a-082f8da972e8",
+          "title": "12 Play",
+          "date": "1993-11-09"
+        },
+        {
+          "mbid": "ca4c16d0-6cde-4eb3-baae-1c0aa34daba2",
+          "title": "12 Nights of Christmas",
+          "date": "2016-10-21"
+        },
+        {
+          "mbid": "d0e531cc-3322-34bf-aae8-7e3ba0dcbe43",
+          "title": "Happy People / U Saved Me",
+          "date": "2004-08-24"
+        },
+        {
+          "mbid": "d1ed3488-4f59-3d75-a9fe-e7875b257f0f",
+          "title": "R.",
+          "date": "1998-11-10"
+        },
+        {
+          "mbid": "f07bf9cf-7d92-435f-90b4-664389e96fba",
+          "title": "I Admit It",
+          "date": "2022-12-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c2d25856-a09a-4d15-b404-77dd19c19e63"
+      ],
+      "retrievedAt": "2026-12-11T22:29:50.411Z"
+    },
+    "jamle-rageagainstthemachine": {
+      "status": "discography-review",
+      "mbid": "3798b104-01cb-484c-a3b0-56adc6399b80",
+      "aliases": [
+        "RATM",
+        "Rage",
+        "Rage Against the Machine",
+        "Rage Againts the Machine",
+        "レイジアゲインストザマシーン",
+        "レイジ・アゲインスト・ザ・マシーン"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "funk metal",
+        "heavy metal",
+        "metal",
+        "nu metal",
+        "rap metal",
+        "rap rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1305859b-8937-397f-9c33-39f62eb672fb",
+          "title": "Rage Against the Machine",
+          "date": "1992-11-06"
+        },
+        {
+          "mbid": "1b469da1-e542-346b-84e6-4d7fe45be181",
+          "title": "Evil Empire",
+          "date": "1996-03-28"
+        },
+        {
+          "mbid": "25e72bf4-09fc-3e66-9d31-9247d91b4819",
+          "title": "The Battle of Los Angeles",
+          "date": "1999-09"
+        },
+        {
+          "mbid": "38c1dd77-0116-380c-a4f5-2ea8e13389a3",
+          "title": "Renegades",
+          "date": "2000-11-28"
+        },
+        {
+          "mbid": "d575418c-a39d-42f1-8759-3af8b75cd7b6",
+          "title": "J.F.K.",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2000,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3798b104-01cb-484c-a3b0-56adc6399b80"
+      ],
+      "retrievedAt": "2026-12-11T22:31:36.499Z"
+    },
+    "jamle-rainbow": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e3cb4543-210f-499a-b0d1-3882c312dfb9",
+          "name": "Rainbow",
+          "score": 100,
+          "disambiguation": "UK hard rock/heavy metal band",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "64af8439-3319-4ad5-847c-79f828603427",
+          "name": "Rainbow",
+          "score": 79,
+          "disambiguation": "South Korean girl group",
+          "country": "KR",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-rammstein": {
+      "status": "discography-review",
+      "mbid": "b2d122f9-eadb-4930-a196-8f221eeb0c66",
+      "aliases": [
+        "Ramms+ein",
+        "Rammstien",
+        "Ramstein",
+        "Tempelprayers",
+        "ラムシュタイン"
+      ],
+      "countryCode": "DE",
+      "originArea": "Berlin",
+      "genreCandidates": [
+        "industrial",
+        "industrial metal",
+        "metal",
+        "neue deutsche härte"
+      ],
+      "albums": [
+        {
+          "mbid": "071fd9df-1946-4c05-a875-893cdf89f3d0",
+          "title": "Zeit",
+          "date": "2022-03-10"
+        },
+        {
+          "mbid": "15e65e08-85d1-3145-85b2-e18b9fbd4cba",
+          "title": "Rosenrot",
+          "date": "2005-10-14"
+        },
+        {
+          "mbid": "203daa21-9013-47f1-82be-d84eec8cafa5",
+          "title": "Zeitreise - Reisezeit",
+          "date": "2004"
+        },
+        {
+          "mbid": "2a323740-b615-35bc-9f58-1d2e6a5d9289",
+          "title": "Sehnsucht",
+          "date": "1997-08-22"
+        },
+        {
+          "mbid": "7abd667b-b60c-4b1e-9c5a-52079d9ad2ed",
+          "title": "Rosenrot",
+          "date": "2011"
+        },
+        {
+          "mbid": "806eb9e1-06c6-385e-bf04-f3c5e2b4a6be",
+          "title": "Herzeleid",
+          "date": "1995-09-24"
+        },
+        {
+          "mbid": "833a9e1a-62c0-32f6-ab47-7797c4d83b07",
+          "title": "Mutter",
+          "date": "2001-04-02"
+        },
+        {
+          "mbid": "da9fcca3-7dfc-45ee-b94e-54d898fe5bf3",
+          "title": "Liebe ist für alle da",
+          "date": "2009-10-16"
+        },
+        {
+          "mbid": "e4d39d2e-9420-4007-881a-9b5bc23944e0",
+          "title": "[Rammstein]",
+          "date": "2019-05-17"
+        },
+        {
+          "mbid": "ea9bf147-abbd-39df-b927-46fc945a5140",
+          "title": "Reise, Reise",
+          "date": "2004-09-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1995,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b2d122f9-eadb-4930-a196-8f221eeb0c66"
+      ],
+      "retrievedAt": "2026-12-11T22:31:56.944Z"
+    },
+    "jamle-ramones": {
+      "status": "discography-review",
+      "mbid": "d6ed7887-a401-47a8-893c-34b967444d26",
+      "aliases": [
+        "Ramones, The",
+        "The Ramones"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "classic rock",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "power pop",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0c41b5c2-e0e7-376a-8059-39f769b08a24",
+          "title": "Halfway to Sanity",
+          "date": "1987-09-15"
+        },
+        {
+          "mbid": "0d28173a-f23f-354a-97e7-82d6190d216c",
+          "title": "Road to Ruin",
+          "date": "1978-09-22"
+        },
+        {
+          "mbid": "1da98657-e7fd-326c-aea1-2ec803739e00",
+          "title": "Mondo Bizarro",
+          "date": "1992-09-24"
+        },
+        {
+          "mbid": "3ac42917-32a6-305a-9dd6-835a4424ce14",
+          "title": "Acid Eaters",
+          "date": "1993-12-01"
+        },
+        {
+          "mbid": "49afe458-8e5c-3ea1-bf5e-f131a3096df2",
+          "title": "Pleasant Dreams",
+          "date": "1981-07-20"
+        },
+        {
+          "mbid": "67b8c3ea-d2bc-3375-8b77-f73a048f2165",
+          "title": "Animal Boy",
+          "date": "1986-05"
+        },
+        {
+          "mbid": "729e7ddd-599d-332c-82fd-ebe1ff99d17e",
+          "title": "Subterranean Jungle",
+          "date": "1983-02"
+        },
+        {
+          "mbid": "7de1e321-4a53-3feb-b83e-f1dab88bf952",
+          "title": "Ramones",
+          "date": "1976-04-23"
+        },
+        {
+          "mbid": "b46e3fa3-f066-311b-a096-8c8b9353dab8",
+          "title": "End of the Century",
+          "date": "1980-02-04"
+        },
+        {
+          "mbid": "bc3b5116-300a-3696-919d-bca466a3f143",
+          "title": "Leave Home",
+          "date": "1977-01-10"
+        },
+        {
+          "mbid": "c2998c83-704e-3d14-8f17-a1987ad21e42",
+          "title": "Brain Drain",
+          "date": "1989-05-18"
+        },
+        {
+          "mbid": "dd959091-dba1-32b8-8159-0090959ce75b",
+          "title": "Rocket to Russia",
+          "date": "1977-11-04"
+        },
+        {
+          "mbid": "ede32ee7-c6e5-3bd4-98e2-aaf225c3a456",
+          "title": "Too Tough to Die",
+          "date": "1984"
+        },
+        {
+          "mbid": "fc1f2ab6-a252-3aca-958d-3a2a50e1a8ea",
+          "title": "¡Adios Amigos!",
+          "date": "1995-06-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1976,
+      "latestYearCandidate": 1995,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d6ed7887-a401-47a8-893c-34b967444d26"
+      ],
+      "retrievedAt": "2026-12-11T22:32:06.864Z"
+    },
+    "jamle-randytravis": {
+      "status": "discography-review",
+      "mbid": "09b697e3-a849-4670-ae49-e0b821a6271a",
+      "aliases": [
+        "Randy Bruce Traywick"
+      ],
+      "countryCode": "US",
+      "originArea": "North Carolina",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country gospel",
+        "gospel",
+        "neo-traditional country",
+        "progressive country",
+        "traditional country"
+      ],
+      "albums": [
+        {
+          "mbid": "12e22c63-fbd5-32e8-8756-bd1d7552027e",
+          "title": "Old 8x10",
+          "date": "1988-07-12"
+        },
+        {
+          "mbid": "14d2ff3c-cafd-3d7f-8cfc-77b967db5f4d",
+          "title": "No Holdin’ Back",
+          "date": "1989-09-15"
+        },
+        {
+          "mbid": "157b4ba0-2d93-335f-9882-7f284344a93b",
+          "title": "A Man Ain’t Made of Stone",
+          "date": "1999-09-21"
+        },
+        {
+          "mbid": "25f66bec-ed0f-3b81-a1b2-a55b8911cb96",
+          "title": "An Old Time Christmas",
+          "date": "1989"
+        },
+        {
+          "mbid": "31a104f3-9c07-3634-9ecd-cdfa4f13d56a",
+          "title": "Rise and Shine",
+          "date": "2002-10-15"
+        },
+        {
+          "mbid": "445e322a-f7f6-3605-ab25-d2b8c47e2c7d",
+          "title": "Heroes & Friends",
+          "date": "1990-09-11"
+        },
+        {
+          "mbid": "4b0efd4d-6b49-35d5-aed4-a6cd30a27ebe",
+          "title": "Always & Forever",
+          "date": "1987"
+        },
+        {
+          "mbid": "50785c64-441b-30cb-a232-6b14c535abf6",
+          "title": "Passing Through",
+          "date": "2004-11-09"
+        },
+        {
+          "mbid": "558adbcd-3f92-34d1-854c-69506e3ec462",
+          "title": "Glory Train: Songs of Faith, Worship, and Praise",
+          "date": "2005-10-25"
+        },
+        {
+          "mbid": "65d14b73-a631-32f5-9437-d73aff6c3603",
+          "title": "Storms of Life",
+          "date": "1986-06-06"
+        },
+        {
+          "mbid": "6847454b-220d-3479-bb41-b2e6fd50d368",
+          "title": "You and You Alone",
+          "date": "1998-04-21"
+        },
+        {
+          "mbid": "71ff77cd-e44b-307a-b58d-c50c5c860248",
+          "title": "Worship & Faith",
+          "date": "2003-11-11"
+        },
+        {
+          "mbid": "75a384cc-bd74-4067-9a1a-caf7d2d2bf66",
+          "title": "Influence Vol 2: The Man I Am",
+          "date": "2014-08-12"
+        },
+        {
+          "mbid": "78a367c4-38a4-32f0-861d-4f5ae29f5fc7",
+          "title": "Wind in the Wire",
+          "date": "1993-08-17"
+        },
+        {
+          "mbid": "830d515d-4896-33f6-ab2b-3cb475d73f72",
+          "title": "Songs of the Season",
+          "date": "2007-09-25"
+        },
+        {
+          "mbid": "8344a60e-f547-4c4d-a91c-b4c968d0960f",
+          "title": "Influence Vol. 1: The Man I Am",
+          "date": "2013-09-30"
+        },
+        {
+          "mbid": "c97d7618-4e08-3604-9c41-6495d8ac540a",
+          "title": "Full Circle",
+          "date": "1996-08-13"
+        },
+        {
+          "mbid": "d1a54636-c37d-335d-afa9-1cbe232cacee",
+          "title": "High Lonesome",
+          "date": "1991-08-23"
+        },
+        {
+          "mbid": "d8509809-e6b4-355e-9523-0266fdbf1ea9",
+          "title": "Around the Bend",
+          "date": "2008-07-15"
+        },
+        {
+          "mbid": "dab9ff41-9d3c-463b-9b61-2c32d7488f10",
+          "title": "25 Anniversary Celebration",
+          "date": "2011-06-03"
+        },
+        {
+          "mbid": "df26c8ff-2b09-3296-95ea-3b6ca996e479",
+          "title": "Inspirational Journey",
+          "date": "2000"
+        },
+        {
+          "mbid": "e82b96bf-4a80-3a3f-acbd-c8a9c8b51c79",
+          "title": "This Is Me",
+          "date": "1994-04-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 22,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2014,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/09b697e3-a849-4670-ae49-e0b821a6271a"
+      ],
+      "retrievedAt": "2026-12-11T22:32:11.697Z"
+    },
+    "jamle-rascalflatts": {
+      "status": "discography-review",
+      "mbid": "6e0ae159-8449-4262-bba5-18ec87fa529f",
+      "aliases": [
+        "Rascal Flats",
+        "ラスカル・フラッツ"
+      ],
+      "countryCode": "US",
+      "originArea": "Columbus",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "12581f2c-64d0-4b69-a071-1695d10e7860",
+          "title": "Unstoppable",
+          "date": "2009-04-07"
+        },
+        {
+          "mbid": "2f6fd710-54de-42ed-99ea-35e409d7b203",
+          "title": "Me and My Gang",
+          "date": "2006-04-04"
+        },
+        {
+          "mbid": "7dcbcfdb-f8c3-3aeb-8cc9-ba6d5c4878b2",
+          "title": "Melt",
+          "date": "2002-10-29"
+        },
+        {
+          "mbid": "7dcdc31e-cb81-3739-90a3-ff315389cc02",
+          "title": "Feels Like Today",
+          "date": "2004-09-28"
+        },
+        {
+          "mbid": "824ae2e1-d6b3-4501-8b05-17e5c9acf12e",
+          "title": "Changed",
+          "date": "2012-01-01"
+        },
+        {
+          "mbid": "89a96924-e89a-4bb0-805a-75b6a324c7f2",
+          "title": "The Vault",
+          "date": "2009-09-08"
+        },
+        {
+          "mbid": "a3f73bc8-1dec-4cf1-a305-8086dfcf02e4",
+          "title": "Rewind",
+          "date": "2014-01-01"
+        },
+        {
+          "mbid": "aa2053eb-591b-34c5-adbe-bd2f8cb5ae86",
+          "title": "Still Feels Good",
+          "date": "2007-09-25"
+        },
+        {
+          "mbid": "beb9b5b3-56a9-415d-b061-563e6bfc235b",
+          "title": "Nothing Like This",
+          "date": "2010-01-01"
+        },
+        {
+          "mbid": "c1fa16fe-bcfd-3686-80e4-63f5a85353af",
+          "title": "Rascal Flatts",
+          "date": "2000-06-06"
+        },
+        {
+          "mbid": "ce88b66d-40b2-4737-8fb6-6bfde67e3008",
+          "title": "How They Remember You",
+          "date": "2020-07-31"
+        },
+        {
+          "mbid": "edcd1d86-6d9e-47ae-acde-c21afff69dfb",
+          "title": "Back to Us",
+          "date": "2017-05-19"
+        },
+        {
+          "mbid": "efe863f6-1ea0-4b67-848d-daccf3287007",
+          "title": "The Greatest Gift of All",
+          "date": "2016-10-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6e0ae159-8449-4262-bba5-18ec87fa529f"
+      ],
+      "retrievedAt": "2026-12-11T22:32:20.602Z"
+    },
+    "jamle-ratt": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e0827234-3be3-4973-be59-1aa9575b9c76",
+          "name": "Ratt",
+          "score": 100,
+          "disambiguation": "US rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "3b414b7f-3a04-4b91-893e-0c2e15103339",
+          "name": "R.A.T.T.",
+          "score": 78,
+          "disambiguation": "Estonian band",
+          "country": "EE",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-raycharles": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "2ce02909-598b-44ef-a456-151ba0a3bd70",
+          "name": "Ray Charles",
+          "score": 100,
+          "disambiguation": "soul musician, singer and songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "8518b7af-5e33-498a-90c9-9fd772f4c422",
+          "name": "Ray Charles",
+          "score": 61,
+          "disambiguation": "Charles Raymond Offenberg, NOT the famous blind pianist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "c5dddc22-9ccb-4e77-8716-6e9ecb17f938",
+          "name": "Ray Charles",
+          "score": 61,
+          "disambiguation": "Also known as Charles Carpenter",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-rebamcentire": {
+      "status": "discography-review",
+      "mbid": "3ec17e85-9284-4f4c-8831-4e56c2354cdb",
+      "aliases": [
+        "Reba",
+        "Reba McIntire"
+      ],
+      "countryCode": "US",
+      "originArea": "McAlester",
+      "genreCandidates": [
+        "country"
+      ],
+      "albums": [
+        {
+          "mbid": "01e7e92a-a6d0-3a7f-a104-358a21bf1a88",
+          "title": "Unlimited",
+          "date": "1982-06-14"
+        },
+        {
+          "mbid": "04e7a43a-750b-31e4-af88-b2f59434b785",
+          "title": "Duets",
+          "date": "2007-09-18"
+        },
+        {
+          "mbid": "050311b1-f96e-4340-b1cd-dbeab200a1cc",
+          "title": "Keep On Loving You",
+          "date": "2009-08-18"
+        },
+        {
+          "mbid": "1a792f0a-35f2-3d75-b8c0-8fe126adce2e",
+          "title": "It’s Your Call",
+          "date": "1992-12-15"
+        },
+        {
+          "mbid": "20f80c32-0885-3459-a9ba-508f053a745c",
+          "title": "Merry Christmas to You",
+          "date": "1987-11-27"
+        },
+        {
+          "mbid": "23f6309a-4351-30d9-935a-5741798b9367",
+          "title": "Sweet Sixteen",
+          "date": "1989-05-01"
+        },
+        {
+          "mbid": "2864b0c0-0a22-3207-9e64-a23213deca6e",
+          "title": "Out of a Dream",
+          "date": "1979-08-27"
+        },
+        {
+          "mbid": "296dc24b-92d2-3be3-9a8a-b9a79067e2ca",
+          "title": "What If It’s You",
+          "date": "1996-11-05"
+        },
+        {
+          "mbid": "2f35fb12-df3a-3654-983e-f93d3aaf43e3",
+          "title": "Rumor Has It",
+          "date": "1990-08-17"
+        },
+        {
+          "mbid": "3356bc1b-ab2b-36d1-9591-b99b002549f1",
+          "title": "Room to Breathe",
+          "date": "2003-11-18"
+        },
+        {
+          "mbid": "3eb189e1-388f-4ad4-9092-a5e77703e53d",
+          "title": "My Kind of Christmas",
+          "date": "2017-10-13"
+        },
+        {
+          "mbid": "42f62467-1141-45e5-a994-9fb46ce08dad",
+          "title": "So Good Together",
+          "date": "1999-11-23"
+        },
+        {
+          "mbid": "457455fa-9bd8-3906-9377-a8fa023c7d83",
+          "title": "For My Broken Heart",
+          "date": "1991-10-01"
+        },
+        {
+          "mbid": "4b537ac7-1a9f-39da-9fa5-91351a20be24",
+          "title": "If You See Him",
+          "date": "1998-06-02"
+        },
+        {
+          "mbid": "68b9ef17-a2ce-3575-a102-f9acc74b388d",
+          "title": "Reba McEntire",
+          "date": "1977-08-15"
+        },
+        {
+          "mbid": "6fa593d0-2f57-340f-b176-b17c5cfffaec",
+          "title": "Just a Little Love",
+          "date": "1984-04-02"
+        },
+        {
+          "mbid": "742ee82b-99c0-4a73-a452-5172e3b5c8c0",
+          "title": "Sing It Now: Songs of Faith & Hope",
+          "date": "2017-02-03"
+        },
+        {
+          "mbid": "83b60f04-69e5-465d-937c-da4e67260167",
+          "title": "All the Women I Am",
+          "date": "2010-11-09"
+        },
+        {
+          "mbid": "8a73cc25-e4a9-4bf7-b7fc-c4b8d3ff6456",
+          "title": "Stronger Than the Truth",
+          "date": "2019-04-05"
+        },
+        {
+          "mbid": "8e437691-cd76-3852-ac2c-8e35e2751893",
+          "title": "Secret of Giving: A Christmas Collection",
+          "date": "1999-09-21"
+        },
+        {
+          "mbid": "94d18725-b728-346d-94bb-f32d1cc872a8",
+          "title": "Reba",
+          "date": "1988-04-18"
+        },
+        {
+          "mbid": "a30e44cf-85ab-3ff8-84ed-42a26b829cbd",
+          "title": "The Last One to Know",
+          "date": "1987-09-07"
+        },
+        {
+          "mbid": "a32373ae-79d0-3612-ae29-0b359520fb16",
+          "title": "Feel the Fire",
+          "date": "1980-10-06"
+        },
+        {
+          "mbid": "b03610ef-66cb-3783-8fe4-369db7f8f930",
+          "title": "Read My Mind",
+          "date": "1994-04-26"
+        },
+        {
+          "mbid": "c609dd7d-9d40-37df-87b0-326f50ae7e57",
+          "title": "What Am I Gonna Do About You",
+          "date": "1986-10-06"
+        },
+        {
+          "mbid": "c9912719-d0db-350c-840a-49f9b5ab59d5",
+          "title": "Behind the Scene",
+          "date": "1983-08-15"
+        },
+        {
+          "mbid": "c9fc2a23-029e-3d1f-a52a-804b239fe1f0",
+          "title": "Have I Got a Deal for You",
+          "date": "1985-06-10"
+        },
+        {
+          "mbid": "cede36a4-6f31-3eb0-a481-763dfedc5c26",
+          "title": "Heart to Heart",
+          "date": "1981-08-17"
+        },
+        {
+          "mbid": "d4003b65-c73b-4808-a1d1-f46f25686569",
+          "title": "Not That Fancy",
+          "date": "2023-10-06"
+        },
+        {
+          "mbid": "d61fe852-b12f-4c58-ad7a-41e74c9c9304",
+          "title": "Love Somebody",
+          "date": "2015-04-14"
+        },
+        {
+          "mbid": "dd31f640-8a4b-33ee-8370-6f9a9c264ce8",
+          "title": "My Kind of Country",
+          "date": "1984-10-15"
+        },
+        {
+          "mbid": "e79c5f2d-b079-3c86-b0fa-e61e327fb82c",
+          "title": "Starting Over",
+          "date": "1995-10-03"
+        },
+        {
+          "mbid": "ef28a71a-f592-3259-8780-dc5fc4e1c865",
+          "title": "Whoever’s in New England",
+          "date": "1986-02-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 33,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/3ec17e85-9284-4f4c-8831-4e56c2354cdb"
+      ],
+      "retrievedAt": "2026-12-11T22:33:28.190Z"
+    },
+    "jamle-redhotchilipeppers": {
+      "status": "discography-review",
+      "mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+      "aliases": [
+        "RHCP",
+        "Red Hot Chilli Peppers",
+        "Red Hot Chilly Peppers",
+        "The Red Hot Chili Peppers",
+        "The Red Hot Chilli Peppers"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "alternative rock",
+        "funk",
+        "funk metal",
+        "funk rock",
+        "pop rock",
+        "punk",
+        "rap rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0228aef5-0a09-369a-b848-349567572fa5",
+          "title": "One Hot Minute",
+          "date": "1995-09-08"
+        },
+        {
+          "mbid": "0580e402-e6e8-4b5b-894a-399a10c63adb",
+          "title": "Unlimited Love",
+          "date": "2022-04-01"
+        },
+        {
+          "mbid": "19181d75-deda-366e-ace5-622293be9ef0",
+          "title": "Stadium Arcadium",
+          "date": "2006-05-05"
+        },
+        {
+          "mbid": "5d5601d8-9dda-381b-88ed-81bc299a9b2f",
+          "title": "The Uplift Mofo Party Plan",
+          "date": "1987-09-29"
+        },
+        {
+          "mbid": "68bee70d-b425-3813-aca7-dd7b912c3d11",
+          "title": "Blood Sugar Sex Magik",
+          "date": "1991-09-24"
+        },
+        {
+          "mbid": "831f10e3-32e5-4d22-b001-2f3ab1254be0",
+          "title": "The Getaway",
+          "date": "2016-06-17"
+        },
+        {
+          "mbid": "8352fb0a-6150-42a2-94a8-8db876dffe76",
+          "title": "Return of the Dream Canteen",
+          "date": "2022-10-14"
+        },
+        {
+          "mbid": "9118a7ea-ad1f-3728-98c1-eb78438f4760",
+          "title": "Freaky Styley",
+          "date": "1985-08-16"
+        },
+        {
+          "mbid": "a73f5707-e5a3-3dbd-94b3-bd84ccc828d8",
+          "title": "Mother’s Milk",
+          "date": "1989-08-22"
+        },
+        {
+          "mbid": "bbf6eaa8-1340-35c8-9599-34056896ebab",
+          "title": "By the Way",
+          "date": "2002-07-09"
+        },
+        {
+          "mbid": "c9ffebc3-0e00-4ba7-bef6-980c98d623b6",
+          "title": "I’m With You",
+          "date": "2011-08-26"
+        },
+        {
+          "mbid": "ca5dfcc3-83fb-3eee-9061-c27296b77b2c",
+          "title": "Californication",
+          "date": "1999-04-30"
+        },
+        {
+          "mbid": "cb453955-e748-31c2-91e6-db01681886a5",
+          "title": "The Red Hot Chili Peppers",
+          "date": "1984-08-10"
+        },
+        {
+          "mbid": "0462193b-3d10-46cd-adf4-aa435ac35868",
+          "title": "Porno Zombie",
+          "date": "1994-05"
+        },
+        {
+          "mbid": "1d9153fc-3422-413e-bd8d-a1b000f3fd87",
+          "title": "Freakin’ Out",
+          "date": "1992"
+        },
+        {
+          "mbid": "713c74a2-d738-46da-bea0-ca9b654b92ee",
+          "title": "4 Dirty Birds (Live '92)",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8bfac288-ccc5-448d-9573-c33ea2aa5c30"
+      ],
+      "retrievedAt": "2026-12-11T22:33:40.502Z"
+    },
+    "jamle-reelbigfish": {
+      "status": "discography-review",
+      "mbid": "5e5480be-eded-44ad-9c45-f6136ec2f5db",
+      "aliases": [
+        "Real Big Fish"
+      ],
+      "countryCode": "US",
+      "originArea": "Huntington Beach",
+      "genreCandidates": [
+        "punk",
+        "ska",
+        "ska punk",
+        "third wave ska"
+      ],
+      "albums": [
+        {
+          "mbid": "024db229-4373-443e-a89d-fae9501692c6",
+          "title": "Candy Coated Fury",
+          "date": "2012-07-31"
+        },
+        {
+          "mbid": "187543b9-6407-3d95-ab1c-66423d19e2d1",
+          "title": "Rare Delights",
+          "date": null
+        },
+        {
+          "mbid": "4605c67c-fa10-361c-89e2-4b22c0e50d0e",
+          "title": "Cheer Up!",
+          "date": "2002-06-13"
+        },
+        {
+          "mbid": "787b83e8-3f01-3c9f-87b2-4a1ecc4876ea",
+          "title": "Everything Sucks",
+          "date": "1995-05-05"
+        },
+        {
+          "mbid": "7bdc4a3d-3204-3130-b5a9-4532cd3cc91d",
+          "title": "Monkeys for Nothin’ and the Chimps for Free",
+          "date": "2007-07-09"
+        },
+        {
+          "mbid": "91c26901-ef84-3f30-9416-9e8301188360",
+          "title": "We’re Not Happy ’til You’re Not Happy",
+          "date": "2005-04-04"
+        },
+        {
+          "mbid": "af6cb77a-871e-475c-a8ef-245bf9324acc",
+          "title": "Life Sucks… Let’s Dance!",
+          "date": "2018-12-21"
+        },
+        {
+          "mbid": "ee5fb88c-e99d-3384-89a9-5d8720f58ef5",
+          "title": "Fame, Fortune and Fornication",
+          "date": "2009-01-19"
+        },
+        {
+          "mbid": "eeb1deee-f871-3485-baa8-9cff373ee573",
+          "title": "Turn the Radio Off",
+          "date": "1996-08-13"
+        },
+        {
+          "mbid": "f7199dad-066e-3ef8-9ed9-aa86e4865f17",
+          "title": "Why Do They Rock So Hard?",
+          "date": "1998-10-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1995,
+      "latestYearCandidate": 2018,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5e5480be-eded-44ad-9c45-f6136ec2f5db"
+      ],
+      "retrievedAt": "2026-12-11T22:33:47.418Z"
+    },
+    "jamle-reospeedwagon": {
+      "status": "discography-review",
+      "mbid": "bdc70372-7e8a-4cb9-8d33-f036b3b7cdc1",
+      "aliases": [
+        "R E O Speedwagon",
+        "REO Speedwagaon"
+      ],
+      "countryCode": "US",
+      "originArea": "Champaign",
+      "genreCandidates": [
+        "aor",
+        "arena rock",
+        "classic rock",
+        "hard rock",
+        "pop rock",
+        "rock",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1d02b095-1e8b-3366-9c9a-f2415b622538",
+          "title": "Nine Lives",
+          "date": "1979-07-20"
+        },
+        {
+          "mbid": "383c24ef-29cc-3d02-b46c-837f3405bb1d",
+          "title": "Life as We Know It",
+          "date": "1987-02"
+        },
+        {
+          "mbid": "39365b35-845f-334c-9d8f-f0eaeb15a384",
+          "title": "R.E.O./T.W.O.",
+          "date": "1972"
+        },
+        {
+          "mbid": "3b89ca40-8051-3ba7-b156-f722866744f0",
+          "title": "Ridin' the Storm Out",
+          "date": "1973"
+        },
+        {
+          "mbid": "61143cda-627c-3bb0-ad82-8f86203240c3",
+          "title": "R.E.O. Speedwagon",
+          "date": "1971-10"
+        },
+        {
+          "mbid": "64f5e383-800b-3026-ae01-893cdb48a9e7",
+          "title": "Building the Bridge",
+          "date": "1996-07-09"
+        },
+        {
+          "mbid": "71f9cf80-1afd-32b2-a372-a804230aec88",
+          "title": "Find Your Own Way Home",
+          "date": "2007-04-03"
+        },
+        {
+          "mbid": "7a7d5bfd-71d1-3fdc-9fe8-78864b6091ed",
+          "title": "R.E.O.",
+          "date": "1976"
+        },
+        {
+          "mbid": "7d681007-50ff-3c8d-83c9-fbadc309d293",
+          "title": "Wheels Are Turnin’",
+          "date": "1984"
+        },
+        {
+          "mbid": "89a69718-85a9-3ac6-b935-8e02ad89638b",
+          "title": "Hi Infidelity",
+          "date": "1980-11-21"
+        },
+        {
+          "mbid": "ac20dfc6-1539-3856-bea1-dc648b4f638d",
+          "title": "The Earth, a Small Man, His Dog and a Chicken",
+          "date": "1990-08-30"
+        },
+        {
+          "mbid": "b4090c13-2680-3cf3-adfb-22fdc6e02cce",
+          "title": "Lost in a Dream",
+          "date": "1974-12"
+        },
+        {
+          "mbid": "d8eb8a0f-69d7-33b1-a582-9bbb8d2d1a6d",
+          "title": "You Can Tune a Piano, but You Can’t Tuna Fish",
+          "date": "1978"
+        },
+        {
+          "mbid": "fabdf154-5879-4aa6-85dd-9062ef84f4dc",
+          "title": "Not So Silent Night: Christmas With REO Speedwagon",
+          "date": "2009"
+        },
+        {
+          "mbid": "faff92fb-9232-3759-9d8a-70cd966c2610",
+          "title": "Good Trouble",
+          "date": "1982-06-01"
+        },
+        {
+          "mbid": "fe280fd0-20ff-3f36-a5f1-db924206bf65",
+          "title": "This Time We Mean It",
+          "date": "1975-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 16,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bdc70372-7e8a-4cb9-8d33-f036b3b7cdc1"
+      ],
+      "retrievedAt": "2026-12-11T22:33:57.954Z"
+    },
+    "jamle-rexorangecounty": {
+      "status": "discography-review",
+      "mbid": "883cbf1f-dcaa-4d17-b9ed-394e1fdabc87",
+      "aliases": [
+        "Alexander James O'Connor",
+        "Alexander O'Connor"
+      ],
+      "countryCode": "GB",
+      "originArea": "Haslemere",
+      "genreCandidates": [
+        "alternative pop",
+        "alternative rock",
+        "bedroom pop",
+        "indie pop",
+        "jazz",
+        "leftfield",
+        "neo soul",
+        "pop",
+        "r&b",
+        "rock",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0e8df54c-3557-4f49-9a17-fef997d1f36b",
+          "title": "WHO CARES?",
+          "date": "2022-03-11"
+        },
+        {
+          "mbid": "4731af64-6941-4418-b195-f3530d3e8334",
+          "title": "Dream Fatigue",
+          "date": "2026-11-06"
+        },
+        {
+          "mbid": "4b82c8db-b002-429b-b0fb-3622f1cc70b9",
+          "title": "Apricot Princess",
+          "date": "2017-04-26"
+        },
+        {
+          "mbid": "7a44c67c-9c20-41dd-a672-d2bd897b4919",
+          "title": "bcos u will never b free",
+          "date": "2015-09-04"
+        },
+        {
+          "mbid": "d9d5b029-b31a-4dc9-b589-c9f1c692021c",
+          "title": "The Alexander Technique",
+          "date": "2024-09-06"
+        },
+        {
+          "mbid": "daa5d250-f26f-414a-a0b6-0dd02c630549",
+          "title": "Pony",
+          "date": "2019-10-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/883cbf1f-dcaa-4d17-b9ed-394e1fdabc87"
+      ],
+      "retrievedAt": "2026-12-11T22:34:07.094Z"
+    },
+    "jamle-rickastley": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "db92a151-1ac2-438b-bc43-b82e149ddd50",
+          "name": "Rick Astley",
+          "score": 100,
+          "disambiguation": "English singer, songwriter and radio personality",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "2396eb8f-e604-4eda-b5a5-3d9fa9a88447",
+          "name": "Rick Astley",
+          "score": 76,
+          "disambiguation": "pseudonymous electronic artist with Bumhong Records, NOT the English singer/songwriter",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-rickymartin": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+          "name": "Ricky Martin",
+          "score": 100,
+          "disambiguation": "Puerto Rican singer, actor, author & king of Latin pop",
+          "country": "PR",
+          "type": "Person"
+        },
+        {
+          "mbid": "817c4c26-e739-4c8b-882b-6b568afbcf77",
+          "name": "Ricky Martin",
+          "score": 72,
+          "disambiguation": "1970s guitarist, vocalist & songwriter",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "3004b730-d3dc-4a1d-8ee3-0d8942fec41f",
+          "name": "Ricky Martin",
+          "score": 72,
+          "disambiguation": "1960s singer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d954433f-755f-4838-abcd-463489f94407",
+          "name": "Ricky Martin",
+          "score": 71,
+          "disambiguation": "Amiga MOD Artist",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-rihanna": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
+          "name": "Rihanna",
+          "score": 100,
+          "disambiguation": "Barbadian R&B/pop singer",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "18f67142-1014-4628-9c4c-87a8aed31c2a",
+          "name": "Rihanna",
+          "score": 69,
+          "disambiguation": "Mashup artist",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-ringostarr": {
+      "status": "discography-review",
+      "mbid": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "aliases": [
+        "Richard Starkey",
+        "Ringo Starr",
+        "Sir Ringo Starr",
+        "Ринго",
+        "Ринго Старр"
+      ],
+      "countryCode": "GB",
+      "originArea": "Dingle",
+      "genreCandidates": [
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0d7c4cd6-65f8-33de-84a7-3a511e3353a8",
+          "title": "Bad Boy",
+          "date": "1978-04-21"
+        },
+        {
+          "mbid": "18f49dbe-5776-35f7-9ea3-3b1aea1fe708",
+          "title": "Sentimental Journey",
+          "date": "1970-03-27"
+        },
+        {
+          "mbid": "1a77804d-8990-353d-b2ea-858da380ca92",
+          "title": "Goodnight Vienna",
+          "date": "1974"
+        },
+        {
+          "mbid": "35cf2c19-9fc8-3b43-8760-f2ca6042cd17",
+          "title": "Ringo Rama",
+          "date": "2003-03-25"
+        },
+        {
+          "mbid": "444b5719-4ddb-4f9e-99ce-a7411749eb30",
+          "title": "Long Long Road",
+          "date": "2026-04-24"
+        },
+        {
+          "mbid": "46e3f9e5-2238-4997-99b9-ba51e25ee038",
+          "title": "Ringo 2012",
+          "date": "2012-01-01"
+        },
+        {
+          "mbid": "53b5f17c-4375-4e34-b305-affcc4ca0e12",
+          "title": "Look Up",
+          "date": "2025-01-10"
+        },
+        {
+          "mbid": "57e93c87-c88d-4617-b426-742226a82592",
+          "title": "Give More Love",
+          "date": "2017-09-15"
+        },
+        {
+          "mbid": "6073c101-2c04-3dc2-bd08-2fcf4b1f897e",
+          "title": "I Wanna Be Santa Claus",
+          "date": "1999-01-01"
+        },
+        {
+          "mbid": "62633dc4-3a28-3fc4-9d8d-13de2421ff73",
+          "title": "Stop and Smell the Roses",
+          "date": "1981-11-20"
+        },
+        {
+          "mbid": "84c7395b-dde8-3b6c-9940-4efc7e81c793",
+          "title": "Vertical Man",
+          "date": "1998-06-15"
+        },
+        {
+          "mbid": "895487bd-5ed3-3aff-b39e-cf743acfa57e",
+          "title": "Beaucoups of Blues",
+          "date": "1970-09-25"
+        },
+        {
+          "mbid": "91786a87-e586-3288-97a3-a39a27f350f5",
+          "title": "Liverpool 8",
+          "date": "2008-01-14"
+        },
+        {
+          "mbid": "92e9a813-265a-3ddb-a5ad-5daac76af8b1",
+          "title": "Ringo",
+          "date": "1973-11-23"
+        },
+        {
+          "mbid": "97b094be-d85a-308b-a8ab-9c5e3fb97306",
+          "title": "Time Takes Time",
+          "date": "1992-06-21"
+        },
+        {
+          "mbid": "abd99010-c8f7-4e80-a483-cb8d27649f15",
+          "title": "What’s My Name",
+          "date": "2019-10-25"
+        },
+        {
+          "mbid": "ad60d134-c81b-44de-97c5-bc0e8a5d401f",
+          "title": "Postcards From Paradise",
+          "date": "2015-03-31"
+        },
+        {
+          "mbid": "b812ec30-f91e-3471-8b12-c920240ded06",
+          "title": "Ringo the 4th",
+          "date": "1977-09-30"
+        },
+        {
+          "mbid": "b9824790-1be3-3063-b3f5-69fbe5945973",
+          "title": "Old Wave",
+          "date": "1983-06-24"
+        },
+        {
+          "mbid": "c0365070-a86d-3ce0-b3bb-2cf7dc8ad2be",
+          "title": "Ringo’s Rotogravure",
+          "date": "1976"
+        },
+        {
+          "mbid": "d7b6f917-d2d5-3917-9a74-e47d3af61902",
+          "title": "Choose Love",
+          "date": "2005-06-07"
+        },
+        {
+          "mbid": "e74e43a4-34e7-4663-a419-eb504edf08a7",
+          "title": "Y Not",
+          "date": "2010-01-12"
+        },
+        {
+          "mbid": "f208afdf-aad2-393a-9f9c-f1b5f04f4435",
+          "title": "Can't Fight Lightning",
+          "date": "1996"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/300c4c73-33ac-4255-9d57-4e32627f5e13"
+      ],
+      "retrievedAt": "2026-12-11T22:35:19.205Z"
+    },
+    "jamle-riseagainst": {
+      "status": "discography-review",
+      "mbid": "606bf117-494f-4864-891f-09d63ff6aa4b",
+      "aliases": [
+        "Transistor Revolt"
+      ],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "hardcore punk",
+        "melodic hardcore",
+        "pop",
+        "pop punk",
+        "post-hardcore",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "005b84a0-ecd6-39f1-b2f6-6eb48756b268",
+          "title": "The Sufferer & The Witness",
+          "date": "2006-07-03"
+        },
+        {
+          "mbid": "0b0e4477-4b04-3683-8f01-3a4544c36b41",
+          "title": "Appeal to Reason",
+          "date": "2008-10-02"
+        },
+        {
+          "mbid": "4dbed05b-d989-3729-b58a-c1e54b323141",
+          "title": "Siren Song of the Counter Culture",
+          "date": "2004-08-10"
+        },
+        {
+          "mbid": "5d952e48-df16-42af-b6e2-65c08b67fcaf",
+          "title": "Nowhere Generation",
+          "date": "2021-06-04"
+        },
+        {
+          "mbid": "7613a79a-cd8d-4354-a72a-6af94e709296",
+          "title": "Songs From: Appeal to Reason",
+          "date": "2008"
+        },
+        {
+          "mbid": "875b2ff0-604b-4db3-a2f8-b427d725caf2",
+          "title": "Endgame",
+          "date": "2011-03-11"
+        },
+        {
+          "mbid": "a51d30f3-3cdb-4b36-8033-9b6964786216",
+          "title": "Ricochet",
+          "date": "2025-08-15"
+        },
+        {
+          "mbid": "a83ba1c9-0d57-455a-85af-de1ff0f42114",
+          "title": "Wolves",
+          "date": "2017-06-09"
+        },
+        {
+          "mbid": "b8d78dea-7eb7-3c30-ae3d-083cf4863608",
+          "title": "The Unraveling",
+          "date": "2001-04-24"
+        },
+        {
+          "mbid": "d8b02e7c-9268-3954-abfb-607d1400613f",
+          "title": "Revolutions Per Minute",
+          "date": "2003-04-08"
+        },
+        {
+          "mbid": "db4d075c-77a1-4e30-90eb-3d522e41eb81",
+          "title": "The Black Market",
+          "date": "2014-07-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/606bf117-494f-4864-891f-09d63ff6aa4b"
+      ],
+      "retrievedAt": "2026-12-11T22:35:26.322Z"
+    },
+    "jamle-rivalsons": {
+      "status": "discography-review",
+      "mbid": "2aff9c10-2145-4851-a656-898aeb434ad5",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Long Beach",
+      "genreCandidates": [
+        "blues rock",
+        "classic rock",
+        "hard rock",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "01350a05-6ea6-40ae-9e1d-dfd1503bbddf",
+          "title": "Before the Fire",
+          "date": "2009-06-09"
+        },
+        {
+          "mbid": "34b06ebb-79c6-49a6-8ca6-e835d2378ac9",
+          "title": "Lightbringer",
+          "date": "2023-10-20"
+        },
+        {
+          "mbid": "34f43810-13e6-475e-a449-62bdef06cb58",
+          "title": "Feral Roots",
+          "date": "2019-01-25"
+        },
+        {
+          "mbid": "430d45ca-7f9f-4cab-91c8-c0909db60086",
+          "title": "Hollow Bones",
+          "date": "2016-06-10"
+        },
+        {
+          "mbid": "707e387c-f1a2-44bd-a789-9db6c2c76c84",
+          "title": "Mike Miley Trio - Drummer Boy (A Tribute to Vince Guaraldi)",
+          "date": "2026-11-20"
+        },
+        {
+          "mbid": "95d78e61-7032-4d41-acab-f4a76b0ac2d1",
+          "title": "Head Down",
+          "date": "2012-09-14"
+        },
+        {
+          "mbid": "d948fac7-83f2-4b97-9d8f-30b8689aafa1",
+          "title": "Pressure & Time",
+          "date": "2011-06-20"
+        },
+        {
+          "mbid": "e7e81e15-65dd-425d-b39f-ceb8acb81786",
+          "title": "Great Western Valkyrie",
+          "date": "2014-06-06"
+        },
+        {
+          "mbid": "efcd806c-c193-40de-8d34-2e541a4877c9",
+          "title": "Darkfighter",
+          "date": "2023-06-02"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2aff9c10-2145-4851-a656-898aeb434ad5"
+      ],
+      "retrievedAt": "2026-12-11T22:35:36.281Z"
+    },
+    "jamle-robzombie": {
+      "status": "discography-review",
+      "mbid": "c995a379-60b9-404b-bd97-a7e2de0751d3",
+      "aliases": [
+        "Rob Straker",
+        "Robert Bartleh Cummings",
+        "Robert Cummings",
+        "Robert Wolfgang Zombie"
+      ],
+      "countryCode": "US",
+      "originArea": "Haverhill",
+      "genreCandidates": [
+        "alternative metal",
+        "groove metal",
+        "hard rock",
+        "heavy metal",
+        "industrial",
+        "industrial metal",
+        "industrial rock",
+        "metal",
+        "nu metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "00886fe2-136a-4c05-80c7-243a214ae85f",
+          "title": "The Great Satan",
+          "date": "2026-02-27"
+        },
+        {
+          "mbid": "20ed836c-6dd0-4775-876f-e526ea649ad3",
+          "title": "The Electric Warlock Acid Witch Satanic Orgy Celebration Dispenser",
+          "date": "2016-04-29"
+        },
+        {
+          "mbid": "2173b6ac-e674-452c-8471-c656086a4cfe",
+          "title": "Hellbilly Deluxe 2: Noble Jackals, Penny Dreadfuls and the Systematic Dehumanization of Cool",
+          "date": "2010-01-27"
+        },
+        {
+          "mbid": "7c02bfdf-8d3a-3cd6-aac2-93a19cc614f4",
+          "title": "Hellbilly Deluxe: 13 Tales of Cadaverous Cavorting Inside the Spookshow International",
+          "date": "1998-08-25"
+        },
+        {
+          "mbid": "86978ad4-fe0f-3680-b69d-99e147409e59",
+          "title": "Educated Horses",
+          "date": "2006-03-27"
+        },
+        {
+          "mbid": "bc154099-bbd3-3abf-8053-8d2b471b39ce",
+          "title": "The Sinister Urge",
+          "date": "2001-11-13"
+        },
+        {
+          "mbid": "ec67be75-8cef-4031-950c-5266cb043276",
+          "title": "The Lunar Injection Kool Aid Eclipse Conspiracy",
+          "date": "2021-03-12"
+        },
+        {
+          "mbid": "fdf3ac3d-d0f7-4fa8-a64f-944d3146b1aa",
+          "title": "Venomous Rat Regeneration Vendor",
+          "date": "2013-04-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c995a379-60b9-404b-bd97-a7e2de0751d3"
+      ],
+      "retrievedAt": "2026-12-11T22:35:43.157Z"
+    },
+    "jamle-robertplant": {
+      "status": "discography-review",
+      "mbid": "bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+      "aliases": [
+        "Plant",
+        "Robert Anthony Plant"
+      ],
+      "countryCode": "GB",
+      "originArea": "West Bromwich",
+      "genreCandidates": [
+        "acoustic rock",
+        "americana",
+        "blues rock",
+        "contemporary folk",
+        "crossover prog",
+        "folk",
+        "folk rock",
+        "hard rock",
+        "neo-psychedelia",
+        "pop",
+        "psychedelic rock",
+        "rock",
+        "rock and roll"
+      ],
+      "albums": [
+        {
+          "mbid": "1e23d6ec-d757-34df-85a6-ae74a6796f02",
+          "title": "Dreamland",
+          "date": "2002-06-24"
+        },
+        {
+          "mbid": "2e6efc55-8550-40e3-a61a-6aeff39af26a",
+          "title": "Lullaby and… The Ceaseless Roar",
+          "date": "2014-09-05"
+        },
+        {
+          "mbid": "3344ffb8-2808-3563-96e4-4dd268c7fc33",
+          "title": "The Principle of Moments",
+          "date": "1983-07-11"
+        },
+        {
+          "mbid": "39cd1170-92b9-44e1-9474-866fb2aeabc5",
+          "title": "Band of Joy",
+          "date": "2010-09-10"
+        },
+        {
+          "mbid": "64070715-97bf-480f-a1ac-e253fd24fa64",
+          "title": "Live Principles",
+          "date": "2019"
+        },
+        {
+          "mbid": "76d77e6c-60c3-4728-8ba0-e2bf83eedd50",
+          "title": "Saving Grace",
+          "date": "2025-09-26"
+        },
+        {
+          "mbid": "a0b83e9f-0e63-365c-999f-2050516c0e4a",
+          "title": "Now and Zen",
+          "date": "1988-02-23"
+        },
+        {
+          "mbid": "a7637407-3e12-3027-bb0b-2184191c1839",
+          "title": "Fate of Nations",
+          "date": "1993-05-25"
+        },
+        {
+          "mbid": "c62d59e7-9566-394f-a500-58bdcf8ee7b5",
+          "title": "Pictures at Eleven",
+          "date": "1982-06-28"
+        },
+        {
+          "mbid": "cd4b1ffd-5953-32a7-bcf9-3d2647c31823",
+          "title": "Shaken ’n’ Stirred",
+          "date": "1985-05-20"
+        },
+        {
+          "mbid": "d4bb5b04-e97f-3695-9fcc-a7c08992e47a",
+          "title": "Manic Nirvana",
+          "date": "1990-03-19"
+        },
+        {
+          "mbid": "ff8a36a8-5c0b-416e-9864-0f9538274d36",
+          "title": "Carry Fire",
+          "date": "2017-10-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1982,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc"
+      ],
+      "retrievedAt": "2026-12-11T22:35:46.731Z"
+    },
+    "jamle-rogerwaters": {
+      "status": "discography-review",
+      "mbid": "0f50beab-d77d-4f0f-ac26-0b87d3e9b11b",
+      "aliases": [
+        "George Roger Waters",
+        "Waters",
+        "ロジャー・ウォーターズ"
+      ],
+      "countryCode": "GB",
+      "originArea": "Great Bookham",
+      "genreCandidates": [
+        "art rock",
+        "blues rock",
+        "crossover prog",
+        "folk rock",
+        "opera",
+        "progressive rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "6139bff5-9a9a-3038-99ca-c7fa8bb754f3",
+          "title": "Amused to Death",
+          "date": "1992-09-01"
+        },
+        {
+          "mbid": "8069e584-4d99-4d66-a9d4-fd84793d4fea",
+          "title": "The Dark Side of the Moon Redux",
+          "date": "2023-10-06"
+        },
+        {
+          "mbid": "8dbfb8b7-bcc2-4d6e-990e-a4780540c2cf",
+          "title": "Igor Stravinsky’s The Soldier’s Tale",
+          "date": "2018-10-26"
+        },
+        {
+          "mbid": "961c7742-3311-32ee-beee-58ac8dbe08f4",
+          "title": "The Pros and Cons of Hitch Hiking",
+          "date": "1984-04-30"
+        },
+        {
+          "mbid": "a0294431-dad4-411c-94a4-6b1ef1676d4d",
+          "title": "The Lockdown Sessions",
+          "date": "2022-12-09"
+        },
+        {
+          "mbid": "aa122d5e-d356-4528-9300-788ca7dc0f6b",
+          "title": "Is This the Life We Really Want?",
+          "date": "2017-05-26"
+        },
+        {
+          "mbid": "aeaf9846-ef9b-3c26-8ac5-b8fa784e1cc8",
+          "title": "Ça ira",
+          "date": "2005-09-25"
+        },
+        {
+          "mbid": "e2e76e61-8ccf-3c73-b0ce-fb37ca80dd73",
+          "title": "Radio K.A.O.S.",
+          "date": "1987-06-15"
+        },
+        {
+          "mbid": "ed8813e8-11b9-454c-a4a2-9e659c279263",
+          "title": "The Berlin Wall Rehearsals Volume Two",
+          "date": "2025-06-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0f50beab-d77d-4f0f-ac26-0b87d3e9b11b"
+      ],
+      "retrievedAt": "2026-12-11T22:36:42.644Z"
+    },
+    "jamle-royorbison": {
+      "status": "discography-review",
+      "mbid": "0bbbc496-c7b5-4b3f-bb6d-bd312827d6e5",
+      "aliases": [
+        "Lefty Wilbury",
+        "Orbison",
+        "Ray Orbison",
+        "Roy Kelton Orbison",
+        "Roy Orbinson",
+        "Roy Orbisson",
+        "Roy Orbsion",
+        "The Big O"
+      ],
+      "countryCode": "US",
+      "originArea": "Vernon",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "classic rock",
+        "country",
+        "country pop",
+        "folk rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "rock and roll",
+        "rockabilly",
+        "singer-songwriter",
+        "traditional pop"
+      ],
+      "albums": [
+        {
+          "mbid": "035baa82-0632-48bd-93b5-5ce7b0cb00cc",
+          "title": "Roy Orbison Sings",
+          "date": "1972-05"
+        },
+        {
+          "mbid": "056b97e9-85b9-3b80-856e-3eb660c61990",
+          "title": "King of Hearts",
+          "date": "1992-10-20"
+        },
+        {
+          "mbid": "0ea13b91-0210-4953-be62-da1b218e1278",
+          "title": "Sing Elvis Presley and Others!",
+          "date": "2009"
+        },
+        {
+          "mbid": "0fffd8e9-d97e-3265-90fd-edc16106f4cf",
+          "title": "In Dreams",
+          "date": "1963"
+        },
+        {
+          "mbid": "12b4018d-24ae-4104-bd3a-e0cda18519dc",
+          "title": "A Golden Hour Of Roy Orbison",
+          "date": "2018-06-25"
+        },
+        {
+          "mbid": "1a2349cf-e036-42d0-98b8-56dd7c5fca7a",
+          "title": "Live in Melbourne 1967 (Live: Melbourne Festival Hall, Australia January 1967)",
+          "date": "1967"
+        },
+        {
+          "mbid": "1a9f0789-5edf-333e-953c-c09fce5e59ec",
+          "title": "In Dreams: The Greatest Hits",
+          "date": "1987"
+        },
+        {
+          "mbid": "242df254-415d-4bb3-9492-e399741b8a7d",
+          "title": "At the Rock House",
+          "date": "1961"
+        },
+        {
+          "mbid": "29100dba-4e92-458f-81a6-2a65ca8fe9fa",
+          "title": "Hank Williams the Roy Orbison Way",
+          "date": "1970-08"
+        },
+        {
+          "mbid": "2ef044f7-a5a8-47e9-9faf-e78bc200cbf2",
+          "title": "Big O",
+          "date": "1970"
+        },
+        {
+          "mbid": "319a9ba8-4a45-4322-a47e-6dc366a77c7e",
+          "title": "There Is Only One Roy Orbison",
+          "date": "1965-09"
+        },
+        {
+          "mbid": "325a7031-f1dc-48aa-8202-d5a33f71815e",
+          "title": "Candy Man",
+          "date": "2001"
+        },
+        {
+          "mbid": "4a8f0b0b-f018-44af-b150-7e2363aec931",
+          "title": "In Concert (Roy Orbison Vol.3 Collection)",
+          "date": "2013-09-05"
+        },
+        {
+          "mbid": "4e64aea1-87d8-498e-be63-a2099d3a9c9c",
+          "title": "The Classic Roy Orbison",
+          "date": "1966-07"
+        },
+        {
+          "mbid": "51d7fe2f-b616-302d-9274-ace06d99b5ae",
+          "title": "Class of ’55: Memphis Rock & Roll Homecoming",
+          "date": "1986"
+        },
+        {
+          "mbid": "652f01c2-8eb4-4e88-b557-e7e73dc2ff17",
+          "title": "Oh, Pretty Woman",
+          "date": "1992"
+        },
+        {
+          "mbid": "7617d0e3-6544-3b12-b7b2-e4925b640986",
+          "title": "Cry Softly Lonely One",
+          "date": "1967-10"
+        },
+        {
+          "mbid": "7aff8c81-83a6-43cd-b92c-8c5b3c42920b",
+          "title": "Sings Don Gibson",
+          "date": "1967-01"
+        },
+        {
+          "mbid": "7b6d4c3b-e2b1-485c-a4e5-bb74851174e0",
+          "title": "Smile For A While (Live 1965)",
+          "date": "2022-09-22"
+        },
+        {
+          "mbid": "7d01e78b-ce6a-4176-a563-0622c6ddf7d6",
+          "title": "The Orbison Way",
+          "date": "1966-02"
+        },
+        {
+          "mbid": "811335d9-9aa2-4e38-a77d-98503edb1430",
+          "title": "Pretty Woman - Gold",
+          "date": "1999"
+        },
+        {
+          "mbid": "8b63bc96-dff4-4b84-accb-1fe7a6ae6f8d",
+          "title": "Roy Orbison - Die Rocklegende der Sechziger Jahre (Biografie)",
+          "date": "2022-10-07"
+        },
+        {
+          "mbid": "92ff14af-d37f-4990-a6a3-7d9c7b9cc238",
+          "title": "Rock House",
+          "date": "2014-10-20"
+        },
+        {
+          "mbid": "9a56c6a4-0f43-4940-9dec-4a6b96a70766",
+          "title": "The Best Of Roy Orbison",
+          "date": null
+        },
+        {
+          "mbid": "9c51f6bd-da7b-38e8-87f1-28e8994e10ba",
+          "title": "Laminar Flow",
+          "date": "1979"
+        },
+        {
+          "mbid": "aeb579a3-c372-3d2d-a3ce-eab86c8311f0",
+          "title": "Mystery Girl",
+          "date": "1988"
+        },
+        {
+          "mbid": "afcd0a07-f851-4496-bbbd-456c8a5cf6da",
+          "title": "The Legend",
+          "date": "1989"
+        },
+        {
+          "mbid": "b4117a00-5a80-48b2-85e9-0270f0370e76",
+          "title": "Blue Blue Day",
+          "date": "1989"
+        },
+        {
+          "mbid": "c6f2edb7-5022-43a0-9ab5-ee4607befd2b",
+          "title": "The Connoisseur's Orbison",
+          "date": null
+        },
+        {
+          "mbid": "c89acbea-c09d-4c5c-aed8-be2f93ae6913",
+          "title": "80th Birthday Celebration",
+          "date": "2016-04-01"
+        },
+        {
+          "mbid": "ca5a4399-a93a-32eb-9775-632f00adb4ad",
+          "title": "Regeneration",
+          "date": "1976"
+        },
+        {
+          "mbid": "d0ea20a6-65c5-4b4c-86c1-5d39a5f2e8da",
+          "title": "One of the Lonely Ones",
+          "date": "2015-12-04"
+        },
+        {
+          "mbid": "d5107d0b-3f58-4a22-a3a9-fecd7dd6f6bc",
+          "title": "I’m Still In Love With You",
+          "date": "1975"
+        },
+        {
+          "mbid": "d986242d-adc5-3148-951c-319c1c33b904",
+          "title": "Lonely and Blue",
+          "date": "1961"
+        },
+        {
+          "mbid": "eb3a1944-9cff-490f-b991-d059026ad71e",
+          "title": "Memphis",
+          "date": "1972-11"
+        },
+        {
+          "mbid": "f26ce7f9-af85-3937-bda0-90547cfad063",
+          "title": "Roy Orbison’s Many Moods",
+          "date": "1969"
+        },
+        {
+          "mbid": "f2bbca17-ef62-3ff9-b938-2ff6ce284868",
+          "title": "Crying",
+          "date": "1962"
+        },
+        {
+          "mbid": "fa9dd5af-f82c-4180-981d-a3cdb4993742",
+          "title": "Milestones",
+          "date": "1973-09-24"
+        },
+        {
+          "mbid": "5cab5d36-cb51-4555-9a74-4a83b2da93e6",
+          "title": "Interview CD With Q & A",
+          "date": "1997"
+        },
+        {
+          "mbid": "783c09f7-6494-46bf-b0f4-df505a7792e7",
+          "title": "The Glory Years",
+          "date": "1999"
+        },
+        {
+          "mbid": "ccd4f642-8bbd-4727-be41-16ad64622dae",
+          "title": "In a Blue Mood: Unreleased Recordings",
+          "date": "2014"
+        },
+        {
+          "mbid": "0c98aa4f-6708-4adb-8c01-54ead24388f4",
+          "title": "Sad Eyes - 31 Unheard Demo Recordings",
+          "date": "2024"
+        },
+        {
+          "mbid": "22d63a01-fc11-4505-9bb7-94a1cb78fcc9",
+          "title": "Blue Angel - 31 More Rare Demo Recordings",
+          "date": "2024"
+        },
+        {
+          "mbid": "d56fc808-0c8e-4802-874f-d2986af9eebd",
+          "title": "Come Back to Me - 25 More Rare Demo Recordings",
+          "date": "2024"
+        },
+        {
+          "mbid": "f14b3cb0-0191-47d8-9960-7b11abe6956e",
+          "title": "Only the Lonely - 25 Unheard Demo Recordings",
+          "date": "2024"
+        }
+      ],
+      "studioAlbumCountCandidate": 45,
+      "debutYearCandidate": 1961,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0bbbc496-c7b5-4b3f-bb6d-bd312827d6e5"
+      ],
+      "retrievedAt": "2026-12-11T22:37:45.127Z"
     }
   }
 }
