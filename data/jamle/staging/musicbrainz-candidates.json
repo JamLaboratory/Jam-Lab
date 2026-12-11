@@ -51373,6 +51373,1967 @@
         "https://musicbrainz.org/artist/26f07661-e115-471d-a930-206f5c89d17c"
       ],
       "retrievedAt": "2026-12-11T21:56:46.442Z"
+    },
+    "jamle-meshuggah": {
+      "status": "discography-review",
+      "mbid": "cf8b3b8c-118e-4136-8d1d-c37091173413",
+      "aliases": [
+        "Meshugah",
+        "Meshugga",
+        "Mesuggah",
+        "メシュガー",
+        "메슈가"
+      ],
+      "countryCode": "SE",
+      "originArea": "Umeå",
+      "genreCandidates": [
+        "death metal",
+        "djent",
+        "groove metal",
+        "metal",
+        "progressive metal",
+        "technical thrash metal"
+      ],
+      "albums": [
+        {
+          "mbid": "1517a44c-9984-42b0-b3e2-e86fd9a76972",
+          "title": "The Violent Sleep of Reason",
+          "date": "2016-10-05"
+        },
+        {
+          "mbid": "15e177a5-1c4b-405e-926a-d4f8a334a54c",
+          "title": "Immutable",
+          "date": "2022-03-31"
+        },
+        {
+          "mbid": "1f1b43d3-1551-3474-929b-30f523eac1f7",
+          "title": "Contradictions Collapse",
+          "date": "1991-05"
+        },
+        {
+          "mbid": "34477fa0-2ee6-4c26-8eba-d3d5e0908811",
+          "title": "Destroy Erase Improve",
+          "date": "1995-05-05"
+        },
+        {
+          "mbid": "460c2238-8fa3-37c1-9f81-cac6ff902bbc",
+          "title": "Chaosphere",
+          "date": "1998-11-09"
+        },
+        {
+          "mbid": "a5e1057c-f35f-396a-8b2d-5d31c1ecdf05",
+          "title": "Catch Thirtythree",
+          "date": "2005-04-21"
+        },
+        {
+          "mbid": "aaf90df0-eec3-3d55-83fd-67b9cf034eb4",
+          "title": "Nothing",
+          "date": "2002-08-06"
+        },
+        {
+          "mbid": "bc3c02ea-5837-32ab-9c65-f60125458187",
+          "title": "obZen",
+          "date": "2008-02-27"
+        },
+        {
+          "mbid": "f89aba8a-b5a0-47b8-a224-99f9b559c835",
+          "title": "Koloss",
+          "date": "2012-02-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/cf8b3b8c-118e-4136-8d1d-c37091173413"
+      ],
+      "retrievedAt": "2026-12-11T21:56:54.096Z"
+    },
+    "jamle-motorhead": {
+      "status": "discography-review",
+      "mbid": "57961a97-3796-4bf7-9f02-a985a8979ae9",
+      "aliases": [
+        "Moterhead",
+        "Motorhead",
+        "The Wacken Family Choir Mix",
+        "モーターヘッド"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "nwobhm",
+        "rock",
+        "speed metal"
+      ],
+      "albums": [
+        {
+          "mbid": "010d9327-c443-303d-8817-9df08ea4180a",
+          "title": "Kiss of Death",
+          "date": "2006-08-25"
+        },
+        {
+          "mbid": "06a951b2-5972-3aa1-ad4d-bb6db9e4267e",
+          "title": "Bastards",
+          "date": "1993-10-10"
+        },
+        {
+          "mbid": "0b4ec2a1-c8fe-4dd0-a0b1-d2926a85be15",
+          "title": "Inferno",
+          "date": "2004-06-21"
+        },
+        {
+          "mbid": "15f7b5e6-27e5-3c6d-97d1-54d9d8501ac3",
+          "title": "Sacrifice",
+          "date": "1995-03-01"
+        },
+        {
+          "mbid": "2518b78c-fd14-36ee-aa3b-e041de6c8a96",
+          "title": "We Are Motörhead",
+          "date": "2000-05-15"
+        },
+        {
+          "mbid": "37d8c756-b81f-45ed-9c74-e6b28a34c285",
+          "title": "Bad Magic",
+          "date": "2015-08-28"
+        },
+        {
+          "mbid": "3ab6191b-9b94-397e-b076-710cb07ae04e",
+          "title": "Snake Bite Love",
+          "date": "1998-03-10"
+        },
+        {
+          "mbid": "3ef9a6b9-5f12-3651-b0bd-409a476ff54e",
+          "title": "Overnight Sensation",
+          "date": "1996-10-09"
+        },
+        {
+          "mbid": "43b4c679-bb92-3479-8763-501fd5173d3d",
+          "title": "Motörhead",
+          "date": "1977-08-21"
+        },
+        {
+          "mbid": "4d7dcbf1-51dc-391c-8312-7584d712c846",
+          "title": "Rock ’n’ Roll",
+          "date": "1987-09-05"
+        },
+        {
+          "mbid": "51d51de2-0312-4798-8529-bed2ae2581c6",
+          "title": "Ace of Spades",
+          "date": "1980-11-08"
+        },
+        {
+          "mbid": "598a6d10-4a37-4b5e-91a0-73b9327f99f9",
+          "title": "Aftershock",
+          "date": "2013-10-15"
+        },
+        {
+          "mbid": "5c32f48a-3f52-40ed-8149-28f6f0c91e2f",
+          "title": "The Wörld Is Yours",
+          "date": "2010-12-14"
+        },
+        {
+          "mbid": "66a22fb7-45d8-3703-990c-12eae56b94e5",
+          "title": "Another Perfect Day",
+          "date": "1983-05"
+        },
+        {
+          "mbid": "6875f5b4-2d2c-3bc7-b96f-1f1f60b19b60",
+          "title": "1916",
+          "date": "1991-01-18"
+        },
+        {
+          "mbid": "79ef7018-37bb-3447-8224-c6bbe4f059ef",
+          "title": "Iron Fist",
+          "date": "1982-04-17"
+        },
+        {
+          "mbid": "973143a1-759e-3b3c-91df-322c5c86b62d",
+          "title": "Bomber",
+          "date": "1979-10-27"
+        },
+        {
+          "mbid": "b864ee7c-5664-3fa0-a04d-9056d89efaa4",
+          "title": "Orgasmatron",
+          "date": "1986-08-09"
+        },
+        {
+          "mbid": "c99d9663-dd14-3ba2-9d8c-10c8f8fa569b",
+          "title": "Overkill",
+          "date": "1979-03-24"
+        },
+        {
+          "mbid": "cdee9c99-3592-30ec-8232-056a352d8333",
+          "title": "March ör Die",
+          "date": "1992-08-14"
+        },
+        {
+          "mbid": "d38d0293-2f12-3992-81a5-428fa50aaf2b",
+          "title": "Motörizer",
+          "date": "2008-08-26"
+        },
+        {
+          "mbid": "d40aca8d-8edc-3ed6-9038-e061501b923d",
+          "title": "Hammered",
+          "date": "2002-04-08"
+        },
+        {
+          "mbid": "dced67d7-83f2-31ff-8fab-c007ed47dd26",
+          "title": "On Parole",
+          "date": "1979-12-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 23,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/57961a97-3796-4bf7-9f02-a985a8979ae9"
+      ],
+      "retrievedAt": "2026-12-11T21:58:48.012Z"
+    },
+    "jamle-movements": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "051f5167-0c74-4339-87b5-5e84f5a7469d",
+          "name": "Movements",
+          "score": 100,
+          "disambiguation": "US post-hardcore/emo band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "706f6304-0194-43ab-a0b7-928be4ba2729",
+          "name": "Movements",
+          "score": 90,
+          "disambiguation": "Germany, 90s",
+          "country": "DE",
+          "type": "Group"
+        },
+        {
+          "mbid": "021d566d-ca8a-4ea1-aaea-f4db71263ebe",
+          "name": "Movements",
+          "score": 89,
+          "disambiguation": "80's electronic",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "e4e2f3d7-53e1-41ec-a716-9254af3a0b29",
+          "name": "Movements",
+          "score": 89,
+          "disambiguation": "Spanish MC",
+          "country": "ES",
+          "type": "Person"
+        },
+        {
+          "mbid": "bbc1c020-a3e4-4167-bcce-375f5a9f99bf",
+          "name": "Movements",
+          "score": 89,
+          "disambiguation": "South London rapper",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-mrbig": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "bd1180c4-4252-461f-94dc-543906c02522",
+          "name": "Mr. Big",
+          "score": 100,
+          "disambiguation": "American hard rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "7ca0e014-286c-4f89-b0a3-b95da0ffab3d",
+          "name": "Mr. Big",
+          "score": 76,
+          "disambiguation": "70s UK Band, known for Romeo",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "9fcf38b1-72b8-468b-a0fe-6ee57086be70",
+          "name": "Mr. Big",
+          "score": 71,
+          "disambiguation": "Korean",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-muddywaters": {
+      "status": "discography-review",
+      "mbid": "f86f1f07-d182-45ce-ae93-ef610880ca72",
+      "aliases": [
+        "McKinley Morganfield",
+        "Morgan Field",
+        "Muddy Maters"
+      ],
+      "countryCode": "US",
+      "originArea": "Issaquena County",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "chicago blues",
+        "classic blues",
+        "delta blues",
+        "electric blues",
+        "jazz",
+        "psychedelic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "090d6fe1-8a36-3107-be4c-dd776c0653a2",
+          "title": "Fathers and Sons",
+          "date": "1969-08-18"
+        },
+        {
+          "mbid": "10b45add-7b9e-37ee-8dc3-11839f329e46",
+          "title": "Super Blues",
+          "date": "1967"
+        },
+        {
+          "mbid": "10f351a5-4d0b-4a68-8693-85604f2936ba",
+          "title": "Can’t Get No Grindin’",
+          "date": "1973"
+        },
+        {
+          "mbid": "258a7183-3541-4989-a140-1da82d0c1988",
+          "title": "Live the Life",
+          "date": "2008"
+        },
+        {
+          "mbid": "3f7e1b7a-cc0a-384f-80f8-037e37cd304f",
+          "title": "“Unk” in Funk",
+          "date": "1974"
+        },
+        {
+          "mbid": "6a203ff2-595a-3215-93e8-4d10f49dff5f",
+          "title": "I’m Ready",
+          "date": "1978"
+        },
+        {
+          "mbid": "71d1b67f-b7e5-351f-bb07-ecd2735043ea",
+          "title": "King Bee",
+          "date": "1981"
+        },
+        {
+          "mbid": "7cd640e8-7009-3217-a085-08384da9e49a",
+          "title": "Folk Singer",
+          "date": "1964"
+        },
+        {
+          "mbid": "856e1133-13f5-40a4-bcb5-09c285688ac4",
+          "title": "London Revisited",
+          "date": "1974-01"
+        },
+        {
+          "mbid": "a32e40fb-6d50-3596-ae27-c8fdbe9ddcd8",
+          "title": "Electric Mud",
+          "date": "1968"
+        },
+        {
+          "mbid": "a45c8097-6280-4779-994a-a9b3c34a0297",
+          "title": "After the Rain",
+          "date": "1969"
+        },
+        {
+          "mbid": "a77c72ce-c6d9-3ebd-a4c1-ced5d4ec0b4b",
+          "title": "Hard Again",
+          "date": "1977-01-10"
+        },
+        {
+          "mbid": "afbcfb50-e0f9-3ecd-8d39-468590d6f2b4",
+          "title": "Muddy, Brass and the Blues",
+          "date": "1966-10-26"
+        },
+        {
+          "mbid": "b91d0850-f6aa-4435-b65c-92b2923dff31",
+          "title": "Blues Legend",
+          "date": null
+        },
+        {
+          "mbid": "c6402c54-a774-440e-92e9-8f921719aaf3",
+          "title": "Muddy Waters Sings Big Bill Broonzy",
+          "date": "1960-06"
+        },
+        {
+          "mbid": "cecc7a47-5057-3407-830e-7e5d61de6a77",
+          "title": "The Super Super Blues Band",
+          "date": "1967"
+        },
+        {
+          "mbid": "d4235f37-fdc1-3cbd-bd6e-271f769cdbc5",
+          "title": "The London Muddy Waters Sessions",
+          "date": "1972"
+        },
+        {
+          "mbid": "d76e9aca-a54f-37f1-ad1d-126692ec2151",
+          "title": "The Muddy Waters Woodstock Album",
+          "date": "1975"
+        },
+        {
+          "mbid": "f60ea2bf-9e89-397b-87d6-a3ca162e7637",
+          "title": "Down on Stovall’s Plantation",
+          "date": "1966-12-01"
+        },
+        {
+          "mbid": "faa1f1ab-1685-4cbd-9034-3e619bb2651f",
+          "title": "Muddy Waters",
+          "date": null
+        },
+        {
+          "mbid": "8078c6de-8420-4034-922d-103c67c64c8a",
+          "title": "The Mojo Man",
+          "date": "2005"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1960,
+      "latestYearCandidate": 2008,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f86f1f07-d182-45ce-ae93-ef610880ca72"
+      ],
+      "retrievedAt": "2026-12-11T21:59:22.857Z"
+    },
+    "jamle-mudvayne": {
+      "status": "discography-review",
+      "mbid": "f1c8da15-b408-4149-b863-f1cbe9971f19",
+      "aliases": [
+        "MuDvAyNe",
+        "マッドヴェイン"
+      ],
+      "countryCode": "US",
+      "originArea": "Peoria",
+      "genreCandidates": [
+        "alternative metal",
+        "nu metal"
+      ],
+      "albums": [
+        {
+          "mbid": "04044784-0918-379e-8ab8-9f9b343b1b2b",
+          "title": "The End of All Things to Come",
+          "date": "2002-11-12"
+        },
+        {
+          "mbid": "5b4c691a-e678-4e81-9d5b-57d5455289ea",
+          "title": "Mudvayne",
+          "date": "2009-12-18"
+        },
+        {
+          "mbid": "7923a965-9d6a-385a-a6d0-c6c5927dd196",
+          "title": "Lost and Found",
+          "date": "2005-03-28"
+        },
+        {
+          "mbid": "a7fc1d25-7b86-3c76-bcbb-64ab29287a70",
+          "title": "L.D. 50",
+          "date": "2000-08-13"
+        },
+        {
+          "mbid": "ba26cf3b-cce2-3f72-850a-5c579f54015f",
+          "title": "The New Game",
+          "date": "2008-11-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f1c8da15-b408-4149-b863-f1cbe9971f19"
+      ],
+      "retrievedAt": "2026-12-11T21:59:26.381Z"
+    },
+    "jamle-mumfordsons": {
+      "status": "discography-review",
+      "mbid": "c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+      "aliases": [
+        "Mumford and Sons"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "alternative rock",
+        "americana",
+        "folk pop",
+        "folk rock",
+        "indie folk",
+        "pop rock",
+        "rock",
+        "stomp and holler"
+      ],
+      "albums": [
+        {
+          "mbid": "1ef46d8b-9b2f-41dc-a861-c1851593f7f2",
+          "title": "Wilder Mind",
+          "date": "2015-05-01"
+        },
+        {
+          "mbid": "23b805c9-dd8e-43ca-830c-175b0939e0b1",
+          "title": "RUSHMERE",
+          "date": "2025-03-28"
+        },
+        {
+          "mbid": "2fe3f3c3-c7f3-463a-bafa-a55f3f976f45",
+          "title": "Prizefighter",
+          "date": "2026-02-20"
+        },
+        {
+          "mbid": "9bc0a481-57e5-4d16-bb9c-049a974cc2b2",
+          "title": "Babel",
+          "date": "2012-09-13"
+        },
+        {
+          "mbid": "b4003948-ace6-46ba-ac88-f59344a46be9",
+          "title": "Delta",
+          "date": "2018-11-16"
+        },
+        {
+          "mbid": "e098b168-2395-4be9-9bfa-ed6e8b488182",
+          "title": "Sigh No More",
+          "date": "2009-10-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c44e9c22-ef82-4a77-9bcd-af6c958446d6"
+      ],
+      "retrievedAt": "2026-12-11T21:59:54.783Z"
+    },
+    "jamle-mybloodyvalentine": {
+      "status": "discography-review",
+      "mbid": "8ca01f46-53ac-4af2-8516-55a909c0905e",
+      "aliases": [
+        "MBV",
+        "My Bloody Valentine",
+        "my bloody valentine"
+      ],
+      "countryCode": "IE",
+      "originArea": "Dublin",
+      "genreCandidates": [
+        "c86",
+        "dream pop",
+        "indie rock",
+        "neo-psychedelia",
+        "noise pop",
+        "noise rock",
+        "post-punk",
+        "rock",
+        "shoegaze",
+        "slacker rock",
+        "twee pop"
+      ],
+      "albums": [
+        {
+          "mbid": "46211613-b2c8-4a00-a5ac-c6a8c8226119",
+          "title": "m b v",
+          "date": "2013-02-02"
+        },
+        {
+          "mbid": "55a73423-bf7d-3969-b1b2-c34c43140e1a",
+          "title": "Isn’t Anything",
+          "date": "1988-11-21"
+        },
+        {
+          "mbid": "6379f227-d88a-4a56-954f-c69bdf19c016",
+          "title": "Flood of Beautiful Sound",
+          "date": null
+        },
+        {
+          "mbid": "cb76227e-3ac0-3002-9a10-615a5b73cc59",
+          "title": "Loveless",
+          "date": "1991-11-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8ca01f46-53ac-4af2-8516-55a909c0905e"
+      ],
+      "retrievedAt": "2026-12-11T22:00:56.811Z"
+    },
+    "jamle-mychemicalromance": {
+      "status": "discography-review",
+      "mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+      "aliases": [
+        "MCR",
+        "My Chem"
+      ],
+      "countryCode": "US",
+      "originArea": "Newark",
+      "genreCandidates": [
+        "alternative rock",
+        "emo",
+        "emo pop",
+        "hard rock",
+        "indie rock",
+        "pop punk",
+        "pop screamo",
+        "post-hardcore",
+        "post-punk revival",
+        "power pop",
+        "rock",
+        "rock opera"
+      ],
+      "albums": [
+        {
+          "mbid": "1d563513-87dc-308f-8bac-418fab4054cf",
+          "title": "Three Cheers for Sweet Revenge",
+          "date": "2004-01-08"
+        },
+        {
+          "mbid": "638ef9fd-a333-46d1-899c-fc7a41f5f3fd",
+          "title": "Conventional Weapons",
+          "date": "2013-02-05"
+        },
+        {
+          "mbid": "a1bbdaa1-fb64-4db3-a6cd-4a37cd2ffa3e",
+          "title": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "date": "2010-11-05"
+        },
+        {
+          "mbid": "bcba43e7-2f72-3b60-b234-577e77fd2d9e",
+          "title": "The Black Parade",
+          "date": "2006-10-20"
+        },
+        {
+          "mbid": "e8923ffe-6ea0-3a65-b6e4-90bca0a6d3a8",
+          "title": "I Brought You My Bullets, You Brought Me Your Love",
+          "date": "2002-07-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2013,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c07f0676-9143-4217-8a9f-4c26bd636f13"
+      ],
+      "retrievedAt": "2026-12-11T22:01:06.747Z"
+    },
+    "jamle-mymorningjacket": {
+      "status": "discography-review",
+      "mbid": "ea5883b7-68ce-48b3-b115-61746ea53b8c",
+      "aliases": [
+        "MMJ",
+        "マイ・モーニング・ジャケット"
+      ],
+      "countryCode": "US",
+      "originArea": "Louisville",
+      "genreCandidates": [
+        "alternative country",
+        "alternative rock",
+        "indie rock",
+        "psychedelic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "03ea2dd9-4d45-4b1b-ba7e-1a0d6fb0d113",
+          "title": "Peacelands",
+          "date": "2026-01-29"
+        },
+        {
+          "mbid": "2dbf59ee-b48d-4c18-9ff6-db03ef9a42ee",
+          "title": "My Morning Jacket",
+          "date": "2021-10-22"
+        },
+        {
+          "mbid": "39deaf5d-3761-33ab-92ae-0d38f35fa64e",
+          "title": "At Dawn",
+          "date": "2001-04-05"
+        },
+        {
+          "mbid": "3e3d75c0-48a4-3def-8dc3-b417b2d6e5e7",
+          "title": "Z",
+          "date": "2005-10-04"
+        },
+        {
+          "mbid": "5d0edd3f-6622-3887-9f05-dcd8423fe476",
+          "title": "The Tennessee Fire",
+          "date": "1999-05-25"
+        },
+        {
+          "mbid": "74a08109-2d79-3431-83e1-147738235fa4",
+          "title": "Evil Urges",
+          "date": "2008-06-09"
+        },
+        {
+          "mbid": "a64a1915-2883-4f21-95b6-61a57d557851",
+          "title": "The Waterfall II",
+          "date": "2020-07-10"
+        },
+        {
+          "mbid": "c1adab00-5213-44e5-808e-3a649ee73e9b",
+          "title": "The Waterfall",
+          "date": "2015-05-04"
+        },
+        {
+          "mbid": "caf70aec-a632-46d2-83af-0bd48574c789",
+          "title": "Happy Holiday!",
+          "date": "2023-11-24"
+        },
+        {
+          "mbid": "e4e44f9e-a156-4016-b654-055653d39feb",
+          "title": "Circuital",
+          "date": "2011-05-31"
+        },
+        {
+          "mbid": "edc79edc-6c02-33c2-be16-d410ff2c5c5f",
+          "title": "It Still Moves",
+          "date": "2003-08"
+        },
+        {
+          "mbid": "fc90e851-b26e-4648-9ff7-e979a336757b",
+          "title": "is",
+          "date": "2025-03-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1999,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ea5883b7-68ce-48b3-b115-61746ea53b8c"
+      ],
+      "retrievedAt": "2026-12-11T22:01:22.588Z"
+    },
+    "jamle-natkingcole": {
+      "status": "discography-review",
+      "mbid": "fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+      "aliases": [
+        "Cole, Nat \"King\"",
+        "Cole, Nat King",
+        "King Cole",
+        "King Cole at the Piano with Rhythm",
+        "Nat \"King\" Cole",
+        "Nat 'King' Cole",
+        "Nat Cole",
+        "Nat Kig Cole",
+        "Nat King Cloe",
+        "Nathaniel Adams Coles",
+        "ナット・キング・コール"
+      ],
+      "countryCode": "US",
+      "originArea": "Montgomery",
+      "genreCandidates": [
+        "christmas music",
+        "easy listening",
+        "jazz",
+        "pop",
+        "r&b",
+        "swing",
+        "traditional pop",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "01565601-9731-436a-b1bf-7bbf87f021a7",
+          "title": "Dear Lonely Hearts",
+          "date": "1962"
+        },
+        {
+          "mbid": "0657477d-32e2-4956-909f-472628eb2b3f",
+          "title": "The Piano Soul of Nat King Cole",
+          "date": "1968"
+        },
+        {
+          "mbid": "07203150-e6d4-4d4a-8e1e-b5a80f33ae66",
+          "title": "Nat King Cole 40 Hits, Volume 1",
+          "date": "1996"
+        },
+        {
+          "mbid": "09645fc8-bf69-4dfd-97a6-30ce5b74d0bc",
+          "title": "The Definitive Christmas Collection",
+          "date": "2007"
+        },
+        {
+          "mbid": "0cc07553-fb3f-4502-b67b-6408b682ef64",
+          "title": "Nat King Cole Golden Treasury “Unforgettable”",
+          "date": null
+        },
+        {
+          "mbid": "0f7a0522-1a69-481d-830d-a721e0f6dd2e",
+          "title": "Sings Hymns and Spirituals",
+          "date": "1969-09"
+        },
+        {
+          "mbid": "2db58700-3e2e-4e85-aa3b-48980be039af",
+          "title": "Those Lazy-Hazy-Crazy Days of Summer",
+          "date": "1963"
+        },
+        {
+          "mbid": "2ec0945c-e17e-4814-8a2a-90995a05fe59",
+          "title": "Just One of Those Things",
+          "date": "1957"
+        },
+        {
+          "mbid": "3129a409-13ab-4560-b694-febdb9fe8fdc",
+          "title": "Unforgettable",
+          "date": "1952"
+        },
+        {
+          "mbid": "313606b9-800b-44d4-a2a6-9a0da0541019",
+          "title": "The Lester Young-Buddy Rich Trio with Nat \"King\" Cole",
+          "date": "2014"
+        },
+        {
+          "mbid": "32d3c4a0-2aed-488a-bce8-93559d35a34d",
+          "title": "Make Her Mine: Nat King Cole Favourites",
+          "date": "2021-08-13"
+        },
+        {
+          "mbid": "38cee3d4-ba7e-4dfd-b613-1eb3cb228a70",
+          "title": "The Beautiful Ballads",
+          "date": null
+        },
+        {
+          "mbid": "3baae17d-3e3a-4ab4-ad42-dd0976cd4231",
+          "title": "Carols",
+          "date": null
+        },
+        {
+          "mbid": "3f659002-29fd-4d75-b414-87c09f8c9070",
+          "title": "Unforgettable",
+          "date": "1992"
+        },
+        {
+          "mbid": "48acd329-07fe-4d11-998d-a62165dd382a",
+          "title": "At Christmas",
+          "date": "2016-12-02"
+        },
+        {
+          "mbid": "4b57ff6b-c3b4-3898-a52a-603413fef432",
+          "title": "L-O-V-E",
+          "date": "1964-12"
+        },
+        {
+          "mbid": "4c572b9f-bf8f-3238-a0c2-8185862ca5fa",
+          "title": "The Very Thought of You",
+          "date": "1958"
+        },
+        {
+          "mbid": "51f42cc8-dd44-40d3-a87c-9c60b51506c6",
+          "title": "Nat King Cole Sings / George Shearing Plays",
+          "date": "1961-12-22"
+        },
+        {
+          "mbid": "53f041ab-c652-4549-9c4b-7a8dc51313e2",
+          "title": "The Complete Collection",
+          "date": null
+        },
+        {
+          "mbid": "5e1cbcdb-26c7-32e9-a711-8a49a4aae2f1",
+          "title": "Sings for Two in Love",
+          "date": "1953-08"
+        },
+        {
+          "mbid": "640b8326-b542-47c4-ace6-d98eaeb85591",
+          "title": "Thank You, Pretty Baby",
+          "date": "1967"
+        },
+        {
+          "mbid": "657f4033-9729-48cf-9160-b326d5dc06ec",
+          "title": "Let’s Face the Music!",
+          "date": "1964"
+        },
+        {
+          "mbid": "6dd0f004-f8d0-4312-bca1-94028d353c6e",
+          "title": "Sings My Fair Lady",
+          "date": "1964"
+        },
+        {
+          "mbid": "708197ed-9f7f-3bac-9578-17cc4ce48ffc",
+          "title": "Love Is the Thing",
+          "date": "1957"
+        },
+        {
+          "mbid": "75dd110e-e7ae-4396-b835-e4e25cade196",
+          "title": "Unique",
+          "date": "2005"
+        },
+        {
+          "mbid": "78ef06ce-07d3-4a6f-9fd2-18dd83581c15",
+          "title": "Nat King Cole Collectors Series",
+          "date": "1990"
+        },
+        {
+          "mbid": "7a81ade1-4be4-4bc2-bfe0-6e874beef7df",
+          "title": "Icon",
+          "date": "2013"
+        },
+        {
+          "mbid": "7d3284f8-cdf0-42dd-afd2-1f5f7279d2bd",
+          "title": "Meets The Master Saxes - Lester Young, Dexter Gordon, Illinois Jacquet",
+          "date": "1974"
+        },
+        {
+          "mbid": "7e3e5f9e-268f-4de8-845c-34e84b1e894f",
+          "title": "Cole español",
+          "date": "1958-08"
+        },
+        {
+          "mbid": "80a39bf5-e68d-46dc-bb6c-f92e03f90f06",
+          "title": "Welcome to the Club",
+          "date": "1959-02"
+        },
+        {
+          "mbid": "80dc7d53-b44d-48c9-b8a8-7d51a4eb38a5",
+          "title": "For All We Know",
+          "date": "1994"
+        },
+        {
+          "mbid": "84e42a58-1486-4adb-b0d1-f2b27453f36b",
+          "title": "Where Did Everyone Go?",
+          "date": "1963"
+        },
+        {
+          "mbid": "88e71b7e-0a78-4e98-a6e7-217a51e19c76",
+          "title": "From The Capitol Vaults (vol. 4)",
+          "date": "2023-06-16"
+        },
+        {
+          "mbid": "8b3d851a-8312-4cd8-967b-9b75d787ed21",
+          "title": "Love Is The Thing",
+          "date": "1996"
+        },
+        {
+          "mbid": "8b4f6266-f086-4180-8c86-aaffff3b1120",
+          "title": "More Cole Español",
+          "date": "1962"
+        },
+        {
+          "mbid": "8c2947b5-c0ed-46ca-afd8-41ebd95346db",
+          "title": "“Jazzy” The Beginnings",
+          "date": "1999"
+        },
+        {
+          "mbid": "8d4569c4-4aa7-41bb-ac59-af728cc9cc58",
+          "title": "Ramblin’ Rose",
+          "date": "1962"
+        },
+        {
+          "mbid": "8f53ef3c-21e6-4341-89f2-f9579da81382",
+          "title": "This Is Nat “King” Cole",
+          "date": "1957-08"
+        },
+        {
+          "mbid": "95915f8d-3e93-4070-854e-8b2547ba88a6",
+          "title": "Nat King Cole",
+          "date": "2004"
+        },
+        {
+          "mbid": "95c9cc2b-f326-4ec0-ac5a-8ee04880214d",
+          "title": "A mis amigos",
+          "date": "1959"
+        },
+        {
+          "mbid": "99ed60fb-ff2b-4606-a5bf-8a9deabd391c",
+          "title": "Everytime I Feel the Spirit",
+          "date": "1960"
+        },
+        {
+          "mbid": "9cedba59-9bfe-36bd-81fc-bed263ddfd62",
+          "title": "The Christmas Song",
+          "date": "1960"
+        },
+        {
+          "mbid": "a080a47d-9234-4dd8-b7d3-37b08736a9b5",
+          "title": "The Unforgettable",
+          "date": "2008"
+        },
+        {
+          "mbid": "a152844e-b350-4c80-99c3-f02a0dc4d65a",
+          "title": "The Definitive Nat King Cole Collection, Vol. 3",
+          "date": "2009-08-10"
+        },
+        {
+          "mbid": "a2009194-6c16-4ce5-86e9-1200e176ca5c",
+          "title": "Sings the Blues",
+          "date": "1963"
+        },
+        {
+          "mbid": "a240899b-c7b9-4f84-a7ef-fa359bf199e7",
+          "title": "Cole Español and More, Volume 1",
+          "date": "1987"
+        },
+        {
+          "mbid": "a4ef728f-b1ef-42d5-8579-d8101290e1f8",
+          "title": "Nat King Cole: Greatest Country Hits",
+          "date": "1990-06-06"
+        },
+        {
+          "mbid": "b5ffd146-2c2a-468a-8db6-216df77eedba",
+          "title": "To Whom It May Concern",
+          "date": "1959"
+        },
+        {
+          "mbid": "b8bb77f8-1ad8-47a5-8cf5-ca364f078b76",
+          "title": "Greatest Love Songs-纳京高情歌精选集",
+          "date": "1996"
+        },
+        {
+          "mbid": "ca1d6766-6463-424a-8c66-3bb095ca2ad4",
+          "title": "The Touch of Your Lips",
+          "date": "1962"
+        },
+        {
+          "mbid": "d2036035-08ff-4181-af2a-6a9a284e6308",
+          "title": "King Cole at the Piano",
+          "date": "1949"
+        },
+        {
+          "mbid": "d4471171-66f4-488b-83bb-2de97a793082",
+          "title": "St. Louis Blues",
+          "date": "1958"
+        },
+        {
+          "mbid": "d44e036e-e1af-4caf-b9e0-ddd1135bf142",
+          "title": "Sincerely",
+          "date": "2016-10-28"
+        },
+        {
+          "mbid": "d57b9471-c97e-462c-b0a0-5fe7f592971f",
+          "title": "Quizás, quizás, quizás...",
+          "date": "2019-03-21"
+        },
+        {
+          "mbid": "e2af15c7-27f8-4ebc-965d-6683d24c8477",
+          "title": "Those Lazy-Hazy-Crazy Days of Summer",
+          "date": "2007"
+        },
+        {
+          "mbid": "e7ae5ea5-a150-4078-9eb5-0cf652c48b55",
+          "title": "Tell Me All About Yourself",
+          "date": "1960"
+        },
+        {
+          "mbid": "e7ba96d4-8deb-3315-b22f-a75699f362ec",
+          "title": "Wild Is Love",
+          "date": "1960"
+        },
+        {
+          "mbid": "f7971339-527c-43de-9139-28d54981534c",
+          "title": "I Don’t Want to Be Hurt Anymore",
+          "date": "1964"
+        },
+        {
+          "mbid": "f896534c-2ccc-49c0-9785-fa8961665f9b",
+          "title": "The Magic of Christmas With Children",
+          "date": "1966"
+        },
+        {
+          "mbid": "fe16de31-eab8-44d2-864d-de46405b3f0c",
+          "title": "The Nat ‘King’ Cole Story Vol. 2: Stardust (Remastered)",
+          "date": "2014-03-27"
+        },
+        {
+          "mbid": "01a9acc8-e282-4381-a317-3eb54ccf79d1",
+          "title": "En español",
+          "date": "1993"
+        }
+      ],
+      "studioAlbumCountCandidate": 61,
+      "debutYearCandidate": 1949,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/fbe054ec-a143-4101-9e9e-64abc5ff5ac9"
+      ],
+      "retrievedAt": "2026-12-11T22:03:16.620Z"
+    },
+    "jamle-nbayoungboy": {
+      "status": "discography-review",
+      "mbid": "0bea51a6-d16b-46fb-8a87-b85d28fd87fc",
+      "aliases": [],
+      "countryCode": null,
+      "originArea": null,
+      "genreCandidates": [],
+      "albums": [],
+      "studioAlbumCountCandidate": 0,
+      "debutYearCandidate": null,
+      "latestYearCandidate": null,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0bea51a6-d16b-46fb-8a87-b85d28fd87fc"
+      ],
+      "retrievedAt": "2026-12-11T22:04:12.300Z"
+    },
+    "jamle-neyo": {
+      "status": "discography-review",
+      "mbid": "a4a01f5d-18e7-4571-8c3a-76ec0e24e2d7",
+      "aliases": [
+        "Ne Yo",
+        "NeYo",
+        "Neo",
+        "Shaffer Chimere Smith",
+        "Shaffer Smith"
+      ],
+      "countryCode": "US",
+      "originArea": "Camden",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "electro house",
+        "electropop",
+        "hip hop",
+        "hip house",
+        "pop rap",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "3ec1efe3-10fa-4980-8c29-f04d9f7f558e",
+          "title": "Mattress Music",
+          "date": null
+        },
+        {
+          "mbid": "45c11b00-06a3-4a85-a859-07841895d39a",
+          "title": "R.E.D.",
+          "date": "2012-10-31"
+        },
+        {
+          "mbid": "47e029e3-7692-3273-9711-1253370640e1",
+          "title": "Because of You",
+          "date": "2007-04-24"
+        },
+        {
+          "mbid": "553787f6-b750-4baf-aee5-9648f3c9bc5b",
+          "title": "Another Kind of Christmas",
+          "date": "2019-10-11"
+        },
+        {
+          "mbid": "8349df6b-5900-4993-866d-b185d8bf8bbf",
+          "title": "Non-Fiction",
+          "date": "2015-01-20"
+        },
+        {
+          "mbid": "a4319053-c27b-476b-bbff-7061505f20a5",
+          "title": "Self Explanatory",
+          "date": "2022-07-15"
+        },
+        {
+          "mbid": "dc8168d4-8956-4317-ab85-236a7b634d75",
+          "title": "Libra Scale",
+          "date": "2010-10-27"
+        },
+        {
+          "mbid": "e197ccf5-96fc-3f99-bbcc-8d33be9bd498",
+          "title": "In My Own Words",
+          "date": "2005"
+        },
+        {
+          "mbid": "ed287674-dbba-4610-905c-ba440e6976eb",
+          "title": "Highway 79",
+          "date": "2026-07-10"
+        },
+        {
+          "mbid": "f2eaa55a-757b-3b01-8c33-474dd8a8b870",
+          "title": "Year of the Gentleman",
+          "date": "2008-01-01"
+        },
+        {
+          "mbid": "f500ff16-8932-4af3-ba4e-bf223712cc31",
+          "title": "GOOD MAN",
+          "date": "2018-06-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a4a01f5d-18e7-4571-8c3a-76ec0e24e2d7"
+      ],
+      "retrievedAt": "2026-12-11T22:04:22.282Z"
+    },
+    "jamle-neckdeep": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c41dd59f-d805-41df-9e0e-83ec0f9f468e",
+          "name": "Neck Deep",
+          "score": 100,
+          "disambiguation": "UK pop punk band",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "48100878-da8b-46aa-b1a1-05004814e25c",
+          "name": "Neck Deep",
+          "score": 86,
+          "disambiguation": "American Hardcore band from Huntington Beach",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-neildiamond": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a42d3fd5-55de-4206-86c3-4fbb5404018f",
+          "name": "Neil Diamond",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "add60965-4233-4399-860f-0cc4514ca2ec",
+          "name": "Neil Diamond",
+          "score": 67,
+          "disambiguation": "“South Park” character",
+          "country": null,
+          "type": "Character"
+        }
+      ]
+    },
+    "jamle-neilyoung": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "75167b8b-44e4-407b-9d35-effe87b223cf",
+          "name": "Neil Young",
+          "score": 100,
+          "disambiguation": "Canadian singer, songwriter & musician",
+          "country": "CA",
+          "type": "Person"
+        },
+        {
+          "mbid": "efaa8f8d-efc6-4fb1-87da-8cfc0de98ebb",
+          "name": "Neil Young",
+          "score": 63,
+          "disambiguation": "Neil Young impersonator",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "c86915f6-2838-4e43-bf82-2bdc3a1721fe",
+          "name": "Neil Young",
+          "score": 61,
+          "disambiguation": "US recording engineer, guitarist for Kittens for Christian",
+          "country": "US",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-nelly": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "811900b2-68fc-4d41-8bad-69b7a1f4d628",
+          "name": "Nelly",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "0af349d9-bb6b-400e-88c6-3c70bc4f39ed",
+          "name": "Nelly",
+          "score": 77,
+          "disambiguation": "Czech singer Nelly Řehořová",
+          "country": "CZ",
+          "type": "Person"
+        },
+        {
+          "mbid": "ac4a40f2-0653-4fa7-a7a7-6b818f58ac5a",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "Not the US rapper.",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "f109be53-e618-42b5-8920-2487421b4203",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "Lilla Melodifestivalen 2007",
+          "country": "SE",
+          "type": null
+        },
+        {
+          "mbid": "c8c62ada-859e-4468-bc2f-9c1fc7605bdf",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "French hip hop",
+          "country": "FR",
+          "type": "Person"
+        },
+        {
+          "mbid": "be0c3abf-e98b-49c4-9ab0-eef593b1330c",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "feature Got the Love with Kevin Karison",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "fe4f5861-b8fe-4f74-b190-5f221b33cd50",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "Drum & Bass artist from the UK",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "042330df-8d4b-4842-937f-aa968c30a523",
+          "name": "Nelly",
+          "score": 73,
+          "disambiguation": "Russian singer",
+          "country": "DE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-nellyfurtado": {
+      "status": "discography-review",
+      "mbid": "13655113-cd16-4b43-9dca-cadbbf26ee05",
+      "aliases": [
+        "Nelly Fortado",
+        "Nelly Furtando",
+        "Nelly Furtardo",
+        "Nelly Futardo",
+        "Nelly Kim Furtado",
+        "nelly furtado",
+        "ネリー・ファータド"
+      ],
+      "countryCode": "CA",
+      "originArea": "Victoria",
+      "genreCandidates": [
+        "alternative rock",
+        "dance",
+        "eurodance",
+        "folk",
+        "indie rock",
+        "latin",
+        "pop",
+        "singer-songwriter",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0e332564-9c8c-4e4c-9289-587cb98e5fda",
+          "title": "The Ride",
+          "date": "2017-03-31"
+        },
+        {
+          "mbid": "39ef3f1e-ed7e-32e4-aa8e-9e6fc028f380",
+          "title": "Folklore",
+          "date": "2003-11-23"
+        },
+        {
+          "mbid": "723dcf4d-800e-3479-87fb-ba5b9594e375",
+          "title": "Loose",
+          "date": "2006-06-07"
+        },
+        {
+          "mbid": "7b5edbdd-21ad-412d-8ea6-d8ae05450f97",
+          "title": "The Shadow Sessions: Songs From Loose",
+          "date": "2026-11-27"
+        },
+        {
+          "mbid": "9713ae12-a4e5-3fbb-a660-d152390430ce",
+          "title": "Whoa, Nelly!",
+          "date": "2000-10-24"
+        },
+        {
+          "mbid": "cce2a10b-f9e3-4d6a-9022-d1103aae7320",
+          "title": "Mi plan",
+          "date": "2009-01-01"
+        },
+        {
+          "mbid": "ce98175d-443f-48d7-9455-246d1307959a",
+          "title": "7",
+          "date": "2024-09-20"
+        },
+        {
+          "mbid": "d5ce3d40-e27b-4c91-ab69-a464d7888cfb",
+          "title": "The Spirit Indestructible",
+          "date": "2012-09-14"
+        },
+        {
+          "mbid": "f1cc356c-aa05-4f84-a095-24d6f2da3ff9",
+          "title": "Greatest Hits",
+          "date": "2008"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/13655113-cd16-4b43-9dca-cadbbf26ee05"
+      ],
+      "retrievedAt": "2026-12-11T22:05:23.298Z"
+    },
+    "jamle-newfoundglory": {
+      "status": "discography-review",
+      "mbid": "6acb932e-840d-47ac-8e0d-725ad8a6e52c",
+      "aliases": [
+        "A New Found Glory",
+        "A Newfound Glory",
+        "NFG",
+        "Newfound Glory"
+      ],
+      "countryCode": "US",
+      "originArea": "Coral Springs",
+      "genreCandidates": [
+        "easycore",
+        "emo pop",
+        "pop punk",
+        "punk",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "18e8e4f0-1d8b-3677-a4c1-b996502974cd",
+          "title": "Coming Home",
+          "date": "2006-09-18"
+        },
+        {
+          "mbid": "244020c7-3a18-4d81-af10-05e93c2f71e9",
+          "title": "Radiosurgery",
+          "date": "2011-10-03"
+        },
+        {
+          "mbid": "35752ad2-1e5c-4a63-9e83-8a13b25cc965",
+          "title": "Listen Up!",
+          "date": "2026-02-20"
+        },
+        {
+          "mbid": "3e8fd760-489f-3ebc-8d44-39e77630f848",
+          "title": "Nothing Gold Can Stay",
+          "date": "1999-05-01"
+        },
+        {
+          "mbid": "3eee570e-dddd-4d8f-a528-0c8e77045e6d",
+          "title": "Waiting",
+          "date": "1998-08-01"
+        },
+        {
+          "mbid": "512d6750-055e-425c-8e03-1ae824832bc7",
+          "title": "Resurrection",
+          "date": "2014-10-07"
+        },
+        {
+          "mbid": "53e15b40-71fa-44a1-9375-b230c1433b89",
+          "title": "Forever + Ever x Infinity",
+          "date": "2020-06-19"
+        },
+        {
+          "mbid": "5ccd0927-d5f0-4ea9-871f-e14fc877d1d6",
+          "title": "December’s Here",
+          "date": "2021-12-03"
+        },
+        {
+          "mbid": "671f7dc6-903b-433e-b9f4-59a67788da2c",
+          "title": "Make the Most of It",
+          "date": "2023-01-20"
+        },
+        {
+          "mbid": "99ae5723-00ac-3fbb-9bd7-0d5b7d6ee370",
+          "title": "Catalyst",
+          "date": "2004-05-18"
+        },
+        {
+          "mbid": "ddd1788b-ff0f-360f-9190-c333488d7f65",
+          "title": "Sticks and Stones",
+          "date": "2002-06-11"
+        },
+        {
+          "mbid": "e1b016db-ad4d-4bbf-a277-3aaab71bf42a",
+          "title": "Makes Me Sick",
+          "date": "2017-04-28"
+        },
+        {
+          "mbid": "e36dc134-6f69-3f70-8d6b-0d2d7e3758e0",
+          "title": "Not Without a Fight",
+          "date": "2009-03-09"
+        },
+        {
+          "mbid": "f292fe71-e6ec-31fd-8439-cf382e67edb8",
+          "title": "New Found Glory",
+          "date": "2000-09-26"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1998,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6acb932e-840d-47ac-8e0d-725ad8a6e52c"
+      ],
+      "retrievedAt": "2026-12-11T22:05:33.207Z"
+    },
+    "jamle-newkidsontheblock": {
+      "status": "discography-review",
+      "mbid": "090dafe5-818c-4bba-9ebf-7e3a651a5c43",
+      "aliases": [
+        "N.K.O.T.B.",
+        "NKOTB",
+        "New Kids OnThe Block",
+        "NewKidsOnTheBlock"
+      ],
+      "countryCode": "US",
+      "originArea": "Boston",
+      "genreCandidates": [
+        "dance-pop",
+        "pop",
+        "pop rap",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "5bdfc232-5ced-3d7b-ae01-2afc07b36eac",
+          "title": "Merry, Merry Christmas",
+          "date": "1989-03-05"
+        },
+        {
+          "mbid": "6b965470-d3bd-41a1-95e4-18cacadf7e6c",
+          "title": "Still Kids",
+          "date": "2024-05-17"
+        },
+        {
+          "mbid": "6cdfe30c-1548-3206-90e3-f1442097bb42",
+          "title": "Hangin’ Tough",
+          "date": "1988"
+        },
+        {
+          "mbid": "7dd0ce3f-ff30-3855-b807-166a660b9ac7",
+          "title": "The Block",
+          "date": "2008-01-01"
+        },
+        {
+          "mbid": "9bee6367-884f-4302-82a7-7b5e99ca3f9a",
+          "title": "10",
+          "date": "2013-04-02"
+        },
+        {
+          "mbid": "af941ecc-1f2e-3280-a42a-4740c8c6fd63",
+          "title": "Face the Music",
+          "date": "1994-01-25"
+        },
+        {
+          "mbid": "e0098517-b9a2-36a8-bc7a-0f194c93444b",
+          "title": "New Kids on the Block",
+          "date": "1986"
+        },
+        {
+          "mbid": "ee72c511-d3ed-3f1f-b7c3-4dc312b96025",
+          "title": "Step by Step",
+          "date": "1990-06-23"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/090dafe5-818c-4bba-9ebf-7e3a651a5c43"
+      ],
+      "retrievedAt": "2026-12-11T22:05:43.014Z"
+    },
+    "jamle-niallhoran": {
+      "status": "discography-review",
+      "mbid": "55e6074f-ef78-4ec3-8fff-bd1b8cc8c14a",
+      "aliases": [],
+      "countryCode": "IE",
+      "originArea": "Mullingar",
+      "genreCandidates": [
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "3a11deea-98b9-48a2-b844-2c859e5904ba",
+          "title": "Dinner Party",
+          "date": "2026-06-05"
+        },
+        {
+          "mbid": "8302299c-97ad-47c8-af85-0d5cdbb8f78a",
+          "title": "Flicker",
+          "date": "2017-10-20"
+        },
+        {
+          "mbid": "b04fc3c3-52b4-4f37-be41-791b04041838",
+          "title": "The Show",
+          "date": "2023-06-09"
+        },
+        {
+          "mbid": "b2101d6a-fd42-40f0-9031-b3966e35777c",
+          "title": "Heartbreak Weather",
+          "date": "2020-03-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/55e6074f-ef78-4ec3-8fff-bd1b8cc8c14a"
+      ],
+      "retrievedAt": "2026-12-11T22:05:46.840Z"
+    },
+    "jamle-nickelback": {
+      "status": "discography-review",
+      "mbid": "bc710bcf-8815-42cf-bad2-3f1d12246aeb",
+      "aliases": [
+        "Mickleback",
+        "Nickleback",
+        "NikelBack",
+        "ニッケルバック"
+      ],
+      "countryCode": "CA",
+      "originArea": "Hanna",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "electropop",
+        "funk rock",
+        "grunge",
+        "hard rock",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "061a652e-236e-4043-b4e7-c9fb33c2782a",
+          "title": "Everything Under the Sun",
+          "date": "2026-10-30"
+        },
+        {
+          "mbid": "11c5709d-6939-3519-97e8-6be48f3bd4f2",
+          "title": "All the Right Reasons",
+          "date": "2005-09-26"
+        },
+        {
+          "mbid": "14741ae6-8a67-4010-b0ec-e0804019e705",
+          "title": "Here and Now",
+          "date": "2011-11-21"
+        },
+        {
+          "mbid": "221e0eac-7a43-487b-bd6c-2bf92daf2398",
+          "title": "No Fixed Address",
+          "date": "2014-11-14"
+        },
+        {
+          "mbid": "4a62f40e-acce-3938-bdcd-c4ee3003e747",
+          "title": "Dark Horse",
+          "date": "2008-11-15"
+        },
+        {
+          "mbid": "57b29a08-205a-4780-a627-902dd285d9dc",
+          "title": "Get Rollin’",
+          "date": "2022-11-18"
+        },
+        {
+          "mbid": "63ca6c02-8cb1-3caa-8fe0-f1ab52e0be3f",
+          "title": "Curb",
+          "date": "1996-09"
+        },
+        {
+          "mbid": "69588dab-ebfa-4fce-80f5-7730e54483cf",
+          "title": "Feed the Machine",
+          "date": "2017-06-16"
+        },
+        {
+          "mbid": "ba053794-a331-31da-a3e6-69a6c3e6cd45",
+          "title": "The Long Road",
+          "date": "2003-09-22"
+        },
+        {
+          "mbid": "f35498a6-e3a4-3834-b243-8a67d3d1f88c",
+          "title": "Silver Side Up",
+          "date": "2001-09-11"
+        },
+        {
+          "mbid": "f4a5efdc-bf28-3818-94f0-fd1bad20a2e6",
+          "title": "The State",
+          "date": "1998-09-01"
+        },
+        {
+          "mbid": "f9798aef-c83d-4f0d-a0a2-a5f45cde9e69",
+          "title": "Slow Motion - Live USA 2000",
+          "date": "2002"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bc710bcf-8815-42cf-bad2-3f1d12246aeb"
+      ],
+      "retrievedAt": "2026-12-11T22:06:42.495Z"
+    },
+    "jamle-nickiminaj": {
+      "status": "discography-review",
+      "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+      "aliases": [
+        "Nicki Maraj",
+        "Nicki Minai",
+        "Nicki Minaj",
+        "Nikki Minaj",
+        "O. Maraj",
+        "Onika Maraj",
+        "Onika Tanya Maraj",
+        "Onika Tanya Maraj-Petty",
+        "Queen of Rap",
+        "Roman Zolanski",
+        "ニッキー・ミナージュ",
+        "妮琪米娜"
+      ],
+      "countryCode": "US",
+      "originArea": "Saint James",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "east coast hip hop",
+        "electronic",
+        "hardcore hip hop",
+        "hip hop",
+        "pop",
+        "pop rap",
+        "r&b"
+      ],
+      "albums": [
+        {
+          "mbid": "016d0958-01da-4d16-8da1-8328f891a3a1",
+          "title": "Pink Friday 2",
+          "date": "2023-12-08"
+        },
+        {
+          "mbid": "75c1375c-1311-4cd0-b5cd-182c42e357e7",
+          "title": "The Pinkprint",
+          "date": "2014-12-12"
+        },
+        {
+          "mbid": "78a4ac64-298f-45ec-ac69-832a68830a6a",
+          "title": "Pink Friday: Roman Reloaded",
+          "date": "2012-04-02"
+        },
+        {
+          "mbid": "81d423ef-adcf-4fdf-a198-240ab5b186b0",
+          "title": "Next Friday",
+          "date": "2013"
+        },
+        {
+          "mbid": "c91d9596-dfa8-482d-b3ab-706e937fd3ec",
+          "title": "Pink Friday",
+          "date": "2010-11-21"
+        },
+        {
+          "mbid": "eda0fd8e-c281-4173-9bed-8e505184d399",
+          "title": "Queen",
+          "date": "2018-08-10"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1036b808-f58c-4a3e-b461-a2c4492ecf1b"
+      ],
+      "retrievedAt": "2026-12-11T22:06:52.413Z"
+    },
+    "jamle-ninasimone": {
+      "status": "discography-review",
+      "mbid": "2944824d-4c26-476f-a981-be849081942f",
+      "aliases": [
+        "Eunice Kathleen Waymon",
+        "Nina Simone",
+        "Nina Simone & Her Orchestra",
+        "Nina Simons",
+        "Simone",
+        "シモン",
+        "ニーナ・シモン"
+      ],
+      "countryCode": "US",
+      "originArea": "Tryon",
+      "genreCandidates": [
+        "blues",
+        "folk",
+        "jazz",
+        "pop soul",
+        "r&b",
+        "singer-songwriter",
+        "soul",
+        "soul jazz",
+        "vocal jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "15445b78-ec7e-3d22-b8fc-cfc92590d8f0",
+          "title": "To Love Somebody",
+          "date": "1969"
+        },
+        {
+          "mbid": "19ca48c1-af98-3000-bc9a-97ef5fa3e3be",
+          "title": "Little Girl Blue",
+          "date": "1958-06-24"
+        },
+        {
+          "mbid": "1b3233e2-15ed-344e-bc8e-6630455db87f",
+          "title": "Pastel Blues",
+          "date": "1965-10-01"
+        },
+        {
+          "mbid": "37b80fea-0129-3546-9ffe-00a719ee9e61",
+          "title": "I Put a Spell on You",
+          "date": "1965"
+        },
+        {
+          "mbid": "3e756ef5-ffa4-3d48-83ae-f7f856a2b989",
+          "title": "Nina Simone Sings the Blues",
+          "date": "1967"
+        },
+        {
+          "mbid": "4073528e-ed80-4355-8b77-f0aca8717fd6",
+          "title": "Gifted & Black",
+          "date": "1970"
+        },
+        {
+          "mbid": "49d04c21-e3f6-399a-a4df-79a876259e8a",
+          "title": "Forbidden Fruit",
+          "date": "1961"
+        },
+        {
+          "mbid": "4bdc5ce3-9ae1-36f2-ada0-fde51bcde8c1",
+          "title": "Broadway Blues Ballads",
+          "date": "1964-11"
+        },
+        {
+          "mbid": "4fa78391-c883-3941-8ce3-ba1ffa8e5f12",
+          "title": "Baltimore",
+          "date": "1978"
+        },
+        {
+          "mbid": "5ada2187-a7eb-47bb-b0bb-a7664b5a94e9",
+          "title": "Starring Nina Simone with George Wallington",
+          "date": "1964"
+        },
+        {
+          "mbid": "62bd0a78-fb3c-3043-b44f-fe7f29003cf6",
+          "title": "Nina Simone Sings Ellington",
+          "date": "1962"
+        },
+        {
+          "mbid": "84c5ae6a-c2f6-3f69-bc2c-54a7013bfe67",
+          "title": "Silk & Soul",
+          "date": "1967"
+        },
+        {
+          "mbid": "993a71e2-2a0f-34e7-b6f5-9fe819409708",
+          "title": "Here Comes the Sun",
+          "date": "1971-09"
+        },
+        {
+          "mbid": "aab7bc21-2ab0-359b-bbfd-aa0cbb52fb0d",
+          "title": "Nina’s Back",
+          "date": "1985"
+        },
+        {
+          "mbid": "abb74c32-c9c3-30e7-bf72-93e1ead55db8",
+          "title": "Nina Simone and Piano!",
+          "date": "1969"
+        },
+        {
+          "mbid": "b4433a3e-d5ad-3d99-965c-96bfb6a0f071",
+          "title": "Wild Is the Wind",
+          "date": "1966-09-16"
+        },
+        {
+          "mbid": "c8fd5044-d9b5-3824-998c-5331e79df99d",
+          "title": "Let It All Out",
+          "date": "1965"
+        },
+        {
+          "mbid": "ca8da20c-1707-352a-8a3b-46e590634ff2",
+          "title": "A Single Woman",
+          "date": "1993-08-03"
+        },
+        {
+          "mbid": "d06e8f13-c57f-3b4a-a417-e28f75cc9440",
+          "title": "The Amazing Nina Simone",
+          "date": "1959"
+        },
+        {
+          "mbid": "df8adddb-b622-4eb4-981f-94c1797cb8cd",
+          "title": "Gospel According to Nina Simone",
+          "date": "1973"
+        },
+        {
+          "mbid": "eb21fe65-ef66-3c10-8f9c-71865771c444",
+          "title": "High Priestess of Soul",
+          "date": "1967-01-01"
+        },
+        {
+          "mbid": "f94947c5-1a4c-4a60-b9cd-33a02fed8da5",
+          "title": "Fall, Through Her Voice: Nina, Billie & Sarah",
+          "date": "2026-10-02"
+        },
+        {
+          "mbid": "faab02bc-9367-35f9-a9d0-d3cb9cad0976",
+          "title": "Fodder on My Wings",
+          "date": "1982-01-01"
+        },
+        {
+          "mbid": "ff4a12a1-d2db-370e-8b15-ab11789bee8c",
+          "title": "Nina Simone With Strings",
+          "date": "1966"
+        },
+        {
+          "mbid": "8edd83b9-e2d9-4f69-bce3-68b133abe3a2",
+          "title": "Suzanne",
+          "date": "1990"
+        }
+      ],
+      "studioAlbumCountCandidate": 25,
+      "debutYearCandidate": 1958,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2944824d-4c26-476f-a981-be849081942f"
+      ],
+      "retrievedAt": "2026-12-11T22:07:55.043Z"
+    },
+    "jamle-nineinchnails": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+          "name": "Nine Inch Nails",
+          "score": 100,
+          "disambiguation": null,
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "93e1cea8-0e66-4bbb-bf6a-5747796ce618",
+          "name": "Nine Inch Nails",
+          "score": 70,
+          "disambiguation": "mashup artist seed9 / Atticrent Reznoss",
+          "country": null,
+          "type": null
+        }
+      ]
     }
   }
 }
