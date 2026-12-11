@@ -39637,6 +39637,2073 @@
         "https://musicbrainz.org/artist/596ffa74-3d08-44ef-b113-765d43d12738"
       ],
       "retrievedAt": "2026-12-11T21:25:41.733Z"
+    },
+    "jamle-joesatriani": {
+      "status": "discography-review",
+      "mbid": "29762c82-bb92-4acd-b1fb-09cc4da250d2",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Westbury",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "hard rock",
+        "instrumental",
+        "instrumental rock",
+        "progressive rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0d702efb-e805-3fe5-92ca-034b370ad09a",
+          "title": "Time Machine",
+          "date": "1993-10-26"
+        },
+        {
+          "mbid": "1e119e1d-a03b-3f7b-a838-80f019e44fef",
+          "title": "Crystal Planet",
+          "date": "1998-03-01"
+        },
+        {
+          "mbid": "1ec27c86-f840-41e4-bf20-bc300b5810ee",
+          "title": "The Elephants of Mars",
+          "date": "2022-04-08"
+        },
+        {
+          "mbid": "309938f0-e46c-3f8c-bded-07a60a198dd2",
+          "title": "Surfing With the Alien",
+          "date": "1987-10-15"
+        },
+        {
+          "mbid": "31c0bbac-2625-401c-b637-50394c25c32c",
+          "title": "Best of 2000",
+          "date": "2000"
+        },
+        {
+          "mbid": "390cf367-c6e9-47c3-8522-09b335d24da3",
+          "title": "Black Swans and Wormhole Wizards",
+          "date": "2010-10-05"
+        },
+        {
+          "mbid": "4a898d0d-4fdf-3c36-b87c-3270bbade790",
+          "title": "Unreleased Satch",
+          "date": "2005"
+        },
+        {
+          "mbid": "502594f4-0502-3976-a2ca-075a9cb7cb8f",
+          "title": "Not of This Earth",
+          "date": "1986"
+        },
+        {
+          "mbid": "523b0045-834e-3d31-ae4b-218c1d18879a",
+          "title": "Professor Satchafunkilus and the Musterion of Rock",
+          "date": "2008-03-28"
+        },
+        {
+          "mbid": "5a88202e-e619-37b8-9183-9e6f15700b0d",
+          "title": "The Extremist",
+          "date": "1992-07-21"
+        },
+        {
+          "mbid": "731b42c9-b98c-40dc-9e43-8d0c6c041cb4",
+          "title": "Unstoppable Momentum",
+          "date": "2013-05-07"
+        },
+        {
+          "mbid": "81504ad9-1c96-47f9-ba4f-2b99c213ad31",
+          "title": "What Happens Next",
+          "date": "2018-01-10"
+        },
+        {
+          "mbid": "86f51cc2-0c26-405e-b542-12b8903580f5",
+          "title": "Shapeshifting",
+          "date": "2020-04-10"
+        },
+        {
+          "mbid": "a6faacb0-be5d-4069-bea5-c17961d46317",
+          "title": "Shockwave Supernova",
+          "date": "2015-07-22"
+        },
+        {
+          "mbid": "aa53009f-e2c9-3f88-ab15-ae982a4ac11f",
+          "title": "Engines of Creation",
+          "date": "2000-03-13"
+        },
+        {
+          "mbid": "c73986c3-9244-389c-88e9-45c7ffd49dbb",
+          "title": "Joe Satriani",
+          "date": "1995-10-10"
+        },
+        {
+          "mbid": "d7ad8392-764d-36a5-a673-2705dccb2962",
+          "title": "Strange Beautiful Music",
+          "date": "2002-06-25"
+        },
+        {
+          "mbid": "e19b2146-1ea9-31f3-8a51-65e2c7fbe29b",
+          "title": "Flying in a Blue Dream",
+          "date": "1989-10-30"
+        },
+        {
+          "mbid": "e360a147-b097-34c7-9149-b6a14d9578e4",
+          "title": "Is There Love in Space?",
+          "date": "2004-04-13"
+        },
+        {
+          "mbid": "f76dcfb8-4d45-3aa4-ae77-75e8e46d342a",
+          "title": "Super Colossal",
+          "date": "2006-03-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/29762c82-bb92-4acd-b1fb-09cc4da250d2"
+      ],
+      "retrievedAt": "2026-12-11T21:25:49.700Z"
+    },
+    "jamle-kaceymusgraves": {
+      "status": "discography-review",
+      "mbid": "d1393ecb-431b-4fde-a6ea-d769f2f040cb",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Golden",
+      "genreCandidates": [
+        "alternative country",
+        "americana",
+        "contemporary country",
+        "country",
+        "country pop",
+        "easy listening",
+        "pop",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "0bfe4818-4b51-4930-ab14-c625488c3019",
+          "title": "Deeper Well",
+          "date": "2024-03-15"
+        },
+        {
+          "mbid": "2430305f-a3b7-475c-a66b-6636f09b7589",
+          "title": "A Very Kacey Christmas",
+          "date": "2016-10-28"
+        },
+        {
+          "mbid": "3907114b-1cd5-4929-8656-546a159d4d94",
+          "title": "Pageant Material",
+          "date": "2015-06-23"
+        },
+        {
+          "mbid": "56713bde-f9de-4097-bbe3-41d9d7af32c4",
+          "title": "Golden Hour",
+          "date": "2018-03-30"
+        },
+        {
+          "mbid": "71758d87-635d-4d2f-9e5f-acbafbe2a928",
+          "title": "Same Trailer Different Park",
+          "date": "2013-03-19"
+        },
+        {
+          "mbid": "91fa494d-c409-4dc2-a8d3-430b63dd2aa9",
+          "title": "star‐crossed",
+          "date": "2021-09-10"
+        },
+        {
+          "mbid": "f0387d06-86d9-40e6-9bb3-c82de9002006",
+          "title": "Middle of Nowhere",
+          "date": "2026-05-01"
+        },
+        {
+          "mbid": "fe77c0fa-fd4a-4a3d-8500-8f6a027e3b04",
+          "title": "Middle of Nowhere, Vol. 2: Tex Mex Tapes",
+          "date": "2027-01-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d1393ecb-431b-4fde-a6ea-d769f2f040cb"
+      ],
+      "retrievedAt": "2026-12-11T21:26:45.488Z"
+    },
+    "jamle-kanebrown": {
+      "status": "discography-review",
+      "mbid": "a62e299b-4707-4ff5-ad53-d80b2b03319d",
+      "aliases": [
+        "Kane Allen Brown"
+      ],
+      "countryCode": "US",
+      "originArea": "Chattanooga",
+      "genreCandidates": [
+        "alternative country",
+        "bro-country",
+        "contemporary country",
+        "country",
+        "country pop",
+        "country rock",
+        "electropop",
+        "folk pop",
+        "regional mexicano"
+      ],
+      "albums": [
+        {
+          "mbid": "2ce92a85-ce77-4176-833d-8ca4d18a63c3",
+          "title": "Different Man",
+          "date": "2022-09-09"
+        },
+        {
+          "mbid": "504358a6-55e9-44db-97d6-bacdaf318d47",
+          "title": "The High Road",
+          "date": "2025-01-24"
+        },
+        {
+          "mbid": "d305ff2d-b66a-4f6b-93e9-96d42909617c",
+          "title": "Kane Brown",
+          "date": "2016-12-02"
+        },
+        {
+          "mbid": "eb40eee2-24b4-423f-a993-096a9fbcf1ea",
+          "title": "Experiment",
+          "date": "2018-11-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2016,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a62e299b-4707-4ff5-ad53-d80b2b03319d"
+      ],
+      "retrievedAt": "2026-12-11T21:26:55.436Z"
+    },
+    "jamle-kansas": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
+          "name": "Kansas",
+          "score": 100,
+          "disambiguation": "US prog rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "8b2d4090-4eed-4cc2-a2bd-39c52a64077e",
+          "name": "Kansas",
+          "score": 70,
+          "disambiguation": "Dutch trance duo",
+          "country": "NL",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-kanyewest": {
+      "status": "identity-review",
+      "choices": []
+    },
+    "jamle-karnivool": {
+      "status": "discography-review",
+      "mbid": "9ee2638f-c3a3-4532-bc08-54d397241c2a",
+      "aliases": [
+        "카니불"
+      ],
+      "countryCode": "AU",
+      "originArea": "Perth",
+      "genreCandidates": [
+        "alternative rock",
+        "progressive rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1db56aaf-ee87-4d54-a956-0f8703f4c266",
+          "title": "In Verses",
+          "date": "2026-02-06"
+        },
+        {
+          "mbid": "5310ecf5-7878-4f0c-bd6e-097efb5b9525",
+          "title": "Sound Awake",
+          "date": "2009-06-05"
+        },
+        {
+          "mbid": "d1274368-d0ec-4c68-bab9-23f1736adda5",
+          "title": "Asymmetry",
+          "date": "2013-07-19"
+        },
+        {
+          "mbid": "fd0515f6-990e-3ccc-877b-e07d14db8f8b",
+          "title": "Themata",
+          "date": "2005-02-07"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/9ee2638f-c3a3-4532-bc08-54d397241c2a"
+      ],
+      "retrievedAt": "2026-12-11T21:27:32.314Z"
+    },
+    "jamle-karolg": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "de22adae-f8ac-414f-b653-b0162611bd60",
+          "name": "KAROL G",
+          "score": 100,
+          "disambiguation": "Colombian singer",
+          "country": "CO",
+          "type": "Person"
+        },
+        {
+          "mbid": "0f1a58c0-be64-4fb3-9332-e741ad50768f",
+          "name": "Karol G",
+          "score": 84,
+          "disambiguation": "Spanish singer who collaborated with El Ese",
+          "country": "ES",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-katyperry": {
+      "status": "discography-review",
+      "mbid": "122d63fc-8671-43e4-9752-34e846d62a9c",
+      "aliases": [
+        "Katheryn Elizabeth Hudson",
+        "Katheryn Hudson",
+        "Katheryn Perry",
+        "Katy Hudson",
+        "Katy Perry",
+        "Katy Pery",
+        "ケイティ・ペリー",
+        "凯蒂·佩里",
+        "水果姐"
+      ],
+      "countryCode": "US",
+      "originArea": "Santa Barbara",
+      "genreCandidates": [
+        "bubblegum pop",
+        "dance",
+        "dance-pop",
+        "disco",
+        "electropop",
+        "pop",
+        "pop rock",
+        "synth-pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "0d8b973c-fcff-4830-b645-a877b8a9a08f",
+          "title": "PRISM",
+          "date": "2013-10-21"
+        },
+        {
+          "mbid": "0e172ce1-f150-31fc-92f8-3304d610781c",
+          "title": "Katy Hudson",
+          "date": "2001-03-06"
+        },
+        {
+          "mbid": "2f3f7cea-ea99-46ae-af53-857803d63b79",
+          "title": "143",
+          "date": "2024-09-20"
+        },
+        {
+          "mbid": "88f14b0b-f8d1-31b4-87ab-199145fc12d3",
+          "title": "One of the Boys",
+          "date": "2008-06-17"
+        },
+        {
+          "mbid": "8eb3c365-034e-41cc-9ba5-418db3db570b",
+          "title": "PRISM (Acoustic Sessions)",
+          "date": "2014-05-03"
+        },
+        {
+          "mbid": "9a0445ea-ff29-436d-943c-68cb24549a7e",
+          "title": "(A) Katy Perry",
+          "date": null
+        },
+        {
+          "mbid": "bded1701-baf2-4066-b76a-49384de006b6",
+          "title": "Witness",
+          "date": "2017-06-09"
+        },
+        {
+          "mbid": "e6f683c9-fc85-412c-a352-d6e411fc2603",
+          "title": "Teenage Dream",
+          "date": "2010-08-24"
+        },
+        {
+          "mbid": "f81a75f0-ee3a-4e10-9d27-701e654d901b",
+          "title": "Smile",
+          "date": "2020-08-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2001,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/122d63fc-8671-43e4-9752-34e846d62a9c"
+      ],
+      "retrievedAt": "2026-12-11T21:27:43.451Z"
+    },
+    "jamle-kcandthesunshineband": {
+      "status": "discography-review",
+      "mbid": "76a5a114-ed6a-4eb6-8a81-ad5768d4b41c",
+      "aliases": [
+        "K C & the Sunshine Band",
+        "K. C. and the Sunshine Band",
+        "K.C. & Sunshine Band",
+        "K.C. & the Sunshine Band",
+        "K.C. and the Sunshine Band",
+        "KC & the Sunshine Band",
+        "KC & the Sunshine Band",
+        "KC, the Sunshine Band",
+        "The Sunshine Band"
+      ],
+      "countryCode": "US",
+      "originArea": "Hialeah",
+      "genreCandidates": [
+        "dance-pop",
+        "disco",
+        "funk",
+        "pop",
+        "pop soul"
+      ],
+      "albums": [
+        {
+          "mbid": "002e3ceb-9865-4be9-b01e-acb6e39e9c01",
+          "title": "Yummy",
+          "date": "2007"
+        },
+        {
+          "mbid": "05389b5e-686f-4ad5-88eb-fe2c7973a40c",
+          "title": "Feeling You! The 60s",
+          "date": "2015-03-10"
+        },
+        {
+          "mbid": "16102b6f-d510-375f-b8f4-20fb94ea1e78",
+          "title": "Do It Good",
+          "date": "1974"
+        },
+        {
+          "mbid": "38d904c6-0296-438c-a1b4-164d8cd360c7",
+          "title": "The Painter",
+          "date": "1981-09-25"
+        },
+        {
+          "mbid": "59b38e30-37ac-4036-b460-cf96db46df57",
+          "title": "I’ll Be There for You",
+          "date": "2010-12-29"
+        },
+        {
+          "mbid": "5db1fa77-0b41-3d07-97a2-961bb4f731db",
+          "title": "All in a Night’s Work",
+          "date": "1982"
+        },
+        {
+          "mbid": "78b12ad1-0d51-492e-9a46-15a755f03a77",
+          "title": "KC Ten",
+          "date": "1983-12-28"
+        },
+        {
+          "mbid": "915a7ece-d732-39dc-af96-43d6e93ddc25",
+          "title": "Do You Wanna Go Party",
+          "date": "1979-05-29"
+        },
+        {
+          "mbid": "98d2fbca-0047-4b23-b3be-5c107fd38e18",
+          "title": "A Sunshine Christmas",
+          "date": "2015-10-16"
+        },
+        {
+          "mbid": "d4de04bc-a019-4f04-a709-ed6a8b53bd13",
+          "title": "Who Do Ya Love",
+          "date": "1978-07-24"
+        },
+        {
+          "mbid": "dea1653d-d3ea-35db-92ef-b09a7fca9950",
+          "title": "Oh Yeah",
+          "date": "1993-04-08"
+        },
+        {
+          "mbid": "e3374b57-0208-3235-bc3d-19b96d38758f",
+          "title": "Part 3",
+          "date": "1976"
+        },
+        {
+          "mbid": "fbcd5ce0-c2bb-378f-96a0-ea401b09d1ea",
+          "title": "KC and the Sunshine Band",
+          "date": "1975-07"
+        },
+        {
+          "mbid": "fede5cc0-1753-3848-999e-ce66ae8e432d",
+          "title": "The Sound of Sunshine",
+          "date": "1975"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/76a5a114-ed6a-4eb6-8a81-ad5768d4b41c"
+      ],
+      "retrievedAt": "2026-12-11T21:27:53.423Z"
+    },
+    "jamle-keane": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+          "name": "Keane",
+          "score": 100,
+          "disambiguation": null,
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "90ba8bd8-6b0a-44f2-8646-401b675e5782",
+          "name": "Keane",
+          "score": 70,
+          "disambiguation": "1980s AOR band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-keithurban": {
+      "status": "discography-review",
+      "mbid": "f45da029-7b00-4bf3-962c-0eeb20309cc4",
+      "aliases": [
+        "Keith Lionel Urban"
+      ],
+      "countryCode": "AU",
+      "originArea": "Whangārei",
+      "genreCandidates": [
+        "country",
+        "country pop",
+        "country rock",
+        "electropop",
+        "pop",
+        "pop rock",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "0516dbfb-6c53-4248-a450-9048ea427d8a",
+          "title": "Ripcord",
+          "date": "2016-05-06"
+        },
+        {
+          "mbid": "32da6faf-e03d-455b-8e03-d502fa3e6065",
+          "title": "The Speed of Now, Part 1",
+          "date": "2020-09-18"
+        },
+        {
+          "mbid": "3a1cefea-b658-49de-a4ba-b63b43b1e8a6",
+          "title": "HIGH",
+          "date": "2024-09-10"
+        },
+        {
+          "mbid": "45a7bd3c-33b2-4730-a1f4-8b14ab828030",
+          "title": "flow state",
+          "date": "2026-06-10"
+        },
+        {
+          "mbid": "55a349ef-46e7-3b80-bf01-eb68ad1a68c2",
+          "title": "Keith Urban",
+          "date": "1999-10-19"
+        },
+        {
+          "mbid": "67e2f958-5f25-3d3c-950d-1ddd742627c2",
+          "title": "Keith Urban",
+          "date": "1991"
+        },
+        {
+          "mbid": "73563269-15c1-3349-aed7-6881239993fa",
+          "title": "Love, Pain & the Whole Crazy Thing",
+          "date": "2006-11-06"
+        },
+        {
+          "mbid": "76d5a340-1c31-44f4-aa73-06cc398f1075",
+          "title": "Fuse",
+          "date": "2013-09-10"
+        },
+        {
+          "mbid": "8dbc1b2b-de2c-3d16-b895-f4fcfb8b885d",
+          "title": "Golden Road",
+          "date": "2002-10-08"
+        },
+        {
+          "mbid": "bec7ebff-9f41-3f61-ba48-fda8a2a0ef05",
+          "title": "Be Here",
+          "date": "2004-09-21"
+        },
+        {
+          "mbid": "d1c6b2bd-9848-4340-b7a4-7b8ebc7ab532",
+          "title": "Graffiti U",
+          "date": "2018-04-27"
+        },
+        {
+          "mbid": "ea5f749c-6099-4585-ae34-d3ea1ddc3ea3",
+          "title": "Get Closer",
+          "date": "2010-11-16"
+        },
+        {
+          "mbid": "eaf6b6e7-ab4b-3700-a49c-af3715e17038",
+          "title": "Defying Gravity",
+          "date": "2009-03-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f45da029-7b00-4bf3-962c-0eeb20309cc4"
+      ],
+      "retrievedAt": "2026-12-11T21:28:01.345Z"
+    },
+    "jamle-kellyclarkson": {
+      "status": "discography-review",
+      "mbid": "d339efbb-77b9-4147-ba9e-59f2f24550b2",
+      "aliases": [
+        "Kelly Brianne Clarkson",
+        "Kelly Clarkson",
+        "Kelly Clarkson",
+        "Kelly Clarson"
+      ],
+      "countryCode": "US",
+      "originArea": "Fort Worth",
+      "genreCandidates": [
+        "pop",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0c9a7e98-8762-4fd8-afef-68690a5c2d2f",
+          "title": "Piece by Piece",
+          "date": "2015-02-27"
+        },
+        {
+          "mbid": "0d0ddce6-a611-3dc0-923c-60ac3da72ad8",
+          "title": "Breakaway",
+          "date": "2003"
+        },
+        {
+          "mbid": "129619a8-1f43-432f-9829-adb32ebba8fc",
+          "title": "When Christmas Comes Around…",
+          "date": "2021-10-15"
+        },
+        {
+          "mbid": "26af8334-e1ed-3111-b0a4-6863716335d3",
+          "title": "Thankful",
+          "date": "2003-04-15"
+        },
+        {
+          "mbid": "4e9e6bb3-88da-4ef8-a897-e6da1424bda5",
+          "title": "Wrapped in Red",
+          "date": "2013-10-25"
+        },
+        {
+          "mbid": "50e5e68b-626a-3bde-904d-5649163ebecd",
+          "title": "All I Ever Wanted",
+          "date": "2009-03-06"
+        },
+        {
+          "mbid": "7e8f45ff-ce86-44c4-97b9-f68c7d3835f2",
+          "title": "American Woman",
+          "date": "2002"
+        },
+        {
+          "mbid": "c0f212b9-c895-489d-a760-9e86052cc449",
+          "title": "chemistry",
+          "date": "2023-06-23"
+        },
+        {
+          "mbid": "cc073eb5-920b-4dad-a7f7-178a5cad1966",
+          "title": "Stronger",
+          "date": "2011-10-21"
+        },
+        {
+          "mbid": "e2a616a8-d842-4668-87a5-2937bf3e6e33",
+          "title": "Meaning of Life",
+          "date": "2017-10-27"
+        },
+        {
+          "mbid": "f1d0083d-9bc4-3046-a41e-790cee0ec999",
+          "title": "My December",
+          "date": "2007-06-25"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d339efbb-77b9-4147-ba9e-59f2f24550b2"
+      ],
+      "retrievedAt": "2026-12-11T21:28:08.098Z"
+    },
+    "jamle-kendricklamar": {
+      "status": "discography-review",
+      "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+      "aliases": [
+        "K. Dot",
+        "K. Duckworth",
+        "Kendrick Duckworth",
+        "Kendrick Lamar Duckworth",
+        "Kendrick Lamar, SZA",
+        "K‐Dot",
+        "OKLAMA",
+        "ケンドリック・ラマー",
+        "켄드릭 라마"
+      ],
+      "countryCode": "US",
+      "originArea": "Compton",
+      "genreCandidates": [
+        "alternative hip hop",
+        "conscious hip hop",
+        "dance",
+        "disco",
+        "future bass",
+        "gangsta rap",
+        "hardcore hip hop",
+        "hip hop",
+        "house",
+        "jazz",
+        "jazz rap",
+        "pop",
+        "pop rap",
+        "r&b",
+        "trap",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+          "title": "GNX",
+          "date": "2024-11-22"
+        },
+        {
+          "mbid": "499c19c8-0dab-4824-884b-6191d145e95b",
+          "title": "good kid, m.A.A.d city",
+          "date": "2012-10-22"
+        },
+        {
+          "mbid": "6bd70eee-bd46-4738-851a-f50c19d8d6db",
+          "title": "Mr. Morale & the Big Steppers",
+          "date": "2022-05-13"
+        },
+        {
+          "mbid": "7c79169b-4574-4308-80b2-e34274890cb5",
+          "title": "Reminiscing (Bootleg)",
+          "date": "2016-07-08"
+        },
+        {
+          "mbid": "99071cbc-22c2-47c1-ac08-f82a8a91421e",
+          "title": "Dedicated",
+          "date": "2013"
+        },
+        {
+          "mbid": "b88655ba-7469-48b8-a296-b9011ab73ef3",
+          "title": "DAMN.",
+          "date": "2017-04-14"
+        },
+        {
+          "mbid": "c08b45f4-2f10-435c-92fc-2af71b3837be",
+          "title": "Compton Cowboys",
+          "date": "2023"
+        },
+        {
+          "mbid": "c5941657-7767-423f-98b3-483ec16f0667",
+          "title": "THE OVERGROUND HELL ROAD",
+          "date": "2016-03-16"
+        },
+        {
+          "mbid": "ceccd668-a928-4041-a3c3-99a5ce880de9",
+          "title": "Section.80",
+          "date": "2011-07-02"
+        },
+        {
+          "mbid": "d9103c72-3807-4378-9ce7-b6f3e8fdd547",
+          "title": "To Pimp a Butterfly",
+          "date": "2015-03-15"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/381086ea-f511-4aba-bdf9-71c753dc5077"
+      ],
+      "retrievedAt": "2026-12-11T21:28:11.832Z"
+    },
+    "jamle-kennychesney": {
+      "status": "discography-review",
+      "mbid": "5dca4d22-d6c8-4e70-8ca1-4543e43353c7",
+      "aliases": [
+        "Kenneth Arnold Chesney",
+        "Kenney Chesney"
+      ],
+      "countryCode": "US",
+      "originArea": "Knoxville",
+      "genreCandidates": [
+        "contemporary country",
+        "country",
+        "country pop",
+        "pop",
+        "rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "0488e5b0-c76d-3a93-b75b-00494aad9578",
+          "title": "Just Who I Am: Poets & Pirates",
+          "date": "2007-09-11"
+        },
+        {
+          "mbid": "11fbb2c5-a0d6-46ae-bf3d-539d50fc028f",
+          "title": "The Big Revival",
+          "date": "2014-09-23"
+        },
+        {
+          "mbid": "14c09438-1c41-3aa8-8ea1-98d36210bdcd",
+          "title": "All I Want for Christmas Is a Real Good Tan",
+          "date": "2003-10-07"
+        },
+        {
+          "mbid": "48447b31-84d1-4029-ba89-4e0574fe048c",
+          "title": "Songs for the Saints",
+          "date": "2018-07-27"
+        },
+        {
+          "mbid": "541ba685-7f12-4dfb-8938-4108c11c39ca",
+          "title": "Welcome to the Fishbowl",
+          "date": "2012-06-19"
+        },
+        {
+          "mbid": "547e2c4b-8a58-39da-846d-f9067ccbbe56",
+          "title": "Be As You Are: Songs From an Old Blue Chair",
+          "date": "2004"
+        },
+        {
+          "mbid": "577867f6-b618-4ea5-8f5c-d56f7d0be1bc",
+          "title": "Silver Sands Marina",
+          "date": "2026-09-25"
+        },
+        {
+          "mbid": "5c9bbe35-42fb-3dc7-bdf4-f1246313fb4d",
+          "title": "No Shoes, No Shirt, No Problems",
+          "date": "2002-04-23"
+        },
+        {
+          "mbid": "6a56fa23-f927-4275-8505-164bb06e5214",
+          "title": "Hemingway’s Whiskey",
+          "date": "2010-09-28"
+        },
+        {
+          "mbid": "7e8c1a6e-b578-3380-b4c4-19ce7fa442f7",
+          "title": "All I Need to Know",
+          "date": "1995-06-13"
+        },
+        {
+          "mbid": "85e4ae22-c575-301c-87c9-4602abfbdd5e",
+          "title": "Me and You",
+          "date": "1996"
+        },
+        {
+          "mbid": "8c789118-e7ac-43df-b266-3447b55550d2",
+          "title": "Born",
+          "date": "2024-03-22"
+        },
+        {
+          "mbid": "aef7ef21-bd0c-4dc3-bc04-f7e0100f8322",
+          "title": "Cosmic Hallelujah",
+          "date": "2016-10-28"
+        },
+        {
+          "mbid": "af02d1e5-d9c7-3925-86e5-1e6175411fef",
+          "title": "Lucky Old Sun",
+          "date": "2008-10-14"
+        },
+        {
+          "mbid": "b0a963b4-a32b-4bfa-8721-7a351bebb1f5",
+          "title": "Here and Now",
+          "date": "2020-05-01"
+        },
+        {
+          "mbid": "d1054c8a-baee-3c87-a8df-e3c1ffa7e9c4",
+          "title": "Everywhere We Go",
+          "date": "1999-03-02"
+        },
+        {
+          "mbid": "d2acab03-348c-30c2-8b91-66b59dfa6f70",
+          "title": "In My Wildest Dreams",
+          "date": "1994-04-19"
+        },
+        {
+          "mbid": "ddf88aa1-c9b5-3ffe-a63a-59745e3bfbbc",
+          "title": "I Will Stand",
+          "date": "1997-07-15"
+        },
+        {
+          "mbid": "e7f3e717-057e-3d5a-8ed8-b25acadb33de",
+          "title": "The Road and the Radio",
+          "date": "2005-11-07"
+        },
+        {
+          "mbid": "f511bb25-6b86-42c6-971e-28aa87381523",
+          "title": "Life on a Rock",
+          "date": "2013-04-29"
+        },
+        {
+          "mbid": "ff789a0e-1582-32b4-9397-4808fb9d4160",
+          "title": "When the Sun Goes Down",
+          "date": "2003"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1994,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5dca4d22-d6c8-4e70-8ca1-4543e43353c7"
+      ],
+      "retrievedAt": "2026-12-11T21:29:07.562Z"
+    },
+    "jamle-kennyloggins": {
+      "status": "discography-review",
+      "mbid": "15042d2b-2d4c-4451-a96a-6f547642de13",
+      "aliases": [
+        "Ken Loggins",
+        "Kenneth Clark Loggins",
+        "Kenneth Loggins",
+        "Kenney Loggins",
+        "Kennie Loggins",
+        "Kenny Logging",
+        "Kenny Loggings",
+        "Kenny Logins",
+        "Loggins, Kenny"
+      ],
+      "countryCode": "US",
+      "originArea": "Everett",
+      "genreCandidates": [
+        "classic rock",
+        "pop",
+        "pop rock",
+        "rock",
+        "singer-songwriter",
+        "soft rock",
+        "yacht rock"
+      ],
+      "albums": [
+        {
+          "mbid": "2608b3af-5c02-38a0-8391-b0bae027a8c4",
+          "title": "High Adventure",
+          "date": "1982-09"
+        },
+        {
+          "mbid": "3c110996-ad3b-381d-aade-0d91e0321fef",
+          "title": "Back to Avalon",
+          "date": "1988"
+        },
+        {
+          "mbid": "57c50026-13cb-3617-898f-7504f20cac86",
+          "title": "More Songs From Pooh Corner",
+          "date": "2000-02-08"
+        },
+        {
+          "mbid": "6c0fb9b6-e5c3-3fba-a086-78904190770d",
+          "title": "Keep the Fire",
+          "date": "1979"
+        },
+        {
+          "mbid": "739ed973-75cb-31a6-85f5-a2febd2d0d97",
+          "title": "Nightwatch",
+          "date": "1978-07-12"
+        },
+        {
+          "mbid": "84e9e75b-32d7-36aa-b296-4718ebd941e2",
+          "title": "It's About Time",
+          "date": "2003-08-19"
+        },
+        {
+          "mbid": "8a468936-c13c-3388-95a8-9c33f15e3fae",
+          "title": "Leap of Faith",
+          "date": "1991-09-10"
+        },
+        {
+          "mbid": "ae1896b6-cd24-347e-b9b2-65fbcdf77456",
+          "title": "The Unimaginable Life",
+          "date": "1997-07-08"
+        },
+        {
+          "mbid": "cea9372c-3c9f-3bf5-9f36-c73c4a669563",
+          "title": "How About Now",
+          "date": "2007-02-20"
+        },
+        {
+          "mbid": "d30ef94d-b4e3-396c-ad73-06ec331c7257",
+          "title": "December",
+          "date": "1998-10-13"
+        },
+        {
+          "mbid": "ddabc928-3649-38e5-b88e-19bf9e5b5d6f",
+          "title": "Return to Pooh Corner",
+          "date": "1994-05-10"
+        },
+        {
+          "mbid": "e1e03a70-7460-489b-938b-27c9e5466ac7",
+          "title": "All Join In",
+          "date": "2009-07-21"
+        },
+        {
+          "mbid": "e3256969-f313-3058-a857-086512991fb2",
+          "title": "Vox Humana",
+          "date": "1985-03-22"
+        },
+        {
+          "mbid": "eadb481e-1b98-3409-89f1-3579ae67f46e",
+          "title": "Celebrate Me Home",
+          "date": "1977-04-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1977,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/15042d2b-2d4c-4451-a96a-6f547642de13"
+      ],
+      "retrievedAt": "2026-12-11T21:29:17.485Z"
+    },
+    "jamle-kennyrogers": {
+      "status": "discography-review",
+      "mbid": "c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+      "aliases": [
+        "Kenneth Donald Rogers",
+        "Kenneth Rogers",
+        "Kenny Rodgers"
+      ],
+      "countryCode": "US",
+      "originArea": "Houston",
+      "genreCandidates": [
+        "classic country",
+        "country",
+        "easy listening",
+        "pop",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "02034d13-cd6c-3a58-8c3c-c7c101be0818",
+          "title": "There You Go Again",
+          "date": "2000"
+        },
+        {
+          "mbid": "0511cef3-8498-3e52-a475-ac299a419223",
+          "title": "They Don’t Make Them Like They Used To",
+          "date": "1986"
+        },
+        {
+          "mbid": "0befa27c-04f1-3c4a-84f8-924ac587e28a",
+          "title": "Christmas Wishes From Kenny Rogers",
+          "date": "1995"
+        },
+        {
+          "mbid": "12df6318-adf5-4538-a30a-9a0fe7a2aa9b",
+          "title": "Love Lifted Me",
+          "date": "1976"
+        },
+        {
+          "mbid": "1f9ff74e-0b48-4028-a187-552e2b6579c1",
+          "title": "Heed the Call",
+          "date": "2018"
+        },
+        {
+          "mbid": "233dba70-ce4c-385c-9ba6-bd892d327c08",
+          "title": "Eyes That See in the Dark",
+          "date": "1983-10"
+        },
+        {
+          "mbid": "27d56f26-50e0-3de0-a769-821cc3a26c82",
+          "title": "Christmas In America",
+          "date": "1989"
+        },
+        {
+          "mbid": "2ef4be4f-7259-4fc3-9835-8c849e7f2596",
+          "title": "Life Is Like a Song",
+          "date": "2023-06-02"
+        },
+        {
+          "mbid": "3043b6be-7744-3766-b9e2-711248e77d78",
+          "title": "We’ve Got Tonight",
+          "date": "1983"
+        },
+        {
+          "mbid": "338b39dc-2624-4ec7-89be-fd97ae3a5615",
+          "title": "After Dark",
+          "date": "1999"
+        },
+        {
+          "mbid": "35e36d45-4f73-4495-af70-a260425686a7",
+          "title": "The Love of God",
+          "date": "2011"
+        },
+        {
+          "mbid": "3cec4511-aff4-32b9-a88a-b73f3f51a51f",
+          "title": "Daytime Friends",
+          "date": "1977-07-25"
+        },
+        {
+          "mbid": "40c4ed7c-e72a-3652-b948-b03712ae78e3",
+          "title": "Back Home Again",
+          "date": "1991"
+        },
+        {
+          "mbid": "459d68bf-fb78-44b5-bb00-a174a0f3b1f8",
+          "title": "Every Time Two Fools Collide",
+          "date": "1978-03-20"
+        },
+        {
+          "mbid": "4732b2b2-8739-38f0-9717-a622c1cb952b",
+          "title": "Vote for Love",
+          "date": "1996"
+        },
+        {
+          "mbid": "47358c04-e882-486b-aa35-815342665e24",
+          "title": "Vote for Love 2",
+          "date": "1997"
+        },
+        {
+          "mbid": "4af7ad6c-1cdd-3654-ad79-cdf8926a7b53",
+          "title": "I Prefer the Moonlight",
+          "date": "1987"
+        },
+        {
+          "mbid": "57886d9d-67f4-32c4-a791-c43cd56f7589",
+          "title": "Kenny",
+          "date": "1979-09-10"
+        },
+        {
+          "mbid": "5949fd10-29de-38a5-920a-a23a19841bf0",
+          "title": "Classics",
+          "date": "1979-03-19"
+        },
+        {
+          "mbid": "59c723d6-10c5-32f7-82c6-0611b8694f9c",
+          "title": "The Gift",
+          "date": "1996"
+        },
+        {
+          "mbid": "5cd19a52-8fee-41b1-bb25-1b6073bee204",
+          "title": "Love or Something Like It",
+          "date": "1978-07"
+        },
+        {
+          "mbid": "62b4a232-afeb-4972-a8dd-b27509e94b76",
+          "title": "You Can’t Make Old Friends",
+          "date": "2013-10-08"
+        },
+        {
+          "mbid": "6a1dec80-a8dc-42b3-a9a5-8d4f4830dc8c",
+          "title": "Once Again It’s Christmas",
+          "date": "2015"
+        },
+        {
+          "mbid": "71d5bc03-b8fe-3ebc-a6ce-9e0f7628c085",
+          "title": "Timepiece",
+          "date": "1994"
+        },
+        {
+          "mbid": "72b56217-ca0d-3acb-b829-c2e995e94ab1",
+          "title": "What About Me?",
+          "date": "1984"
+        },
+        {
+          "mbid": "7309fcfe-4ebf-3678-91ad-2270aac5e9d5",
+          "title": "Water & Bridges",
+          "date": "2006-03-21"
+        },
+        {
+          "mbid": "7af69d0e-32c9-44af-8d83-2d60251ee416",
+          "title": "Love Will Turn You Around",
+          "date": "1982"
+        },
+        {
+          "mbid": "83b13b65-85a3-363f-acab-1613fcfc1474",
+          "title": "Kenny Rogers",
+          "date": "1976"
+        },
+        {
+          "mbid": "881b3ad3-b3d1-3047-a02b-00ded5d2afdb",
+          "title": "Back to the Well",
+          "date": "2003-05-26"
+        },
+        {
+          "mbid": "8c318de7-c3f5-37cd-9906-5fc38d238c40",
+          "title": "The Gambler",
+          "date": "1978"
+        },
+        {
+          "mbid": "8c79d519-5c3c-4c07-bd3c-bdb77b8d7964",
+          "title": "With Love: 20 Very Special Love Songs",
+          "date": "1996"
+        },
+        {
+          "mbid": "99e3ce6e-408c-399e-9de7-cd3b14eed96f",
+          "title": "Across My Heart",
+          "date": "1997"
+        },
+        {
+          "mbid": "99f3d8f6-1f55-4d48-bdb6-e89924b3a10c",
+          "title": "Christmas With Kenny",
+          "date": "2003"
+        },
+        {
+          "mbid": "a0338643-79ba-31b8-a6a7-fcf4f1104b5e",
+          "title": "She Rides Wild Horses",
+          "date": "1999-05-11"
+        },
+        {
+          "mbid": "a80ac304-6f01-3143-9786-1028f88214a2",
+          "title": "If Only My Heart Had a Voice",
+          "date": "1993"
+        },
+        {
+          "mbid": "ac8b4db5-36cb-4b1d-aa4f-14ed6c2d1f05",
+          "title": "Share Your Love",
+          "date": "1981-06-15"
+        },
+        {
+          "mbid": "acbf2e6c-56c8-3623-b3cb-428591a1253f",
+          "title": "With Love",
+          "date": "1998-12-09"
+        },
+        {
+          "mbid": "b1204590-a6cf-3d42-b5f5-0b19d660c1d2",
+          "title": "Something Inside So Strong",
+          "date": "1989-04-28"
+        },
+        {
+          "mbid": "b470b3b9-886a-4dd6-ad89-c1ae66a7b801",
+          "title": "69",
+          "date": "1969-01-01"
+        },
+        {
+          "mbid": "b7bbf7bd-569b-4a59-b262-ea60e5c638c2",
+          "title": "Songs of Love",
+          "date": "1998"
+        },
+        {
+          "mbid": "b922ee80-ba75-3a6b-a1bf-a77ef9959e38",
+          "title": "Christmas From the Heart",
+          "date": "1998"
+        },
+        {
+          "mbid": "bf42ef26-892c-4e0d-a260-50515d21e089",
+          "title": "Christmas",
+          "date": "1981-10-26"
+        },
+        {
+          "mbid": "c6c652fa-2e49-3db4-a3fe-6d02853d6572",
+          "title": "The Heart of the Matter",
+          "date": "1985"
+        },
+        {
+          "mbid": "d88a20fe-80ea-33b0-a246-0413b77f4167",
+          "title": "Once Upon a Christmas",
+          "date": "1984-12"
+        },
+        {
+          "mbid": "dac553a2-f49d-3b3a-b5ad-0164c0a58299",
+          "title": "Gideon",
+          "date": "1980"
+        },
+        {
+          "mbid": "dede870b-b083-46f0-a064-44ab7a5bb81d",
+          "title": "Amazing Grace",
+          "date": "2012-10-09"
+        },
+        {
+          "mbid": "dfaba78c-a1d0-3f28-a5f3-f00d2b38c27b",
+          "title": "Love Is Strange",
+          "date": "1990"
+        },
+        {
+          "mbid": "e0de92f3-302a-3448-b0dc-5487ee539d9f",
+          "title": "Calico Silver",
+          "date": "2002-06-21"
+        },
+        {
+          "mbid": "e10dfa73-94c4-4082-8269-0f76da19730b",
+          "title": "Romance",
+          "date": "2007"
+        },
+        {
+          "mbid": "fa46530a-085c-40d6-9d1d-ad9404783ba3",
+          "title": "She Believes in Me",
+          "date": "2010"
+        },
+        {
+          "mbid": "87ab8789-cbc4-3a14-822d-bfdd4a7bea3b",
+          "title": "Kenny Rogers Demos",
+          "date": null
+        },
+        {
+          "mbid": "8c8ee5d9-cf37-47d9-887b-1125f5c6d3f8",
+          "title": "A Stranger in My Place",
+          "date": "1994-10-19"
+        },
+        {
+          "mbid": "f75829de-7550-4c06-80d3-313b3b9aabf1",
+          "title": "Greatest Hit",
+          "date": "1992"
+        }
+      ],
+      "studioAlbumCountCandidate": 53,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/c3d14b41-a48d-488f-bfed-ce0597bb0b1f"
+      ],
+      "retrievedAt": "2026-12-11T21:29:26.645Z"
+    },
+    "jamle-kesha": {
+      "status": "discography-review",
+      "mbid": "fab34286-b8e1-4879-bce3-194e1358fbd2",
+      "aliases": [
+        "KESHA",
+        "Ke$ha",
+        "Kesha",
+        "Kesha Rose Sebert"
+      ],
+      "countryCode": "US",
+      "originArea": "Los Angeles",
+      "genreCandidates": [
+        "crunkcore",
+        "dance-pop",
+        "electronic",
+        "indie pop",
+        "pop rock"
+      ],
+      "albums": [
+        {
+          "mbid": "07ed12d0-57e2-4624-a3c0-37562c538319",
+          "title": "Rainbow",
+          "date": "2017-08-11"
+        },
+        {
+          "mbid": "0d96e8be-d086-4f96-aae2-6fa946c50924",
+          "title": "Gag Order",
+          "date": "2023-05-19"
+        },
+        {
+          "mbid": "7f238f1a-6b01-458f-9a1b-3b34859018f3",
+          "title": "Warrior",
+          "date": "2012-11-30"
+        },
+        {
+          "mbid": "9aba37d8-fe91-4df0-b72b-73e56a6cf006",
+          "title": "Dancing With the Devil",
+          "date": "2013"
+        },
+        {
+          "mbid": "a97503b4-ea40-4f66-ae53-e075a59a23bb",
+          "title": "Ke$ha",
+          "date": "2010-05-26"
+        },
+        {
+          "mbid": "d94ff8c3-bcf9-4ba9-90d8-74eac12b8e0c",
+          "title": ".",
+          "date": "2025-07-04"
+        },
+        {
+          "mbid": "decdad53-1b18-48a7-b217-615e0ade4e06",
+          "title": "High Road",
+          "date": "2020-01-31"
+        },
+        {
+          "mbid": "ff7b68e9-ba2f-4a11-8004-52f1f358856a",
+          "title": "Animal",
+          "date": "2010-01-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 2010,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/fab34286-b8e1-4879-bce3-194e1358fbd2"
+      ],
+      "retrievedAt": "2026-12-11T21:29:36.614Z"
+    },
+    "jamle-khalid": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "28737730-ec70-4da5-89c5-77ac13c5c34d",
+          "name": "Khalid",
+          "score": 100,
+          "disambiguation": "American R&B singer‐songwriter",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "0e8496ce-87a0-4529-aed7-8ebd7253bbf7",
+          "name": "Khalid",
+          "score": 82,
+          "disambiguation": "Bangladeshi singer from 80s",
+          "country": "BD",
+          "type": "Person"
+        },
+        {
+          "mbid": "fd4cad4e-d767-47aa-860b-5156cb37b04d",
+          "name": "Khalid",
+          "score": 80,
+          "disambiguation": "electronic/house artist, Roy Davis Jr. featured vocalist",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "6869aef1-a5bc-4cfd-bff6-9dcaf1db4e05",
+          "name": "Khalid",
+          "score": 80,
+          "disambiguation": "hip-hop artist, Wu-Tang Clan associate/feature",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "796bf558-0ea1-4407-905c-cfd47ef105fd",
+          "name": "Khalid",
+          "score": 80,
+          "disambiguation": "French rap/hip-hop",
+          "country": "FR",
+          "type": "Person"
+        },
+        {
+          "mbid": "acc88434-f16e-4aad-83e0-ea0ee6bb6b3d",
+          "name": "Khalid",
+          "score": 80,
+          "disambiguation": "UK? singer, features on \"Thank You\" by Eneeks",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "9a8e5a64-f0c3-48c6-b2e9-21cbadc42ee8",
+          "name": "Khalid",
+          "score": 80,
+          "disambiguation": "singer of ghazals",
+          "country": "PK",
+          "type": "Person"
+        },
+        {
+          "mbid": "aad26395-8d98-4a78-8321-91d51dd961f3",
+          "name": "Khalid",
+          "score": 79,
+          "disambiguation": "Artist on the Album Underlyd",
+          "country": "DK",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-kidcudi": {
+      "status": "discography-review",
+      "mbid": "e0e1db18-f7ba-4dee-95ff-7ae8cf545460",
+      "aliases": [
+        "Kid Kudi",
+        "S. Mescudi",
+        "Scott Ramon Seguro Mescudi",
+        "キッド・カディ"
+      ],
+      "countryCode": "US",
+      "originArea": "Cleveland",
+      "genreCandidates": [
+        "alternative hip hop",
+        "electronic",
+        "hip hop",
+        "house",
+        "pop rap",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "0a8fefbe-4a62-48a0-8584-654960454058",
+          "title": "Man on the Moon III: Prequel to the Wizard",
+          "date": "2012"
+        },
+        {
+          "mbid": "1b4bb003-db4c-4858-84ec-817aaca09501",
+          "title": "Man on the Moon: The End of Day",
+          "date": "2009-09-11"
+        },
+        {
+          "mbid": "2900f12c-acf6-41a9-bd04-11505a03d89e",
+          "title": "INSANO",
+          "date": "2024-01-12"
+        },
+        {
+          "mbid": "370b8d23-27cb-4588-bb77-58285b294845",
+          "title": "Passion, Pain & Demon Slayin’",
+          "date": "2016-12-16"
+        },
+        {
+          "mbid": "3c3fcf4c-16f2-4ebb-8c94-d99bbce4ceeb",
+          "title": "INSANO (NITRO MEGA)",
+          "date": "2024-02-23"
+        },
+        {
+          "mbid": "5994f4d0-040c-4b2b-ac6b-88c9231f21fc",
+          "title": "Free",
+          "date": "2025-08-22"
+        },
+        {
+          "mbid": "6b074b0a-105c-4a74-9647-73a0c123355c",
+          "title": "Entergalactic",
+          "date": "2022-09-30"
+        },
+        {
+          "mbid": "9b9108d0-766e-45b2-80b5-a31784937c9f",
+          "title": "Indicud",
+          "date": "2013-04-16"
+        },
+        {
+          "mbid": "9d5c5ffc-3adb-468a-8e73-c07e2cf54591",
+          "title": "Satellite Flight: The Journey to Mother Moon",
+          "date": "2014-02-25"
+        },
+        {
+          "mbid": "a595c7b0-1c4e-4396-8a32-22fe9d6d908c",
+          "title": "Man on the Moon III: The Chosen",
+          "date": "2020-12-11"
+        },
+        {
+          "mbid": "b7717649-9d68-4665-aa4a-6f4ba7b7e0ea",
+          "title": "Man on the Moon II: The Legend of Mr. Rager",
+          "date": "2010-11-08"
+        },
+        {
+          "mbid": "d15c15fd-e0ff-4ea4-8f9f-ef318f95cc48",
+          "title": "Speedin’ Bullet 2 Heaven",
+          "date": "2015-12-04"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2009,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e0e1db18-f7ba-4dee-95ff-7ae8cf545460"
+      ],
+      "retrievedAt": "2026-12-11T21:29:47.697Z"
+    },
+    "jamle-killswitchengage": {
+      "status": "discography-review",
+      "mbid": "8295ee00-0096-461d-95c7-c2263d2a4c6d",
+      "aliases": [
+        "Kill switch Engage",
+        "KsE",
+        "キルスウィッチ・エンゲイジ"
+      ],
+      "countryCode": "US",
+      "originArea": "Westfield",
+      "genreCandidates": [
+        "alternative metal",
+        "heavy metal",
+        "melodic metalcore",
+        "metal",
+        "metalcore",
+        "progressive metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1dd0ecff-1c2f-4ede-97bc-3a90cae140c3",
+          "title": "Incarnate",
+          "date": "2016-03-11"
+        },
+        {
+          "mbid": "39e28a85-1c93-4b14-889f-64966d05b492",
+          "title": "Disarm the Descent",
+          "date": "2013-03-27"
+        },
+        {
+          "mbid": "6ff0ce32-df86-4422-ac82-f37de5ef69ba",
+          "title": "This Consequence",
+          "date": "2025-02-19"
+        },
+        {
+          "mbid": "7fef0d18-8c73-3c82-811c-a62a0a92859d",
+          "title": "The End of Heartache",
+          "date": "2004-05-03"
+        },
+        {
+          "mbid": "cc0964a8-05c0-4d02-a178-1c7efbad1607",
+          "title": "Atonement",
+          "date": "2019-08-16"
+        },
+        {
+          "mbid": "db41b2ab-0b74-4026-a8ab-12fb2db21086",
+          "title": "Killswitch Engage",
+          "date": "2009-01-01"
+        },
+        {
+          "mbid": "e56b8db5-9f49-3f6e-944c-5ea268dbdaf8",
+          "title": "Killswitch Engage",
+          "date": "2000-07-04"
+        },
+        {
+          "mbid": "eeb3218d-10ae-3875-8b3a-ce282697d419",
+          "title": "As Daylight Dies",
+          "date": "2006-01-21"
+        },
+        {
+          "mbid": "f2f3d37e-7099-37c4-8e94-085b3b4a374a",
+          "title": "Alive or Just Breathing",
+          "date": "2002-05-13"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2000,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8295ee00-0096-461d-95c7-c2263d2a4c6d"
+      ],
+      "retrievedAt": "2026-12-11T21:29:57.718Z"
+    },
+    "jamle-kingcrimson": {
+      "status": "discography-review",
+      "mbid": "b38225b8-8e5f-42aa-bcdc-7bae5b5bdab3",
+      "aliases": [
+        "King Crimson, with Jon Anderso",
+        "King Krimson",
+        "キング・クリムゾン"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "art rock",
+        "avant-garde",
+        "experimental rock",
+        "free improvisation",
+        "jazz fusion",
+        "progressive",
+        "progressive rock",
+        "rock",
+        "symphonic prog",
+        "symphonic rock"
+      ],
+      "albums": [
+        {
+          "mbid": "294ffbbb-75bb-3f65-b309-94a99fa3c194",
+          "title": "Islands",
+          "date": "1971-12-03"
+        },
+        {
+          "mbid": "6d655093-4a0b-32ca-8d0e-b497d6ac781d",
+          "title": "Larks’ Tongues in Aspic",
+          "date": "1973-03-23"
+        },
+        {
+          "mbid": "89bc97c8-921a-3758-8481-3b39c564e297",
+          "title": "Red",
+          "date": "1974-09-27"
+        },
+        {
+          "mbid": "939fde6a-e999-33a9-a7a0-7679aefe8bb0",
+          "title": "Three of a Perfect Pair",
+          "date": "1984-03-27"
+        },
+        {
+          "mbid": "a50636b5-5233-3329-a7f3-dba3d0e00ef7",
+          "title": "In the Court of the Crimson King",
+          "date": "1969-10-10"
+        },
+        {
+          "mbid": "abe5a8ec-20c9-3d49-bb2d-4c371bf1ef25",
+          "title": "Lizard",
+          "date": "1970-12-11"
+        },
+        {
+          "mbid": "afaaef0d-eb28-3fbf-bf79-fe5454b660fb",
+          "title": "The Power to Believe",
+          "date": "2003-01-22"
+        },
+        {
+          "mbid": "d17dc291-f818-3803-9ac5-1c6cfb73d8d6",
+          "title": "Beat",
+          "date": "1982-06-18"
+        },
+        {
+          "mbid": "d498c31d-3b72-3748-a142-df0bf774a920",
+          "title": "Discipline",
+          "date": "1981-09-22"
+        },
+        {
+          "mbid": "dd7db5e6-4239-3967-aa13-1fa082471d09",
+          "title": "The ConstruKction of Light",
+          "date": "2000-05-03"
+        },
+        {
+          "mbid": "e521e3fa-01d8-33d6-aec2-1b5584233e99",
+          "title": "THRAK",
+          "date": "1995-03-31"
+        },
+        {
+          "mbid": "e65ee097-180e-3116-8b68-599b177947b8",
+          "title": "Starless and Bible Black",
+          "date": "1974-03-29"
+        },
+        {
+          "mbid": "ef9dfb95-3217-3006-84e2-92037460eb27",
+          "title": "In the Wake of Poseidon",
+          "date": "1970-05-15"
+        },
+        {
+          "mbid": "8cf16233-e2ba-4f20-b099-786ec204a5c2",
+          "title": "The Double Trio",
+          "date": "1996"
+        },
+        {
+          "mbid": "c3f51d54-87f7-438d-912f-2a4f79abf0f5",
+          "title": "Strange Tales of the Sailors",
+          "date": "1991"
+        }
+      ],
+      "studioAlbumCountCandidate": 15,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 2003,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b38225b8-8e5f-42aa-bcdc-7bae5b5bdab3"
+      ],
+      "retrievedAt": "2026-12-11T21:30:09.989Z"
+    },
+    "jamle-kiss": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e1f1e33e-2e4c-4d43-b91b-7064068d3283",
+          "name": "KISS",
+          "score": 100,
+          "disambiguation": "US rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "98b67ebc-5606-4cdb-9787-47b12cceb101",
+          "name": "KISS",
+          "score": 62,
+          "disambiguation": "South Korean girl group",
+          "country": "KR",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-knucklepuck": {
+      "status": "discography-review",
+      "mbid": "68ff4824-8451-481c-b4cf-57c2c64d8c00",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Chicago",
+      "genreCandidates": [
+        "easycore",
+        "emo",
+        "pop punk",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "8831017f-6845-46cb-9421-262a2ad04d50",
+          "title": "Shapeshifter",
+          "date": "2017-10-13"
+        },
+        {
+          "mbid": "b51d8882-3854-400a-b79b-4353a77a389b",
+          "title": "Losing What We Love",
+          "date": "2023-10-20"
+        },
+        {
+          "mbid": "f7587900-6024-4d11-92a4-daabbf3423ed",
+          "title": "Copacetic",
+          "date": "2015-07-31"
+        },
+        {
+          "mbid": "f9dd6651-f46d-4ce5-bf35-2e682f94eb2a",
+          "title": "20/20",
+          "date": "2020-09-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2015,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/68ff4824-8451-481c-b4cf-57c2c64d8c00"
+      ],
+      "retrievedAt": "2026-12-11T21:31:03.946Z"
+    },
+    "jamle-kodakblack": {
+      "status": "discography-review",
+      "mbid": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
+      "aliases": [
+        "Bill Israel",
+        "Bill K. Kapri",
+        "Bill Kahan Kapri",
+        "Dieuson Octave",
+        "Kodak"
+      ],
+      "countryCode": "US",
+      "originArea": "Pompano Beach",
+      "genreCandidates": [
+        "hip hop",
+        "southern hip hop",
+        "trap"
+      ],
+      "albums": [
+        {
+          "mbid": "098b7101-61ad-43fa-9d03-11ff33a00029",
+          "title": "Trill Bill",
+          "date": "2024-11-29"
+        },
+        {
+          "mbid": "2920773b-90a6-4f60-994b-684f16d55733",
+          "title": "Bill Israel",
+          "date": "2020-11-11"
+        },
+        {
+          "mbid": "29768736-cf39-467b-a7d5-d532beaf703e",
+          "title": "Just Getting Started",
+          "date": "2025-10-31"
+        },
+        {
+          "mbid": "36089fe5-6014-48b9-ab60-487bb0b1b8f1",
+          "title": "Dieuson Octave",
+          "date": "2024-11-01"
+        },
+        {
+          "mbid": "64e298e9-353e-4af0-a9f0-81dcd07a2e64",
+          "title": "When I Was Dead",
+          "date": "2023-11-10"
+        },
+        {
+          "mbid": "7f85eacd-7567-4400-b01a-14b05df77f22",
+          "title": "Back for Everything",
+          "date": "2022-02-25"
+        },
+        {
+          "mbid": "888c52d2-77f1-482c-8bc1-287b49f7e8cb",
+          "title": "Kodak The Blessing",
+          "date": "2026-06-12"
+        },
+        {
+          "mbid": "8adb4d3c-7967-4d85-99a5-c23634a7664d",
+          "title": "Pistolz & Pearlz",
+          "date": "2023-05-26"
+        },
+        {
+          "mbid": "cb5cbfa5-e068-4b1b-9628-86a6f823bc8c",
+          "title": "Dying to Live",
+          "date": "2018-12-13"
+        },
+        {
+          "mbid": "daba6a91-eabf-4429-ad73-7a2682bbc6fe",
+          "title": "Vulture Love Presents: The Last Zombies on Earth",
+          "date": "2024-05-31"
+        },
+        {
+          "mbid": "e8fbb50c-1bc5-4f0d-b336-28046155e093",
+          "title": "Painting Pictures",
+          "date": "2017-03-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5ec1ecc6-4535-4911-a27a-e26343f4a189"
+      ],
+      "retrievedAt": "2026-12-11T21:31:32.976Z"
+    },
+    "jamle-koolthegang": {
+      "status": "discography-review",
+      "mbid": "2469950a-f0ca-425a-bfbc-baf55ea3afde",
+      "aliases": [
+        "Kool and the Gang",
+        "Kool, the Gang",
+        "クール&ザ・ギャング"
+      ],
+      "countryCode": "US",
+      "originArea": "Jersey City",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "disco",
+        "electronic",
+        "funk",
+        "jazz",
+        "jazz-funk",
+        "pop",
+        "pop soul",
+        "soul",
+        "synth funk"
+      ],
+      "albums": [
+        {
+          "mbid": "0931b359-fc39-33b2-b52e-a9aaf103e33a",
+          "title": "Kool and the Gang",
+          "date": "1969-12"
+        },
+        {
+          "mbid": "1008e88e-f3b3-3902-99cf-50a4dfa7e357",
+          "title": "In the Heart",
+          "date": "1983-11-14"
+        },
+        {
+          "mbid": "1e650dc3-191b-3816-a8ce-ef62a401a096",
+          "title": "Emergency",
+          "date": "1984-11-15"
+        },
+        {
+          "mbid": "21707281-8237-428d-b0ca-088e09b77674",
+          "title": "People Just Wanna Have Fun",
+          "date": "2023-07-14"
+        },
+        {
+          "mbid": "41ec7d1f-566b-3b7f-a119-b58fa683c247",
+          "title": "Forever",
+          "date": "1986-11-03"
+        },
+        {
+          "mbid": "5bb9a719-2a72-3eee-a687-30cee14ac66b",
+          "title": "The Force",
+          "date": "1977"
+        },
+        {
+          "mbid": "5d3fb998-0857-37d5-b211-e95e646c38d5",
+          "title": "Ladies’ Night",
+          "date": "1979-09-06"
+        },
+        {
+          "mbid": "87c0ccbd-9379-3c82-87fe-eb887bbcd525",
+          "title": "Good Times",
+          "date": "1972"
+        },
+        {
+          "mbid": "8ced95df-cff7-313e-92ea-73d4a8f08387",
+          "title": "Light of Worlds",
+          "date": "1974"
+        },
+        {
+          "mbid": "8dc2f028-1e03-3051-b223-8460dab33d76",
+          "title": "The Hits: Reloaded",
+          "date": "2004-04-21"
+        },
+        {
+          "mbid": "91741642-ee35-37e4-a852-2449f0a4d8cf",
+          "title": "Spirit of the Boogie",
+          "date": "1975"
+        },
+        {
+          "mbid": "9298b31d-ec5b-3c72-b730-a20c39ab835c",
+          "title": "Open Sesame",
+          "date": "1976"
+        },
+        {
+          "mbid": "9df75ca4-ce88-3845-9d45-48004018328f",
+          "title": "Music Is the Message",
+          "date": "1972-07"
+        },
+        {
+          "mbid": "a3aac30a-2d7e-3e89-a912-defe6d50c186",
+          "title": "Unite",
+          "date": "1992"
+        },
+        {
+          "mbid": "af5fede8-cff3-37cc-b631-c13f8fa92767",
+          "title": "State of Affairs",
+          "date": "1996-03-26"
+        },
+        {
+          "mbid": "bdc4bd36-f603-383d-8a8f-ead63c4079e3",
+          "title": "Sweat",
+          "date": "1989"
+        },
+        {
+          "mbid": "cf769382-1fa8-4e31-a46b-0276eeb3a034",
+          "title": "Kool for the Holidays",
+          "date": "2013-11-05"
+        },
+        {
+          "mbid": "db9b94e6-9771-3835-8500-f50db5430ad6",
+          "title": "Wild and Peaceful",
+          "date": "1973-09-09"
+        },
+        {
+          "mbid": "e1ab4599-e107-4ff4-b20e-317913236b0a",
+          "title": "Kool Funk Essentials - 2",
+          "date": "2009-02-02"
+        },
+        {
+          "mbid": "e4774353-e22f-368a-848a-1e50aa08a0ae",
+          "title": "Celebrate!",
+          "date": "1980-09-20"
+        },
+        {
+          "mbid": "eac77d89-46fd-3f7c-87e8-0afae0c18484",
+          "title": "Something Special",
+          "date": "1981-09-24"
+        },
+        {
+          "mbid": "ee963c50-ddd2-30b6-949a-84b375b2645b",
+          "title": "As One",
+          "date": "1982-09-07"
+        },
+        {
+          "mbid": "f4e35980-7318-4c6a-8360-e09ccfda7358",
+          "title": "Everybody’s Dancin’",
+          "date": "1978-08-16"
+        },
+        {
+          "mbid": "f74d4b3c-7fbb-3899-863c-bef98b23bcd6",
+          "title": "Love & Understanding",
+          "date": "1976"
+        },
+        {
+          "mbid": "fd9afa61-e540-3730-be80-2952f0af991d",
+          "title": "Still Kool",
+          "date": "2007-06-22"
+        },
+        {
+          "mbid": "fff5fe64-9815-461f-a4aa-05549df16146",
+          "title": "Perfect Union",
+          "date": "2021-08-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 26,
+      "debutYearCandidate": 1969,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/2469950a-f0ca-425a-bfbc-baf55ea3afde"
+      ],
+      "retrievedAt": "2026-12-11T21:31:52.626Z"
     }
   }
 }
