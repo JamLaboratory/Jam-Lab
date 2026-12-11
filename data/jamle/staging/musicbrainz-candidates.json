@@ -54877,6 +54877,1821 @@
           "type": null
         }
       ]
+    },
+    "jamle-missyelliott": {
+      "status": "discography-review",
+      "mbid": "a0b8cb9e-7532-45fe-a74c-30e7c4009a39",
+      "aliases": [
+        "M. Elliott",
+        "Melissa Arnette Elliott",
+        "Melissa Elliott",
+        "Misdemeanor",
+        "Misdemeanor of Sista",
+        "Miss Elliot",
+        "Missdemeanor",
+        "Missie Elliot",
+        "Missy",
+        "Missy \"Misdemeanour\" Elliott",
+        "Missy \"Missdemeanor\" Elliott",
+        "Missy E",
+        "Missy Eliot",
+        "Missy Eliott",
+        "Missy Elliot",
+        "Missy Elliot, Total",
+        "Missy M. Elliot",
+        "Missy M. Elliott",
+        "Missy Misdemeanor Elliot",
+        "Missy Misdemeanor Elliott",
+        "Missy “Misdemeanor” Elliot",
+        "Missy “Misdemeanor” Elliott",
+        "miss E",
+        "ミッシー・エリオット"
+      ],
+      "countryCode": "US",
+      "originArea": "Portsmouth",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance",
+        "hip hop",
+        "hip hop soul",
+        "hip house",
+        "pop",
+        "pop rap",
+        "southern hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "45a68d94-6923-38c1-a6dd-4cfc1cdc193a",
+          "title": "Supa Dupa Fly",
+          "date": "1997-07-11"
+        },
+        {
+          "mbid": "596090bc-cdfa-347e-96a5-d253848d3b37",
+          "title": "Under Construction",
+          "date": "2002-11-11"
+        },
+        {
+          "mbid": "76ddda10-ce97-3b56-ab66-5f6ed5642ed9",
+          "title": "Da Real World",
+          "date": "1999-06-22"
+        },
+        {
+          "mbid": "84ee8a8d-efae-390c-8b6c-742709a8295d",
+          "title": "The Cookbook",
+          "date": "2005-07-04"
+        },
+        {
+          "mbid": "9e4f5c7a-0bec-3c68-bd21-d368145f34e3",
+          "title": "Miss E …So Addictive",
+          "date": "2001-05-14"
+        },
+        {
+          "mbid": "cd244e57-1acb-3354-a389-6aa025dfe4e5",
+          "title": "This Is Not a Test!",
+          "date": "2003-11-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1997,
+      "latestYearCandidate": 2005,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a0b8cb9e-7532-45fe-a74c-30e7c4009a39"
+      ],
+      "retrievedAt": "2026-12-11T22:15:53.575Z"
+    },
+    "jamle-modernbaseball": {
+      "status": "discography-review",
+      "mbid": "e3513b4f-2a13-45f5-8ead-e79b1af0bf68",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Philadelphia",
+      "genreCandidates": [
+        "emo",
+        "indie rock",
+        "midwest emo",
+        "pop punk"
+      ],
+      "albums": [
+        {
+          "mbid": "0044efc7-623d-48b5-a4e3-b7b937fd693e",
+          "title": "Holy Ghost",
+          "date": "2016-05-13"
+        },
+        {
+          "mbid": "0d387d98-4728-44a5-8df5-18b38f645709",
+          "title": "You’re Gonna Miss It All",
+          "date": "2014-02-11"
+        },
+        {
+          "mbid": "6cd32445-c8a6-4bda-a92e-ec4f9b3dda61",
+          "title": "Sports",
+          "date": "2012-11-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e3513b4f-2a13-45f5-8ead-e79b1af0bf68"
+      ],
+      "retrievedAt": "2026-12-11T22:16:09.659Z"
+    },
+    "jamle-nas": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "cfbc0924-0035-4d6c-8197-f024653af823",
+          "name": "Nas",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "207f750c-5d9d-4202-a2e6-e04661ebb38f",
+          "name": "NAS",
+          "score": 70,
+          "disambiguation": "Stereomatics",
+          "country": "JP",
+          "type": null
+        },
+        {
+          "mbid": "739753b7-21f4-4842-b585-4c836570bd6c",
+          "name": "NAS",
+          "score": 69,
+          "disambiguation": "Japanese electronic producer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "8dfb749c-f272-480a-99fe-cd158fd784f1",
+          "name": "NAS",
+          "score": 69,
+          "disambiguation": "Japanese anime production/merchandising company",
+          "country": "JP",
+          "type": "Group"
+        },
+        {
+          "mbid": "3fb3b082-a55f-42f4-b70e-686508698d8b",
+          "name": "Nas",
+          "score": 69,
+          "disambiguation": "Swiss rapper ?",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-nirvana": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+          "name": "Nirvana",
+          "score": 100,
+          "disambiguation": "1980s–1990s US grunge band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "9282c8b4-ca0b-4c6b-b7e3-4f7762dfc4d6",
+          "name": "Nirvana",
+          "score": 75,
+          "disambiguation": "60s band from the UK",
+          "country": "GB",
+          "type": "Group"
+        },
+        {
+          "mbid": "c49d69dc-e008-47cf-b5ff-160fafb1fe1f",
+          "name": "Nirvana",
+          "score": 61,
+          "disambiguation": "’70s French band from Martigues",
+          "country": "FR",
+          "type": "Group"
+        },
+        {
+          "mbid": "85af0709-95db-4fbc-801a-120e9f4766d0",
+          "name": "Nirvana",
+          "score": 61,
+          "disambiguation": "early 1980s Finnish punk band",
+          "country": "FI",
+          "type": "Group"
+        },
+        {
+          "mbid": "28a4618c-38e4-4027-ad2c-db66a14a2d85",
+          "name": "Nirvana",
+          "score": 60,
+          "disambiguation": "Croatian prog-rock band active in first half of 70s in former Yugoslavia.",
+          "country": "YU",
+          "type": "Group"
+        },
+        {
+          "mbid": "3aa878c0-224b-41e5-abd1-63be359d2bca",
+          "name": "Nirvana",
+          "score": 60,
+          "disambiguation": "founded in 1987 by a Michael Jackson double/imitator",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "426f27d1-8ae5-4d4b-89ef-17d18472134a",
+          "name": "Nirvana",
+          "score": 60,
+          "disambiguation": "James Ferraro",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-onedirection": {
+      "status": "discography-review",
+      "mbid": "1a425bbd-cca4-4b2c-aeb7-71cb176c828a",
+      "aliases": [
+        "1D",
+        "1D|One Direction"
+      ],
+      "countryCode": "GB",
+      "originArea": "Wembley",
+      "genreCandidates": [
+        "dance",
+        "dance-pop",
+        "folk pop",
+        "pop",
+        "pop rock",
+        "power pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "1174aa3d-1c9e-4745-be8d-e21a61b1a22d",
+          "title": "Take Me Home",
+          "date": "2012-11-09"
+        },
+        {
+          "mbid": "1a59a87b-24b1-41fa-8d84-ee7ebcb6f0af",
+          "title": "Four",
+          "date": "2014-11-17"
+        },
+        {
+          "mbid": "81f9c781-683e-4a4e-ba86-799e3c4c4be9",
+          "title": "Midnight Memories",
+          "date": "2013-11-25"
+        },
+        {
+          "mbid": "8dcbc499-2325-47bf-9e92-30bc5b0603e2",
+          "title": "Made in the A.M.",
+          "date": "2015-11-13"
+        },
+        {
+          "mbid": "efba7763-a237-4bba-85e7-ba94f59f8c2c",
+          "title": "Up All Night",
+          "date": "2011-11-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2011,
+      "latestYearCandidate": 2015,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1a425bbd-cca4-4b2c-aeb7-71cb176c828a"
+      ],
+      "retrievedAt": "2026-12-11T22:16:22.034Z"
+    },
+    "jamle-panicatthedisco": {
+      "status": "discography-review",
+      "mbid": "b9472588-93f3-4922-a1a2-74082cdf9ce8",
+      "aliases": [
+        "P!atD",
+        "PATD",
+        "Panic at the Disco",
+        "The Paul Revere Jumpsuit Apparatus",
+        "פאניק! אט דה דיסקו"
+      ],
+      "countryCode": "US",
+      "originArea": "Las Vegas",
+      "genreCandidates": [
+        "alternative rock",
+        "baroque pop",
+        "chamber pop",
+        "electropop",
+        "emo",
+        "emo pop",
+        "pop punk",
+        "pop rock",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1814ef2c-1bdb-3f97-b933-4981ce91e9b1",
+          "title": "Pretty. Odd.",
+          "date": "2008-03-21"
+        },
+        {
+          "mbid": "3a171b99-7744-416e-83a8-e931d992ce45",
+          "title": "Vices & Virtues",
+          "date": "2011-03-18"
+        },
+        {
+          "mbid": "4c2e4e78-6b0f-3ca1-8131-06906e5b56e9",
+          "title": "A Fever You Can’t Sweat Out",
+          "date": "2005-09-27"
+        },
+        {
+          "mbid": "683c2e7b-530d-486f-96e4-d26bf10ae83e",
+          "title": "Death of a Bachelor",
+          "date": "2016-01-14"
+        },
+        {
+          "mbid": "6b949674-54a2-4a78-8001-3d45d2bc0f58",
+          "title": "Too Weird to Live, Too Rare to Die!",
+          "date": "2013-10-04"
+        },
+        {
+          "mbid": "b8fee959-1da5-450b-8708-8f218f6414d4",
+          "title": "Viva las Vengeance",
+          "date": "2022-08-19"
+        },
+        {
+          "mbid": "bcec22a7-4338-4a71-82e8-b6e39887219c",
+          "title": "Pray for the Wicked",
+          "date": "2018-06-22"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2005,
+      "latestYearCandidate": 2022,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b9472588-93f3-4922-a1a2-74082cdf9ce8"
+      ],
+      "retrievedAt": "2026-12-11T22:16:31.986Z"
+    },
+    "jamle-pantera": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "541f16f5-ad7a-428e-af89-9fa1b16d3c9c",
+          "name": "Pantera",
+          "score": 100,
+          "disambiguation": "US groove metal band, Arlington, TX",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "ad053aab-abe3-4ae5-af0d-0b27ec6a4ac9",
+          "name": "Pantera",
+          "score": 72,
+          "disambiguation": "Colombian salsa band",
+          "country": "CO",
+          "type": "Group"
+        },
+        {
+          "mbid": "dab24bda-496c-4826-aa7f-3ad17d532922",
+          "name": "Pantera",
+          "score": 72,
+          "disambiguation": "German DJ",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "dd8c4a3d-0c2b-4e29-b1b7-2db6350fdfed",
+          "name": "Pantera",
+          "score": 71,
+          "disambiguation": "US glam rock band, New York, NY",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-paramore": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "44cf61b8-5197-448a-b82b-cef6ee89fac5",
+          "name": "Paramore",
+          "score": 100,
+          "disambiguation": "American pop rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "728ea90d-279b-4201-a8c4-597830883150",
+          "name": "Paramore",
+          "score": 76,
+          "disambiguation": "indie duo, active 1999-2002",
+          "country": "US",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-parliament": {
+      "status": "discography-review",
+      "mbid": "d1947987-9614-49ae-bd36-8000e6b6f7d0",
+      "aliases": [
+        "George Clinton Parliament Funkadelic",
+        "Parliament, Funkadelic & The P-Funk Allstars",
+        "Parliment"
+      ],
+      "countryCode": "US",
+      "originArea": "Plainfield",
+      "genreCandidates": [
+        "funk",
+        "p-funk",
+        "psychedelic soul",
+        "synth funk"
+      ],
+      "albums": [
+        {
+          "mbid": "386db929-dd7a-36f1-97aa-673848c97f09",
+          "title": "Motor Booty Affair",
+          "date": "1978-11-11"
+        },
+        {
+          "mbid": "5d132b4e-a782-4cd7-ba28-8f730e741dd9",
+          "title": "Medicaid Fraud Dogg",
+          "date": "2018-05-22"
+        },
+        {
+          "mbid": "65ad1bb2-1022-3f9e-a66f-4a1aa4536620",
+          "title": "Funkentelechy vs. the Placebo Syndrome",
+          "date": "1977-11-28"
+        },
+        {
+          "mbid": "88cb91f1-790a-4b07-b101-994d4212f0e4",
+          "title": "Straight From #1 Bimini Road",
+          "date": "2020-02-05"
+        },
+        {
+          "mbid": "9212eabb-6bff-3a8c-8b76-bd91666ac064",
+          "title": "The Clones of Dr. Funkenstein",
+          "date": "1976-09"
+        },
+        {
+          "mbid": "cb69bfc6-a15c-34cd-b1af-76b6481bf09a",
+          "title": "Mothership Connection",
+          "date": "1975-12-15"
+        },
+        {
+          "mbid": "d78fb042-6b13-3d2a-a6b2-65c4f79db95b",
+          "title": "Trombipulation",
+          "date": "1980"
+        },
+        {
+          "mbid": "e1658470-dd08-35e4-b5aa-3f325b5d966a",
+          "title": "Gloryhallastoopid (or, Pin the Tail on the Funky)",
+          "date": "1979-11-28"
+        },
+        {
+          "mbid": "f197a7b1-e802-3ddd-a9af-d5d367e4017a",
+          "title": "Up for the Down Stroke",
+          "date": "1974-12"
+        },
+        {
+          "mbid": "f3230b72-4536-3be9-ac86-c307e346a5a6",
+          "title": "Osmium",
+          "date": "1970"
+        },
+        {
+          "mbid": "ffa37cac-b5bf-318b-bf52-8560a4ddb975",
+          "title": "Chocolate City",
+          "date": "1975-03-12"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/d1947987-9614-49ae-bd36-8000e6b6f7d0"
+      ],
+      "retrievedAt": "2026-12-11T22:19:11.771Z"
+    },
+    "jamle-patbenatar": {
+      "status": "discography-review",
+      "mbid": "6bc658ea-005f-486b-8f94-33a2e40f7a72",
+      "aliases": [
+        "Benatar, Pat",
+        "Pat Benetar",
+        "Pat Bernatar",
+        "Patricia Mae Andrzejewski",
+        "Patricia Mae Benatar",
+        "Patricia Mae Giraldo"
+      ],
+      "countryCode": "US",
+      "originArea": "Greenpoint",
+      "genreCandidates": [
+        "classic rock",
+        "hard rock",
+        "new wave",
+        "pop",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "088f9fbd-b3cc-32df-8932-d4ba780f304a",
+          "title": "True Love",
+          "date": "1991-04-09"
+        },
+        {
+          "mbid": "11f61cea-f7fe-381d-90e2-9436d041be92",
+          "title": "Innamorata",
+          "date": "1997-06-03"
+        },
+        {
+          "mbid": "48a5b21f-8122-324e-9b17-f658afa948dc",
+          "title": "Gravity’s Rainbow",
+          "date": "1993-05-24"
+        },
+        {
+          "mbid": "4b3c19c3-387a-3e1c-9e1c-c04408c51bf4",
+          "title": "Tropico",
+          "date": "1984-11-24"
+        },
+        {
+          "mbid": "7a0a46eb-aba6-3c2d-aa14-4f45682dd180",
+          "title": "Get Nervous",
+          "date": "1982-10-29"
+        },
+        {
+          "mbid": "8be0765f-cc56-36e1-82a7-88fa9b282052",
+          "title": "Precious Time",
+          "date": "1981-07-25"
+        },
+        {
+          "mbid": "b26304e5-8557-350e-8743-c062fc3dab29",
+          "title": "Wide Awake in Dreamland",
+          "date": "1988-06"
+        },
+        {
+          "mbid": "c5ed5432-a36b-3193-bd0f-7b7d8878f2c6",
+          "title": "Go",
+          "date": "2003-08-12"
+        },
+        {
+          "mbid": "d2f108a7-0614-35e8-922f-4d8d5ebc5d93",
+          "title": "Crimes of Passion",
+          "date": "1980-08-05"
+        },
+        {
+          "mbid": "df9b3396-3f96-389f-919f-6a0759b02cd6",
+          "title": "Seven the Hard Way",
+          "date": "1985-12-14"
+        },
+        {
+          "mbid": "f952ac94-468c-34c6-bb6e-281bf878d2a3",
+          "title": "In the Heat of the Night",
+          "date": "1979-10-20"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1979,
+      "latestYearCandidate": 2003,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/6bc658ea-005f-486b-8f94-33a2e40f7a72"
+      ],
+      "retrievedAt": "2026-12-11T22:19:27.797Z"
+    },
+    "jamle-patmetheny": {
+      "status": "discography-review",
+      "mbid": "7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+      "aliases": [
+        "Pat Metheny",
+        "Patrick B. Metheny",
+        "Patrick Bruce Metheny",
+        "Yu Gno Who",
+        "パット・メセニー"
+      ],
+      "countryCode": "US",
+      "originArea": "Lee's Summit",
+      "genreCandidates": [
+        "contemporary jazz",
+        "jazz",
+        "jazz fusion"
+      ],
+      "albums": [
+        {
+          "mbid": "083d80d1-511b-3d8a-aa58-064a7858a414",
+          "title": "Question and Answer",
+          "date": "1990"
+        },
+        {
+          "mbid": "09095f66-ceb6-39de-bc26-970c5f67b870",
+          "title": "Zero Tolerance for Silence",
+          "date": "1994"
+        },
+        {
+          "mbid": "0db7ac70-a865-4391-bec0-cd7f14b0dd8c",
+          "title": "MoonDial",
+          "date": "2024-07-26"
+        },
+        {
+          "mbid": "30446992-c28c-38f6-af40-9404ed1d8eb2",
+          "title": "Day Trip",
+          "date": "2008-01-29"
+        },
+        {
+          "mbid": "3cd1c100-e95e-3d97-b69b-276f62ced2fc",
+          "title": "Secret Story",
+          "date": "1992-07-14"
+        },
+        {
+          "mbid": "3f5c7012-adbf-410b-8772-0fc0f87973e0",
+          "title": "Luminescence Disc 1",
+          "date": "2006-12-05"
+        },
+        {
+          "mbid": "452e0755-9486-3c9f-86b9-0ebbe0fe2723",
+          "title": "As Falls Wichita, So Falls Wichita Falls",
+          "date": "1981"
+        },
+        {
+          "mbid": "4551d35a-debe-41df-a021-4888fd9d940f",
+          "title": "Dream Box",
+          "date": "2023-06-16"
+        },
+        {
+          "mbid": "45b303c5-8f7a-4e95-96c7-dae349a02081",
+          "title": "Tap: John Zorn’s Book of Angels, Vol. 20",
+          "date": "2013-05-20"
+        },
+        {
+          "mbid": "55db6ae5-bc9e-38d0-a69a-c11201c4c79f",
+          "title": "Rejoicing",
+          "date": "1984"
+        },
+        {
+          "mbid": "574bc24e-8935-41c5-b395-5b0add9df990",
+          "title": "Unity Band",
+          "date": "2012-06-07"
+        },
+        {
+          "mbid": "60266fac-7a82-4c81-82dc-fc4629d6780d",
+          "title": "The Move to the Groove Session",
+          "date": "2000"
+        },
+        {
+          "mbid": "64a01eb3-4ec4-3329-a065-88c562028c00",
+          "title": "80/81",
+          "date": "1980"
+        },
+        {
+          "mbid": "698327a0-026a-3ac9-9de1-3735a4472279",
+          "title": "The Sign of 4",
+          "date": "1997"
+        },
+        {
+          "mbid": "7139216b-c1c6-4a57-8f83-cd59c56ac700",
+          "title": "From This Place",
+          "date": "2020-02-21"
+        },
+        {
+          "mbid": "79b3993e-d4ae-44e1-8365-73c02e7926f3",
+          "title": "Jaco",
+          "date": "1986"
+        },
+        {
+          "mbid": "7dc961f2-2df0-372b-8fdd-bb36a6988d73",
+          "title": "Metheny Mehldau",
+          "date": "2006-09-12"
+        },
+        {
+          "mbid": "812d9dd2-cb9e-3d1f-8a79-33d4a69a1468",
+          "title": "Images of Metheny",
+          "date": "2005"
+        },
+        {
+          "mbid": "8b9217e4-5d29-3f9b-aeec-5d66f83954fe",
+          "title": "Song X",
+          "date": "1986"
+        },
+        {
+          "mbid": "8dc45a38-b1d8-4218-a1eb-eaea48a9e789",
+          "title": "What’s It All About",
+          "date": "2011-06-14"
+        },
+        {
+          "mbid": "905d905e-1a84-448e-8c43-5c1359fa3da8",
+          "title": "The Song Is You",
+          "date": "2004-12-31"
+        },
+        {
+          "mbid": "91569094-ba33-3cdf-b9dc-441146fbd837",
+          "title": "Jaco",
+          "date": "1974"
+        },
+        {
+          "mbid": "92e2c1d9-d6fd-3f61-a435-89d413d1a0f4",
+          "title": "Parallel Universe",
+          "date": "2001-11-13"
+        },
+        {
+          "mbid": "9935bcb4-6fe1-4c9f-a705-434d5300273f",
+          "title": "Side‐Eye III+",
+          "date": "2026-02-27"
+        },
+        {
+          "mbid": "9cf670df-62a1-36fc-b842-b47bf3c3e295",
+          "title": "New Chautauqua",
+          "date": "1979-04"
+        },
+        {
+          "mbid": "9e2f0955-8288-3633-be26-3378a4812326",
+          "title": "Watercolors",
+          "date": "1977-02"
+        },
+        {
+          "mbid": "a3939436-f330-3975-9ac9-32ab52bc542b",
+          "title": "I Can See Your House From Here",
+          "date": "1994-04-05"
+        },
+        {
+          "mbid": "a4b632e8-53b1-45aa-bf82-2d07712e42f1",
+          "title": "Live At North Sea Jazz Festival 2003",
+          "date": "2021-11-12"
+        },
+        {
+          "mbid": "a57ca28c-33e7-3d6d-b919-ae5240c6d620",
+          "title": "Like Minds",
+          "date": "1998-11-03"
+        },
+        {
+          "mbid": "abac8d3d-f25a-386f-a819-5063c8df56a4",
+          "title": "Bright Size Life",
+          "date": "1976"
+        },
+        {
+          "mbid": "be3675cc-8f6d-3932-a075-c2eba620840f",
+          "title": "Trio 99 → 00",
+          "date": "2000-02-08"
+        },
+        {
+          "mbid": "c80b4a86-a115-38bc-8c95-37920bd44de9",
+          "title": "Upojenie",
+          "date": "2002"
+        },
+        {
+          "mbid": "e288712c-4f1f-3ba3-a7f3-f49710acb1e7",
+          "title": "Different Trains / Electric Counterpoint",
+          "date": "1989-03-03"
+        },
+        {
+          "mbid": "ecf84557-0084-3f60-9510-a2e63cc8088e",
+          "title": "Beyond the Missouri Sky (Short Stories)",
+          "date": "1997-02-24"
+        },
+        {
+          "mbid": "ef2be332-9a90-49e8-9d5f-cce3eb5402c7",
+          "title": "Orchestrion",
+          "date": "2010-01-25"
+        },
+        {
+          "mbid": "f4bfc9a2-5fd6-4ffc-97df-5056bd2b4d8e",
+          "title": "Road to the Sun",
+          "date": "2021-03-05"
+        },
+        {
+          "mbid": "f7994974-f523-46f9-b62c-74fc16bb07e3",
+          "title": "The Supreme Guitarists, Vol. 1",
+          "date": "2007"
+        },
+        {
+          "mbid": "fc2a8b24-7992-3c1a-9f4a-d86b959ba3f4",
+          "title": "One Quiet Night",
+          "date": "2003-05-13"
+        },
+        {
+          "mbid": "fd03aed1-1225-41bc-8074-d99a74e2eb6c",
+          "title": "Cuong Vu Trio Meets Pat Metheny",
+          "date": "2016-05-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 39,
+      "debutYearCandidate": 1974,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7daac7f9-8fcc-485f-a14f-f8091d98cf25"
+      ],
+      "retrievedAt": "2026-12-11T22:19:44.762Z"
+    },
+    "jamle-patsycline": {
+      "status": "discography-review",
+      "mbid": "ad82dd72-0df3-4a09-8d7a-1af9c9e80522",
+      "aliases": [
+        "Pasty Cline",
+        "Patsy Kline",
+        "Virginia Patterson Hensley"
+      ],
+      "countryCode": "US",
+      "originArea": "Winchester",
+      "genreCandidates": [
+        "country",
+        "gospel",
+        "honky tonk",
+        "nashville sound",
+        "traditional country"
+      ],
+      "albums": [
+        {
+          "mbid": "7764ba1e-c310-3d3c-bd46-42080c8300a6",
+          "title": "Sentimentally Yours",
+          "date": "1962-08-07"
+        },
+        {
+          "mbid": "b952a2b4-07df-31f1-911a-25af1a8631d9",
+          "title": "Showcase",
+          "date": "1961-11-27"
+        },
+        {
+          "mbid": "c92a9726-9894-3161-a8af-5e52d2969ef9",
+          "title": "Patsy Cline",
+          "date": "1957-08-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 1957,
+      "latestYearCandidate": 1962,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ad82dd72-0df3-4a09-8d7a-1af9c9e80522"
+      ],
+      "retrievedAt": "2026-12-11T22:19:59.363Z"
+    },
+    "jamle-paulmccartney": {
+      "status": "discography-review",
+      "mbid": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "aliases": [
+        "A. Smith",
+        "Apollo C. Vermouth",
+        "Bernard Webb",
+        "James Paul McCartney",
+        "McCARTNEY, Paul",
+        "P.Makartnijs",
+        "Paul Mac Cartney",
+        "Paul MacCartney",
+        "Paul Mc Cartney",
+        "Paul McCartney",
+        "Paul Ramon",
+        "Pecan Army Cult",
+        "Pete Mitchell",
+        "Racy Tune Clamp",
+        "Sir James Paul McCartney",
+        "Superweed",
+        "Tuna Cycle Pram",
+        "Пол Маккартни",
+        "ポール・マッカートニー"
+      ],
+      "countryCode": "GB",
+      "originArea": "Walton",
+      "genreCandidates": [
+        "classic rock",
+        "classical",
+        "folk",
+        "pop",
+        "pop rock",
+        "pop soul",
+        "rock",
+        "rock and roll",
+        "singer-songwriter",
+        "soft rock"
+      ],
+      "albums": [
+        {
+          "mbid": "00b743e7-0422-33e3-a037-622855a5cbdb",
+          "title": "Standing Stone",
+          "date": "1997-09-23"
+        },
+        {
+          "mbid": "0339469c-5822-3414-9566-3476e5d3a30e",
+          "title": "Working Classical",
+          "date": "1999-10-14"
+        },
+        {
+          "mbid": "03c5ceb4-0fa2-4d73-af0a-056786ca44c6",
+          "title": "UK Singles Collection Vol.04",
+          "date": null
+        },
+        {
+          "mbid": "069723af-5af7-350f-a5fa-bfc13c901649",
+          "title": "Flowers in the Dirt",
+          "date": "1989-06-05"
+        },
+        {
+          "mbid": "10e6101d-0f53-4efa-a53d-a3b9141b6af4",
+          "title": "Kisses on the Bottom",
+          "date": "2012-02-03"
+        },
+        {
+          "mbid": "1e887e27-cd50-4331-96fe-6c945f7a7dae",
+          "title": "UK Singles Collection Vol 05",
+          "date": null
+        },
+        {
+          "mbid": "209168c5-f8a2-48a1-89ca-54e9cccc5f30",
+          "title": "1969-2003 - Rarities",
+          "date": null
+        },
+        {
+          "mbid": "23edafe6-b651-38f3-99a7-7fca03a7fe0f",
+          "title": "Off the Ground",
+          "date": "1993-02-01"
+        },
+        {
+          "mbid": "30ad24cf-befc-3e28-afb6-3a83ab05c48e",
+          "title": "Press to Play",
+          "date": "1986-08-22"
+        },
+        {
+          "mbid": "4247618e-45af-4080-95f0-43e1a7d77ea6",
+          "title": "New",
+          "date": "2013-05-07"
+        },
+        {
+          "mbid": "434d4068-8404-359a-9585-3376d3d1680d",
+          "title": "RAM",
+          "date": "1971-05-21"
+        },
+        {
+          "mbid": "48a0dc96-cfb6-45ad-a93c-ebd0f44292b0",
+          "title": "The Alternate Red Rose Speedway",
+          "date": "2004"
+        },
+        {
+          "mbid": "4c05d210-d4ca-42fe-bb29-6f6d513b2829",
+          "title": "Give My Regards To Broad Street Sessions",
+          "date": "2017-01-01"
+        },
+        {
+          "mbid": "4c83be34-f433-4de9-b618-5c87f3afaab5",
+          "title": "Tug of War Demos",
+          "date": "2004"
+        },
+        {
+          "mbid": "60205fca-66c4-3e97-9f8e-c5280dcc6fa7",
+          "title": "Run Devil Run",
+          "date": "1999-10-04"
+        },
+        {
+          "mbid": "61bf01ef-edb1-34c7-8f97-a1e9879d9299",
+          "title": "Ecce Cor Meum",
+          "date": "2006-09-21"
+        },
+        {
+          "mbid": "6b9b8a16-51dd-4270-840d-dbd6596c1961",
+          "title": "Hot Night In Charlotte",
+          "date": "1993"
+        },
+        {
+          "mbid": "762f4223-d662-479e-a918-f6770b162f62",
+          "title": "The Soundcheck Songs Vol. 1",
+          "date": "1997"
+        },
+        {
+          "mbid": "7cbaea0a-8eec-4c97-8557-3aee4a99f9c8",
+          "title": "McCartney III",
+          "date": "2020-10-01"
+        },
+        {
+          "mbid": "7cda1bf8-b33e-4884-a398-772cb890d0ce",
+          "title": "The Alternate Band On The Run",
+          "date": "1998"
+        },
+        {
+          "mbid": "85afa622-0d93-4d73-bfe1-ff433e6bbf39",
+          "title": "Return to Pepperland: The Unreleased 1987 Album",
+          "date": "2000"
+        },
+        {
+          "mbid": "8882d1e4-2a6e-334f-abf7-ffa2e8b83aa7",
+          "title": "McCartney II",
+          "date": "1980-05-16"
+        },
+        {
+          "mbid": "8b1fa517-d633-469f-b065-6075048e3dfd",
+          "title": "Ocean’s Kingdom",
+          "date": "2011-10-03"
+        },
+        {
+          "mbid": "8de2765c-7315-3fa9-a868-735b308d0780",
+          "title": "Снова в СССР",
+          "date": "1988-10-31"
+        },
+        {
+          "mbid": "90a04b57-7243-4198-bc57-fb5be480910d",
+          "title": "UK Singles Collection Vol 01",
+          "date": null
+        },
+        {
+          "mbid": "92e655eb-c645-4428-b9ae-2e73d26e0f8e",
+          "title": "London Town Roughs & Demos",
+          "date": "1991"
+        },
+        {
+          "mbid": "946626a9-1cb2-4a71-a7e5-bc297a8f2633",
+          "title": "The Boys of Dungeon Lane",
+          "date": "2026-05-29"
+        },
+        {
+          "mbid": "a0b95801-f995-3999-b7e7-2d84afd769f4",
+          "title": "Liverpool Sound Collage",
+          "date": "2000-08-21"
+        },
+        {
+          "mbid": "a12b1e53-3426-3510-866e-0650e98d5894",
+          "title": "Chaos and Creation in the Backyard",
+          "date": "2005-09-12"
+        },
+        {
+          "mbid": "b15fc97a-d55b-335c-9871-4ba4733b16d5",
+          "title": "Flaming Pie",
+          "date": "1997-04-01"
+        },
+        {
+          "mbid": "bca103e3-3910-471a-9e37-1190b7b06a32",
+          "title": "The Demo Sessions",
+          "date": "2023"
+        },
+        {
+          "mbid": "c8ef7e3a-b3c9-4a0a-88fb-03383fdd3d9c",
+          "title": "Egypt Station",
+          "date": "2018-07-07"
+        },
+        {
+          "mbid": "c9cb2e0e-f838-4dbe-9217-6d08e81e91f6",
+          "title": "The Soundcheck Songs Vol. 2",
+          "date": "1997"
+        },
+        {
+          "mbid": "c9d14a3b-d7d9-4b50-b049-bbbc5727d1ad",
+          "title": "Wingspan Remixes",
+          "date": "2001-09"
+        },
+        {
+          "mbid": "caae8ac4-3c11-307a-b111-1efe880ef1b1",
+          "title": "Pipes of Peace",
+          "date": "1983-10-26"
+        },
+        {
+          "mbid": "ceabc566-03bb-3d94-bc0d-cf4e2e707041",
+          "title": "Memory Almost Full",
+          "date": "2007-06-01"
+        },
+        {
+          "mbid": "d42052d6-1490-3072-980c-02f191334aee",
+          "title": "Driving Rain",
+          "date": "2001-11-09"
+        },
+        {
+          "mbid": "d6a52dc7-f4fa-4d10-89d9-5a99d178dae9",
+          "title": "McCartney",
+          "date": "1970-04-17"
+        },
+        {
+          "mbid": "d7ca2cc1-fdad-4ac8-9fd9-9aa7d3a9d008",
+          "title": "Played to press",
+          "date": "1990"
+        },
+        {
+          "mbid": "e7620374-defe-3656-a65d-ef062ba9df11",
+          "title": "Tug of War",
+          "date": "1982-04-19"
+        },
+        {
+          "mbid": "f99f3e29-efd3-47b8-a954-b6a50da941bb",
+          "title": "Maida Vale Studios 2013",
+          "date": "2013-10-16"
+        },
+        {
+          "mbid": "fe7ef613-625b-439f-9753-c15aa7bb1928",
+          "title": "UK Singles Collection Vol 02",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 42,
+      "debutYearCandidate": 1970,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/ba550d0e-adac-4864-b88b-407cab5e76af"
+      ],
+      "retrievedAt": "2026-12-11T22:20:13.644Z"
+    },
+    "jamle-paulaabdul": {
+      "status": "discography-review",
+      "mbid": "275d1fca-22e8-46b9-85e6-c3523098a599",
+      "aliases": [
+        "Abdul, Paula",
+        "Paual Abdul",
+        "Paula Julie Abdul"
+      ],
+      "countryCode": "US",
+      "originArea": "San Fernando",
+      "genreCandidates": [
+        "dance-pop",
+        "new jack swing",
+        "pop"
+      ],
+      "albums": [
+        {
+          "mbid": "26818a79-e36b-3613-a22b-2f735cf64ef7",
+          "title": "Head Over Heels",
+          "date": "1995-06-07"
+        },
+        {
+          "mbid": "55a07a9b-9461-384e-8ab1-a62e0ea37580",
+          "title": "Forever Your Girl",
+          "date": "1988-06-21"
+        },
+        {
+          "mbid": "7118af00-fcc9-3116-be07-dbd7cf7415d3",
+          "title": "Spellbound",
+          "date": "1991-05-14"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 1988,
+      "latestYearCandidate": 1995,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/275d1fca-22e8-46b9-85e6-c3523098a599"
+      ],
+      "retrievedAt": "2026-12-11T22:21:09.477Z"
+    },
+    "jamle-periphery": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "a0cef17a-4574-44f4-9f97-fd068615dac6",
+          "name": "Periphery",
+          "score": 100,
+          "disambiguation": "US progressive metal band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "620d6881-8cdd-4bc3-829c-150b85df6e9b",
+          "name": "Periphery",
+          "score": 80,
+          "disambiguation": "electro artist",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-petshopboys": {
+      "status": "discography-review",
+      "mbid": "be540c02-7898-4b79-9acc-c8122c7d9e83",
+      "aliases": [
+        "Neil Tennant and Chris Lowe",
+        "PSB",
+        "Pet Shop Boys",
+        "Petshop Boys",
+        "The Pet Shop Boys",
+        "ペット・ショップ・ボーイズ"
+      ],
+      "countryCode": "GB",
+      "originArea": "Chelsea",
+      "genreCandidates": [
+        "art pop",
+        "dance-pop",
+        "disco",
+        "electronic",
+        "electropop",
+        "house",
+        "new wave",
+        "pop",
+        "synth-pop"
+      ],
+      "albums": [
+        {
+          "mbid": "173022fe-0fd7-35b8-8e8d-19843e99a1a9",
+          "title": "Yes",
+          "date": "2009-03-18"
+        },
+        {
+          "mbid": "35e96a74-4756-48de-8744-5492970eece8",
+          "title": "Relentless",
+          "date": "1993"
+        },
+        {
+          "mbid": "42a051a0-a43e-39b0-9a4b-6277738bca7c",
+          "title": "Bilingual",
+          "date": "1996-07-07"
+        },
+        {
+          "mbid": "473cd13a-4e0c-4bcb-8612-af4a557cb32e",
+          "title": "Elysium - Instrumentals",
+          "date": "2012"
+        },
+        {
+          "mbid": "4bb45b34-c884-3179-a518-2cabdc8e7210",
+          "title": "Please",
+          "date": "1986-03-24"
+        },
+        {
+          "mbid": "62fed054-42cf-4336-b0da-82665bbd6183",
+          "title": "Electric",
+          "date": "2013-07-12"
+        },
+        {
+          "mbid": "6de9a233-13dd-30b5-ad30-61c5814774c5",
+          "title": "Actually",
+          "date": "1987-09-07"
+        },
+        {
+          "mbid": "751d3b2b-9b6d-3182-8ab5-9b231ab9a7fc",
+          "title": "Behaviour",
+          "date": "1990-10-22"
+        },
+        {
+          "mbid": "7d420176-a7df-4696-9eb6-5512fb3374f7",
+          "title": "Very Relentless",
+          "date": null
+        },
+        {
+          "mbid": "882deb49-ef06-4b38-8980-49772064e046",
+          "title": "Hotspot",
+          "date": "2020-01-24"
+        },
+        {
+          "mbid": "a0746871-ff88-4b08-8c55-c1e34e101fad",
+          "title": "Elysium",
+          "date": "2012-09-05"
+        },
+        {
+          "mbid": "a2415880-4085-370d-b502-8931d5a89ce8",
+          "title": "Nightlife",
+          "date": "1999-10-09"
+        },
+        {
+          "mbid": "c56fbb2a-f0f2-370a-94aa-e3e2864f5847",
+          "title": "Very",
+          "date": "1993-09-27"
+        },
+        {
+          "mbid": "c817b9c8-4fe5-4f02-9962-6ea6dd94b21b",
+          "title": "Nonetheless",
+          "date": "2024-04-26"
+        },
+        {
+          "mbid": "d014bf86-95b0-37e2-8ad7-8ce8c586293d",
+          "title": "Fundamental",
+          "date": "2006-05-17"
+        },
+        {
+          "mbid": "d430bfcd-e4ec-31c9-bf1a-bfd777bf8ace",
+          "title": "Release",
+          "date": "2002-03-20"
+        },
+        {
+          "mbid": "d542454b-eda4-4867-b5fa-3f4fd9064a09",
+          "title": "Super",
+          "date": "2016-04-01"
+        },
+        {
+          "mbid": "ea12e774-af8c-324d-b6d0-096282a6712a",
+          "title": "Introspective",
+          "date": "1988-04"
+        },
+        {
+          "mbid": "ef91f2a7-de90-4782-83e8-b165b48a9b71",
+          "title": "Abbey Road Demos",
+          "date": "1991"
+        },
+        {
+          "mbid": "f293bdcd-e265-45e6-87d4-f6b86f06e0ab",
+          "title": "A Man From the Future",
+          "date": "2026-10-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 20,
+      "debutYearCandidate": 1986,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/be540c02-7898-4b79-9acc-c8122c7d9e83"
+      ],
+      "retrievedAt": "2026-12-11T22:22:32.552Z"
+    },
+    "jamle-peterframpton": {
+      "status": "discography-review",
+      "mbid": "638206ee-0e3d-47cf-9769-d73330b15a87",
+      "aliases": [
+        "Peter Kenneth Frampton"
+      ],
+      "countryCode": "GB",
+      "originArea": "Bromley",
+      "genreCandidates": [
+        "aor",
+        "hard rock",
+        "pop rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "09bc9854-44ec-4d71-825f-d87dc881ed62",
+          "title": "Peter Frampton Forgets the Words",
+          "date": "2021-04-23"
+        },
+        {
+          "mbid": "0b127c53-e883-47e3-aa0a-7b4411da34ae",
+          "title": "Where I Should Be",
+          "date": "1979"
+        },
+        {
+          "mbid": "15fb10da-9587-4e51-8603-388302884ac9",
+          "title": "Carry the Light",
+          "date": "2026-05-15"
+        },
+        {
+          "mbid": "1d6436ea-7925-4a50-80ff-6b298f181be9",
+          "title": "Thank You Mr. Churchill",
+          "date": "2010-04-27"
+        },
+        {
+          "mbid": "338fbccc-f187-38cb-a489-57ba7d05e192",
+          "title": "The Art of Control",
+          "date": "1982"
+        },
+        {
+          "mbid": "55c2f054-6f50-322e-9302-d84a83cb1a02",
+          "title": "Premonition",
+          "date": "1986"
+        },
+        {
+          "mbid": "5a6cca95-1f0b-3733-a4c7-0072a96c1af6",
+          "title": "Now",
+          "date": "2003-08-19"
+        },
+        {
+          "mbid": "72c27e88-0c3d-33e3-a19f-feb75376c8b5",
+          "title": "Wind of Change",
+          "date": "1972-05-26"
+        },
+        {
+          "mbid": "7e2b49f2-1738-3429-8032-9ced561bf506",
+          "title": "When All the Pieces Fit",
+          "date": "1989-01-08"
+        },
+        {
+          "mbid": "82a61bed-6a45-3cf7-9eaf-b7ba7dcd2cf0",
+          "title": "I’m in You",
+          "date": "1977-07-28"
+        },
+        {
+          "mbid": "97f11885-ac43-428a-b652-8d0fa9e6abd6",
+          "title": "Hummingbird in a Box: Songs for a Ballet",
+          "date": "2014-06-23"
+        },
+        {
+          "mbid": "a4ad955a-69aa-304b-ba9f-473e2338803e",
+          "title": "Breaking All the Rules",
+          "date": "1981"
+        },
+        {
+          "mbid": "c4ac23f4-e68e-3197-9d24-10e3d5f89604",
+          "title": "Peter Frampton",
+          "date": "1994-04-21"
+        },
+        {
+          "mbid": "daad7218-4210-4deb-ac7e-4234317313b1",
+          "title": "Acoustic Classics",
+          "date": "2016-02-26"
+        },
+        {
+          "mbid": "de1bcfa0-a493-358f-8e5e-cdfea2b58b49",
+          "title": "Somethin’s Happening",
+          "date": "1974"
+        },
+        {
+          "mbid": "e20f0c9d-dbd9-3a24-b36f-2f16bd245ec7",
+          "title": "Fingerprints",
+          "date": "2006-09-12"
+        },
+        {
+          "mbid": "f00830e3-d4c8-3f16-aedc-188ba02a7509",
+          "title": "Frampton’s Camel",
+          "date": "1973-10-20"
+        },
+        {
+          "mbid": "f4e977f7-4ae9-37e0-9876-640f30e17602",
+          "title": "Frampton",
+          "date": "1975-03-03"
+        }
+      ],
+      "studioAlbumCountCandidate": 18,
+      "debutYearCandidate": 1972,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/638206ee-0e3d-47cf-9769-d73330b15a87"
+      ],
+      "retrievedAt": "2026-12-11T22:22:42.318Z"
+    },
+    "jamle-petergabriel": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8e66ea2b-b57b-47d9-8df0-df4630aeb8e5",
+          "name": "Peter Gabriel",
+          "score": 100,
+          "disambiguation": "formerly of Genesis",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "49ee800d-c5fd-4029-b819-d0cc70a58285",
+          "name": "Peter Gabriel",
+          "score": 64,
+          "disambiguation": "photographer",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d78005bb-aaa7-4f0b-af17-a607e0755018",
+          "name": "Peter Gabriel",
+          "score": 64,
+          "disambiguation": "Slovak violist",
+          "country": "SK",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-philcollins": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "401c3991-b76b-499d-8082-9f2df958ef78",
+          "name": "Phil Collins",
+          "score": 100,
+          "disambiguation": "of Genesis",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "5d207ac5-6f2f-4ae8-8935-c3e950788b0a",
+          "name": "Phil Collins",
+          "score": 68,
+          "disambiguation": "African popular music",
+          "country": null,
+          "type": null
+        },
+        {
+          "mbid": "6945ad88-19e2-4bc2-981c-42a96dac39cf",
+          "name": "Phil Collins",
+          "score": 68,
+          "disambiguation": "English film artist",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "b79bb503-4cb1-4831-b438-8799defac973",
+          "name": "Phil Collins",
+          "score": 68,
+          "disambiguation": "visual artist",
+          "country": "DE",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-phish": {
+      "status": "discography-review",
+      "mbid": "e01646f2-2a04-450d-8bf2-0d993082e058",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Burlington",
+      "genreCandidates": [
+        "alternative rock",
+        "funk",
+        "funk rock",
+        "jam band",
+        "jazz fusion",
+        "jazz rock",
+        "progressive rock",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "12fb397d-d08b-4b78-b92e-c246bd1ec733",
+          "title": "Sigma Oasis",
+          "date": "2020-04-01"
+        },
+        {
+          "mbid": "14d3d95a-b64c-329d-8b04-8c1e15050236",
+          "title": "Billy Breathes",
+          "date": "1996-10-15"
+        },
+        {
+          "mbid": "1900d988-5663-4e46-bf57-932d1e8742f5",
+          "title": "Evolve",
+          "date": "2024-07-12"
+        },
+        {
+          "mbid": "199014bb-9886-3df4-9e19-9ca955ae5c00",
+          "title": "A Picture of Nectar",
+          "date": "1992-02-18"
+        },
+        {
+          "mbid": "218b119c-32f0-3579-87f3-e231ed87e2a5",
+          "title": "Round Room",
+          "date": "2002-12-10"
+        },
+        {
+          "mbid": "40adc4ab-120c-3714-a13c-60364b1ea24a",
+          "title": "Hoist",
+          "date": "1994-03-29"
+        },
+        {
+          "mbid": "4831a0b6-a62c-4995-b01b-29ab2b175aff",
+          "title": "Joy",
+          "date": "2009-09-08"
+        },
+        {
+          "mbid": "6807e4a5-8ef0-32f8-b97c-d81de4fbb91b",
+          "title": "Undermind",
+          "date": "2004-06-15"
+        },
+        {
+          "mbid": "7353d7fb-a787-4218-aaad-e390d668bda6",
+          "title": "Get More Down",
+          "date": "2022-10-31"
+        },
+        {
+          "mbid": "73fe17c0-1878-37d7-84f7-e200f099baad",
+          "title": "Crimes of the Mind",
+          "date": "1994-10-25"
+        },
+        {
+          "mbid": "802aacbe-41d6-4930-b3c1-c605d1652f20",
+          "title": "Big Boat",
+          "date": "2016-10-07"
+        },
+        {
+          "mbid": "9778a2aa-34eb-3d0c-8328-32a754b9c6fd",
+          "title": "Farmhouse",
+          "date": "2000-05-16"
+        },
+        {
+          "mbid": "98982e44-87af-4126-bfe3-77ef277deab3",
+          "title": "Fuego",
+          "date": "2014-06-24"
+        },
+        {
+          "mbid": "c5b5fbd7-9702-3b16-bcd7-5116220ca401",
+          "title": "The Story of the Ghost",
+          "date": "1998-10-27"
+        },
+        {
+          "mbid": "d2d9611b-0ea5-32e9-96c7-db903e63b96a",
+          "title": "Rift",
+          "date": "1993-02-02"
+        },
+        {
+          "mbid": "dcc86c28-67f5-30f4-b1c6-1aaf621a99ab",
+          "title": "Lawn Boy",
+          "date": "1990-09-21"
+        },
+        {
+          "mbid": "e0c9f2dc-e23a-4b38-b000-4d88d4c4127f",
+          "title": "Party Time",
+          "date": "2009-11-10"
+        },
+        {
+          "mbid": "f5c7ae16-cee8-345e-9e0a-cc22ce40b769",
+          "title": "Junta",
+          "date": "1992-11-10"
+        },
+        {
+          "mbid": "f6890966-c889-393d-a0e3-bdaa502e06c9",
+          "title": "The Siket Disc",
+          "date": "1999-06-03"
+        },
+        {
+          "mbid": "66f73c69-afbb-3e41-9948-173a9d8d38a0",
+          "title": "Round Room Outtakes",
+          "date": null
+        },
+        {
+          "mbid": "71bd33e1-3911-3122-a922-6afdb71b3169",
+          "title": "Billy Breathes Sessions",
+          "date": "1996"
+        }
+      ],
+      "studioAlbumCountCandidate": 21,
+      "debutYearCandidate": 1990,
+      "latestYearCandidate": 2024,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/e01646f2-2a04-450d-8bf2-0d993082e058"
+      ],
+      "retrievedAt": "2026-12-11T22:23:58.262Z"
+    },
+    "jamle-phoebebridgers": {
+      "status": "discography-review",
+      "mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+      "aliases": [],
+      "countryCode": "US",
+      "originArea": "Pasadena",
+      "genreCandidates": [
+        "chamber pop",
+        "christmas music",
+        "contemporary folk",
+        "folk",
+        "indie folk",
+        "indie rock",
+        "singer-songwriter"
+      ],
+      "albums": [
+        {
+          "mbid": "0dac7ff9-b4d1-423e-bf6b-7d194abb0e14",
+          "title": "Stranger in the Alps",
+          "date": "2017-09-22"
+        },
+        {
+          "mbid": "706578f8-fb48-47f2-806d-a047dc408332",
+          "title": "Lost Weekend",
+          "date": "2026-08-14"
+        },
+        {
+          "mbid": "cf75fd5a-ca84-4371-94d7-27410360f06b",
+          "title": "Punisher",
+          "date": "2020-06-18"
+        }
+      ],
+      "studioAlbumCountCandidate": 3,
+      "debutYearCandidate": 2017,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/96855c21-b832-4366-ba12-0d2330c36a86"
+      ],
+      "retrievedAt": "2026-12-11T22:24:01.785Z"
+    },
+    "jamle-phoenix": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "8d455809-96b3-4bb6-8829-ea4beb580d35",
+          "name": "Phoenix",
+          "score": 94,
+          "disambiguation": "French indie band",
+          "country": "FR",
+          "type": "Group"
+        },
+        {
+          "mbid": "708cad63-631f-4a77-92fe-c046bb02d0c3",
+          "name": "Phoenix",
+          "score": 84,
+          "disambiguation": "Romanian rock band",
+          "country": "RO",
+          "type": "Group"
+        },
+        {
+          "mbid": "0f95a7ed-557c-4241-ba69-81c87b91001f",
+          "name": "Phoenix",
+          "score": 73,
+          "disambiguation": "Virginia bluegrass band",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-piercetheveil": {
+      "status": "discography-review",
+      "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
+      "aliases": [
+        "PTV",
+        "بيرس ذا فيل",
+        "پيرس ذا ڤيل",
+        "เพียร์ซเดอะเวล",
+        "ピアス・ザ・ヴェイル",
+        "穿透防護",
+        "피어스 더 베일"
+      ],
+      "countryCode": "US",
+      "originArea": "San Diego",
+      "genreCandidates": [
+        "alternative rock",
+        "easycore",
+        "emo",
+        "experimental rock",
+        "hardcore punk",
+        "melodic hardcore",
+        "pop",
+        "pop punk",
+        "pop rock",
+        "pop screamo",
+        "post-hardcore",
+        "progressive rock",
+        "rock",
+        "screamo"
+      ],
+      "albums": [
+        {
+          "mbid": "02ac11ad-7a8d-4b8e-b87a-20cfb87e951a",
+          "title": "Misadventures",
+          "date": "2016-05-13"
+        },
+        {
+          "mbid": "871f8a26-53a1-3c46-ae62-65378ae6a5c0",
+          "title": "A Flair for the Dramatic",
+          "date": "2007-06-26"
+        },
+        {
+          "mbid": "b2b8e3de-a779-4a7c-b3a5-d62468a9cbe3",
+          "title": "Selfish Machines",
+          "date": "2010-06-22"
+        },
+        {
+          "mbid": "da9d53c0-2116-4368-b234-b3403073aca7",
+          "title": "The Jaws of Life",
+          "date": "2023-02-10"
+        },
+        {
+          "mbid": "fbe216fc-3443-4425-8c99-e538b44e60ac",
+          "title": "Collide With the Sky",
+          "date": "2012-07-16"
+        }
+      ],
+      "studioAlbumCountCandidate": 5,
+      "debutYearCandidate": 2007,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d"
+      ],
+      "retrievedAt": "2026-12-11T22:24:34.462Z"
+    },
+    "jamle-pinkfloyd": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+          "name": "Pink Floyd",
+          "score": 100,
+          "disambiguation": null,
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "46899869-22c3-42f2-af3b-6f91775c90cc",
+          "name": "Pink Floyd",
+          "score": 61,
+          "disambiguation": "online collective",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-pitbull": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "d262ea27-3ffe-40f7-b922-85c42d625e67",
+          "name": "Pitbull",
+          "score": 100,
+          "disambiguation": "US rapper",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "50f19315-538f-4b16-8cc7-6332c97c3c30",
+          "name": "Pitbull",
+          "score": 73,
+          "disambiguation": "RAC-Band from Germany",
+          "country": "DE",
+          "type": "Group"
+        },
+        {
+          "mbid": "f0be7bd0-1404-4a9c-bd44-ce0b1b365494",
+          "name": "Pitbull",
+          "score": 73,
+          "disambiguation": "Croatian rapper",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "22a720d1-656e-4955-b07c-c9f5a5f7e474",
+          "name": "Pitbull",
+          "score": 72,
+          "disambiguation": "Pitbull hardcore band from Bogotá Colombia",
+          "country": null,
+          "type": "Group"
+        },
+        {
+          "mbid": "387094cc-cd7f-43ce-b0eb-d81544789de8",
+          "name": "Pitbull",
+          "score": 72,
+          "disambiguation": "US hardcore punk band from Massachusetts",
+          "country": null,
+          "type": "Group"
+        }
+      ]
     }
   }
 }
