@@ -3,6 +3,41 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "aether-realm-season-of-bloodshed",
+  "artist": "Æther Realm",
+  "album": "Season of Bloodshed",
+  "year": 2026,
+  "genre": "Melodic Death Metal / Death Metal / Progressive Metal / Extreme Metal / Folk Metal / Symphonic Metal / Nu Metal",
+  "genres": [
+    "Melodic Death Metal",
+    "Death Metal",
+    "Progressive Metal",
+    "Extreme Metal",
+    "Folk Metal",
+    "Symphonic Metal",
+    "Nu Metal"
+  ],
+  "published": "2026-12-11",
+  "cover": "https://artwork.jamlaboratory.com/uploads/7be6b0ba-f707-4426-af59-29d14acc9d46.jpg",
+  "scores": {
+    "composition": 2,
+    "writing": 1.5,
+    "performance": 5,
+    "production": 5,
+    "intangibles": 1
+  },
+  "body": [
+    "Æther Realm is a melodic death metal band that has been around for well over a decade now, combining elements of Scandinavian-style death metal with orchestral arrangements, folk metal, and other ambitious crossovers.",
+    "This album, *Season of Bloodshed*, contains only eight songs but passes through at least one unique subgenre with each effort.",
+    "The unfortunate case here is that the record feels disjointed and even laughable at times.",
+    "Symphonic metal in and of itself is a difficult task. Not a lot of groups can get away with combining these fairly opposing soundscapes. Groups like Septicflesh have probably been the closest to mastering this art, but it can still stick out like a sore thumb to the ears.",
+    "Here, the random injection of symphonic elements just sounds cheesy and melodramatic.",
+    "The band clearly has chops, but it is the insistence on weaving other subgenres into the music that makes it feel confusing and forced. A great example is “Broken Fist,” the third track, which attempts to throw in a rap verse and vocal melody that are basically unlistenable. It has to be one of the poorest metal songs I’ve heard this year.",
+    "“Get Fukt” sounds like an absolute joke from a death metal standpoint. Death metal is best served with brooding darkness rather than outright anger. This song sounds like a mix between Opeth and Limp Bizkit, which makes absolutely zero sense.",
+    "The band clearly shows skill, but the effort to be creative here is frustrating and really hard to get through. None of the songs hold up very well as a result, and this effort is largely a huge flop in my opinion."
+  ]
+},{
+
   "slug": "the-war-and-treaty-hearts-town",
   "artist": "The War and Treaty",
   "album": "Hearts Town",
