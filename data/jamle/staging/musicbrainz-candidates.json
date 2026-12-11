@@ -64106,6 +64106,2313 @@
           "type": "Group"
         }
       ]
+    },
+    "jamle-shaboozey": {
+      "status": "discography-review",
+      "mbid": "0b427dad-1ee5-48f1-aa4b-026680a3338e",
+      "aliases": [
+        "Collins Chibueze"
+      ],
+      "countryCode": "US",
+      "originArea": "Fairfax",
+      "genreCandidates": [
+        "country",
+        "country pop",
+        "hip hop",
+        "stomp and holler"
+      ],
+      "albums": [
+        {
+          "mbid": "3d406cea-785a-4259-89c3-b7e5e6bd9df3",
+          "title": "Where I’ve Been, isn’t Where I’m Going",
+          "date": "2024-05-30"
+        },
+        {
+          "mbid": "7bacba4e-0d82-413a-ac91-7fa51a3cfb38",
+          "title": "Cowboys Live Forever, Outlaws Never Die",
+          "date": "2022-10-07"
+        },
+        {
+          "mbid": "a4eebaba-8845-4229-b1d9-64818c49961b",
+          "title": "Lady Wrangler",
+          "date": "2018-10-05"
+        },
+        {
+          "mbid": "b4f101ea-c216-455e-ba2b-d6f8f382a92d",
+          "title": "The Outlaw Cherie Lee & Other Western Tales",
+          "date": "2026-07-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2018,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/0b427dad-1ee5-48f1-aa4b-026680a3338e"
+      ],
+      "retrievedAt": "2026-12-11T22:49:28.682Z"
+    },
+    "jamle-sleeptoken": {
+      "status": "discography-review",
+      "mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
+      "aliases": [
+        "Sleeptoken"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative pop",
+        "alternative r&b",
+        "art pop",
+        "djent",
+        "progressive metal",
+        "progressive rock"
+      ],
+      "albums": [
+        {
+          "mbid": "42eccef3-fd51-4317-8992-b8965bd67808",
+          "title": "Sundowning",
+          "date": "2019-11-21"
+        },
+        {
+          "mbid": "ac9d3d59-77dd-4af2-9e1e-5740abbc3a23",
+          "title": "This Place Will Become Your Tomb",
+          "date": "2021-09-24"
+        },
+        {
+          "mbid": "c7298ce6-88d0-4b44-be45-808ab8132a5e",
+          "title": "Even in Arcadia",
+          "date": "2025-05-09"
+        },
+        {
+          "mbid": "cffd54b1-1ce7-4a99-a0a9-3947a08137df",
+          "title": "Take Me Back to Eden",
+          "date": "2023-05-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 2019,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/775ad383-ac2d-479a-af9d-b561442cb749"
+      ],
+      "retrievedAt": "2026-12-11T22:49:35.535Z"
+    },
+    "jamle-slowdive": {
+      "status": "discography-review",
+      "mbid": "a16371b9-7d36-497a-a9d4-42b0a0440c5e",
+      "aliases": [
+        "슬로우다이브"
+      ],
+      "countryCode": "GB",
+      "originArea": "Reading",
+      "genreCandidates": [
+        "ambient pop",
+        "dream pop",
+        "noise pop",
+        "post-rock",
+        "rock",
+        "shoegaze"
+      ],
+      "albums": [
+        {
+          "mbid": "0070ec11-d0ef-4df2-9cf8-f8a10f083f27",
+          "title": "everything is alive",
+          "date": "2023-09-01"
+        },
+        {
+          "mbid": "223866ce-e81a-3120-b215-b7ee69ebbfc7",
+          "title": "Just for a Day",
+          "date": "1991-09-02"
+        },
+        {
+          "mbid": "236f647f-e54f-4caf-a7ad-7efbf498cb89",
+          "title": "Hide Yer Eyes",
+          "date": "2011"
+        },
+        {
+          "mbid": "46482030-ef12-319c-9c5a-5d04c39d574b",
+          "title": "Souvlaki",
+          "date": "1993-06-01"
+        },
+        {
+          "mbid": "9318347d-b4bc-4b50-bd5e-c9a9fcb9aa98",
+          "title": "Slowdive",
+          "date": "2017-05-05"
+        },
+        {
+          "mbid": "e73fd320-edb5-33f3-95cc-e259f63a0082",
+          "title": "Pygmalion",
+          "date": "1995-02-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 6,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a16371b9-7d36-497a-a9d4-42b0a0440c5e"
+      ],
+      "retrievedAt": "2026-12-11T22:49:42.263Z"
+    },
+    "jamle-slythefamilystone": {
+      "status": "discography-review",
+      "mbid": "b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+      "aliases": [
+        "Sly & the Familie Stone",
+        "Sly and the Family Stone",
+        "Sly, the Family Stone",
+        "スライ&ザ・ファミリー・ストーン"
+      ],
+      "countryCode": "US",
+      "originArea": "San Francisco",
+      "genreCandidates": [
+        "disco",
+        "funk",
+        "pop soul",
+        "psychedelic soul",
+        "rock",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "0e3c99d0-cd2a-3fa0-a874-fd9ff97cd72b",
+          "title": "Dance to the Music",
+          "date": "1968"
+        },
+        {
+          "mbid": "41b2e67f-afe0-3819-b592-cda19b258d3c",
+          "title": "Back on the Right Track",
+          "date": "1979-11-03"
+        },
+        {
+          "mbid": "54276811-15d0-333f-934d-832b36d1c097",
+          "title": "Heard Ya Missed Me, Well I’m Back",
+          "date": "1976-12"
+        },
+        {
+          "mbid": "5a76f335-cbfe-365c-8de8-0e4a66b85138",
+          "title": "Ain’t but the One Way",
+          "date": "1982"
+        },
+        {
+          "mbid": "68fcf177-7ec1-3b50-ba95-bc1c8acbb03a",
+          "title": "Small Talk",
+          "date": "1974"
+        },
+        {
+          "mbid": "81520c13-a94c-390b-af56-bc83039ad7b7",
+          "title": "A Whole New Thing",
+          "date": "1967"
+        },
+        {
+          "mbid": "86871123-60e4-30a5-aae3-36e810e0964b",
+          "title": "Stand!",
+          "date": "1969-04"
+        },
+        {
+          "mbid": "c026bf5e-ea8e-31b2-b372-4f76a1403acd",
+          "title": "Fresh",
+          "date": "1973"
+        },
+        {
+          "mbid": "d8b8448a-2634-3e92-ac86-cf55e018f825",
+          "title": "There’s a Riot Goin’ On",
+          "date": "1971-11-20"
+        },
+        {
+          "mbid": "ddf2e151-0f01-3880-97da-80db56ebb30d",
+          "title": "Life",
+          "date": "1968-09"
+        }
+      ],
+      "studioAlbumCountCandidate": 10,
+      "debutYearCandidate": 1967,
+      "latestYearCandidate": 1982,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/b7ec4c54-1f93-4bf2-957f-7b9921ab84ea"
+      ],
+      "retrievedAt": "2026-12-11T22:49:45.721Z"
+    },
+    "jamle-snoopdogg": {
+      "status": "discography-review",
+      "mbid": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+      "aliases": [
+        "Big Snoop Dogg",
+        "Bigg Snoop Dogg",
+        "Da Bigg Boss Dogg",
+        "Snoop",
+        "Snoop Dogg",
+        "Snoop Doggy",
+        "Snoop Doggy Dog",
+        "Snoop Doggy Dogg",
+        "スヌープ・ドギー・ドッグ",
+        "スヌープ・ドッグ"
+      ],
+      "countryCode": "US",
+      "originArea": "Long Beach",
+      "genreCandidates": [
+        "afro house",
+        "christian hip hop",
+        "contemporary gospel",
+        "dance",
+        "drum and bass",
+        "electronica",
+        "funk",
+        "funk brasileiro",
+        "g-funk",
+        "gangsta rap",
+        "hip hop",
+        "house",
+        "old school hip hop",
+        "pop",
+        "pop rap",
+        "r&b",
+        "rock",
+        "west coast hip hop"
+      ],
+      "albums": [
+        {
+          "mbid": "055333bb-c6ed-4077-b160-64e81b744582",
+          "title": "Doggumentary",
+          "date": "2011-03-29"
+        },
+        {
+          "mbid": "0f29804c-68a6-4670-b695-432931a4a4c5",
+          "title": "Missionary",
+          "date": "2024-12-13"
+        },
+        {
+          "mbid": "104432e8-78f3-4160-81dc-12ec93ac8271",
+          "title": "Cuzznz",
+          "date": "2015-10"
+        },
+        {
+          "mbid": "18ad0c5a-d180-4aed-9981-0232eda37e6f",
+          "title": "Snoop Dogg Presents Bible of Love",
+          "date": "2018-03-16"
+        },
+        {
+          "mbid": "1eb73eba-e5a9-4142-8a87-3feca60f34d6",
+          "title": "BUSH",
+          "date": "2015-05-08"
+        },
+        {
+          "mbid": "28d0641b-670e-44da-9187-9389ce8e9c14",
+          "title": "Over the Counter",
+          "date": "1991"
+        },
+        {
+          "mbid": "328b38a2-c935-4f50-bf82-869413f4e208",
+          "title": "Kush",
+          "date": "2014-01-07"
+        },
+        {
+          "mbid": "3b7bf5e6-a6b0-3f7c-a32a-5b3b998cda27",
+          "title": "Da Game Is to Be Sold, Not to Be Told",
+          "date": "1998-08-04"
+        },
+        {
+          "mbid": "45456d45-6f46-4c09-9474-64d538be26ff",
+          "title": "I Wanna Thank Me",
+          "date": "2019-08-15"
+        },
+        {
+          "mbid": "4d0a656c-ddd3-3d83-b49e-d6190c4177db",
+          "title": "Ego Trippin’",
+          "date": "2008-03-11"
+        },
+        {
+          "mbid": "5f69841f-6020-43e3-8d9b-c600597034de",
+          "title": "Malice n Wonderland",
+          "date": "2009-12-04"
+        },
+        {
+          "mbid": "626249ea-8291-3901-a294-881309b84dee",
+          "title": "Tha Doggfather",
+          "date": "1996-09-12"
+        },
+        {
+          "mbid": "649762c9-8785-3d9c-803d-2f0496f168e5",
+          "title": "Doggystyle",
+          "date": "1993-11-23"
+        },
+        {
+          "mbid": "657fbcc6-63c1-4cbb-83fc-7bd2cd80a282",
+          "title": "Neva Left",
+          "date": "2017-05-19"
+        },
+        {
+          "mbid": "7006b8c7-bebf-3ec1-bfb5-14ed778babfc",
+          "title": "Tha Blue Carpet Treatment",
+          "date": "2006-11-18"
+        },
+        {
+          "mbid": "78af0891-34e9-4a44-bac2-08a25e0d2175",
+          "title": "From tha Streets 2 tha Suites",
+          "date": "2021-04-20"
+        },
+        {
+          "mbid": "7b45c670-84fd-3552-b833-85047fc481c3",
+          "title": "Tha Last Meal",
+          "date": "2000-12-19"
+        },
+        {
+          "mbid": "7ea75ffc-cb2e-41e4-b72a-7f575b392e43",
+          "title": "Iz It a Crime?",
+          "date": "2025-05-15"
+        },
+        {
+          "mbid": "92fee5a3-70aa-3dea-805c-f014e8f8b9f2",
+          "title": "Pleezbaleevit!",
+          "date": "2000-11-21"
+        },
+        {
+          "mbid": "98c1e67d-d54f-47b4-b85e-c0dd9c6dd3f3",
+          "title": "Coolaid",
+          "date": "2016-07-01"
+        },
+        {
+          "mbid": "9ceca561-db09-3502-8490-40c95fce96f7",
+          "title": "Paid tha Cost to Be da Bo$$",
+          "date": "2002-11-25"
+        },
+        {
+          "mbid": "a4cb5b59-6d54-3ab0-9e77-9724b325e358",
+          "title": "Snoop Dogg presents Tha Eastsidaz",
+          "date": "2000-02-01"
+        },
+        {
+          "mbid": "b786495d-346a-4813-adff-106a17ea2494",
+          "title": "Groove On",
+          "date": "2010-12-27"
+        },
+        {
+          "mbid": "b87f29f6-0649-45d3-9b92-9347b0031292",
+          "title": "Dubb Union",
+          "date": "2008-09-02"
+        },
+        {
+          "mbid": "c252d9d5-1ead-334d-b391-3f6828c6bb6b",
+          "title": "No Limit Top Dogg",
+          "date": "1999-01-01"
+        },
+        {
+          "mbid": "c36a48ce-b401-4b43-8689-0d16fa3c72e8",
+          "title": "BODR",
+          "date": "2022-02-11"
+        },
+        {
+          "mbid": "c3f60774-8d0d-48c5-bc08-c303ca7c8b47",
+          "title": "Globalhead",
+          "date": "2007-05-08"
+        },
+        {
+          "mbid": "c7d64592-1342-4e65-bd01-4319807a38b5",
+          "title": "10 Til’ Midnight",
+          "date": "2026-04-10"
+        },
+        {
+          "mbid": "cee18bcc-3e15-3d68-a8d5-10d7d8fb5cd6",
+          "title": "Duces ’n Trayz: The Old Fashioned Way",
+          "date": "2001-06-01"
+        },
+        {
+          "mbid": "f1eeb194-a5f7-31c9-adb5-d3b067cd22aa",
+          "title": "R&G (Rhythm & Gangsta): The Masterpiece",
+          "date": "2004-11-16"
+        },
+        {
+          "mbid": "5576cff3-5c3c-4d2b-9c79-9fd8cb882ce9",
+          "title": "West Coast Ridah",
+          "date": "2012-07-09"
+        },
+        {
+          "mbid": "7a9f1897-e316-46db-885e-2b38827b581c",
+          "title": "SmokeFest World Tour",
+          "date": "1998"
+        },
+        {
+          "mbid": "b53d15d6-09ac-4077-8f9a-942cd54101d1",
+          "title": "Shiznit: Rare Tracks & Radio Sessions 1993-1995",
+          "date": "2019"
+        },
+        {
+          "mbid": "b548654a-8bbd-4f7d-a238-559720f5e264",
+          "title": "Fo Shizzle Ma Nizzle",
+          "date": "2010"
+        }
+      ],
+      "studioAlbumCountCandidate": 34,
+      "debutYearCandidate": 1991,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f90e8b26-9e52-4669-a5c9-e28529c47894"
+      ],
+      "retrievedAt": "2026-12-11T22:50:46.027Z"
+    },
+    "jamle-soen": {
+      "status": "discography-review",
+      "mbid": "7a42f70d-7c01-46d2-bd88-738967a631f0",
+      "aliases": [],
+      "countryCode": "SE",
+      "originArea": "Stockholm",
+      "genreCandidates": [
+        "metal",
+        "progressive metal",
+        "progressive rock"
+      ],
+      "albums": [
+        {
+          "mbid": "185014d7-0595-4679-9942-08d3440e8137",
+          "title": "Lotus",
+          "date": "2019-02-01"
+        },
+        {
+          "mbid": "376e80b5-d756-4552-85c3-ef87168e966c",
+          "title": "Lykaia",
+          "date": "2017-02-03"
+        },
+        {
+          "mbid": "45e9be6d-5b68-4756-888e-6ae3e099f69a",
+          "title": "Cognitive",
+          "date": "2012-02-15"
+        },
+        {
+          "mbid": "4d87cd29-85df-479c-a1ca-d821f792339b",
+          "title": "Memorial",
+          "date": "2023-09-01"
+        },
+        {
+          "mbid": "64913fd5-fbfc-4110-b435-725b21f62117",
+          "title": "Imperial",
+          "date": "2021-01-29"
+        },
+        {
+          "mbid": "abc9468c-4d6e-49f1-a60a-7432a6c0cf5d",
+          "title": "Reliance",
+          "date": "2026-01-16"
+        },
+        {
+          "mbid": "e70c4050-6ab7-464c-ae51-2c5f67b79d41",
+          "title": "Tellurian",
+          "date": "2014-10-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/7a42f70d-7c01-46d2-bd88-738967a631f0"
+      ],
+      "retrievedAt": "2026-12-11T22:52:00.142Z"
+    },
+    "jamle-sonicyouth": {
+      "status": "discography-review",
+      "mbid": "5cbef01b-cc35-4f52-af7b-d0df0c4f61b9",
+      "aliases": [
+        "Sonic Death",
+        "Sonice Youth",
+        "The Sonic Youth"
+      ],
+      "countryCode": "US",
+      "originArea": "New York",
+      "genreCandidates": [
+        "alternative rock",
+        "art rock",
+        "experimental rock",
+        "grunge",
+        "indie rock",
+        "no wave",
+        "noise rock",
+        "post-punk",
+        "punk rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1fa9181e-91a9-3f29-8f4f-d73b18199da0",
+          "title": "Murray Street",
+          "date": "2002-06-05"
+        },
+        {
+          "mbid": "24769a99-8189-3d8c-947e-dbc8574dad5c",
+          "title": "Daydream Nation",
+          "date": "1988-10-18"
+        },
+        {
+          "mbid": "2d6339f0-4bdb-4c0e-8b1f-d58687947085",
+          "title": "The Social Power Performance",
+          "date": "1992"
+        },
+        {
+          "mbid": "30fef5ef-b1d4-36b5-8f75-f45b8e76c545",
+          "title": "Dirty",
+          "date": "1992-07-20"
+        },
+        {
+          "mbid": "3647fec7-42c3-34a5-ae1a-bdf97f57a6f1",
+          "title": "NYC Ghosts & Flowers",
+          "date": "2000-05-16"
+        },
+        {
+          "mbid": "46a29fdd-0a9d-485c-b8cf-2ad242203977",
+          "title": "EJST&NS Early Rough Mixes",
+          "date": "1994"
+        },
+        {
+          "mbid": "4c528cc1-e920-38f5-9ee4-12e36afc388b",
+          "title": "Rather Ripped",
+          "date": "2006-06-05"
+        },
+        {
+          "mbid": "65697dec-0741-3e6d-bd81-72de8a079824",
+          "title": "Sonic Nurse",
+          "date": "2004-06-07"
+        },
+        {
+          "mbid": "74e5dba6-af28-346b-80b8-4559ef0c1d4f",
+          "title": "Bad Moon Rising",
+          "date": "1985"
+        },
+        {
+          "mbid": "77641c44-b2d6-3cfb-a82c-37bbec30abfd",
+          "title": "EVOL",
+          "date": "1986-05"
+        },
+        {
+          "mbid": "8114542a-d659-3b5f-a11f-cf86ed7fa84d",
+          "title": "Goo",
+          "date": "1990-06-26"
+        },
+        {
+          "mbid": "89af14c4-5ee2-3415-aacc-065425656a12",
+          "title": "Confusion Is Sex",
+          "date": "1983"
+        },
+        {
+          "mbid": "89c74cb7-2abd-485c-83c8-070e1e48caa0",
+          "title": "Terrastock 5",
+          "date": "2002"
+        },
+        {
+          "mbid": "9722731f-48ec-3958-a6b7-a08521fcf115",
+          "title": "Washing Machine",
+          "date": "1995-09-26"
+        },
+        {
+          "mbid": "98800fc1-53a8-3084-aeb9-91b7674cf5d0",
+          "title": "Experimental Jet Set, Trash and No Star",
+          "date": "1994-04-26"
+        },
+        {
+          "mbid": "a2d6d282-a46a-31d3-9389-de6d63772b35",
+          "title": "The Eternal",
+          "date": "2009-06-03"
+        },
+        {
+          "mbid": "a7a43590-7272-3b0f-9482-cbbdecd8cd39",
+          "title": "Hidros 3",
+          "date": "2004-09-21"
+        },
+        {
+          "mbid": "d2450e24-9345-376e-b6cc-dfd6b0138de1",
+          "title": "A Thousand Leaves",
+          "date": "1998-04-21"
+        },
+        {
+          "mbid": "e4256ddc-fa26-3e7f-933b-4de77b05f519",
+          "title": "Sister",
+          "date": "1987-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 19,
+      "debutYearCandidate": 1983,
+      "latestYearCandidate": 2009,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5cbef01b-cc35-4f52-af7b-d0df0c4f61b9"
+      ],
+      "retrievedAt": "2026-12-11T22:52:20.655Z"
+    },
+    "jamle-souljaboy": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "29eead4d-3793-4625-8727-c03edbb38b8b",
+          "name": "Soulja Boy",
+          "score": 100,
+          "disambiguation": "US rapper fka Soulja Boy Tell ’Em",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "8f505b86-4bef-4ec3-847d-e675ccf13b6e",
+          "name": "Soulja Boy",
+          "score": 77,
+          "disambiguation": "Trill Entertainment",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "597ab7e2-8d8f-454c-a0c1-cea12cf773d6",
+          "name": "Soulja Boy",
+          "score": 77,
+          "disambiguation": "French rapper",
+          "country": null,
+          "type": null
+        }
+      ]
+    },
+    "jamle-spicegirls": {
+      "status": "discography-review",
+      "mbid": "bf0caafc-2b20-4e07-ab85-87e14ff430ce",
+      "aliases": [
+        "The Spice Girls",
+        "スパイス・ガールズ"
+      ],
+      "countryCode": "GB",
+      "originArea": "London",
+      "genreCandidates": [
+        "contemporary r&b",
+        "dance-pop",
+        "pop",
+        "teen pop"
+      ],
+      "albums": [
+        {
+          "mbid": "2214f358-cc42-476b-a472-84b88d86be56",
+          "title": "5",
+          "date": "2001-11-01"
+        },
+        {
+          "mbid": "381688eb-8a4e-3230-8819-dc11d437bb60",
+          "title": "Spiceworld",
+          "date": "1997-10-31"
+        },
+        {
+          "mbid": "4180845c-8700-3fda-af8f-0b9f3a932009",
+          "title": "Spice",
+          "date": "1996-09-19"
+        },
+        {
+          "mbid": "7b90d6bc-31f8-443e-8e75-4404b7a63039",
+          "title": "Forever",
+          "date": "2000-11-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 4,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2001,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/bf0caafc-2b20-4e07-ab85-87e14ff430ce"
+      ],
+      "retrievedAt": "2026-12-11T22:53:17.711Z"
+    },
+    "jamle-spiritbox": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "9c935736-7530-41e4-b776-1dbcf534c061",
+          "name": "Spiritbox",
+          "score": 100,
+          "disambiguation": "Canadian metalcore",
+          "country": "CA",
+          "type": "Group"
+        },
+        {
+          "mbid": "a39ad456-a697-4f32-aa36-c107f654d318",
+          "name": "Spiritbox",
+          "score": 89,
+          "disambiguation": "Dutch post-rock",
+          "country": "NL",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-staind": {
+      "status": "discography-review",
+      "mbid": "777a21a8-0d0f-4cf3-86b4-65bc0eba5649",
+      "aliases": [
+        "Stain'd",
+        "Staind Unplugged"
+      ],
+      "countryCode": "US",
+      "originArea": "Springfield",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "metal",
+        "nu metal",
+        "post-grunge",
+        "rock",
+        "sludge metal"
+      ],
+      "albums": [
+        {
+          "mbid": "048f973a-df44-3260-af48-459a0608f948",
+          "title": "Break the Cycle",
+          "date": "2001-05-16"
+        },
+        {
+          "mbid": "07733f75-4e3c-3bec-9976-24ea5d201048",
+          "title": "Tormented",
+          "date": "1996-11-29"
+        },
+        {
+          "mbid": "16ce9469-9efa-42c6-819e-0d73d6405076",
+          "title": "Confessions of the Fallen",
+          "date": "2023-09-15"
+        },
+        {
+          "mbid": "436cf735-300d-3f13-b5b8-2594c996221a",
+          "title": "The Illusion of Progress",
+          "date": "2008-08-19"
+        },
+        {
+          "mbid": "4a3b8966-b69f-3ab4-a794-f9578e9d70da",
+          "title": "14 Shades of Grey",
+          "date": "2003-05-19"
+        },
+        {
+          "mbid": "4f65513a-0fd3-3b06-9d97-96c28cd35d3d",
+          "title": "Dysfunction",
+          "date": "1999-04-13"
+        },
+        {
+          "mbid": "8964a840-6527-44e6-97ba-b5a81ddd158d",
+          "title": "The Space Between the Darkness and the Light",
+          "date": "2027-03-05"
+        },
+        {
+          "mbid": "8df0a906-6c04-477f-9774-eb3d03fc04e8",
+          "title": "Staind",
+          "date": "2011-09-13"
+        },
+        {
+          "mbid": "c292b7ee-6c03-3d2a-b07f-b763529e0702",
+          "title": "Chapter V",
+          "date": "2005-08-08"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1996,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/777a21a8-0d0f-4cf3-86b4-65bc0eba5649"
+      ],
+      "retrievedAt": "2026-12-11T22:53:25.662Z"
+    },
+    "jamle-stangetz": {
+      "status": "discography-review",
+      "mbid": "8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+      "aliases": [
+        "Getz Stan",
+        "Satn Getz",
+        "Stan Gets",
+        "Sten Getz"
+      ],
+      "countryCode": "US",
+      "originArea": "Philadelphia",
+      "genreCandidates": [
+        "bebop",
+        "bossa nova",
+        "cool jazz",
+        "jazz"
+      ],
+      "albums": [
+        {
+          "mbid": "026081d3-3a42-3fb6-bc2f-d89238f2bf7c",
+          "title": "Blue Skies",
+          "date": "1995-11-30"
+        },
+        {
+          "mbid": "04de4413-e3ee-4fe1-8753-1625cf04edb4",
+          "title": "Stan Getz and Gerry Mulligan / Stan Getz and the Oscar Peterson Trio",
+          "date": "2020-01-24"
+        },
+        {
+          "mbid": "09acb82e-d2e3-44c0-a8fe-86255e666e44",
+          "title": "The Other Side of Stan Getz",
+          "date": "2004"
+        },
+        {
+          "mbid": "0a74d460-360b-46ef-adf1-bbc82975e8ec",
+          "title": "I Grandi Del Jazz - Stan Gets & The Oscar Peterson Trio",
+          "date": "2002"
+        },
+        {
+          "mbid": "1162f5d2-e4c6-38bd-a438-202f8fed0060",
+          "title": "Stan Getz With Guest Artist Laurindo Almeida",
+          "date": "1963-03"
+        },
+        {
+          "mbid": "11f11bb7-a522-44cd-b14b-5d6985139196",
+          "title": "In Concert",
+          "date": "1997"
+        },
+        {
+          "mbid": "145d5503-4e36-4c01-b305-3e1507c28135",
+          "title": "Children of the World",
+          "date": "1978"
+        },
+        {
+          "mbid": "17709d04-c04f-49d0-85ec-70cad01ab2a9",
+          "title": "Chamber Music",
+          "date": null
+        },
+        {
+          "mbid": "18948a3c-7cab-3cf9-9772-58eeb53be422",
+          "title": "Stan Getz meets João & Astrud Gilberto",
+          "date": "1990"
+        },
+        {
+          "mbid": "1e2b9997-3401-49fc-bcfa-da8ff3d7d233",
+          "title": "Voices",
+          "date": "1967"
+        },
+        {
+          "mbid": "1e435c68-d824-3ca2-8498-6d0eacdb6c36",
+          "title": "Stan Getz & Bill Evans",
+          "date": "1973"
+        },
+        {
+          "mbid": "1fad05f0-1800-4acc-8601-e91fcd97826c",
+          "title": "Opus de Bop",
+          "date": "1991"
+        },
+        {
+          "mbid": "208f2799-c193-4416-8e46-d8bfb42f4dca",
+          "title": "The Other Side of Stan Getz",
+          "date": "2004"
+        },
+        {
+          "mbid": "22b6c395-e6ac-3454-b412-1f72d18ef7ba",
+          "title": "Live",
+          "date": "1999"
+        },
+        {
+          "mbid": "22b99701-a9ed-3af2-97e1-c43b0ec0348d",
+          "title": "Stan Getz Quartets",
+          "date": "1959"
+        },
+        {
+          "mbid": "24841a1e-3c14-4c52-a405-3c049d7b672a",
+          "title": "The Essential Stan Getz: The Columbia Years",
+          "date": "2013-09-03"
+        },
+        {
+          "mbid": "25dce141-6950-3b32-8489-8bd69c3ddd45",
+          "title": "What the World Needs Now: Stan Getz Plays Bacharach and David",
+          "date": "1998-10-20"
+        },
+        {
+          "mbid": "2c6be15d-a593-360b-b9ec-33599819b022",
+          "title": "Hamp and Getz",
+          "date": "1990-10-25"
+        },
+        {
+          "mbid": "2ccb004f-be72-3f89-aa04-be38e9d92906",
+          "title": "West Coast Jazz",
+          "date": "1955-01-01"
+        },
+        {
+          "mbid": "34bdd2eb-8dc7-31fe-8753-98ff96450f0a",
+          "title": "For Musicians Only",
+          "date": "1957"
+        },
+        {
+          "mbid": "3bc8f9f3-d350-4706-b17d-e4a073c5ea7b",
+          "title": "The Peacocks",
+          "date": "1994"
+        },
+        {
+          "mbid": "3c72d2a7-df2c-4adb-83e4-2a063de2e90d",
+          "title": "Cool Velvet",
+          "date": "1961"
+        },
+        {
+          "mbid": "3e7d59bc-0116-4eb7-af71-5b77fd844a15",
+          "title": "Forest Eyes",
+          "date": "1980"
+        },
+        {
+          "mbid": "3fa1a231-13d9-4ca2-bd67-33e2db23b8ef",
+          "title": "Stan Getz at Nalen",
+          "date": "2011"
+        },
+        {
+          "mbid": "43dbd353-0257-368b-b1cd-4b405c163973",
+          "title": "Reflections",
+          "date": "2003-06-24"
+        },
+        {
+          "mbid": "462421a1-5c8b-4d05-a70b-72e525797335",
+          "title": "The Oscar Pettiford Memorial Concert",
+          "date": "2024-04-22"
+        },
+        {
+          "mbid": "4679eef9-02e6-454f-afbe-5cfe91cb8155",
+          "title": "The Sound of Jazz",
+          "date": "1988"
+        },
+        {
+          "mbid": "47bb1bdb-f9ff-41f8-9870-9a07e5a7de2f",
+          "title": "Nobody Else But Me",
+          "date": "1994"
+        },
+        {
+          "mbid": "492ffa75-8d67-48ff-8805-306a96ca1e0b",
+          "title": "Split Kick",
+          "date": "1954"
+        },
+        {
+          "mbid": "4a122c8b-9910-4d39-84ea-3abdde76679f",
+          "title": "Jazz in Paris: Communications '72",
+          "date": "2007"
+        },
+        {
+          "mbid": "4a1c4b39-671b-3c35-b90b-212caa3a428b",
+          "title": "At Storyville, Volumes 1 & 2",
+          "date": "1990"
+        },
+        {
+          "mbid": "4c1346be-754e-373e-a3fc-8b1e7701239f",
+          "title": "The Steamer",
+          "date": "1999"
+        },
+        {
+          "mbid": "4e39cd6f-aa0d-3f20-b7b0-7d662c90a240",
+          "title": "Apasionado",
+          "date": "1990"
+        },
+        {
+          "mbid": "4fe4db60-7562-35c4-a180-b26aac3b3def",
+          "title": "Recorded Fall 1961",
+          "date": "1961"
+        },
+        {
+          "mbid": "510b6126-3dd9-4083-9154-20ad942bfbc6",
+          "title": "In Denmark 1958-59",
+          "date": "1990"
+        },
+        {
+          "mbid": "53948b9e-aec1-4702-903a-88c23aace3f7",
+          "title": "L.A. Get-Together!",
+          "date": "1992"
+        },
+        {
+          "mbid": "55fce3e6-3250-4ac8-91a5-541c394d5f5f",
+          "title": "The Best of Stan Getz",
+          "date": "2001"
+        },
+        {
+          "mbid": "56a0a364-6d92-40ba-89d7-ff9cbffc7131",
+          "title": "Samba & Bossa Nova",
+          "date": "1993"
+        },
+        {
+          "mbid": "5e715557-797e-4ea3-a341-03c7e494659a",
+          "title": "Interpretations",
+          "date": "1965"
+        },
+        {
+          "mbid": "6287db99-1966-3716-9e67-b2bc8632c978",
+          "title": "Billy Highstreet Samba",
+          "date": "1990"
+        },
+        {
+          "mbid": "633aafe4-c66a-4d50-bac5-0c873f0b64d6",
+          "title": "Scandinavian Days",
+          "date": "1991"
+        },
+        {
+          "mbid": "67cf4cd6-fd4d-3617-932a-df12386e1c9d",
+          "title": "Nature Boy",
+          "date": "1993"
+        },
+        {
+          "mbid": "67e4c028-60ed-3a46-97ab-244ac193d3d8",
+          "title": "Just Friends",
+          "date": "1989"
+        },
+        {
+          "mbid": "6a9ffe15-d928-3c78-9b57-623ee7185c5f",
+          "title": "Bossas and Ballads: The Lost Sessions",
+          "date": "2003-09-09"
+        },
+        {
+          "mbid": "6d54a322-671b-4a3e-9040-8509eeed2a2d",
+          "title": "Tonight In Paris",
+          "date": "1995"
+        },
+        {
+          "mbid": "6e76ec92-6336-4d2f-96ea-aa68feac5e93",
+          "title": "Moonlight in Vermont",
+          "date": "1956"
+        },
+        {
+          "mbid": "73065291-38cf-3081-b1c9-6419b6522e20",
+          "title": "Stan Getz and the Cool Sounds",
+          "date": "2002"
+        },
+        {
+          "mbid": "7369a310-5e0c-3e58-b0c6-1126c9974b6e",
+          "title": "Jazz Samba Encore!",
+          "date": "1963"
+        },
+        {
+          "mbid": "78da0d87-067d-318f-acfd-49a2430dd982",
+          "title": "Stan Getz Plays",
+          "date": "1988"
+        },
+        {
+          "mbid": "79513b8d-ae9d-4f8b-bd5b-23fc4cbfb236",
+          "title": "Billie and Stan",
+          "date": "1954"
+        },
+        {
+          "mbid": "79ddb991-aa2d-4bda-89d7-d630f79987db",
+          "title": "Stan Getz With Cal Tjader",
+          "date": "1990"
+        },
+        {
+          "mbid": "7ca41221-afb6-325d-a7e4-2bb311319a18",
+          "title": "Ultimate Stan Getz",
+          "date": "1998-08-25"
+        },
+        {
+          "mbid": "7cfbfc64-e0a6-4b9e-85f3-0a1acdf9da76",
+          "title": "Moments In Time",
+          "date": "2016"
+        },
+        {
+          "mbid": "7da05a4d-aad9-494f-a88d-d061915671f6",
+          "title": "For Musicians Only - The Complete Sessions: Live & Studio",
+          "date": "2019"
+        },
+        {
+          "mbid": "8009ae2f-4c8e-4a23-881f-a05dd34517f7",
+          "title": "Didn't We",
+          "date": "2003-08-27"
+        },
+        {
+          "mbid": "810e0bfb-f502-3ad0-a345-e25eb4ac140e",
+          "title": "Diz and Getz",
+          "date": "1955"
+        },
+        {
+          "mbid": "82f1a991-f1ae-4717-a920-29f03fe99435",
+          "title": "Hamp and Getz",
+          "date": "1955-12"
+        },
+        {
+          "mbid": "8e1676fc-45c0-4ec2-99db-21a2e35076d2",
+          "title": "Complete Studio Sessions",
+          "date": "2003-12-02"
+        },
+        {
+          "mbid": "8ff18ce7-fccd-4ab3-abb5-f5a81e1bb221",
+          "title": "Academy of Jazz",
+          "date": null
+        },
+        {
+          "mbid": "924d5204-149a-4642-851b-f33bae53edd1",
+          "title": "Big Band Bossa Nova",
+          "date": "2014"
+        },
+        {
+          "mbid": "9252bc85-5be5-4e05-ac2d-d667365eb0f6",
+          "title": "The Getz-Gilberto Story",
+          "date": "1989"
+        },
+        {
+          "mbid": "9255caef-7cf7-4df4-a7e9-b29fd0e98888",
+          "title": "City Nights",
+          "date": "2025-02-10"
+        },
+        {
+          "mbid": "933f5f56-71f8-34f2-bc2d-2188c6a0af2e",
+          "title": "Sweet Rain",
+          "date": "1967"
+        },
+        {
+          "mbid": "9593f389-108f-4558-831f-a236d6ea0c9f",
+          "title": "The Best of Two Worlds",
+          "date": "1976-01-01"
+        },
+        {
+          "mbid": "99b6e864-bf31-3dbc-820a-fdb525340aa6",
+          "title": "Prezervation",
+          "date": "1992"
+        },
+        {
+          "mbid": "9da01a36-28a9-3103-a9a9-379d02dc991f",
+          "title": "The Lyrical Stan Getz",
+          "date": "1988"
+        },
+        {
+          "mbid": "9eac72cc-5db8-349e-8ce6-3b4f829cfec1",
+          "title": "Pennies From Heaven",
+          "date": "1999"
+        },
+        {
+          "mbid": "9fc6d33a-4c50-3fea-bcb8-f0005e14e31a",
+          "title": "Getz-Tjader Sextet",
+          "date": "1958"
+        },
+        {
+          "mbid": "a2416a69-233b-3d39-9dcf-fc3cd809c8b2",
+          "title": "Sweetie Pie",
+          "date": "1992-12"
+        },
+        {
+          "mbid": "a52b251e-2fc4-4752-a04c-bba936148deb",
+          "title": "Spring Is Here",
+          "date": "1992"
+        },
+        {
+          "mbid": "a5b53aa8-22c9-451b-89ad-7babc5550df2",
+          "title": "Cool Bebop",
+          "date": "2000-05-16"
+        },
+        {
+          "mbid": "a5dcae45-bef2-353b-9ac5-f2de4823c657",
+          "title": "Imported From Europe",
+          "date": "1999-08-16"
+        },
+        {
+          "mbid": "a668c0c7-c23d-4b26-b8b5-e9a5c7274c0e",
+          "title": "Another World",
+          "date": "1992"
+        },
+        {
+          "mbid": "a891d29c-e653-41f7-b7e5-728975392241",
+          "title": "A Song After Sundown (Stan Getz With Arthur Fiedler At Tanglewood)",
+          "date": "1987"
+        },
+        {
+          "mbid": "aaf149a6-fdde-33ea-88c0-a4d4ec6c308e",
+          "title": "Poetry",
+          "date": "2001-04-03"
+        },
+        {
+          "mbid": "ab9e915f-0f54-3bff-b04b-c6e5ee435c15",
+          "title": "Captain Marvel",
+          "date": "1975"
+        },
+        {
+          "mbid": "b248d212-aace-3c3e-a23d-e13aaac1f87a",
+          "title": "Getz / Gilberto",
+          "date": "1964-03"
+        },
+        {
+          "mbid": "b4208863-6c33-3ff9-993e-0f0aeef988bf",
+          "title": "The Brothers",
+          "date": "1956"
+        },
+        {
+          "mbid": "b68327c3-e1fc-4e67-bd2e-5ccd19cfaa4d",
+          "title": "Tangerine",
+          "date": "2007"
+        },
+        {
+          "mbid": "b9414f9f-332a-4fcc-b464-de73e1252d89",
+          "title": "Jazz Giants '58",
+          "date": "2008-03-18"
+        },
+        {
+          "mbid": "ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45",
+          "title": "Jazz Samba",
+          "date": "1962-04-20"
+        },
+        {
+          "mbid": "c7b53c5c-beb2-4040-90ca-7eecf2bb01de",
+          "title": "The Master",
+          "date": "1990"
+        },
+        {
+          "mbid": "cf9208fb-3ed6-36cd-8f08-6cb934bde67a",
+          "title": "Voyage",
+          "date": "1986"
+        },
+        {
+          "mbid": "d7e971b5-fd9b-3fa6-8158-4d4547d0fb13",
+          "title": "Café Montmartre",
+          "date": "2002-10-28"
+        },
+        {
+          "mbid": "dd46e67f-6a0f-3a16-9455-ed3d614de89a",
+          "title": "Stan Getz and The Oscar Peterson Trio",
+          "date": "1957"
+        },
+        {
+          "mbid": "dec66af9-762b-37a6-a075-1242d4b999a7",
+          "title": "You Gotta Pay the Band",
+          "date": "1991-10-22"
+        },
+        {
+          "mbid": "e0501822-794d-46fa-a662-3eee1b0befa7",
+          "title": "Jazz 'Round Midnight: Bossa Nova",
+          "date": "1998"
+        },
+        {
+          "mbid": "e60ac23f-7b63-3015-8b23-cf16c6ca6725",
+          "title": "Focus",
+          "date": "1961"
+        },
+        {
+          "mbid": "e7123235-538d-4d38-9494-b0d93c3c71b8",
+          "title": "'57",
+          "date": null
+        },
+        {
+          "mbid": "ef0e60ab-9201-334f-a2cc-f710fdf790ac",
+          "title": "Double Exposure",
+          "date": "1992"
+        },
+        {
+          "mbid": "ef9436cc-418f-3ddd-ba9a-8eaed486bdff",
+          "title": "Getz Meets Mulligan in Hi‐Fi",
+          "date": "1957-12-01"
+        },
+        {
+          "mbid": "f20d791f-37ea-4f32-8665-ff87d369dd51",
+          "title": "Stan Getz",
+          "date": "1994"
+        },
+        {
+          "mbid": "f33d31f8-28c1-3512-ba3e-25e70e486792",
+          "title": "Stan Getz Plays",
+          "date": "2002-12-18"
+        },
+        {
+          "mbid": "f58a0384-8e31-3645-85d8-7889cca2ad64",
+          "title": "Big Band Bossa Nova",
+          "date": "1962"
+        },
+        {
+          "mbid": "f830d045-b8ce-4877-9c82-261d52d11af7",
+          "title": "And the Angels Swing / Symphony Sid's Idea",
+          "date": "1947-11"
+        },
+        {
+          "mbid": "f8591b6f-df92-49a7-b2b3-a3195976f336",
+          "title": "Stan Getz Featuring Joao & Astrud Gilberto",
+          "date": "1993"
+        },
+        {
+          "mbid": "fb1640d7-0181-3769-8792-49db980869ec",
+          "title": "Award Winner",
+          "date": "2000-02-29"
+        },
+        {
+          "mbid": "fc7a7bca-9831-4d53-898d-6dba2b943d27",
+          "title": "At Storyville Vol. 2",
+          "date": "1962"
+        },
+        {
+          "mbid": "fde379be-d9fc-3202-bde5-9843b1c48395",
+          "title": "Stan Meets Chet",
+          "date": "1996"
+        },
+        {
+          "mbid": "fff18132-bbf2-4045-9abd-059dbe3d824b",
+          "title": "Sittin' In",
+          "date": "1958"
+        },
+        {
+          "mbid": "05e450b0-35a8-421c-8e74-047cd4c0cebf",
+          "title": "The Girl From Ipanema",
+          "date": null
+        },
+        {
+          "mbid": "14e0cefe-61d9-4098-b9fe-f345d942c6dd",
+          "title": "Stan Getz & The Oscar Peterson Trio + Getz Meets Mulligan In Hi Fi",
+          "date": null
+        },
+        {
+          "mbid": "54689e95-7463-4695-920f-1fcbd4200a96",
+          "title": "Round Midnight in Paris",
+          "date": null
+        },
+        {
+          "mbid": "934422a3-b32b-4c85-a0d9-9e0510a1f72c",
+          "title": "Chamber Music + For Musicians Only",
+          "date": null
+        },
+        {
+          "mbid": "ae045342-3183-3a18-b3e4-01f36a9433c2",
+          "title": "Jazz 'Round Midnight",
+          "date": null
+        },
+        {
+          "mbid": "c778b6c3-1b25-418c-8802-56b1139f3e44",
+          "title": "The Special Magic of Stan Getz & Burt Bacharach",
+          "date": null
+        },
+        {
+          "mbid": "c8c6fbae-3c7f-4e3e-9a07-6d268ba77a78",
+          "title": "Jazz en Buenos Aires",
+          "date": null
+        }
+      ],
+      "studioAlbumCountCandidate": 107,
+      "debutYearCandidate": 1947,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8f2422ab-0ec6-4c92-80c4-afe9622fab32"
+      ],
+      "retrievedAt": "2026-12-11T22:53:36.105Z"
+    },
+    "jamle-statechamps": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e2e9df76-a950-4b8b-b3d1-981624470657",
+          "name": "State Champs",
+          "score": 100,
+          "disambiguation": "US 2010s pop punk group",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "f28b349d-cc8a-4acf-b7b4-0c909999252f",
+          "name": "State Champs",
+          "score": 89,
+          "disambiguation": "1990s indie rock band from Halifax, NS",
+          "country": null,
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-steppenwolf": {
+      "status": "discography-review",
+      "mbid": "12ff8858-bfcb-4812-a8dd-7e9debf0cbee",
+      "aliases": [
+        "John Kay & Steppenwolf",
+        "Steppenvolf"
+      ],
+      "countryCode": "US",
+      "originArea": "Toronto",
+      "genreCandidates": [
+        "acid rock",
+        "blues rock",
+        "classic rock",
+        "garage rock",
+        "hard rock",
+        "psychedelic rock",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0cdd71d2-8dbb-325b-b46a-10bf08fa6631",
+          "title": "Slow Flux",
+          "date": "1974-08-30"
+        },
+        {
+          "mbid": "14ddde46-2aea-31b7-8c1c-5b12d53b4dbb",
+          "title": "At Your Birthday Party",
+          "date": "1969-03"
+        },
+        {
+          "mbid": "28aa27fa-750d-37db-b8e7-e8eafcbd84f8",
+          "title": "The Second",
+          "date": "1968-10"
+        },
+        {
+          "mbid": "38562fbb-157e-3803-b343-94f6a710444b",
+          "title": "Steppenwolf",
+          "date": "1968-01-29"
+        },
+        {
+          "mbid": "40fe4fd9-41c3-3af8-8612-603a731191c5",
+          "title": "Paradox",
+          "date": "1984"
+        },
+        {
+          "mbid": "500b38c3-9186-3e14-b820-4707e47e53ee",
+          "title": "Monster",
+          "date": "1969-01"
+        },
+        {
+          "mbid": "87442819-99ff-3cd2-aa33-b36b6a6155b9",
+          "title": "For Ladies Only",
+          "date": "1971-07-10"
+        },
+        {
+          "mbid": "9dafc53e-5c59-33ab-bf97-14966da89eb3",
+          "title": "Wolftracks",
+          "date": "1982"
+        },
+        {
+          "mbid": "a34ff636-b176-3aac-8311-711026339503",
+          "title": "Hour of the Wolf",
+          "date": "1975-09"
+        },
+        {
+          "mbid": "cc9a2241-cb91-4dc2-bab1-1ff59adb7b83",
+          "title": "Rise & Shine",
+          "date": "1990"
+        },
+        {
+          "mbid": "cd991d49-81f7-3968-a975-85a47ad479a1",
+          "title": "Steppenwolf 7",
+          "date": "1970-11"
+        },
+        {
+          "mbid": "d3f93c13-2508-3603-9051-bbb56db44592",
+          "title": "Rock & Roll Rebels",
+          "date": "1987"
+        },
+        {
+          "mbid": "e1ef4cba-fc4e-3810-b3c9-cecf2ba7f3c2",
+          "title": "Skullduggery",
+          "date": "1976-05"
+        }
+      ],
+      "studioAlbumCountCandidate": 13,
+      "debutYearCandidate": 1968,
+      "latestYearCandidate": 1990,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/12ff8858-bfcb-4812-a8dd-7e9debf0cbee"
+      ],
+      "retrievedAt": "2026-12-11T22:54:32.876Z"
+    },
+    "jamle-steveaoki": {
+      "status": "discography-review",
+      "mbid": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+      "aliases": [
+        "Steven Hiroyuki Aoki",
+        "スティーヴン・ヒロユキ・アオキ"
+      ],
+      "countryCode": "US",
+      "originArea": "Miami",
+      "genreCandidates": [
+        "big room house",
+        "dance",
+        "dance-pop",
+        "edm",
+        "electro",
+        "electro house",
+        "electronic",
+        "electronica",
+        "electropop",
+        "festival progressive house",
+        "house",
+        "progressive house",
+        "tech house"
+      ],
+      "albums": [
+        {
+          "mbid": "12176c0d-c9f6-4c32-9b43-aedb95a37651",
+          "title": "Neon Future III",
+          "date": "2018-11-09"
+        },
+        {
+          "mbid": "15e3b5f8-44ed-44cc-a961-04d7b31a5399",
+          "title": "HiROQUEST: Genesis",
+          "date": "2022-09-16"
+        },
+        {
+          "mbid": "444dfdf2-9f0d-48b3-832e-da5187213104",
+          "title": "My Life Remixes",
+          "date": "2025-03-21"
+        },
+        {
+          "mbid": "5bef3a6f-5393-4a41-9280-dec0f765656d",
+          "title": "Ladi Dadi Remix Parts",
+          "date": "2012-01-24"
+        },
+        {
+          "mbid": "7f008079-1569-4600-8e62-e2eb2880cd9e",
+          "title": "Neon Future I",
+          "date": "2014-08-12"
+        },
+        {
+          "mbid": "812ef649-b80e-4cf5-b30d-10263272fac3",
+          "title": "Wonderland",
+          "date": "2012-01-10"
+        },
+        {
+          "mbid": "84011d95-557d-472d-b375-68d894fc13ea",
+          "title": "HiROQUEST 3: Paragon",
+          "date": "2025-06-27"
+        },
+        {
+          "mbid": "a8ee9506-3fba-4256-8b1e-1017658e364f",
+          "title": "Neon Future II",
+          "date": "2015-05-12"
+        },
+        {
+          "mbid": "aca252a1-172e-4ebd-80ef-f6f2cdb13f3b",
+          "title": "Paragon",
+          "date": "2024-06-28"
+        },
+        {
+          "mbid": "bf7128d6-cfcf-479d-8eca-da847263e705",
+          "title": "Neon Future IV",
+          "date": "2020-04-03"
+        },
+        {
+          "mbid": "bf8b0618-b0fd-4421-bfed-6c5370ebfd91",
+          "title": "HiROQUEST 2: Double Helix",
+          "date": "2023-11-17"
+        },
+        {
+          "mbid": "ec9c48c8-ac80-4573-8f69-0a88f4990eca",
+          "title": "Kolony",
+          "date": "2017-07-21"
+        }
+      ],
+      "studioAlbumCountCandidate": 12,
+      "debutYearCandidate": 2012,
+      "latestYearCandidate": 2025,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/a39acc4a-985e-4173-a9ed-f325f2d3bc1c"
+      ],
+      "retrievedAt": "2026-12-11T22:54:42.866Z"
+    },
+    "jamle-stevemillerband": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "e57f0cac-4f56-473c-8d7e-d93f753fd586",
+          "name": "Steve Miller Band",
+          "score": 100,
+          "disambiguation": "American rock band",
+          "country": "US",
+          "type": "Group"
+        },
+        {
+          "mbid": "fb811ee4-f8c2-4b11-9158-78f3b2e7d83e",
+          "name": "Steve Miller Band",
+          "score": 71,
+          "disambiguation": "Australian group",
+          "country": "AU",
+          "type": "Group"
+        }
+      ]
+    },
+    "jamle-steveperry": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "88b0ef74-9da8-4998-8e3b-70687575588c",
+          "name": "Steve Perry",
+          "score": 100,
+          "disambiguation": "former lead singer of Journey",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "1c538b4f-0f31-4ddb-8768-f22b6b6045bb",
+          "name": "Steve Perry",
+          "score": 81,
+          "disambiguation": "guitarist/vocalist for Cherry Poppin' Daddies",
+          "country": "US",
+          "type": "Person"
+        },
+        {
+          "mbid": "db065687-b865-4432-a144-fe356699bfe9",
+          "name": "Steve Perry",
+          "score": 81,
+          "disambiguation": "appears on The Cyberjacks' track",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "43c00c95-f8d7-4735-b2c8-92dda83d754f",
+          "name": "Steve Perry",
+          "score": 81,
+          "disambiguation": "1960s British singer. Real name: Douglas Stephen Downs",
+          "country": "GB",
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-stevevai": {
+      "status": "discography-review",
+      "mbid": "5e7ccd92-6277-451a-aab9-1efd587c50f3",
+      "aliases": [
+        "Steve Vai`",
+        "Steven Siro Vai",
+        "Vai, Steve"
+      ],
+      "countryCode": "US",
+      "originArea": "Carle Place",
+      "genreCandidates": [
+        "avant-garde metal",
+        "experimental",
+        "hard rock",
+        "instrumental rock",
+        "progressive metal",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "0930e9f0-de3c-3924-a6f8-a63bb8458eb1",
+          "title": "The Ultra Zone",
+          "date": "1999-08-21"
+        },
+        {
+          "mbid": "0c30b426-c92f-4a64-b1dc-1a74cda0d952",
+          "title": "Vai/Gash",
+          "date": "2023-01-25"
+        },
+        {
+          "mbid": "507d5eb7-5bba-4b96-9902-76a7aa1695d0",
+          "title": "Modern Primitive",
+          "date": "2016-06-24"
+        },
+        {
+          "mbid": "56c467b6-6ea7-422d-ab8b-17fd44575432",
+          "title": "Inviolate",
+          "date": "2022-01-26"
+        },
+        {
+          "mbid": "6c23c663-aeec-3a02-984b-f5b3e904da80",
+          "title": "Flex‐Able",
+          "date": "1984"
+        },
+        {
+          "mbid": "77d119b2-ef0d-3601-aeb2-78087db8e28f",
+          "title": "Fire Garden",
+          "date": "1996-09-17"
+        },
+        {
+          "mbid": "7c93e86a-1a7d-4881-9dc1-e1c0f9beec62",
+          "title": "The Story of Light",
+          "date": "2012-08-14"
+        },
+        {
+          "mbid": "d2ecf9fb-730f-3e61-b8bf-99838dd4645c",
+          "title": "Real Illusions: Reflections",
+          "date": "2005-02-22"
+        },
+        {
+          "mbid": "d3a36b48-9a42-376a-bee8-f97b96eee7a6",
+          "title": "Passion and Warfare",
+          "date": "1990-05-31"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 1984,
+      "latestYearCandidate": 2023,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/5e7ccd92-6277-451a-aab9-1efd587c50f3"
+      ],
+      "retrievedAt": "2026-12-11T22:55:04.376Z"
+    },
+    "jamle-stevewinwood": {
+      "status": "discography-review",
+      "mbid": "885f90ef-6bd9-409a-b2df-e165e553c68e",
+      "aliases": [
+        "Stephen Lawrence Winwood",
+        "Steve Anglo",
+        "Steve Windwood",
+        "Stevie Winwood"
+      ],
+      "countryCode": "GB",
+      "originArea": "Handsworth",
+      "genreCandidates": [
+        "blue-eyed soul",
+        "blues rock",
+        "jazz",
+        "pop",
+        "pop rock",
+        "r&b",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "1e0b3c8b-9e48-30a1-a49d-5f8c433c960b",
+          "title": "Arc of a Diver",
+          "date": "1980-12-31"
+        },
+        {
+          "mbid": "1f5e796c-6a7f-370f-b32a-d0d24a68015f",
+          "title": "Roll With It",
+          "date": "1988-06-20"
+        },
+        {
+          "mbid": "2475e949-c8b6-3419-a693-652ab999a822",
+          "title": "Refugees of the Heart",
+          "date": "1990"
+        },
+        {
+          "mbid": "273e64b0-0726-3200-af21-5bc27e8ef53a",
+          "title": "Steve Winwood",
+          "date": "1977-06"
+        },
+        {
+          "mbid": "34fa14d2-ac50-3e9e-8672-03c19ba17ccb",
+          "title": "Junction Seven",
+          "date": "1997-06-03"
+        },
+        {
+          "mbid": "64d7a184-3fe2-34dc-8d71-757f48c993fa",
+          "title": "Nine Lives",
+          "date": "2008-04-25"
+        },
+        {
+          "mbid": "72ed2169-647f-3257-bb47-1a9cc3a64c1f",
+          "title": "Talking Back to the Night",
+          "date": "1982-08-02"
+        },
+        {
+          "mbid": "8273c655-b8d7-3017-9d63-aea64e87ff83",
+          "title": "About Time",
+          "date": "2003-06-17"
+        },
+        {
+          "mbid": "8cd9cb37-c6fe-43b6-853f-dc1235c2d0db",
+          "title": "Aiye-Keta",
+          "date": "1976"
+        },
+        {
+          "mbid": "904d0e93-b827-3053-875e-6cc551291209",
+          "title": "The London Howlin’ Wolf Sessions",
+          "date": "1971-11"
+        },
+        {
+          "mbid": "d8f667e7-c2a1-3e38-8791-035727aeb8cb",
+          "title": "Back in the High Life",
+          "date": "1986-06"
+        }
+      ],
+      "studioAlbumCountCandidate": 11,
+      "debutYearCandidate": 1971,
+      "latestYearCandidate": 2008,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/885f90ef-6bd9-409a-b2df-e165e553c68e"
+      ],
+      "retrievedAt": "2026-12-11T22:55:14.238Z"
+    },
+    "jamle-stevenwilson": {
+      "status": "identity-review",
+      "choices": [
+        {
+          "mbid": "3a51b862-0144-40f6-aa17-6aaeefea29d9",
+          "name": "Steven Wilson",
+          "score": 100,
+          "disambiguation": "founder of Porcupine Tree",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "c4f767ca-c5a3-4b53-856c-273c950dad10",
+          "name": "Steven Wilson",
+          "score": 71,
+          "disambiguation": "tabla on a Brandon Schott track",
+          "country": null,
+          "type": "Person"
+        },
+        {
+          "mbid": "d222b75a-89b8-401c-9792-0a5d223f501f",
+          "name": "Steven Wilson",
+          "score": 71,
+          "disambiguation": "illustrator at breedlondon.com",
+          "country": "GB",
+          "type": "Person"
+        },
+        {
+          "mbid": "49f70fde-eb56-4228-874b-6304b0ef3b1a",
+          "name": "Steven Wilson",
+          "score": 71,
+          "disambiguation": "drums",
+          "country": null,
+          "type": "Person"
+        }
+      ]
+    },
+    "jamle-stevierayvaughan": {
+      "status": "discography-review",
+      "mbid": "f5426431-f490-4678-ad44-a75c71097bb4",
+      "aliases": [
+        "SRV",
+        "Stephen Ray Vaughan",
+        "Stevie Ray Vaugham",
+        "Stevie Ray Vaughn",
+        "Stevie Vaughan",
+        "Stivie Ray Vaughn"
+      ],
+      "countryCode": "US",
+      "originArea": "Dallas",
+      "genreCandidates": [
+        "blues",
+        "blues rock",
+        "electric blues",
+        "electric texas blues",
+        "texas blues"
+      ],
+      "albums": [
+        {
+          "mbid": "0546aa25-24ac-4275-9e20-7892bd92f5a0",
+          "title": "The Thunderbroad",
+          "date": "1999"
+        },
+        {
+          "mbid": "1f5767a8-755d-4c9a-a0f2-34c371afd094",
+          "title": "Jiving Jam",
+          "date": null
+        },
+        {
+          "mbid": "2987f245-c1b7-4ab0-b9eb-133dfeb4f205",
+          "title": "1985-03-01: Power station recording session",
+          "date": "1985-03-01"
+        },
+        {
+          "mbid": "3de814a4-c987-456c-8e68-63ff8bc58590",
+          "title": "Bumbershoot Arts Festival 1985 (Live)",
+          "date": "2015-07-27"
+        },
+        {
+          "mbid": "52dc782a-c51d-41c6-8919-c2b161a68cf2",
+          "title": "October 3, 1954 - August 27, 1990 [promo]",
+          "date": "1990"
+        },
+        {
+          "mbid": "62b8c3d8-4f28-457f-a6fc-0fc6478dc84f",
+          "title": "Triple Trouble",
+          "date": "1983"
+        },
+        {
+          "mbid": "6d5d0947-bcef-4e45-a213-4a026922300d",
+          "title": "Premium Best",
+          "date": "1988-04-22"
+        },
+        {
+          "mbid": "863faf56-e98a-45d7-9bab-b6197103f03c",
+          "title": "See You Later",
+          "date": "1997"
+        },
+        {
+          "mbid": "86bec5a4-e821-4566-8a1f-b5f4c4fb7465",
+          "title": "The Rocker",
+          "date": null
+        },
+        {
+          "mbid": "8c028966-29fe-45ab-9663-83cc75670166",
+          "title": "Somewhere Over The Rainbow",
+          "date": "1990-12"
+        },
+        {
+          "mbid": "99eceac8-cd3b-44c2-8650-efd3509f4847",
+          "title": "The Forgotten Show",
+          "date": "1993-01"
+        },
+        {
+          "mbid": "dc614918-9bd2-390f-a222-9230f60e55e4",
+          "title": "Rough Edges",
+          "date": null
+        },
+        {
+          "mbid": "e76fb350-792b-45a3-a18f-a3257759c0c2",
+          "title": "Happy New Year Blues",
+          "date": "2016-04-22"
+        },
+        {
+          "mbid": "fd5b09de-b265-3c4b-b672-fae0f601ab31",
+          "title": "Touch the Sky - Studio Sessions",
+          "date": "1994"
+        }
+      ],
+      "studioAlbumCountCandidate": 14,
+      "debutYearCandidate": 1983,
+      "latestYearCandidate": 2016,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f5426431-f490-4678-ad44-a75c71097bb4"
+      ],
+      "retrievedAt": "2026-12-11T22:55:46.832Z"
+    },
+    "jamle-steviewonder": {
+      "status": "discography-review",
+      "mbid": "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
+      "aliases": [
+        "Little Stevie Wonder",
+        "Steevie Wonder",
+        "Steve Wonder",
+        "Steveland Hardaway Judkins",
+        "Stevie Wonder",
+        "Stevland Hardaway Judkins",
+        "Stevland Hardaway Morris",
+        "Strvie Wonder",
+        "Wonder",
+        "Стиви Уандер",
+        "スティーヴィー・ワンダー"
+      ],
+      "countryCode": "US",
+      "originArea": "Saginaw",
+      "genreCandidates": [
+        "contemporary r&b",
+        "funk",
+        "motown",
+        "pop",
+        "pop soul",
+        "r&b",
+        "rock",
+        "singer-songwriter",
+        "soul"
+      ],
+      "albums": [
+        {
+          "mbid": "05177b0d-6b30-3cc0-802e-2ea00c2e1846",
+          "title": "Characters",
+          "date": "1987-11-06"
+        },
+        {
+          "mbid": "300253f6-28c6-3bdb-8f45-ac88959e0bb8",
+          "title": "A Time to Love",
+          "date": "2005-10-18"
+        },
+        {
+          "mbid": "44b01422-10cd-3aab-b434-864c5bc64cbd",
+          "title": "I Was Made to Love Her",
+          "date": "1967-08-27"
+        },
+        {
+          "mbid": "55a5f466-492e-3284-997a-830b3f333e58",
+          "title": "Up‐Tight (Everything’s Alright)",
+          "date": "1966-05-04"
+        },
+        {
+          "mbid": "56b96aba-d067-3037-98b5-94c4970b27d0",
+          "title": "Signed, Sealed & Delivered",
+          "date": "1970-08-07"
+        },
+        {
+          "mbid": "58c6d809-bfa7-3b25-acf3-a99d53402b08",
+          "title": "Talking Book",
+          "date": "1972-10-27"
+        },
+        {
+          "mbid": "59dd99b2-031c-39f7-9bf9-74c9faed3192",
+          "title": "In Square Circle",
+          "date": "1985-05-07"
+        },
+        {
+          "mbid": "5a253b10-e9f8-334c-b343-7f14e92402c2",
+          "title": "Music of My Mind",
+          "date": "1972-03-03"
+        },
+        {
+          "mbid": "5edf3718-6dd1-3ad2-aa29-9ea8947a6c17",
+          "title": "With a Song in My Heart",
+          "date": "1963"
+        },
+        {
+          "mbid": "667e6f70-2edc-3e95-9546-464c9d5863b7",
+          "title": "For Once in My Life",
+          "date": "1968-11"
+        },
+        {
+          "mbid": "6fbde199-c971-3d4f-a8df-ca13a998e3c7",
+          "title": "Hotter Than July",
+          "date": "1980-09-29"
+        },
+        {
+          "mbid": "71c6b3f3-2be4-341b-a96b-4fe508dd52ea",
+          "title": "My Cherie Amour",
+          "date": "1969-08-29"
+        },
+        {
+          "mbid": "882f4306-4921-39de-b5b1-4e6b7b9c8842",
+          "title": "The Jazz Soul of Little Stevie",
+          "date": "1962-09"
+        },
+        {
+          "mbid": "95e58ee5-5421-38b0-a937-803b004c7ae8",
+          "title": "Fulfillingness’ First Finale",
+          "date": "1974-07-22"
+        },
+        {
+          "mbid": "96f22cb3-70e8-3628-99e6-541bf85b774a",
+          "title": "Conversation Peace",
+          "date": "1995-03-21"
+        },
+        {
+          "mbid": "9fe10bfe-04ef-333f-9dfa-e27769be68f9",
+          "title": "Eivets Rednow",
+          "date": "1968-11-20"
+        },
+        {
+          "mbid": "ab5fea4f-efa4-39eb-a955-25451d37db8a",
+          "title": "Tribute to Uncle Ray",
+          "date": "1963"
+        },
+        {
+          "mbid": "ca2f3772-14cd-3700-9ec8-1c7b0ad263ad",
+          "title": "Down to Earth",
+          "date": "1966-11-16"
+        },
+        {
+          "mbid": "cbda8b97-2f03-4f8e-a300-a6ab0f4a08b6",
+          "title": "Stevie Wonder, Vol. 1 (DJM re‐edits)",
+          "date": "2020-12-22"
+        },
+        {
+          "mbid": "dac1eba4-b1c1-3dc1-9077-1ee3170ff577",
+          "title": "Where I’m Coming From",
+          "date": "1971-04-12"
+        },
+        {
+          "mbid": "e1d16dc3-0a8b-3a60-88c6-59d0290a59db",
+          "title": "Stevie at the Beach",
+          "date": "1964-06-23"
+        },
+        {
+          "mbid": "e626b377-74c5-3b97-8f16-8cef5e1c04ea",
+          "title": "Innervisions",
+          "date": "1973-08-03"
+        },
+        {
+          "mbid": "ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+          "title": "Songs in the Key of Life",
+          "date": "1976-09-28"
+        },
+        {
+          "mbid": "ebf58ff1-f544-363d-ae04-d82a3c09316c",
+          "title": "Someday at Christmas",
+          "date": "1967-11-27"
+        }
+      ],
+      "studioAlbumCountCandidate": 24,
+      "debutYearCandidate": 1962,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e"
+      ],
+      "retrievedAt": "2026-12-11T22:55:56.767Z"
+    },
+    "jamle-stonesour": {
+      "status": "discography-review",
+      "mbid": "4ca783b7-5bf7-4348-b494-46680660050f",
+      "aliases": [
+        "Stonesour",
+        "Superego"
+      ],
+      "countryCode": "US",
+      "originArea": "Des Moines",
+      "genreCandidates": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "heavy metal",
+        "nu metal",
+        "post-grunge"
+      ],
+      "albums": [
+        {
+          "mbid": "2641675b-0999-48fb-b5aa-acf150075eed",
+          "title": "House of Gold & Bones, Part 2",
+          "date": "2013-04-03"
+        },
+        {
+          "mbid": "3450d796-dc62-46c4-a9fd-8e1380593903",
+          "title": "House of Gold & Bones, Part 1",
+          "date": "2012-10-22"
+        },
+        {
+          "mbid": "3b57a56a-8377-37d7-9dba-cd1b4471c35e",
+          "title": "Come What(ever) May",
+          "date": "2006-07-28"
+        },
+        {
+          "mbid": "3e47ce04-3f7f-4f9b-8335-c48424542af3",
+          "title": "Ultra X-treme",
+          "date": "2002"
+        },
+        {
+          "mbid": "5877822b-5ca5-437a-8b06-7b69ec06e957",
+          "title": "Hydrograd",
+          "date": "2017-06-30"
+        },
+        {
+          "mbid": "77915cb0-cfaf-3af7-a7b6-bbed33f60df0",
+          "title": "Stone Sour",
+          "date": "2002-08-19"
+        },
+        {
+          "mbid": "78ce6541-d4e3-41da-8445-39fb4cb5ac51",
+          "title": "Audio Secrecy",
+          "date": "2010-09-01"
+        }
+      ],
+      "studioAlbumCountCandidate": 7,
+      "debutYearCandidate": 2002,
+      "latestYearCandidate": 2017,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/4ca783b7-5bf7-4348-b494-46680660050f"
+      ],
+      "retrievedAt": "2026-12-11T22:56:06.759Z"
+    },
+    "jamle-stonetemplepilots": {
+      "status": "discography-review",
+      "mbid": "8c32bb01-58a3-453b-8050-8c0620edb0e5",
+      "aliases": [
+        "STP"
+      ],
+      "countryCode": "US",
+      "originArea": "San Diego",
+      "genreCandidates": [
+        "acoustic rock",
+        "alternative metal",
+        "alternative rock",
+        "grunge",
+        "hard rock",
+        "neo-psychedelia",
+        "post-grunge",
+        "power pop",
+        "rock"
+      ],
+      "albums": [
+        {
+          "mbid": "01d45519-54a6-3427-b0dc-222203fa5d57",
+          "title": "Purple",
+          "date": "1994-06-06"
+        },
+        {
+          "mbid": "09b803e1-e200-47f6-a6c3-189368ec1e36",
+          "title": "Stone Temple Pilots",
+          "date": "2018-03-16"
+        },
+        {
+          "mbid": "190299e7-9232-3719-baf0-c69f78892b4c",
+          "title": "№4",
+          "date": "1999-10-26"
+        },
+        {
+          "mbid": "3f6341ad-ba15-4d42-9478-dc57af677a42",
+          "title": "Stone Temple Pilots",
+          "date": "2010-05-20"
+        },
+        {
+          "mbid": "52c4607d-47da-401e-888a-a65cdd572ad1",
+          "title": "Perdida",
+          "date": "2020-02-07"
+        },
+        {
+          "mbid": "6ca130f1-8f1f-3aa2-8cfb-6cfda3ed5d21",
+          "title": "Core",
+          "date": "1992-09-29"
+        },
+        {
+          "mbid": "88c2b58d-ab28-3d7c-b719-3f8b4e3062a1",
+          "title": "Tiny Music… Songs From the Vatican Gift Shop",
+          "date": "1996-03-26"
+        },
+        {
+          "mbid": "f850cab8-9cf6-3cd8-8963-4c1b34735452",
+          "title": "Shangri‐La Dee Da",
+          "date": "2001-06-19"
+        }
+      ],
+      "studioAlbumCountCandidate": 8,
+      "debutYearCandidate": 1992,
+      "latestYearCandidate": 2020,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/8c32bb01-58a3-453b-8050-8c0620edb0e5"
+      ],
+      "retrievedAt": "2026-12-11T22:56:10.357Z"
+    },
+    "jamle-sturgillsimpson": {
+      "status": "discography-review",
+      "mbid": "f6e61750-a6b7-4d88-979b-052345cd0e4a",
+      "aliases": [
+        "John Simpson",
+        "John Sturgill Simpson",
+        "Simpson",
+        "Stargill Simpson",
+        "Sturgil Simpson",
+        "Sturgill Simmons",
+        "Sturgill Simpson",
+        "Sturgill Simpsons",
+        "Sturgill Simson",
+        "Sturgill Sympson",
+        "Sturgyll Simpson"
+      ],
+      "countryCode": "US",
+      "originArea": "Jackson",
+      "genreCandidates": [
+        "americana",
+        "bluegrass",
+        "country",
+        "outlaw country"
+      ],
+      "albums": [
+        {
+          "mbid": "09d4bcbb-4a6a-4b4e-8ab9-a2bc2668e502",
+          "title": "Passage du Desir",
+          "date": "2024-07-12"
+        },
+        {
+          "mbid": "32984f66-0224-4ab3-bd77-9f6bc3dfd33f",
+          "title": "Metamodern Sounds in Country Music",
+          "date": "2014-05-12"
+        },
+        {
+          "mbid": "4ac57a19-921e-4dca-8a0e-bbdc0a2b5240",
+          "title": "A Sailor’s Guide to Earth",
+          "date": "2016-04-15"
+        },
+        {
+          "mbid": "7ba12a78-e4b3-450f-96ec-caf29a1abcee",
+          "title": "The Ballad of Dood & Juanita",
+          "date": "2021-08-20"
+        },
+        {
+          "mbid": "7c1eaa7e-263f-46f5-a771-29a88cce6486",
+          "title": "High Top Mountain",
+          "date": "2013-06-11"
+        },
+        {
+          "mbid": "945eea4e-c42e-4b86-976b-df4604b15d35",
+          "title": "Cuttin’ Grass, Vol. 1: The Butcher Shoppe Sessions",
+          "date": "2020-10-16"
+        },
+        {
+          "mbid": "a8ed767b-cb92-4c1c-bf97-147fa56b1180",
+          "title": "SOUND & FURY",
+          "date": "2019-09-27"
+        },
+        {
+          "mbid": "cddab6fa-4c6a-404e-a78f-2e996fe53d40",
+          "title": "Mutiny After Midnight",
+          "date": "2026-03-13"
+        },
+        {
+          "mbid": "d220f33c-b69c-4354-b411-bf6df9e40271",
+          "title": "Cuttin’ Grass Vol. 2: The Cowboy Arms Sessions",
+          "date": "2020-12-11"
+        }
+      ],
+      "studioAlbumCountCandidate": 9,
+      "debutYearCandidate": 2013,
+      "latestYearCandidate": 2026,
+      "monthlyListeners": null,
+      "sources": [
+        "https://musicbrainz.org/artist/f6e61750-a6b7-4d88-979b-052345cd0e4a"
+      ],
+      "retrievedAt": "2026-12-11T22:56:38.510Z"
     }
   }
 }
