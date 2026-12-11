@@ -1,0 +1,6716 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-11",
+  "status": "editorial-approved-metadata-pending",
+  "audit": {
+    "batches": 39,
+    "rawApprovals": 957,
+    "counts": {
+      "other-genres": 457,
+      "rock-metal": 500
+    },
+    "duplicates": [],
+    "conflicts": []
+  },
+  "artists": [
+    {
+      "id": "jamle-2chainz",
+      "name": "2 Chainz",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-21savage",
+      "name": "21 Savage",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-3doorsdown",
+      "name": "3 Doors Down",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-311",
+      "name": "311",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-38special",
+      "name": "38 Special",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-3oh3",
+      "name": "3OH!3",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-50cent",
+      "name": "50 Cent",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-adaytoremember",
+      "name": "A Day to Remember",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aperfectcircle",
+      "name": "A Perfect Circle",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-atribecalledquest",
+      "name": "A Tribe Called Quest",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aha",
+      "name": "a-ha",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aapferg",
+      "name": "A$AP Ferg",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aaprocky",
+      "name": "A$AP Rocky",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aaliyah",
+      "name": "Aaliyah",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-abba",
+      "name": "ABBA",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-acdc",
+      "name": "AC/DC",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-adele",
+      "name": "Adele",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aerosmith",
+      "name": "Aerosmith",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-afi",
+      "name": "AFI",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-afrojack",
+      "name": "Afrojack",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-airbourne",
+      "name": "Airbourne",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-akon",
+      "name": "Akon",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-algreen",
+      "name": "Al Green",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aljarreau",
+      "name": "Al Jarreau",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alabama",
+      "name": "Alabama",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alanjackson",
+      "name": "Alan Jackson",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alanismorissette",
+      "name": "Alanis Morissette",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-albertking",
+      "name": "Albert King",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alessiacara",
+      "name": "Alessia Cara",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alexwarren",
+      "name": "Alex Warren",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alicecooper",
+      "name": "Alice Cooper",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aliceinchains",
+      "name": "Alice in Chains",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-aliciakeys",
+      "name": "Alicia Keys",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alienantfarm",
+      "name": "Alien Ant Farm",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-allthatremains",
+      "name": "All That Remains",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alltimelow",
+      "name": "All Time Low",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-altj",
+      "name": "alt-J",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-alterbridge",
+      "name": "Alter Bridge",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-america",
+      "name": "America",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-americanfootball",
+      "name": "American Football",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-amonamarth",
+      "name": "Amon Amarth",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-amywinehouse",
+      "name": "Amy Winehouse",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-andersonpaak",
+      "name": "Anderson .Paak",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-andywilliams",
+      "name": "Andy Williams",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-animalsasleaders",
+      "name": "Animals as Leaders",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-anthrax",
+      "name": "Anthrax",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-arcadefire",
+      "name": "Arcade Fire",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-architects",
+      "name": "Architects",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-arcticmonkeys",
+      "name": "Arctic Monkeys",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-arethafranklin",
+      "name": "Aretha Franklin",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-arianagrande",
+      "name": "Ariana Grande",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-artblakey",
+      "name": "Art Blakey",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-asilaydying",
+      "name": "As I Lay Dying",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-asia",
+      "name": "Asia",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-atreyu",
+      "name": "Atreyu",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-audioslave",
+      "name": "Audioslave",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-augustburnsred",
+      "name": "August Burns Red",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-avengedsevenfold",
+      "name": "Avenged Sevenfold",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-avicii",
+      "name": "Avicii",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-avrillavigne",
+      "name": "Avril Lavigne",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-awolnation",
+      "name": "AWOLNATION",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bbking",
+      "name": "B.B. King",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bob",
+      "name": "B.o.B",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bachmanturneroverdrive",
+      "name": "Bachman-Turner Overdrive",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-backstreetboys",
+      "name": "Backstreet Boys",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-badbunny",
+      "name": "Bad Bunny",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-badcompany",
+      "name": "Bad Company",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-badomens",
+      "name": "Bad Omens",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-badreligion",
+      "name": "Bad Religion",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-baileyzimmerman",
+      "name": "Bailey Zimmerman",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-barbrastreisand",
+      "name": "Barbra Streisand",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-barenakedladies",
+      "name": "Barenaked Ladies",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-barrymanilow",
+      "name": "Barry Manilow",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-barrywhite",
+      "name": "Barry White",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-basement",
+      "name": "Basement",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beartooth",
+      "name": "Beartooth",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beastieboys",
+      "name": "Beastie Boys",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beberexha",
+      "name": "Bebe Rexha",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beck",
+      "name": "Beck",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beegees",
+      "name": "Bee Gees",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-behemoth",
+      "name": "Behemoth",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-benfolds",
+      "name": "Ben Folds",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-benfoldsfive",
+      "name": "Ben Folds Five",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bensonboone",
+      "name": "Benson Boone",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-betterthanezra",
+      "name": "Better Than Ezra",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-betweentheburiedandme",
+      "name": "Between the Buried and Me",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-beyonce",
+      "name": "Beyoncé",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-biffyclyro",
+      "name": "Biffy Clyro",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bigsean",
+      "name": "Big Sean",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billevans",
+      "name": "Bill Evans",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billwithers",
+      "name": "Bill Withers",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billieeilish",
+      "name": "Billie Eilish",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billieholiday",
+      "name": "Billie Holiday",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billycurrington",
+      "name": "Billy Currington",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billyidol",
+      "name": "Billy Idol",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billyjoel",
+      "name": "Billy Joel",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billyocean",
+      "name": "Billy Ocean",
+      "pool": "other-genres",
+      "approvedBatch": 21,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billyraycyrus",
+      "name": "Billy Ray Cyrus",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billysquier",
+      "name": "Billy Squier",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-billystrings",
+      "name": "Billy Strings",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bilmuri",
+      "name": "Bilmuri",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bingcrosby",
+      "name": "Bing Crosby",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blacklabelsociety",
+      "name": "Black Label Society",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blacksabbath",
+      "name": "Black Sabbath",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blackveilbrides",
+      "name": "Black Veil Brides",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blackbear",
+      "name": "Blackbear",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blackpink",
+      "name": "BLACKPINK",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blakeshelton",
+      "name": "Blake Shelton",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blindmelon",
+      "name": "Blind Melon",
+      "pool": "rock-metal",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blink182",
+      "name": "Blink-182",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blocparty",
+      "name": "Bloc Party",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blondie",
+      "name": "Blondie",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blueoystercult",
+      "name": "Blue Öyster Cult",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-blur",
+      "name": "Blur",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bobdylan",
+      "name": "Bob Dylan",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bobmarleythewailers",
+      "name": "Bob Marley & the Wailers",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bobbymcferrin",
+      "name": "Bobby McFerrin",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-boniver",
+      "name": "Bon Iver",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bonjovi",
+      "name": "Bon Jovi",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-boston",
+      "name": "Boston",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bowlingforsoup",
+      "name": "Bowling for Soup",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-boyziimen",
+      "name": "Boyz II Men",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bradpaisley",
+      "name": "Brad Paisley",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-brandnew",
+      "name": "Brand New",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bread",
+      "name": "Bread",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-breakingbenjamin",
+      "name": "Breaking Benjamin",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bretteldredge",
+      "name": "Brett Eldredge",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bringmethehorizon",
+      "name": "Bring Me the Horizon",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-britneyspears",
+      "name": "Britney Spears",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-brooksdunn",
+      "name": "Brooks & Dunn",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-brucespringsteen",
+      "name": "Bruce Springsteen",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-brunomars",
+      "name": "Bruno Mars",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bryanadams",
+      "name": "Bryan Adams",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bts",
+      "name": "BTS",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-buckcherry",
+      "name": "Buckcherry",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-buddyguy",
+      "name": "Buddy Guy",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-buddyholly",
+      "name": "Buddy Holly",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-buffalospringfield",
+      "name": "Buffalo Springfield",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-builttospill",
+      "name": "Built to Spill",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bulletformyvalentine",
+      "name": "Bullet for My Valentine",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bush",
+      "name": "Bush",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-bustarhymes",
+      "name": "Busta Rhymes",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cagetheelephant",
+      "name": "Cage the Elephant",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cake",
+      "name": "Cake",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-calvinharris",
+      "name": "Calvin Harris",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-camilacabello",
+      "name": "Camila Cabello",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cannibalcorpse",
+      "name": "Cannibal Corpse",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-carcass",
+      "name": "Carcass",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cardib",
+      "name": "Cardi B",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-carlyraejepsen",
+      "name": "Carly Rae Jepsen",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-caroleking",
+      "name": "Carole King",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-carrieunderwood",
+      "name": "Carrie Underwood",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-catstevens",
+      "name": "Cat Stevens",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-catfishandthebottlemen",
+      "name": "Catfish and the Bottlemen",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-celinedion",
+      "name": "Céline Dion",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chakakhan",
+      "name": "Chaka Khan",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chancetherapper",
+      "name": "Chance the Rapper",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chappellroan",
+      "name": "Chappell Roan",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-charlixcx",
+      "name": "Charli XCX",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-charlieparker",
+      "name": "Charlie Parker",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-charlieputh",
+      "name": "Charlie Puth",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cheaptrick",
+      "name": "Cheap Trick",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cher",
+      "name": "Cher",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chetbaker",
+      "name": "Chet Baker",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chevelle",
+      "name": "Chevelle",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chicago",
+      "name": "Chicago",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chickcorea",
+      "name": "Chick Corea",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chiefkeef",
+      "name": "Chief Keef",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-childishgambino",
+      "name": "Childish Gambino",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-childrenofbodom",
+      "name": "Children of Bodom",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chrisbrown",
+      "name": "Chris Brown",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chriscornell",
+      "name": "Chris Cornell",
+      "pool": "rock-metal",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chrisstapleton",
+      "name": "Chris Stapleton",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-christinaaguilera",
+      "name": "Christina Aguilera",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chuckberry",
+      "name": "Chuck Berry",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-chuckmangione",
+      "name": "Chuck Mangione",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ciara",
+      "name": "Ciara",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cinderella",
+      "name": "Cinderella",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-clintblack",
+      "name": "Clint Black",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-clutch",
+      "name": "Clutch",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-codyjohnson",
+      "name": "Cody Johnson",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-coheedandcambria",
+      "name": "Coheed and Cambria",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-colbiecaillat",
+      "name": "Colbie Caillat",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-coldplay",
+      "name": "Coldplay",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-collectivesoul",
+      "name": "Collective Soul",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-conwaytwitty",
+      "name": "Conway Twitty",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-coreytaylor",
+      "name": "Corey Taylor",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-countbasie",
+      "name": "Count Basie",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-countingcrows",
+      "name": "Counting Crows",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cradleoffilth",
+      "name": "Cradle of Filth",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cream",
+      "name": "Cream",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-creed",
+      "name": "Creed",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-creedenceclearwaterrevival",
+      "name": "Creedence Clearwater Revival",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-crosbystillsnashyoung",
+      "name": "Crosby, Stills, Nash & Young",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cultureclub",
+      "name": "Culture Club",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-cyndilauper",
+      "name": "Cyndi Lauper",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dangelo",
+      "name": "D'Angelo",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dababy",
+      "name": "DaBaby",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-daddyyankee",
+      "name": "Daddy Yankee",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-daftpunk",
+      "name": "Daft Punk",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-danshay",
+      "name": "Dan + Shay",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dancegavindance",
+      "name": "Dance Gavin Dance",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-danielcaesar",
+      "name": "Daniel Caesar",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dannyelfman",
+      "name": "Danny Elfman",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dariusrucker",
+      "name": "Darius Rucker",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dashboardconfessional",
+      "name": "Dashboard Confessional",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-daughtry",
+      "name": "Daughtry",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-davebrubeck",
+      "name": "Dave Brubeck",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-davidbowie",
+      "name": "David Bowie",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-davidgilmour",
+      "name": "David Gilmour",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-davidguetta",
+      "name": "David Guetta",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-davidleeroth",
+      "name": "David Lee Roth",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-deadmau5",
+      "name": "Deadmau5",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-deanmartin",
+      "name": "Dean Martin",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-death",
+      "name": "Death",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-deathcabforcutie",
+      "name": "Death Cab for Cutie",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-deeppurple",
+      "name": "Deep Purple",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-defleppard",
+      "name": "Def Leppard",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-deftones",
+      "name": "Deftones",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-demilovato",
+      "name": "Demi Lovato",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-depechemode",
+      "name": "Depeche Mode",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-desiigner",
+      "name": "Desiigner",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-destinyschild",
+      "name": "Destiny's Child",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-devintownsend",
+      "name": "Devin Townsend",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-diamondrio",
+      "name": "Diamond Rio",
+      "pool": "other-genres",
+      "approvedBatch": 20,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dianaross",
+      "name": "Diana Ross",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dierksbentley",
+      "name": "Dierks Bentley",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dimmuborgir",
+      "name": "Dimmu Borgir",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dinosaurjr",
+      "name": "Dinosaur Jr.",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dio",
+      "name": "Dio",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-diplo",
+      "name": "Diplo",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-direstraits",
+      "name": "Dire Straits",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dirtyhoney",
+      "name": "Dirty Honey",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-disturbed",
+      "name": "Disturbed",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dizzygillespie",
+      "name": "Dizzy Gillespie",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-djkhaled",
+      "name": "DJ Khaled",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-djsnake",
+      "name": "DJ Snake",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dmx",
+      "name": "DMX",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dojacat",
+      "name": "Doja Cat",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dokken",
+      "name": "Dokken",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dollyparton",
+      "name": "Dolly Parton",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-domdolla",
+      "name": "Dom Dolla",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-donhenley",
+      "name": "Don Henley",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-donmclean",
+      "name": "Don McLean",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dontoliver",
+      "name": "Don Toliver",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-donwilliams",
+      "name": "Don Williams",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-donnasummer",
+      "name": "Donna Summer",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-down",
+      "name": "Down",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-drdre",
+      "name": "Dr. Dre",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dragonforce",
+      "name": "DragonForce",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-drake",
+      "name": "Drake",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dreamtheater",
+      "name": "Dream Theater",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-drowningpool",
+      "name": "Drowning Pool",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dualipa",
+      "name": "Dua Lipa",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dukeellington",
+      "name": "Duke Ellington",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-duranduran",
+      "name": "Duran Duran",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-dustyspringfield",
+      "name": "Dusty Springfield",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eagles",
+      "name": "Eagles",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eaglesofdeathmetal",
+      "name": "Eagles of Death Metal",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-earthwindfire",
+      "name": "Earth, Wind & Fire",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eazye",
+      "name": "Eazy-E",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-edsheeran",
+      "name": "Ed Sheeran",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-electriclightorchestra",
+      "name": "Electric Light Orchestra",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ellafitzgerald",
+      "name": "Ella Fitzgerald",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-elliegoulding",
+      "name": "Ellie Goulding",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eltonjohn",
+      "name": "Elton John",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-elvispresley",
+      "name": "Elvis Presley",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-emersonlakepalmer",
+      "name": "Emerson, Lake & Palmer",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eminem",
+      "name": "Eminem",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-engelberthumperdinck",
+      "name": "Engelbert Humperdinck",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-enriqueiglesias",
+      "name": "Enrique Iglesias",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-enya",
+      "name": "Enya",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ericchurch",
+      "name": "Eric Church",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ericclapton",
+      "name": "Eric Clapton",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-errollgarner",
+      "name": "Erroll Garner",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-escapethefate",
+      "name": "Escape the Fate",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ettajames",
+      "name": "Etta James",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-europe",
+      "name": "Europe",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-eurythmics",
+      "name": "Eurythmics",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-evanescence",
+      "name": "Evanescence",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-everclear",
+      "name": "Everclear",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-exodus",
+      "name": "Exodus",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-extreme",
+      "name": "Extreme",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-faithhill",
+      "name": "Faith Hill",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-faithnomore",
+      "name": "Faith No More",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-falloutboy",
+      "name": "Fall Out Boy",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fallinginreverse",
+      "name": "Falling in Reverse",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fatboyslim",
+      "name": "Fatboy Slim",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fergie",
+      "name": "Fergie",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fettywap",
+      "name": "Fetty Wap",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fifthharmony",
+      "name": "Fifth Harmony",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fingereleven",
+      "name": "Finger Eleven",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fionaapple",
+      "name": "Fiona Apple",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fivefingerdeathpunch",
+      "name": "Five Finger Death Punch",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fiveforfighting",
+      "name": "Five for Fighting",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-flatlandcavalry",
+      "name": "Flatland Cavalry",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fleetwoodmac",
+      "name": "Fleetwood Mac",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-florida",
+      "name": "Flo Rida",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-florencethemachine",
+      "name": "Florence + the Machine",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-floridageorgialine",
+      "name": "Florida Georgia Line",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-flyleaf",
+      "name": "Flyleaf",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-foghat",
+      "name": "Foghat",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-foofighters",
+      "name": "Foo Fighters",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-foreigner",
+      "name": "Foreigner",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fosterthepeople",
+      "name": "Foster the People",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-frankocean",
+      "name": "Frank Ocean",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-franksinatra",
+      "name": "Frank Sinatra",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-franzferdinand",
+      "name": "Franz Ferdinand",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-free",
+      "name": "Free",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-freethrow",
+      "name": "Free Throw",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-fuel",
+      "name": "Fuel",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-future",
+      "name": "Future",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-garthbrooks",
+      "name": "Garth Brooks",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-garymoore",
+      "name": "Gary Moore",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-genesis",
+      "name": "Genesis",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgebenson",
+      "name": "George Benson",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgeharrison",
+      "name": "George Harrison",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgejones",
+      "name": "George Jones",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgemichael",
+      "name": "George Michael",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgestrait",
+      "name": "George Strait",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-georgethorogoodthedestroyers",
+      "name": "George Thorogood & the Destroyers",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ghost",
+      "name": "Ghost",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ginblossoms",
+      "name": "Gin Blossoms",
+      "pool": "rock-metal",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gladysknightthepips",
+      "name": "Gladys Knight & the Pips",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-glassanimals",
+      "name": "Glass Animals",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-glencampbell",
+      "name": "Glen Campbell",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gloriaestefan",
+      "name": "Gloria Estefan",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-godsmack",
+      "name": "Godsmack",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gojira",
+      "name": "Gojira",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-goodcharlotte",
+      "name": "Good Charlotte",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-goose",
+      "name": "Goose",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gordonlightfoot",
+      "name": "Gordon Lightfoot",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gorillaz",
+      "name": "Gorillaz",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-govtmule",
+      "name": "Gov't Mule",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gracieabrams",
+      "name": "Gracie Abrams",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-grandfunkrailroad",
+      "name": "Grand Funk Railroad",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gratefuldead",
+      "name": "Grateful Dead",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-greenday",
+      "name": "Green Day",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gretavanfleet",
+      "name": "Greta Van Fleet",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gunsnroses",
+      "name": "Guns N' Roses",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-gwenstefani",
+      "name": "Gwen Stefani",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-her",
+      "name": "H.E.R.",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-halestorm",
+      "name": "Halestorm",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-halloates",
+      "name": "Hall & Oates",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-halsey",
+      "name": "Halsey",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hankwilliams",
+      "name": "Hank Williams",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hankwilliamsjr",
+      "name": "Hank Williams Jr.",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hanszimmer",
+      "name": "Hans Zimmer",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hanson",
+      "name": "Hanson",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hardy",
+      "name": "Hardy",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-harrystyles",
+      "name": "Harry Styles",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-heart",
+      "name": "Heart",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-herbiehancock",
+      "name": "Herbie Hancock",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-highlysuspect",
+      "name": "Highly Suspect",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hilaryduff",
+      "name": "Hilary Duff",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hoobastank",
+      "name": "Hoobastank",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hootietheblowfish",
+      "name": "Hootie & the Blowfish",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hotmulligan",
+      "name": "Hot Mulligan",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-howardshore",
+      "name": "Howard Shore",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hozier",
+      "name": "Hozier",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-hueylewisandthenews",
+      "name": "Huey Lewis and the News",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-iprevail",
+      "name": "I Prevail",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-icecube",
+      "name": "Ice Cube",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-iceninekills",
+      "name": "Ice Nine Kills",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-icespice",
+      "name": "Ice Spice",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-iggyazalea",
+      "name": "Iggy Azalea",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-iggypop",
+      "name": "Iggy Pop",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-imaginedragons",
+      "name": "Imagine Dragons",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-inflames",
+      "name": "In Flames",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-incubus",
+      "name": "Incubus",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-interpol",
+      "name": "Interpol",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-inxs",
+      "name": "INXS",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ironmaiden",
+      "name": "Iron Maiden",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jbalvin",
+      "name": "J Balvin",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jcole",
+      "name": "J. Cole",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jarule",
+      "name": "Ja Rule",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jackharlow",
+      "name": "Jack Harlow",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jackjohnson",
+      "name": "Jack Johnson",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jackwhite",
+      "name": "Jack White",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jacksonbrowne",
+      "name": "Jackson Browne",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jacopastorius",
+      "name": "Jaco Pastorius",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jakeowen",
+      "name": "Jake Owen",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jamesbrown",
+      "name": "James Brown",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jamestaylor",
+      "name": "James Taylor",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-janetjackson",
+      "name": "Janet Jackson",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-janisjoplin",
+      "name": "Janis Joplin",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jasonaldean",
+      "name": "Jason Aldean",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jasonderulo",
+      "name": "Jason Derulo",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jasonisbell",
+      "name": "Jason Isbell",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jasonmraz",
+      "name": "Jason Mraz",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jaysean",
+      "name": "Jay Sean",
+      "pool": "other-genres",
+      "approvedBatch": 21,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jayz",
+      "name": "Jay-Z",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jeffbeck",
+      "name": "Jeff Beck",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jeffbuckley",
+      "name": "Jeff Buckley",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jeffersonairplane",
+      "name": "Jefferson Airplane",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jeffersonstarship",
+      "name": "Jefferson Starship",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jellyroll",
+      "name": "Jelly Roll",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jenniferlopez",
+      "name": "Jennifer Lopez",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jerryleelewis",
+      "name": "Jerry Lee Lewis",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jessemccartney",
+      "name": "Jesse McCartney",
+      "pool": "other-genres",
+      "approvedBatch": 24,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jet",
+      "name": "Jet",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jethrotull",
+      "name": "Jethro Tull",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jewel",
+      "name": "Jewel",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jimcroce",
+      "name": "Jim Croce",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jimihendrix",
+      "name": "Jimi Hendrix",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jimmycliff",
+      "name": "Jimmy Cliff",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jimmyeatworld",
+      "name": "Jimmy Eat World",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joanjetttheblackhearts",
+      "name": "Joan Jett & the Blackhearts",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joebonamassa",
+      "name": "Joe Bonamassa",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joesatriani",
+      "name": "Joe Satriani",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joewalsh",
+      "name": "Joe Walsh",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johncoltrane",
+      "name": "John Coltrane",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johndenver",
+      "name": "John Denver",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnleehooker",
+      "name": "John Lee Hooker",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnlegend",
+      "name": "John Legend",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnlennon",
+      "name": "John Lennon",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnmayer",
+      "name": "John Mayer",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnmellencamp",
+      "name": "John Mellencamp",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnprine",
+      "name": "John Prine",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnsummit",
+      "name": "John Summit",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnwilliams",
+      "name": "John Williams",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-johnnycash",
+      "name": "Johnny Cash",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jonasbrothers",
+      "name": "Jonas Brothers",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jonimitchell",
+      "name": "Joni Mitchell",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joshgroban",
+      "name": "Josh Groban",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-journey",
+      "name": "Journey",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-joydivision",
+      "name": "Joy Division",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-judaspriest",
+      "name": "Judas Priest",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-juicewrld",
+      "name": "Juice WRLD",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-jungkook",
+      "name": "Jung Kook",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-justinbieber",
+      "name": "Justin Bieber",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-justintimberlake",
+      "name": "Justin Timberlake",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kaceymusgraves",
+      "name": "Kacey Musgraves",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kanebrown",
+      "name": "Kane Brown",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kansas",
+      "name": "Kansas",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kanyewest",
+      "name": "Kanye West",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-karnivool",
+      "name": "Karnivool",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-karolg",
+      "name": "Karol G",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-katyperry",
+      "name": "Katy Perry",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kcandthesunshineband",
+      "name": "KC and the Sunshine Band",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-keane",
+      "name": "Keane",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-keithurban",
+      "name": "Keith Urban",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kellyclarkson",
+      "name": "Kelly Clarkson",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kendricklamar",
+      "name": "Kendrick Lamar",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kennyburrell",
+      "name": "Kenny Burrell",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kennychesney",
+      "name": "Kenny Chesney",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kennyloggins",
+      "name": "Kenny Loggins",
+      "pool": "other-genres",
+      "approvedBatch": 21,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kennyrogers",
+      "name": "Kenny Rogers",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kesha",
+      "name": "Kesha",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-khalid",
+      "name": "Khalid",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kidcudi",
+      "name": "Kid Cudi",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-killswitchengage",
+      "name": "Killswitch Engage",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kingcrimson",
+      "name": "King Crimson",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kingsofleon",
+      "name": "Kings of Leon",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kiss",
+      "name": "KISS",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-knucklepuck",
+      "name": "Knuckle Puck",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kodakblack",
+      "name": "Kodak Black",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-koolthegang",
+      "name": "Kool & the Gang",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-korn",
+      "name": "Korn",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-kriskristofferson",
+      "name": "Kris Kristofferson",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ladya",
+      "name": "Lady A",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ladygaga",
+      "name": "Lady Gaga",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-laineywilson",
+      "name": "Lainey Wilson",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lambofgod",
+      "name": "Lamb of God",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lanadelrey",
+      "name": "Lana Del Rey",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-langlang",
+      "name": "Lang Lang",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-latto",
+      "name": "Latto",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-laurynhill",
+      "name": "Lauryn Hill",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-leannrimes",
+      "name": "LeAnn Rimes",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ledzeppelin",
+      "name": "Led Zeppelin",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-leeannwomack",
+      "name": "Lee Ann Womack",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-leprous",
+      "name": "Leprous",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lewiscapaldi",
+      "name": "Lewis Capaldi",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lifehouse",
+      "name": "Lifehouse",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lilbaby",
+      "name": "Lil Baby",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lildurk",
+      "name": "Lil Durk",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-liljon",
+      "name": "Lil Jon",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lilnasx",
+      "name": "Lil Nas X",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-liluzivert",
+      "name": "Lil Uzi Vert",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lilwayne",
+      "name": "Lil Wayne",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lilyachty",
+      "name": "Lil Yachty",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-limpbizkit",
+      "name": "Limp Bizkit",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lindaronstadt",
+      "name": "Linda Ronstadt",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-linkinpark",
+      "name": "Linkin Park",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lionelrichie",
+      "name": "Lionel Richie",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-littlebigtown",
+      "name": "Little Big Town",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-littlemix",
+      "name": "Little Mix",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-littlerichard",
+      "name": "Little Richard",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-littleriverband",
+      "name": "Little River Band",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-live",
+      "name": "Live",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-livingcolour",
+      "name": "Living Colour",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-llcoolj",
+      "name": "LL Cool J",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lmfao",
+      "name": "LMFAO",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-logic",
+      "name": "Logic",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lorde",
+      "name": "Lorde",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lorettalynn",
+      "name": "Loretta Lynn",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lornashore",
+      "name": "Lorna Shore",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-loureed",
+      "name": "Lou Reed",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-louisarmstrong",
+      "name": "Louis Armstrong",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lucianopavarotti",
+      "name": "Luciano Pavarotti",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ludacris",
+      "name": "Ludacris",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-luisfonsi",
+      "name": "Luis Fonsi",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lukebryan",
+      "name": "Luke Bryan",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lukecombs",
+      "name": "Luke Combs",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-lynyrdskynyrd",
+      "name": "Lynyrd Skynyrd",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-m83",
+      "name": "M83",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-macmiller",
+      "name": "Mac Miller",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-machinegunkelly",
+      "name": "Machine Gun Kelly",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-machinehead",
+      "name": "Machine Head",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-macklemore",
+      "name": "Macklemore",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-macklemoreryanlewis",
+      "name": "Macklemore & Ryan Lewis",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-madisonbeer",
+      "name": "Madison Beer",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-madonna",
+      "name": "Madonna",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-majorlazer",
+      "name": "Major Lazer",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-maluma",
+      "name": "Maluma",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-marcanthony",
+      "name": "Marc Anthony",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-marenmorris",
+      "name": "Maren Morris",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mariahcarey",
+      "name": "Mariah Carey",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-marilynmanson",
+      "name": "Marilyn Manson",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-maroon5",
+      "name": "Maroon 5",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-marshmello",
+      "name": "Marshmello",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-martinamcbride",
+      "name": "Martina McBride",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-marvingaye",
+      "name": "Marvin Gaye",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-maryjblige",
+      "name": "Mary J. Blige",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mastodon",
+      "name": "Mastodon",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-matchboxtwenty",
+      "name": "Matchbox Twenty",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-maydayparade",
+      "name": "Mayday Parade",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mazzystar",
+      "name": "Mazzy Star",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-meatloaf",
+      "name": "Meat Loaf",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-meekmill",
+      "name": "Meek Mill",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-megadeth",
+      "name": "Megadeth",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-meganmoroney",
+      "name": "Megan Moroney",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-megantheestallion",
+      "name": "Megan Thee Stallion",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-meghantrainor",
+      "name": "Meghan Trainor",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-melaniemartinez",
+      "name": "Melanie Martinez",
+      "pool": "other-genres",
+      "approvedBatch": 24,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-melissaetheridge",
+      "name": "Melissa Etheridge",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-menatwork",
+      "name": "Men at Work",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-menwithouthats",
+      "name": "Men Without Hats",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-merlehaggard",
+      "name": "Merle Haggard",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-meshuggah",
+      "name": "Meshuggah",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-metallica",
+      "name": "Metallica",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mfdoom",
+      "name": "MF DOOM",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mgmt",
+      "name": "MGMT",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-michaelbolton",
+      "name": "Michael Bolton",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-michaelbuble",
+      "name": "Michael Bublé",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-michaeljackson",
+      "name": "Michael Jackson",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-migos",
+      "name": "Migos",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-milesdavis",
+      "name": "Miles Davis",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mileycyrus",
+      "name": "Miley Cyrus",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mirandalambert",
+      "name": "Miranda Lambert",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-missyelliott",
+      "name": "Missy Elliott",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-moby",
+      "name": "Moby",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-modernbaseball",
+      "name": "Modern Baseball",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-modestmouse",
+      "name": "Modest Mouse",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-morbidangel",
+      "name": "Morbid Angel",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-morganwallen",
+      "name": "Morgan Wallen",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-motionlessinwhite",
+      "name": "Motionless in White",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-motleycrue",
+      "name": "Motley Crue",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-motorhead",
+      "name": "Motörhead",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-movements",
+      "name": "Movements",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mrbig",
+      "name": "Mr. Big",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-muddywaters",
+      "name": "Muddy Waters",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mudvayne",
+      "name": "Mudvayne",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mumfordsons",
+      "name": "Mumford & Sons",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-muse",
+      "name": "Muse",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mybloodyvalentine",
+      "name": "My Bloody Valentine",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mychemicalromance",
+      "name": "My Chemical Romance",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-mymorningjacket",
+      "name": "My Morning Jacket",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nwa",
+      "name": "N.W.A",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nas",
+      "name": "Nas",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-natkingcole",
+      "name": "Nat King Cole",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-natashabedingfield",
+      "name": "Natasha Bedingfield",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nbayoungboy",
+      "name": "NBA YoungBoy",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-neyo",
+      "name": "Ne-Yo",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-neckdeep",
+      "name": "Neck Deep",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-neildiamond",
+      "name": "Neil Diamond",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-neilyoung",
+      "name": "Neil Young",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nelly",
+      "name": "Nelly",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nellyfurtado",
+      "name": "Nelly Furtado",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-newfoundglory",
+      "name": "New Found Glory",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-newkidsontheblock",
+      "name": "New Kids on the Block",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-niallhoran",
+      "name": "Niall Horan",
+      "pool": "other-genres",
+      "approvedBatch": 24,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nickdrake",
+      "name": "Nick Drake",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nickelback",
+      "name": "Nickelback",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nickiminaj",
+      "name": "Nicki Minaj",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nightwish",
+      "name": "Nightwish",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ninasimone",
+      "name": "Nina Simone",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nineinchnails",
+      "name": "Nine Inch Nails",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nirvana",
+      "name": "Nirvana",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-noahkahan",
+      "name": "Noah Kahan",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-norahjones",
+      "name": "Norah Jones",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-nsync",
+      "name": "NSYNC",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-oasis",
+      "name": "Oasis",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-obituary",
+      "name": "Obituary",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-odesza",
+      "name": "ODESZA",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ofmonstersandmen",
+      "name": "Of Monsters and Men",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-olddominion",
+      "name": "Old Dominion",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-olivianewtonjohn",
+      "name": "Olivia Newton-John",
+      "pool": "other-genres",
+      "approvedBatch": 23,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-oliviarodrigo",
+      "name": "Olivia Rodrigo",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-onedirection",
+      "name": "One Direction",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-onerepublic",
+      "name": "OneRepublic",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-opeth",
+      "name": "Opeth",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-oscarpeterson",
+      "name": "Oscar Peterson",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-otisredding",
+      "name": "Otis Redding",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-outkast",
+      "name": "Outkast",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-overkill",
+      "name": "Overkill",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-owlcity",
+      "name": "Owl City",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ozzyosbourne",
+      "name": "Ozzy Osbourne",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pnk",
+      "name": "P!nk",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pod",
+      "name": "P.O.D.",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-panicatthedisco",
+      "name": "Panic! at the Disco",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pantera",
+      "name": "Pantera",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-paparoach",
+      "name": "Papa Roach",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-paramore",
+      "name": "Paramore",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-parkermccollum",
+      "name": "Parker McCollum",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-parkwaydrive",
+      "name": "Parkway Drive",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-parliament",
+      "name": "Parliament",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-patbenatar",
+      "name": "Pat Benatar",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-patmetheny",
+      "name": "Pat Metheny",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-patsycline",
+      "name": "Patsy Cline",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-paulmccartney",
+      "name": "Paul McCartney",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-paulsimon",
+      "name": "Paul Simon",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-paulaabdul",
+      "name": "Paula Abdul",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pearljam",
+      "name": "Pearl Jam",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-periphery",
+      "name": "Periphery",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-petshopboys",
+      "name": "Pet Shop Boys",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-peterframpton",
+      "name": "Peter Frampton",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-petergabriel",
+      "name": "Peter Gabriel",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-philcollins",
+      "name": "Phil Collins",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-phish",
+      "name": "Phish",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-phoebebridgers",
+      "name": "Phoebe Bridgers",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-phoenix",
+      "name": "Phoenix",
+      "pool": "other-genres",
+      "approvedBatch": 19,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-piercetheveil",
+      "name": "Pierce the Veil",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pinkfloyd",
+      "name": "Pink Floyd",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pitbull",
+      "name": "Pitbull",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pixies",
+      "name": "Pixies",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-playboicarti",
+      "name": "Playboi Carti",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-poison",
+      "name": "Poison",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-polyphia",
+      "name": "Polyphia",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-popsmoke",
+      "name": "Pop Smoke",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-poppy",
+      "name": "Poppy",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-porcupinetree",
+      "name": "Porcupine Tree",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-portugaltheman",
+      "name": "Portugal. The Man",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-postmalone",
+      "name": "Post Malone",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-primus",
+      "name": "Primus",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-prince",
+      "name": "Prince",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-psy",
+      "name": "PSY",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-publicenemy",
+      "name": "Public Enemy",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-puddleofmudd",
+      "name": "Puddle of Mudd",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pureprairieleague",
+      "name": "Pure Prairie League",
+      "pool": "other-genres",
+      "approvedBatch": 20,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pushat",
+      "name": "Pusha T",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-pussycatdolls",
+      "name": "Pussycat Dolls",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-queen",
+      "name": "Queen",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-queensofthestoneage",
+      "name": "Queens of the Stone Age",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-queensryche",
+      "name": "Queensrÿche",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-quietriot",
+      "name": "Quiet Riot",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rkelly",
+      "name": "R. Kelly",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rem",
+      "name": "R.E.M.",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-radiohead",
+      "name": "Radiohead",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rageagainstthemachine",
+      "name": "Rage Against the Machine",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rainbow",
+      "name": "Rainbow",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rammstein",
+      "name": "Rammstein",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ramones",
+      "name": "Ramones",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-randytravis",
+      "name": "Randy Travis",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rascalflatts",
+      "name": "Rascal Flatts",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ratt",
+      "name": "Ratt",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-raycharles",
+      "name": "Ray Charles",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-raylamontagne",
+      "name": "Ray LaMontagne",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rebamcentire",
+      "name": "Reba McEntire",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-redhotchilipeppers",
+      "name": "Red Hot Chili Peppers",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-reelbigfish",
+      "name": "Reel Big Fish",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-reospeedwagon",
+      "name": "REO Speedwagon",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rexorangecounty",
+      "name": "Rex Orange County",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rickastley",
+      "name": "Rick Astley",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rickross",
+      "name": "Rick Ross",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rickymartin",
+      "name": "Ricky Martin",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rihanna",
+      "name": "Rihanna",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ringostarr",
+      "name": "Ringo Starr",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-riseagainst",
+      "name": "Rise Against",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rivalsons",
+      "name": "Rival Sons",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-robzombie",
+      "name": "Rob Zombie",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-robertplant",
+      "name": "Robert Plant",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rodstewart",
+      "name": "Rod Stewart",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rogerwaters",
+      "name": "Roger Waters",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rosalia",
+      "name": "Rosalía",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-royorbison",
+      "name": "Roy Orbison",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-royalblood",
+      "name": "Royal Blood",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rundmc",
+      "name": "Run-DMC",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-rush",
+      "name": "Rush",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sabaton",
+      "name": "Sabaton",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sabrinacarpenter",
+      "name": "Sabrina Carpenter",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-samcooke",
+      "name": "Sam Cooke",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-samhunt",
+      "name": "Sam Hunt",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-samsmith",
+      "name": "Sam Smith",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sammydavisjr",
+      "name": "Sammy Davis Jr.",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-santana",
+      "name": "Santana",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sarabareilles",
+      "name": "Sara Bareilles",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sarahmclachlan",
+      "name": "Sarah McLachlan",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-scorpions",
+      "name": "Scorpions",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-scottymccreery",
+      "name": "Scotty McCreery",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-seal",
+      "name": "Seal",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-seankingston",
+      "name": "Sean Kingston",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-seanpaul",
+      "name": "Sean Paul",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-seether",
+      "name": "Seether",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-selenagomez",
+      "name": "Selena Gomez",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-semisonic",
+      "name": "Semisonic",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sepultura",
+      "name": "Sepultura",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sevendust",
+      "name": "Sevendust",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sexpistols",
+      "name": "Sex Pistols",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sexyyred",
+      "name": "Sexyy Red",
+      "pool": "other-genres",
+      "approvedBatch": 18,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shaboozey",
+      "name": "Shaboozey",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shaggy",
+      "name": "Shaggy",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shakira",
+      "name": "Shakira",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shaniatwain",
+      "name": "Shania Twain",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shawnmendes",
+      "name": "Shawn Mendes",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sherylcrow",
+      "name": "Sheryl Crow",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-shinedown",
+      "name": "Shinedown",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sia",
+      "name": "Sia",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-silksonic",
+      "name": "Silk Sonic",
+      "pool": "other-genres",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-silverchair",
+      "name": "Silverchair",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-silverstein",
+      "name": "Silverstein",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-silversunpickups",
+      "name": "Silversun Pickups",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-simongarfunkel",
+      "name": "Simon & Garfunkel",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-simpleminds",
+      "name": "Simple Minds",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-simpleplan",
+      "name": "Simple Plan",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-skidrow",
+      "name": "Skid Row",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-skrillex",
+      "name": "Skrillex",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-slash",
+      "name": "Slash",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-slayer",
+      "name": "Slayer",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sleeptoken",
+      "name": "Sleep Token",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sleepingwithsirens",
+      "name": "Sleeping with Sirens",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-slipknot",
+      "name": "Slipknot",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-slowdive",
+      "name": "Slowdive",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-slythefamilystone",
+      "name": "Sly & the Family Stone",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-smokeyrobinson",
+      "name": "Smokey Robinson",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-snoopdogg",
+      "name": "Snoop Dogg",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-snowpatrol",
+      "name": "Snow Patrol",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-soen",
+      "name": "Soen",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sonicyouth",
+      "name": "Sonic Youth",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-souljaboy",
+      "name": "Soulja Boy",
+      "pool": "other-genres",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-soundgarden",
+      "name": "Soundgarden",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-spicegirls",
+      "name": "Spice Girls",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-spiritbox",
+      "name": "Spiritbox",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-staind",
+      "name": "Staind",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stangetz",
+      "name": "Stan Getz",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-statechamps",
+      "name": "State Champs",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-steelydan",
+      "name": "Steely Dan",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-steppenwolf",
+      "name": "Steppenwolf",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-steveaoki",
+      "name": "Steve Aoki",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stevemillerband",
+      "name": "Steve Miller Band",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-steveperry",
+      "name": "Steve Perry",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stevevai",
+      "name": "Steve Vai",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stevewinwood",
+      "name": "Steve Winwood",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stevenwilson",
+      "name": "Steven Wilson",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stevierayvaughan",
+      "name": "Stevie Ray Vaughan",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-steviewonder",
+      "name": "Stevie Wonder",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stonesour",
+      "name": "Stone Sour",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-stonetemplepilots",
+      "name": "Stone Temple Pilots",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sturgillsimpson",
+      "name": "Sturgill Simpson",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-styx",
+      "name": "Styx",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sublime",
+      "name": "Sublime",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sum41",
+      "name": "Sum 41",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-supertramp",
+      "name": "Supertramp",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-survivor",
+      "name": "Survivor",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-swedishhousemafia",
+      "name": "Swedish House Mafia",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-switchfoot",
+      "name": "Switchfoot",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sylosis",
+      "name": "Sylosis",
+      "pool": "rock-metal",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-symphonyx",
+      "name": "Symphony X",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-systemofadown",
+      "name": "System of a Down",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-sza",
+      "name": "SZA",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tpain",
+      "name": "T-Pain",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-trex",
+      "name": "T. Rex",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ti",
+      "name": "T.I.",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-taiocruz",
+      "name": "Taio Cruz",
+      "pool": "other-genres",
+      "approvedBatch": 21,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tajmahal",
+      "name": "Taj Mahal",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-takingbacksunday",
+      "name": "Taking Back Sunday",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-talkingheads",
+      "name": "Talking Heads",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tameimpala",
+      "name": "Tame Impala",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tammywynette",
+      "name": "Tammy Wynette",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tatemcrae",
+      "name": "Tate McRae",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-taylorswift",
+      "name": "Taylor Swift",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tearsforfears",
+      "name": "Tears for Fears",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tednugent",
+      "name": "Ted Nugent",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-teddyswims",
+      "name": "Teddy Swims",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tesla",
+      "name": "Tesla",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tesseract",
+      "name": "TesseracT",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-testament",
+      "name": "Testament",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-the1975",
+      "name": "The 1975",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theallamericanrejects",
+      "name": "The All-American Rejects",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theallmanbrothersband",
+      "name": "The Allman Brothers Band",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theanimals",
+      "name": "The Animals",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theb52s",
+      "name": "The B-52's",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theband",
+      "name": "The Band",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thebandcamino",
+      "name": "The Band CAMINO",
+      "pool": "other-genres",
+      "approvedBatch": 19,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thebangles",
+      "name": "The Bangles",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thebeachboys",
+      "name": "The Beach Boys",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thebeatles",
+      "name": "The Beatles",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theblackcrowes",
+      "name": "The Black Crowes",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theblackeyedpeas",
+      "name": "The Black Eyed Peas",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theblackkeys",
+      "name": "The Black Keys",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thebyrds",
+      "name": "The Byrds",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecarpenters",
+      "name": "The Carpenters",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecars",
+      "name": "The Cars",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thechainsmokers",
+      "name": "The Chainsmokers",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecharliedanielsband",
+      "name": "The Charlie Daniels Band",
+      "pool": "other-genres",
+      "approvedBatch": 20,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thechicks",
+      "name": "The Chicks",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theclash",
+      "name": "The Clash",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecommodores",
+      "name": "The Commodores",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecranberries",
+      "name": "The Cranberries",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecult",
+      "name": "The Cult",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thecure",
+      "name": "The Cure",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thedarkness",
+      "name": "The Darkness",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thedavematthewsband",
+      "name": "The Dave Matthews Band",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thedoobiebrothers",
+      "name": "The Doobie Brothers",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thedoors",
+      "name": "The Doors",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theeverlybrothers",
+      "name": "The Everly Brothers",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theflaminglips",
+      "name": "The Flaming Lips",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thefourtops",
+      "name": "The Four Tops",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thefray",
+      "name": "The Fray",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thegogos",
+      "name": "The Go-Go's",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thegoogoodolls",
+      "name": "The Goo Goo Dolls",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theguesswho",
+      "name": "The Guess Who",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thehighwaymen",
+      "name": "The Highwaymen",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thehives",
+      "name": "The Hives",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thehollies",
+      "name": "The Hollies",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thehumanleague",
+      "name": "The Human League",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theisleybrothers",
+      "name": "The Isley Brothers",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thejgeilsband",
+      "name": "The J. Geils Band",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thejackson5",
+      "name": "The Jackson 5",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thejesusandmarychain",
+      "name": "The Jesus and Mary Chain",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thejudds",
+      "name": "The Judds",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thekillers",
+      "name": "The Killers",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thekinks",
+      "name": "The Kinks",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theknack",
+      "name": "The Knack",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thelumineers",
+      "name": "The Lumineers",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-themamasthepapas",
+      "name": "The Mamas & the Papas",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-themarshalltuckerband",
+      "name": "The Marshall Tucker Band",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-themonkees",
+      "name": "The Monkees",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theneighbourhood",
+      "name": "The Neighbourhood",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thenotoriousbig",
+      "name": "The Notorious B.I.G.",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theoffspring",
+      "name": "The Offspring",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theoutfield",
+      "name": "The Outfield",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thepolice",
+      "name": "The Police",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thepretenders",
+      "name": "The Pretenders",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theprettyreckless",
+      "name": "The Pretty Reckless",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theproclaimers",
+      "name": "The Proclaimers",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theraconteurs",
+      "name": "The Raconteurs",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theredclaystrays",
+      "name": "The Red Clay Strays",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thereplacements",
+      "name": "The Replacements",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-therollingstones",
+      "name": "The Rolling Stones",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theromantics",
+      "name": "The Romantics",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-therunaways",
+      "name": "The Runaways",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thescript",
+      "name": "The Script",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theshins",
+      "name": "The Shins",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thesmashingpumpkins",
+      "name": "The Smashing Pumpkins",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thesmiths",
+      "name": "The Smiths",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thesteeldrivers",
+      "name": "The Steeldrivers",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thestoneroses",
+      "name": "The Stone Roses",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thestorysofar",
+      "name": "The Story So Far",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thestrokes",
+      "name": "The Strokes",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thesupremes",
+      "name": "The Supremes",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thetemptations",
+      "name": "The Temptations",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thetravelingwilburys",
+      "name": "The Traveling Wilburys",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theused",
+      "name": "The Used",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thevelvetunderground",
+      "name": "The Velvet Underground",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theverve",
+      "name": "The Verve",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thewarondrugs",
+      "name": "The War on Drugs",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theweeknd",
+      "name": "The Weeknd",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thewhitestripes",
+      "name": "The White Stripes",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thewho",
+      "name": "The Who",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thewonderyears",
+      "name": "The Wonder Years",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theyardbirds",
+      "name": "The Yardbirds",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thezombies",
+      "name": "The Zombies",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-theloniousmonk",
+      "name": "Thelonious Monk",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-themcrookedvultures",
+      "name": "Them Crooked Vultures",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thinlizzy",
+      "name": "Thin Lizzy",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thirdeyeblind",
+      "name": "Third Eye Blind",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-thomasrhett",
+      "name": "Thomas Rhett",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-threedaysgrace",
+      "name": "Three Days Grace",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-threedognight",
+      "name": "Three Dog Night",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tiesto",
+      "name": "Tiësto",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-timmcgraw",
+      "name": "Tim McGraw",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-timbaland",
+      "name": "Timbaland",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tinaturner",
+      "name": "Tina Turner",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tlc",
+      "name": "TLC",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tobykeith",
+      "name": "Toby Keith",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tomjones",
+      "name": "Tom Jones",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tompettyandtheheartbreakers",
+      "name": "Tom Petty and the Heartbreakers",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tonybennett",
+      "name": "Tony Bennett",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tool",
+      "name": "Tool",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tootsandthemaytals",
+      "name": "Toots and the Maytals",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-toto",
+      "name": "Toto",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tracychapman",
+      "name": "Tracy Chapman",
+      "pool": "other-genres",
+      "approvedBatch": 20,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-traffic",
+      "name": "Traffic",
+      "pool": "rock-metal",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-train",
+      "name": "Train",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-trampledbyturtles",
+      "name": "Trampled by Turtles",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-travisscott",
+      "name": "Travis Scott",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-travistritt",
+      "name": "Travis Tritt",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-treatyoakrevival",
+      "name": "Treaty Oak Revival",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tremonti",
+      "name": "Tremonti",
+      "pool": "rock-metal",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-trivium",
+      "name": "Trivium",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-troyesivan",
+      "name": "Troye Sivan",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tupacshakur",
+      "name": "Tupac Shakur",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-turnover",
+      "name": "Turnover",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-turnpiketroubadours",
+      "name": "Turnpike Troubadours",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-turnstile",
+      "name": "Turnstile",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-twentyonepilots",
+      "name": "Twenty One Pilots",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-twistedsister",
+      "name": "Twisted Sister",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-twodoorcinemaclub",
+      "name": "Two Door Cinema Club",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tylerchilders",
+      "name": "Tyler Childers",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-tylerthecreator",
+      "name": "Tyler, the Creator",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-typeonegative",
+      "name": "Type O Negative",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-u2",
+      "name": "U2",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-unclekracker",
+      "name": "Uncle Kracker",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-underoath",
+      "name": "Underoath",
+      "pool": "rock-metal",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-uriahheep",
+      "name": "Uriah Heep",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-usher",
+      "name": "Usher",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-vampireweekend",
+      "name": "Vampire Weekend",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-vanhalen",
+      "name": "Van Halen",
+      "pool": "rock-metal",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-vanessacarlton",
+      "name": "Vanessa Carlton",
+      "pool": "other-genres",
+      "approvedBatch": 13,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-velvetrevolver",
+      "name": "Velvet Revolver",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-villagepeople",
+      "name": "Village People",
+      "pool": "other-genres",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-vincegill",
+      "name": "Vince Gill",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-volbeat",
+      "name": "Volbeat",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-vulfpeck",
+      "name": "Vulfpeck",
+      "pool": "other-genres",
+      "approvedBatch": 17,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wasp",
+      "name": "W.A.S.P.",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-warrant",
+      "name": "Warrant",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-warrenzevon",
+      "name": "Warren Zevon",
+      "pool": "rock-metal",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-waylonjennings",
+      "name": "Waylon Jennings",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ween",
+      "name": "Ween",
+      "pool": "rock-metal",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-weezer",
+      "name": "Weezer",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wham",
+      "name": "Wham!",
+      "pool": "other-genres",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-whitezombie",
+      "name": "White Zombie",
+      "pool": "rock-metal",
+      "approvedBatch": 8,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-whitechapel",
+      "name": "Whitechapel",
+      "pool": "rock-metal",
+      "approvedBatch": 14,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-whitesnake",
+      "name": "Whitesnake",
+      "pool": "rock-metal",
+      "approvedBatch": 7,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-whitneyhouston",
+      "name": "Whitney Houston",
+      "pool": "other-genres",
+      "approvedBatch": 1,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wilco",
+      "name": "Wilco",
+      "pool": "other-genres",
+      "approvedBatch": 20,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-william",
+      "name": "will.i.am",
+      "pool": "other-genres",
+      "approvedBatch": 12,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-willienelson",
+      "name": "Willie Nelson",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wizkhalifa",
+      "name": "Wiz Khalifa",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wolfmother",
+      "name": "Wolfmother",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wutangclan",
+      "name": "Wu-Tang Clan",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wyattflores",
+      "name": "Wyatt Flores",
+      "pool": "other-genres",
+      "approvedBatch": 10,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-wyntonmarsalis",
+      "name": "Wynton Marsalis",
+      "pool": "other-genres",
+      "approvedBatch": 15,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-xxxtentacion",
+      "name": "XXXTentacion",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-yellowcard",
+      "name": "Yellowcard",
+      "pool": "rock-metal",
+      "approvedBatch": 5,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-yes",
+      "name": "Yes",
+      "pool": "rock-metal",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-yoyoma",
+      "name": "Yo-Yo Ma",
+      "pool": "other-genres",
+      "approvedBatch": 16,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-youngthegiant",
+      "name": "Young the Giant",
+      "pool": "rock-metal",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-youngthug",
+      "name": "Young Thug",
+      "pool": "other-genres",
+      "approvedBatch": 4,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zacbrownband",
+      "name": "Zac Brown Band",
+      "pool": "other-genres",
+      "approvedBatch": 6,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zachbryan",
+      "name": "Zach Bryan",
+      "pool": "other-genres",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zaralarsson",
+      "name": "Zara Larsson",
+      "pool": "other-genres",
+      "approvedBatch": 9,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zayn",
+      "name": "Zayn",
+      "pool": "other-genres",
+      "approvedBatch": 24,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zedd",
+      "name": "Zedd",
+      "pool": "other-genres",
+      "approvedBatch": 3,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-ziggymarley",
+      "name": "Ziggy Marley",
+      "pool": "other-genres",
+      "approvedBatch": 11,
+      "metadataStatus": "pending"
+    },
+    {
+      "id": "jamle-zztop",
+      "name": "ZZ Top",
+      "pool": "rock-metal",
+      "approvedBatch": 2,
+      "metadataStatus": "pending"
+    }
+  ]
+}
