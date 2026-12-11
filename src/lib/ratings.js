@@ -81,7 +81,7 @@ export const ratingScale = [
   },
   {
     "min": 2,
-    "label": "Really Poor Effort",
+    "label": "Egregious and Sad",
     "color": "#9D574C"
   },
   {
