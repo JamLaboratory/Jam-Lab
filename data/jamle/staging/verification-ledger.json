@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-12",
+  "scope": 957,
+  "counts": {
+    "fullyVerified": 0,
+    "partial": 2,
+    "unresolved": 0,
+    "untouched": 955,
+    "listenerVerified": 0
+  },
+  "scopeNote": "Counts refer to this independent ledger only; existing candidate and staging files not promoted. Partial records require remaining field checks.",
+  "records": {
+    "jamle-aperfectcircle": {
+      "status": "partial",
+      "checkedAt": "2026-12-12",
+      "fields": {
+        "identity": {
+          "value": "A Perfect Circle",
+          "sources": [
+            "https://www.aperfectcircle.com/",
+            "https://sheltermusic.com/artist/a-perfect-circle/"
+          ]
+        },
+        "origin": {
+          "value": "US",
+          "city": "Los Angeles",
+          "sources": [
+            "https://www.allmusic.com/artist/a-perfect-circle-p430677"
+          ]
+        },
+        "genre": {
+          "value": "Rock",
+          "subgenres": [
+            "Alternative metal",
+            "Art rock"
+          ],
+          "sources": [
+            "https://sheltermusic.com/artist/a-perfect-circle/"
+          ]
+        },
+        "discography": {
+          "count": 4,
+          "firstYear": 2000,
+          "latestYear": 2018,
+          "albums": [
+            "Mer de Noms",
+            "Thirteenth Step",
+            "eMOTIVe",
+            "Eat the Elephant"
+          ],
+          "sources": [
+            "https://www.aperfectcircle.com/",
+            "https://musicbrainz.org/artist/078a9376-3c04-4280-b7d7-b20e158f345d"
+          ],
+          "decision": "Include studio-recorded covers album eMOTIVe; exclude live, remix and compilation releases."
+        },
+        "aliases": {
+          "status": "pending"
+        },
+        "monthlyListeners": {
+          "status": "unresolved",
+          "value": null
+        }
+      }
+    },
+    "jamle-atribecalledquest": {
+      "status": "partial",
+      "checkedAt": "2026-12-12",
+      "fields": {
+        "identity": {
+          "value": "A Tribe Called Quest",
+          "sources": [
+            "https://atribecalledquest.com/blogs/discography"
+          ]
+        },
+        "discography": {
+          "count": 6,
+          "firstYear": 1990,
+          "latestYear": 2016,
+          "albums": [
+            "People’s Instinctive Travels and the Paths of Rhythm",
+            "The Low End Theory",
+            "Midnight Marauders",
+            "Beats, Rhymes and Life",
+            "The Love Movement",
+            "We Got It from Here... Thank You 4 Your Service"
+          ],
+          "sources": [
+            "https://atribecalledquest.com/blogs/discography"
+          ]
+        },
+        "origin": {
+          "status": "pending"
+        },
+        "genre": {
+          "status": "pending"
+        },
+        "aliases": {
+          "status": "pending"
+        },
+        "monthlyListeners": {
+          "status": "unresolved",
+          "value": null
+        }
+      }
+    }
+  }
+}
