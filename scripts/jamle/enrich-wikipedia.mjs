@@ -31,7 +31,8 @@ async function collect(a){
  const p=pages[0],e=await entity(p.pageprops.wikibase_item),m=mb[a.id];
  const linked=(e.claims?.P434||[]).map(c=>c.mainsnak?.datavalue?.value);
  if(m?.mbid&&linked.length&&!linked.includes(m.mbid))return {status:'identity-conflict',url:p.fullurl,linked};
- const genres=await labels(claims(e,'P136')), countries=await labels(claims(e,'P495'));
+ const genres=await labels(claims(e,'P136')); let countries=await labels(claims(e,'P495'));
+ if(!countries.length){const raw=await wiki({action:'parse',pageid:p.pageid,section:0,prop:'wikitext'}); const lead=raw.parse?.wikitext||''; const origin=lead.match(/^\s*\|\s*origin\s*=\s*(.+)$/mi); if(origin){const links=[...origin[1].matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)].map(x=>x[1]); const known=['United States','United Kingdom','England','Scotland','Wales','Northern Ireland','Canada','Australia','Germany','Sweden','Norway','Finland','France','Ireland','Japan','Brazil','Mexico','Italy','Spain','Netherlands','Denmark','Poland','New Zealand','South Korea','India','Argentina','Belgium','Switzerland','Austria','Portugal','Iceland','Greece']; const found=known.filter(k=>links.includes(k)||new RegExp('(?:^|,\\s*)'+k+'(?:\\s*$|\\s*[,<])','i').test(origin[1])); if(found.length===1)countries=found; }}
  const aliases=(e.aliases?.en||[]).map(x=>x.value);
  const titles=[p.title+' discography',p.title.replace(/\s*\([^)]*\)$/,'')+' discography',p.title];
  let sections=[],source=null;
@@ -46,5 +47,5 @@ async function collect(a){
  // Raw section retained as evidence, not treated as a verified count: table formats and nested sections vary.
  return {status:'discography-review',name:a.name,pool:a.pool,wikipediaUrl:p.fullurl,wikipediaRevision:p.lastrevid,wikidataId:e.id,wikidataRevision:e.lastrevid,identityCorroborated:!!m?.mbid&&linked.includes(m.mbid),aliases,genreCandidates:genres,countryCandidates:countries,discographyUrl:source,studioSections:sections,existingEvidence:!!ledger[a.id],monthlyListeners:null,observedAt:new Date().toISOString(),attribution:'Wikipedia contributors (CC BY-SA); Wikidata (CC0)'};
 }
-let n=0;for(const a of index.artists){if(records[a.id]||n>=Number(process.env.JAMLE_LIMIT||25))continue;try{records[a.id]=await collect(a)}catch(e){console.error(a.name,e.message);break}n++;await fs.writeFile(output+'.tmp',JSON.stringify({schemaVersion:1,records},null,2)+'\n');await fs.rename(output+'.tmp',output)}
+let n=0;for(const a of index.artists){if((records[a.id]&&(!process.env.JAMLE_RETRY||records[a.id].retryVersion===2||(records[a.id].status==='discography-review'&&records[a.id].countryCandidates?.length&&records[a.id].studioSections?.length)))||n>=Number(process.env.JAMLE_LIMIT||25))continue;try{const fresh=await collect(a); records[a.id]={...fresh,retryVersion:2,previousEvidence:records[a.id]??null}}catch(e){console.error(a.name,e.message);break}n++;await fs.writeFile(output+'.tmp',JSON.stringify({schemaVersion:1,records},null,2)+'\n');await fs.rename(output+'.tmp',output)}
 console.log('New candidates',n,'total',Object.keys(records).length);if(!n&&Object.keys(records).length<index.artists.length)process.exitCode=1;
