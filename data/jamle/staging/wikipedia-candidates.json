@@ -3,11 +3,21 @@
   "records": {
     "jamle-2chainz": {
       "status": "identity-review",
-      "choices": []
+      "choices": [],
+      "retryVersion": 2,
+      "previousEvidence": {
+        "status": "identity-review",
+        "choices": []
+      }
     },
     "jamle-21savage": {
       "status": "identity-review",
-      "choices": []
+      "choices": [],
+      "retryVersion": 2,
+      "previousEvidence": {
+        "status": "identity-review",
+        "choices": []
+      }
     },
     "jamle-3doorsdown": {
       "status": "discography-review",
