@@ -46,7 +46,8 @@ const tax = {
     "Blackened Death Metal",
     "Technical Death Metal",
     "Folk Metal",
-    "Symphonic Metal"
+    "Symphonic Metal",
+    "Brutal Death Metal"
   ],
   "Punk & Hardcore": [
     "Punk Rock",
