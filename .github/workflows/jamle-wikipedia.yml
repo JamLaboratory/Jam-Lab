@@ -39,8 +39,19 @@ jobs:
             count=$(node -p "Object.keys(require('./data/jamle/staging/wikipedia-candidates.json').records).length")
             if [ "$count" -ge 957 ]; then break; fi
           done
+      - name: Structure and report metadata
+        run: |
+          node --check scripts/jamle/structure-wikipedia.mjs
+          node scripts/jamle/structure-wikipedia.mjs
+          git add data/jamle/staging/wikipedia-structured.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate Wikipedia metadata completeness report'
+            git push origin HEAD:jamle-artist-database
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: jamle-wikipedia-candidates
-          path: data/jamle/staging/wikipedia-candidates.json
+          path: |
+            data/jamle/staging/wikipedia-candidates.json
+            data/jamle/staging/wikipedia-structured.json
