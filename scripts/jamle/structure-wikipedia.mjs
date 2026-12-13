@@ -16,9 +16,9 @@ export function extract(raw, maxYear=new Date().getUTCFullYear()){
   }
  }else{
   for(const line of s.split('\n').filter(x=>/^\s*\*/.test(x))){
-   const m=line.match(/^\s*\*\s*''(.+?)''\s*\(((?:19|20)\d{2})\)\s*$/);
+   const m=line.match(/^\s*\*\s*(?:''(.+?)''|(.+?))\s*\(((?:19|20)\d{2})\)\s*$/);
    if(!m)return null;
-   albums.push({title:m[1].replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g,'$1'),year:Number(m[2])});
+   albums.push({title:(m[1]||m[2]).replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g,'$1'),year:Number(m[3])});
   }
  }
  if(!albums.length||albums.some(a=>a.year>maxYear||/deluxe|remaster|reissue|unreleased/i.test(a.title))||new Set(albums.map(a=>a.title.toLowerCase())).size!==albums.length)return null;
@@ -28,7 +28,7 @@ async function main(){
  const dir='data/jamle/staging/';
  const index=JSON.parse(await fs.readFile('data/jamle/editorial-index.json','utf8'));
  const candidates=JSON.parse(await fs.readFile(dir+'wikipedia-candidates.json','utf8')).records;
- const records={}, missing={identity:0,origin:0,genres:0,aliases:0,discography:0};let complete=0;
+ const records={}, missing={identity:0,origin:0,genres:0,discography:0};let complete=0;
  for(const a of index.artists){
   const c=candidates[a.id], identity=c?.status==='discography-review'&&!!c.wikipediaUrl;
   const origin=identity&&c.countryCandidates?.length===1?c.countryCandidates[0]:null;
@@ -37,7 +37,7 @@ async function main(){
   const discography=identity&&c.studioSections?.length===1?extract(c.studioSections[0].wikitext):null;
   const fields={identity:identity?a.name:null,origin,genres,aliases,discography};
   for(const k of Object.keys(missing))if(fields[k]===null)missing[k]++;
-  const all=Object.values(fields).every(v=>v!==null);if(all)complete++;
+  const all=Object.keys(missing).every(k=>fields[k]!==null);if(all)complete++;
   records[a.id]={...fields,status:all?'structured-candidate':'needs-review',sources:c?{artist:c.wikipediaUrl??null,artistRevision:c.wikipediaRevision??null,discography:c.discographyUrl??null,discographyRevision:c.studioSections?.[0]?.revision??null,wikidataId:c.wikidataId??null}:null};
  }
  const report={scope:index.artists.length,completeStructuredCandidates:complete,missing,records};
