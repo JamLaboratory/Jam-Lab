@@ -3,6 +3,37 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "archspire-too-fast-to-die",
+  "artist": "Archspire",
+  "album": "Too Fast to Die",
+  "year": 2026,
+  "genre": "Technical Death Metal / Death Metal / Extreme Metal / Progressive Metal / Brutal Death Metal",
+  "genres": [
+    "Technical Death Metal",
+    "Death Metal",
+    "Extreme Metal",
+    "Progressive Metal",
+    "Brutal Death Metal"
+  ],
+  "published": "2026-12-13",
+  "cover": "https://artwork.jamlaboratory.com/uploads/522be1fc-8b1e-4748-89a3-59a0ed963bcb.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": 7,
+    "performance": 10,
+    "production": 8.5,
+    "intangibles": 9
+  },
+  "body": [
+    "Archspire is one of those modern metal bands leading the way in creativity, intensity, and speed. Their 2026 release, *Too Fast to Die*, expands on what we already know: this is one of the most extreme bands out there. However, this album, to me, puts Archspire in a new category of metal bands with its willingness to abandon speed at times in favor of melody and creativity.",
+    "A number of tracks, including “The Vessel” and “Limb of Leviticus,” showcase an excellent distribution of musical responsibilities, allowing each arm of the band to showcase its skill. At times, you can appreciate obliterating basslines, and at other times, the vocals shine brightest. The vocals themselves are probably Archspire’s golden goose, but each member of the band demonstrates extreme proficiency and speed. This band is awesome because they balance technicality with brutality in a perfect manner.",
+    "“Carrion Ladder” is probably the highlight here, mostly for its clear presence as the heaviest song on the album.",
+    "Other tracks stand out, though, as there’s a clear willingness to adopt different movements within each song. Some even have call-and-response sections, with smashing riffs paired alongside a cappella vocals that move a million miles an hour, even keeping Busta Rhymes on his toes.",
+    "This is one of the better metal releases of the year and again demonstrates the imaginary arms race I have between this group and Psycroptic.",
+    "There’s no need to deviate from a style that nobody can copy. Meshuggah may have to hand down the torch to these Canadian boys after this one."
+  ]
+},{
+
   "slug": "aether-realm-season-of-bloodshed",
   "artist": "Æther Realm",
   "album": "Season of Bloodshed",
