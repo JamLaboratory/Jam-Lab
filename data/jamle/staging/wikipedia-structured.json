@@ -5,8 +5,7 @@
     "identity": 226,
     "origin": 568,
     "genres": 234,
-    "aliases": 226,
-    "discography": 496
+    "discography": 494
   },
   "records": {
     "jamle-2chainz": {
@@ -35953,7 +35952,81 @@
         "Samuel Timothy McGraw",
         "Timothy McGraw"
       ],
-      "discography": null,
+      "discography": {
+        "albums": [
+          {
+            "title": "Tim McGraw",
+            "year": 1993
+          },
+          {
+            "title": "Not a Moment Too Soon",
+            "year": 1994
+          },
+          {
+            "title": "All I Want",
+            "year": 1995
+          },
+          {
+            "title": "Everywhere",
+            "year": 1997
+          },
+          {
+            "title": "A Place in the Sun",
+            "year": 1999
+          },
+          {
+            "title": "Set This Circus Down",
+            "year": 2001
+          },
+          {
+            "title": "Tim McGraw and the Dancehall Doctors",
+            "year": 2002
+          },
+          {
+            "title": "Live Like You Were Dying",
+            "year": 2004
+          },
+          {
+            "title": "Let It Go",
+            "year": 2007
+          },
+          {
+            "title": "Southern Voice",
+            "year": 2009
+          },
+          {
+            "title": "Emotional Traffic",
+            "year": 2012
+          },
+          {
+            "title": "Two Lanes of Freedom",
+            "year": 2013
+          },
+          {
+            "title": "Sundown Heaven Town",
+            "year": 2014
+          },
+          {
+            "title": "Damn Country Music",
+            "year": 2015
+          },
+          {
+            "title": "''The Rest of Our Life'' (with Faith Hill)",
+            "year": 2017
+          },
+          {
+            "title": "Here on Earth",
+            "year": 2020
+          },
+          {
+            "title": "Standing Room Only",
+            "year": 2023
+          }
+        ],
+        "studioAlbumCount": 17,
+        "debutYear": 1993,
+        "latestYear": 2023
+      },
       "status": "needs-review",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Tim_McGraw",
@@ -37837,7 +37910,85 @@
         "Vincent Grant Gill",
         "Vince Grant Gill"
       ],
-      "discography": null,
+      "discography": {
+        "albums": [
+          {
+            "title": "The Things That Matter",
+            "year": 1985
+          },
+          {
+            "title": "The Way Back Home",
+            "year": 1987
+          },
+          {
+            "title": "When I Call Your Name",
+            "year": 1989
+          },
+          {
+            "title": "Pocket Full of Gold",
+            "year": 1991
+          },
+          {
+            "title": "I Still Believe in You",
+            "year": 1992
+          },
+          {
+            "title": "Let There Be Peace on Earth",
+            "year": 1993
+          },
+          {
+            "title": "When Love Finds You",
+            "year": 1994
+          },
+          {
+            "title": "High Lonesome Sound",
+            "year": 1996
+          },
+          {
+            "title": "The Key",
+            "year": 1998
+          },
+          {
+            "title": "Breath of Heaven: A Christmas Collection",
+            "year": 1998
+          },
+          {
+            "title": "Let's Make Sure We Kiss Goodbye",
+            "year": 2000
+          },
+          {
+            "title": "Next Big Thing",
+            "year": 2003
+          },
+          {
+            "title": "These Days",
+            "year": 2006
+          },
+          {
+            "title": "Guitar Slinger",
+            "year": 2011
+          },
+          {
+            "title": "''Bakersfield'' (with Paul Franklin)",
+            "year": 2013
+          },
+          {
+            "title": "Down to My Last Bad Habit",
+            "year": 2016
+          },
+          {
+            "title": "Okie",
+            "year": 2019
+          },
+          {
+            "title": "''Sweet Memories'' (with Paul Franklin)",
+            "year": 2023
+          }
+        ],
+        "studioAlbumCount": 18,
+        "debutYear": 1985,
+        "latestYear": 2023
+      },
       "status": "needs-review",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Vince_Gill",
