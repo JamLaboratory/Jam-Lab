@@ -30,14 +30,14 @@ jobs:
           for i in $(seq 0 39); do
             limit=25
             if [ "$i" = 0 ]; then limit=3; fi
-            JAMLE_LIMIT="$limit" node scripts/jamle/enrich-wikipedia.mjs
+            JAMLE_RETRY=1 JAMLE_LIMIT="$limit" node scripts/jamle/enrich-wikipedia.mjs
             git add data/jamle/staging/wikipedia-candidates.json
             if ! git diff --cached --quiet; then
               git commit -m "Checkpoint Wikipedia staging batch $i"
               git push origin HEAD:jamle-artist-database
             fi
             count=$(node -p "Object.keys(require('./data/jamle/staging/wikipedia-candidates.json').records).length")
-            if [ "$count" -ge 957 ]; then break; fi
+            if [ "$count" -ge 957 ] && [ "$i" -ge 39 ]; then break; fi
           done
       - name: Structure and report metadata
         run: |
