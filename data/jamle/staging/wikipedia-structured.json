@@ -1,9 +1,9 @@
 {
   "scope": 957,
-  "completeStructuredCandidates": 290,
+  "completeStructuredCandidates": 295,
   "missing": {
     "identity": 226,
-    "origin": 562,
+    "origin": 557,
     "genres": 234,
     "discography": 494
   },
@@ -1634,7 +1634,7 @@
     },
     "jamle-amywinehouse": {
       "identity": "Amy Winehouse",
-      "origin": null,
+      "origin": "United Kingdom",
       "genres": [
         "soul",
         "rhythm and blues",
@@ -1663,7 +1663,7 @@
         "debutYear": 2003,
         "latestYear": 2006
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Amy_Winehouse",
         "artistRevision": 1391145563,
@@ -2022,7 +2022,7 @@
     },
     "jamle-arianagrande": {
       "identity": "Ariana Grande",
-      "origin": null,
+      "origin": "United States",
       "genres": [
         "pop music",
         "contemporary R&B",
@@ -2070,7 +2070,7 @@
         "debutYear": 2013,
         "latestYear": 2026
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Ariana_Grande",
         "artistRevision": 1391182153,
@@ -2782,7 +2782,7 @@
     },
     "jamle-badbunny": {
       "identity": "Bad Bunny",
-      "origin": null,
+      "origin": "Puerto Rico",
       "genres": [
         "Latin trap",
         "reggaeton"
@@ -2819,7 +2819,7 @@
         "debutYear": 2018,
         "latestYear": 2025
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Bad_Bunny",
         "artistRevision": 1390860738,
@@ -3713,7 +3713,7 @@
     },
     "jamle-billieeilish": {
       "identity": "Billie Eilish",
-      "origin": null,
+      "origin": "United States",
       "genres": [
         "electropop",
         "indie pop",
@@ -3741,7 +3741,7 @@
         "debutYear": 2019,
         "latestYear": 2024
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Billie_Eilish",
         "artistRevision": 1390314025,
@@ -3858,7 +3858,7 @@
     },
     "jamle-billyjoel": {
       "identity": "Billy Joel",
-      "origin": null,
+      "origin": "United States",
       "genres": [
         "pop rock",
         "rock and roll",
@@ -3930,7 +3930,7 @@
         "debutYear": 1971,
         "latestYear": 2001
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Billy_Joel",
         "artistRevision": 1391049891,
