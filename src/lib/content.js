@@ -3,6 +3,39 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "mastodon-crack-the-skye",
+  "artist": "Mastodon",
+  "album": "Crack the Skye",
+  "year": 2009,
+  "genre": "Progressive Metal / Sludge Metal / Progressive Rock / Psychedelic Rock / Heavy Metal / Stoner Metal",
+  "genres": [
+    "Progressive Metal",
+    "Sludge Metal",
+    "Progressive Rock",
+    "Psychedelic Rock",
+    "Heavy Metal",
+    "Stoner Metal"
+  ],
+  "published": "2026-12-14",
+  "cover": "https://artwork.jamlaboratory.com/uploads/043e9cfe-eed7-4814-ac2b-b35e2fa50222.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": 9.5,
+    "performance": 10,
+    "production": 10,
+    "intangibles": 10
+  },
+  "body": [
+    "*Crack the Skye* marks the emergence of Mastodon as a titan in the realm of progressive metal.",
+    "A group once defined by intense sludge metal, Mastodon fully embraces an identity grounded in complex melodic guitar movements, polyrhythms, and conceptual lyrical content. In short, the band evolved into a prog metal giant. Not only was this a new route for the outfit, but it was pursued with near perfection.",
+    "“Oblivion” opens the record with astonishing force and showcases the jingling guitar tones and psychedelic soundscapes that give the album its unique tone. The consistency of the sound, coupled with the variety of timbres used, makes this a record worth listening to repeatedly.",
+    "Hinds’ creativity across the record is really the outstanding piece that drives its success, and adding drummer Brann Dailor to the vocal rotation reflects another positive direction for the band.",
+    "Each song has handfuls of unique riffs that are recycled just enough to barely grasp before you are thrown into the next. The drumming is flawless. Dailor further cements himself as one of the modern greats here.",
+    "“The Last Baron,” to me, reflects the album’s peak—a 13-minute progressive opus that sneaks in countless movements across psychedelic, thrash, sludge, and even math-oriented sounds. The variety of riffing and texture across the album keeps you engaged and on the precipice of understanding the music sonically, yet only enough to pique your interest in returning.",
+    "What we end up with after the 50-minute runtime is a metal record that challenges the likes of Opeth, Gojira, and Dream Theater for prog metal album of the decade."
+  ]
+},{
+
   "slug": "archspire-too-fast-to-die",
   "artist": "Archspire",
   "album": "Too Fast to Die",
