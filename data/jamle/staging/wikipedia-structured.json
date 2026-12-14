@@ -1,9 +1,9 @@
 {
   "scope": 957,
-  "completeStructuredCandidates": 284,
+  "completeStructuredCandidates": 290,
   "missing": {
     "identity": 226,
-    "origin": 568,
+    "origin": 562,
     "genres": 234,
     "discography": 494
   },
@@ -692,7 +692,7 @@
     },
     "jamle-adele": {
       "identity": "Adele",
-      "origin": null,
+      "origin": "United Kingdom",
       "genres": [
         "pop music",
         "blue-eyed soul",
@@ -728,7 +728,7 @@
         "debutYear": 2008,
         "latestYear": 2021
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Adele",
         "artistRevision": 1391089362,
@@ -1036,7 +1036,7 @@
     },
     "jamle-alanismorissette": {
       "identity": "Alanis Morissette",
-      "origin": null,
+      "origin": "Canada",
       "genres": [
         "alternative rock",
         "rock music",
@@ -1102,7 +1102,7 @@
         "debutYear": 1991,
         "latestYear": 2026
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Alanis_Morissette",
         "artistRevision": 1391138435,
@@ -1132,7 +1132,7 @@
     },
     "jamle-alessiacara": {
       "identity": "Alessia Cara",
-      "origin": null,
+      "origin": "Canada",
       "genres": [
         "contemporary R&B",
         "indie pop",
@@ -1167,7 +1167,7 @@
         "debutYear": 2015,
         "latestYear": 2025
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Alessia_Cara",
         "artistRevision": 1388120429,
@@ -1257,7 +1257,7 @@
     },
     "jamle-aliciakeys": {
       "identity": "Alicia Keys",
-      "origin": null,
+      "origin": "United States",
       "genres": [
         "contemporary R&B",
         "pop music"
@@ -1308,7 +1308,7 @@
         "debutYear": 2001,
         "latestYear": 2022
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Alicia_Keys",
         "artistRevision": 1390562548,
@@ -3797,7 +3797,7 @@
     },
     "jamle-billyidol": {
       "identity": "Billy Idol",
-      "origin": null,
+      "origin": "United Kingdom",
       "genres": [
         "dance-rock",
         "new wave",
@@ -3847,7 +3847,7 @@
         "debutYear": 1982,
         "latestYear": 2025
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Billy_Idol",
         "artistRevision": 1388766790,
@@ -4033,7 +4033,7 @@
     },
     "jamle-billysquier": {
       "identity": "Billy Squier",
-      "origin": null,
+      "origin": "United States",
       "genres": [
         "arena rock",
         "hard rock"
@@ -4084,7 +4084,7 @@
         "debutYear": 1980,
         "latestYear": 1998
       },
-      "status": "needs-review",
+      "status": "structured-candidate",
       "sources": {
         "artist": "https://en.wikipedia.org/wiki/Billy_Squier",
         "artistRevision": 1389428038,
