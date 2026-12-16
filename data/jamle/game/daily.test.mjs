@@ -6,8 +6,11 @@ assert.equal(ids.size,data.artists.length);
 assert.equal(ids.size,957);
 assert.equal(new Set(data.rotation).size,data.rotation.length);
 const held = new Set(['jamle-domdolla',
-  'jamle-johnwilliams','jamle-oscarpeterson','jamle-tajmahal']);
+  'jamle-johnwilliams','jamle-tajmahal']);
 assert.deepEqual(new Set(data.rotation),new Set([...ids.keys()].filter(id=>!held.has(id))));
+assert.equal(data.rotation[953],'jamle-oscarpeterson');
+const peterson=ids.get('jamle-oscarpeterson');
+assert.deepEqual([peterson.debutYear,peterson.studioAlbumCount,peterson.latestYear],[1952,110,2000]);
 assert.equal(data.rotation[952],'jamle-charlieparker');
 const parker=ids.get('jamle-charlieparker');
 assert.deepEqual([parker.debutYear,parker.studioAlbumCount,parker.latestYear],[1949,12,1964]);
