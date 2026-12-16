@@ -5,9 +5,12 @@ const ids=new Map(data.artists.map(a=>[a.id,a]));
 assert.equal(ids.size,data.artists.length);
 assert.equal(ids.size,957);
 assert.equal(new Set(data.rotation).size,data.rotation.length);
-const held = new Set(['jamle-charlieparker','jamle-domdolla',
+const held = new Set(['jamle-domdolla',
   'jamle-johnwilliams','jamle-oscarpeterson','jamle-tajmahal']);
 assert.deepEqual(new Set(data.rotation),new Set([...ids.keys()].filter(id=>!held.has(id))));
+assert.equal(data.rotation[952],'jamle-charlieparker');
+const parker=ids.get('jamle-charlieparker');
+assert.deepEqual([parker.debutYear,parker.studioAlbumCount,parker.latestYear],[1949,12,1964]);
 assert.equal(data.rotation[951],'jamle-billevans');
 assert.equal(ids.get('jamle-billevans').latestYear,1980);
 assert.equal(ids.get('jamle-billevans').studioAlbumCount,50);
