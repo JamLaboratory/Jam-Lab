@@ -5,7 +5,16 @@ const ids=new Map(data.artists.map(a=>[a.id,a]));
 assert.equal(ids.size,data.artists.length);
 assert.equal(ids.size,957);
 assert.equal(new Set(data.rotation).size,data.rotation.length);
-assert.ok(data.rotation.length>=365 && data.rotation.length%2===0);
+const held = new Set(['jamle-billevans','jamle-charlieparker','jamle-domdolla',
+  'jamle-johnwilliams','jamle-oscarpeterson','jamle-tajmahal']);
+assert.deepEqual(new Set(data.rotation),new Set([...ids.keys()].filter(id=>!held.has(id))));
+assert.equal(data.rotation[0],'jamle-linkinpark');
+assert.equal(dailyPuzzle(new Date('2026-12-17T05:59:59.999Z')).answer,'Linkin Park');
+assert.equal(dailyPuzzle(new Date('2026-12-17T06:00:00Z')).answer,ids.get(data.rotation[1]).name);
+assert.equal(dailyPuzzle(new Date(Date.UTC(2026,11,16+data.rotation.length,12))).answer,'Linkin Park');
+assert.ok(data.rotation.length>=365);
+let rock=0;
+const totalRock=data.rotation.filter(id=>ids.get(id).pool==='rock-metal').length;
 for(const a of data.artists){
   assert.ok(Number.isInteger(a.monthlyListeners)&&a.monthlyListeners>0);
   assert.equal(new URL(a.listenerSource).protocol,'https:');
@@ -14,9 +23,11 @@ for(const a of data.artists){
 }
 for(const [i,id] of data.rotation.entries()){
   const a=ids.get(id);
-  assert.equal(a.pool,i%2?'other-genres':'rock-metal');
-  assert.ok(a.monthlyListeners>(i%2?10000000:1000000));
-  assert.ok(['wiki','list','review'].includes(a.method));
+  assert.ok(['rock-metal','other-genres'].includes(a.pool));
+  if(a.pool==='rock-metal') rock++;
+  assert.ok(Math.abs(rock-(i+1)*totalRock/data.rotation.length)<=1);
+  assert.ok(['wiki','list','review','mb'].includes(a.method));
+  assert.ok(Number.isInteger(a.studioAlbumCount)&&Number.isInteger(a.debutYear)&&Number.isInteger(a.latestYear));
   assert.ok(a.debutYear>=1900&&a.latestYear>=a.debutYear&&a.latestYear<=2026&&a.studioAlbumCount>=1);
   const p=dailyPuzzle(new Date(Date.UTC(2026,11,16+i,12)));
   assert.equal(p.answer,a.name);
