@@ -40,7 +40,7 @@ import catalog from '../../data/jamle/game/catalog.json';
 const $=id=>document.getElementById(id), input=$('artist'),form=$('guess'),submit=form.querySelector('button');
 const key='jamle.v1',clock=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'});
 const today=()=>clock.format(new Date());
-let games={},date='',guesses=[],busy=false,offline=false,state;
+let games={},date='',guesses=[],busy=false,state;
 try{ games=JSON.parse(localStorage.getItem(key))||{} }catch{}
 const fields=['debutYear','primaryGenre','country','studioAlbumCount','monthlyListeners','latestYear','subgenre','firstLetter'];
 const labels=['Debut album','Primary genre','Country','Studio albums','Spotify listeners / mo.','Latest studio album','Subgenre','First letter'];
@@ -57,16 +57,6 @@ function oneTypo(a,b) {
 }
 
 async function resolve(day,list){
- if(!offline){
-  try{
-   const res=await fetch('/api/jamle',{method:list.length?'POST':'GET',headers:{'Content-Type':'application/json'},body:list.length?JSON.stringify({date:day,guesses:list}):undefined,cache:'no-store',signal:AbortSignal.timeout(4500)});
-   if(res.ok && res.headers.get('content-type')?.includes('application/json')){
-    const x=await res.json();
-    if(x.date&&x.primaryGenre&&x.result)return x;
-   }
-  }catch{}
-  offline=true;
- }
  const n=Number($('jamle').dataset.count);
  const slot=((Math.round((Date.parse(day)-Date.UTC(2026,11,16))/86400000)%n)+n)%n;
  const a=await (await fetch('/jamle-round/'+slot+'.json')).json();
@@ -121,7 +111,7 @@ async function play(value){
   render(x,!!value);input.disabled=false;input.value='';
   if(value&&!form.hidden){input.focus({preventScroll:true});$('clues').scrollIntoView({block:'nearest'})}
  }catch{
-  $('notice').textContent='Couldn’t load the puzzle. Your guesses are safe.';$('retry').hidden=false;offline=false;
+  $('notice').textContent='Couldn’t load the puzzle. Your guesses are safe.';$('retry').hidden=false;
  }finally{busy=false;submit.disabled=input.disabled;input.readOnly=false}
 }
 form.onsubmit=e=>{
