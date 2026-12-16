@@ -26,3 +26,16 @@ jobs:
           grep -q '/jamle/' dist/index.html
           grep -q 'Daily Jamle' dist/jamle/index.html
           node -e "const {rotation}=require('./data/jamle/game/catalog.json'); for (let i=0;i<rotation.length;i++) if (!require('./dist/jamle-round/'+i+'.json').name) throw Error(String(i))"
+      - name: Verify public Jamle release on main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          for attempt in {1..8}; do
+            if curl -fsSL --max-time 12 https://jamlaboratory.com/jamle/ -o /tmp/game.html && grep -q 'id="jamle"' /tmp/game.html &&
+               curl -fsSL --max-time 12 https://jamlaboratory.com/ -o /tmp/home.html && grep -q '/jamle/' /tmp/home.html &&
+               curl -fsSL --max-time 12 https://jamlaboratory.com/jamle-round/0.json -o /tmp/slot.json && node -e "if (!require('/tmp/slot.json').primaryGenre) process.exit(1)"; then
+              echo 'Verified public game, navigation and round'
+              exit 0
+            fi
+            sleep 12
+          done
+          exit 1
