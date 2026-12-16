@@ -1,0 +1,28 @@
+name: Check Daily Jamle
+on:
+  push:
+    paths:
+      - '.github/workflows/check-jamle.yml'
+      - 'src/pages/jamle.astro'
+      - 'src/pages/jamle-round/**'
+      - 'data/jamle/game/**'
+      - 'functions/api/jamle.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node data/jamle/game/daily.test.mjs
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: |
+          grep -q '/jamle/' dist/index.html
+          grep -q 'Daily Jamle' dist/jamle/index.html
+          node -e "const {rotation}=require('./data/jamle/game/catalog.json'); for (let i=0;i<rotation.length;i++) if (!require('./dist/jamle-round/'+i+'.json').name) throw Error(String(i))"
