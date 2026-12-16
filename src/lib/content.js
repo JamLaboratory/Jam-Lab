@@ -3,6 +3,40 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "blackfield-blackfield",
+  "artist": "Blackfield",
+  "album": "Blackfield",
+  "year": 2004,
+  "genre": "Art Rock / Progressive Rock / Alternative Rock / Pop Rock / Progressive Pop / Acoustic Rock",
+  "genres": [
+    "Art Rock",
+    "Progressive Rock",
+    "Alternative Rock",
+    "Pop Rock",
+    "Progressive Pop",
+    "Acoustic Rock"
+  ],
+  "published": "2026-12-16",
+  "cover": "https://artwork.jamlaboratory.com/uploads/889b4ad3-c417-4160-b4e8-c94e2373da63.jpg",
+  "scores": {
+    "composition": 6,
+    "writing": 6,
+    "performance": 7.5,
+    "production": 9.5,
+    "intangibles": 4
+  },
+  "body": [
+    "Blackfield is a project led by progressive rock titan Steven Wilson (the mastermind behind the great Porcupine Tree) and Aviv Geffen.",
+    "This debut album, eponymously titled *Blackfield*, is a tighter, more accessible record that maintains some of the progressive sensibilities of Steven Wilson. The record clocks in at around 37 minutes, making it a quick listen.",
+    "Rather than meticulously weaving complex songwriting into lengthy, deep, progressive tracks, Wilson and Geffen focus on dark, atmospheric tones led by a combination of acoustic and electric strings, keyboards, and mixing very reminiscent of Porcupine Tree records released at the time.",
+    "There are moments of brilliance scattered throughout the record, including the first two tracks as well as “Summer.” Even the song “Lullaby” gives a peek into what would eventually be an elite solo career for Steven Wilson. The song is reminiscent of tracks from *The Raven That Refused to Sing*, which came out approximately a decade later.",
+    "At times, the composition feels a little too simple for what one might expect out of Wilson, most notably in songs like “Hello” and “Cloudy Now.” “Glow” is also a bit of a dud, lacking some musical direction.",
+    "However, the songs capture a melancholic attitude that permeates the whole record. Yet I can’t help but feel that records like *Stupid Dream*, *Lightbulb Sun*, or *Deadwing* more brilliantly illustrate this intensity and macabre vibe.",
+    "The only benefit, if you can call it one, is that the songs are much more concise, at around three to four minutes a track.",
+    "A few songs are worth going back to, but overall, I will stick with Porcupine Tree records and Steven Wilson solo releases to scratch my melancholic progressive itch."
+  ]
+},{
+
   "slug": "mastodon-crack-the-skye",
   "artist": "Mastodon",
   "album": "Crack the Skye",
