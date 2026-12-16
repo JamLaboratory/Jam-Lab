@@ -10,23 +10,83 @@ import catalog from '../../data/jamle/game/catalog.json';
   <div id="stage" aria-hidden="true">
     <div class="lights"></div>
     <div class="deck"></div>
+    <svg class="backline" viewBox="0 0 316 146" preserveAspectRatio="xMidYMax meet" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <!-- Bassist -->
+      <g>
+        <path d="M24 34Q17 18 28 10Q40 2 48 13L51 22L47 23L44 31L40 32L41 36Q55 39 56 57L51 81L62 134L71 139L70 143H49L35 95L26 116L19 143H2L3 139L10 135L15 102L22 78L16 50L11 44Z"/>
+        <path d="M23 45L12 69L30 77M47 44L58 61L74 45" stroke="currentColor" stroke-width="9" fill="none"/>
+        <path d="M24 65Q11 76 26 87Q36 93 43 82Q46 74 57 73L51 65L90 35L99 32L104 22L90 25L85 30L47 59L39 53Q39 66 24 65Z" stroke="#f5f0e3" stroke-width="2.7"/>
+        <path d="M29 78L88 32" stroke="#f5f0e3" stroke-width="1.8"/>
+        <circle cx="72" cy="44" r="5"/>
+      </g>
+      <!-- Drummer and kit -->
+      <g>
+        <path d="M134 53Q129 27 147 28Q163 27 160 52L153 51L154 56Q170 58 170 83H126Q124 60 141 56V51Z"/>
+        <path d="M136 64L120 79L111 61M159 66L177 76L188 57" stroke="currentColor" stroke-width="8" fill="none"/>
+        <path d="M112 63L100 39M186 59L177 35M98 60V133L89 142M98 133L107 142M198 50V134L189 142M198 134L207 142M111 111V142M184 111V142" stroke="currentColor" stroke-width="3" fill="none"/>
+        <ellipse cx="98" cy="61" rx="21" ry="3.8" transform="rotate(12 98 61)"/>
+        <ellipse cx="198" cy="50" rx="21" ry="4" transform="rotate(-14 198 50)"/>
+        <path d="M98 92H124V117H98ZM168 88H199V110H168Z"/>
+        <g stroke="#f5f0e3" stroke-width="2.5">
+          <rect x="117" y="72" width="29" height="20" rx="4" transform="rotate(9 132 82)"/>
+          <rect x="147" y="72" width="29" height="20" rx="4" transform="rotate(-9 162 82)"/>
+          <circle cx="147" cy="115" r="30"/><circle cx="147" cy="115" r="24"/>
+        </g>
+        <path d="M150 101L140 117H147L144 129L156 112H149Z" fill="#f5f0e3"/>
+      </g>
+      <!-- Guitarist at the microphone -->
+      <g>
+        <path d="M235 31Q226 16 237 7Q251 -1 261 12L265 21L261 22L260 30L254 31V36L267 43L262 82L271 134L281 139V143H260L247 99L236 143H214L216 138L224 134L232 78L222 50Q225 40 241 36L242 31Z"/>
+        <path d="M232 47L218 69L237 80M260 46L269 65L282 58" fill="none" stroke="currentColor" stroke-width="9"/>
+        <path d="M226 66C210 67 209 83 219 92C229 100 243 98 245 87Q246 84 254 84Q265 82 259 72L296 57L310 54L308 45L295 48L255 63C249 54 241 55 236 62Q234 67 226 66Z" stroke="#f5f0e3" stroke-width="2.7"/>
+        <path d="M224 83L292 54" stroke="#f5f0e3" stroke-width="2"/>
+        <circle cx="239" cy="77" r="5.5" stroke="#f5f0e3" stroke-width="2"/>
+        <circle cx="282" cy="58" r="5"/>
+        <path d="M275 21L291 34V135L279 143M291 135L303 143" stroke="currentColor" stroke-width="3.5" fill="none"/>
+        <path d="M268 20L278 22" stroke="currentColor" stroke-width="7"/>
+      </g>
+    </svg>
     <div id="player"><div class="body"><svg class="rocker" viewBox="0 0 1120 1340" preserveAspectRatio="xMidYMax meet" fill="currentColor" aria-hidden="true">
- <g class="stride rear"><path d="M535 707L657 702 694 958 785 1242 774 1294 582 1294Q561 1267 596 1252L657 1229 543 980 483 795Z"/><path d="M579 1293H778" stroke="#f5f0e3" stroke-width="14"/></g>
- <g class="stride front"><path d="M477 689L626 739 535 979 433 1225 450 1298H216Q209 1265 245 1252L309 1228 372 963 409 749Z" stroke="#f5f0e3" stroke-width="10"/><path d="M228 1284H441M315 1233L340 1248" stroke="#f5f0e3" stroke-width="12"/></g>
+ <defs>
+  <mask id="armCut" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1400" height="1600">
+   <rect x="-100" y="-100" width="1400" height="1600" fill="white"/>
+   <path class="pick" fill="black" d="M802 528Q850 562 802 610L653 770 631 819 582 837 558 799 592 738 724 542Z"/>
+  </mask>
+ </defs>
+ <g class="stride rear">
+  <path d="M535 715L671 724 712 962 783 1225 630 1240 555 995 480 805Z" fill="#425e68" stroke="currentColor" stroke-width="18"/>
+  <path d="M650 835L684 967 751 1204M628 1202L769 1186" stroke="#b9c4b6" fill="none" stroke-width="13"/>
+  <path d="M633 1234L777 1218 789 1302H565Q564 1275 600 1264Z"/>
+  <path d="M570 1290H784M630 1249L656 1262" stroke="#f5f0e3" stroke-width="13"/>
+ </g>
+ <g class="stride front">
+  <path d="M420 716L623 739 535 1006 442 1233 286 1218 364 963Z" fill="#55727a" stroke="currentColor" stroke-width="18"/>
+  <path d="M428 829Q491 865 505 792M399 913L375 1006 312 1194M299 1178L451 1196" stroke="#c9cfbb" stroke-width="14" fill="none"/>
+  <path d="M301 1216L438 1231 451 1302H194Q191 1275 231 1264L278 1245Z"/>
+  <path d="M201 1288H443M282 1247L306 1261M315 1233L340 1248" stroke="#f5f0e3" stroke-width="13"/>
+ </g>
  <g class="groove">
- <path d="M402 788L427 531 370 448 434 301Q519 235 611 263Q706 272 731 394L675 589 698 795Z"/>
+ <g mask="url(#armCut)">
+ <path d="M393 763L427 483 349 453 423 308Q519 235 611 263Q706 272 731 394L675 589 698 759Q553 800 393 763Z" stroke="#f5f0e3" stroke-width="17"/>
+ <path d="M403 737Q488 760 558 745M371 423L445 451" stroke="#f5f0e3" stroke-width="13" fill="none"/>
  <g class="nod"><path transform="translate(938 0) scale(-1 1)" fill-rule="evenodd" d="M414,2 L345,57 L334,86 L341,129 L292,175 L303,194 L337,191 L344,212 L381,232 L386,264 L482,275 L509,213 L555,196 L551,143 L561,126 L538,99 L529,54 L513,31 L450,4Z M415,15 L426,16 L397,56 L400,116 L387,139 L400,173 L437,179 L460,153 L454,123 L424,107 L420,84 L427,47 L448,23 L489,34 L511,54 L458,73 L435,90 L436,100 L519,72 L528,106 L548,128 L540,138 L543,189 L499,198 L481,256 L443,186 L467,267 L400,234 L400,216 L369,214 L374,198 L351,192 L368,175 L374,145 L342,174 L307,180 L381,124 L354,123 L350,81Z"/></g>
  <path d="M480 310L722 754" stroke="#f5f0e3" stroke-width="28"/>
- <path d="M434 394L350 657 202 531" stroke="currentColor" stroke-width="85" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M359 456L309 574 246 521M225 571L308 662Q352 698 380 642L421 488" fill="none" stroke="currentColor" stroke-width="20" stroke-linejoin="round"/>
  <g class="instrument">
  <path d="M562 653Q496 663 468 575Q520 616 586 580C672 540 652 673 761 662C987 617 907 1020 728 944Q680 915 628 858Q585 826 531 840Q472 840 458 777Q531 816 571 745Z" stroke="#f5f0e3" stroke-width="17"/>
  <path d="M735 792L149 491 115 444 13 425 78 532 132 538 708 836Z" stroke="#f5f0e3" stroke-width="14"/>
  <path d="M627 704L580 788M700 742L651 830M764 786L721 863" stroke="#f5f0e3" stroke-width="22"/>
  <circle cx="794" cy="883" r="16" fill="#b69a55"/>
- <path d="M188 541L192 490 213 481 259 513 239 581 206 586Z" stroke="#f5f0e3" stroke-width="9"/>
+ <path d="M191 541L190 500 213 484 257 511 240 571 222 577Z" stroke="currentColor" stroke-width="18" fill="#f5f0e3"/>
  </g>
- <path d="M623 308Q717 289 739 411L819 549 725 601 614 432" stroke="#f5f0e3" stroke-width="13"/>
- <g class="pick"><path d="M807 531Q846 568 795 619L651 770 631 819 582 837 558 799 592 738 724 542Z" stroke="#f5f0e3" stroke-width="15" stroke-linejoin="round"/><path d="M663 735L612 706" stroke="#b69a55" stroke-width="22"/></g>
+ <path d="M620 303Q703 275 751 380L786 450 664 504 601 399" stroke="#f5f0e3" stroke-width="15"/>
+ <path d="M663 475L764 432" stroke="#f5f0e3" stroke-width="13"/>
+ </g>
+ <path d="M776 450L814 546M680 496L728 566" stroke="currentColor" stroke-width="22" fill="none"/>
+ <g class="pick" fill="none" stroke-linejoin="round">
+  <path d="M802 528Q850 562 802 610L653 770 631 819 582 837 558 799 592 738 724 542" stroke="currentColor" stroke-width="22"/>
+  <path d="M663 735L612 706" stroke="#b69a55" stroke-width="24"/>
+ </g>
  </g>
 </svg><b>♫</b><b>♪</b></div></div>
     <svg class="crowd" viewBox="0 0 240 92" preserveAspectRatio="none">
@@ -97,7 +157,7 @@ function render(x,animate){
   box.append(label,String(v));$('clues').append(box);
  });
  document.querySelectorAll('#jamle .track span').forEach((s,i)=>s.className=i<misses?'miss':won&&i===misses?'hit':'');
- $('player').style.left=(8+Math.min(6,misses)*9.5)+'%';
+ $('player').style.left=(35+Math.min(6,misses)*5)+'%';
  const stage=$('stage');if(animate||misses===0){stage.className=''; void stage.offsetWidth;}
  if(done||animate||!stage.className||stage.className==='lost'||stage.className==='won')stage.className=done?x.result:(animate?'walk ':'')+(misses===6?'edge':'');
  $('past').replaceChildren(...guesses.map((g,i)=>{let li=document.createElement('li');li.textContent=(i<misses?'× ':'✓ ')+(g??'Time expired');return li}));
@@ -241,7 +301,7 @@ play();
 #stage{position:relative;height:clamp(110px,24vw,165px);overflow:hidden;background:radial-gradient(ellipse at 45% 100%,#fff8db,transparent 70%),#e5dec8;border-radius:80% 80% 0 0 / 28% 28% 0 0}
 #jamle .lights{position:absolute;inset:0;background:#fff9e886;clip-path:polygon(12% 0,17% 0,52% 100%,21% 100%,12% 0,84% 0,88% 0,80% 100%,48% 100%,84% 0)}
 #jamle .deck{position:absolute;inset:82% 27% 0 0;background:var(--green);border-top:4px solid var(--gold)}
-#player{position:absolute;bottom:18%;left:8%;height:72%;width:16%;transition:left 1.85s ease-in-out}
+#player{position:absolute;bottom:18%;left:35%;height:72%;width:16%;transition:left 1.85s ease-in-out}
 #jamle .body{height:100%;width:100%;object-fit:contain;object-position:center bottom;transform-origin:bottom}
 #jamle .body b{position:absolute;top:25%;left:-12%;font-size:22px;animation:float 2.6s infinite}
 #jamle .body b+b{left:98%;animation-delay:-1.4s}
@@ -300,4 +360,6 @@ main:has(#jamle)::before,#stage::before{content:"";position:absolute;inset:0;poi
 #pause{margin:10px 0;font-size:17px}
 #jamle #reveal{min-width:190px}
 @media(max-width:500px){#meter div{flex-direction:column;gap:2px}#meter small{font-size:10px}#player{width:21%;margin-left:-2.5%}}
+#jamle .backline{position:absolute;left:2%;bottom:23%;width:31%;height:54%;color:var(--green);opacity:.61;pointer-events:none}
+#jamle .rocker{overflow:visible}
 </style>
