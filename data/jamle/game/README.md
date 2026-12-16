@@ -6,7 +6,7 @@ Import dailyPuzzle from ./daily.mjs in server-side code. Call dailyPuzzle() per 
 
 The first clues are debut year and primary genre. Each miss adds country, studio album count, Spotify monthly listeners, latest studio year, subgenre, then the first character of the displayed name (including The). A seventh miss reveals the answer. Names ignore punctuation, accents, and a leading The. Longer names also allow one insertion, deletion, substitution or adjacent transposition unless another listed name matches exactly.
 
-The 951-day cycle starts December 16, 2026 in America/Chicago. Slot zero is unchanged. Each eligible artist appears once, with 500 rock/metal and 451 other acts distributed proportionally. The editorial list now determines eligibility. Listener estimates are clues only. Six records with incomplete studio discographies remain on hold in daily.test.mjs. The 72 MusicBrainz fallback records are provisional and scheduled after the first 600 days to allow review.
+The 952-day cycle starts December 16, 2026 in America/Chicago. Slot zero is unchanged. Each eligible artist appears once, with 500 rock/metal and 452 other acts distributed proportionally. The editorial list now determines eligibility. Listener estimates are clues only. Five records with incomplete studio discographies remain on hold in daily.test.mjs. The 72 MusicBrainz fallback records are provisional and scheduled after the first 600 days to allow review.
 
 Keep rotation independent of catalog order. Update clues by ID. Preserve played slots and check historical repeat distances before changing the order or cycle length. Both daily.mjs and the static jamle-round route use this rotation.
 
