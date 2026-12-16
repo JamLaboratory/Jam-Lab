@@ -1,0 +1,30 @@
+name: Jamle metadata smoke test
+on:
+  push:
+    branches: [jamle-artist-database]
+    paths:
+      - '.github/workflows/jamle-metadata.yml'
+      - 'scripts/jamle/enrich-musicbrainz.mjs'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Import five candidates
+        env:
+          JAMLE_MB_USER_AGENT: 'Jamle/0.1 (https://jamlaboratory.com)'
+          JAMLE_LIMIT: '5'
+        run: |
+          node --check scripts/jamle/enrich-musicbrainz.mjs
+          node scripts/jamle/enrich-musicbrainz.mjs
+          node -e "const d=require('./data/jamle/staging/musicbrainz-candidates.json'); if(Object.keys(d.records).length<5)process.exit(1)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jamle-metadata-smoke
+          path: data/jamle/staging/musicbrainz-candidates.json

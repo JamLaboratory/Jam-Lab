@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-11",
+  "coverage": "partial",
+  "artists": [
+    {
+      "id": "spotify:2ye2Wgw4gimLv2eAKyk1NB",
+      "spotifyId": "2ye2Wgw4gimLv2eAKyk1NB",
+      "name": "Metallica",
+      "aliases": [],
+      "primaryGenre": "Metal",
+      "subgenre": "Thrash metal",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 1983,
+      "latestYear": 2023,
+      "studioAlbumCount": 11,
+      "monthlyListeners": 33400585,
+      "worldRank": 190,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://www.metallica.com/releases/albums/",
+        "https://www.metallica.com/history/"
+      ],
+      "reviewNotes": "Exclude Garage Inc., live recordings, EPs, and separately credited Lou Reed collaboration.",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "spotify:5eAWCfyUhZtHHtBdNk56l1",
+      "spotifyId": "5eAWCfyUhZtHHtBdNk56l1",
+      "name": "System of a Down",
+      "aliases": [
+        "SOAD"
+      ],
+      "primaryGenre": "Metal",
+      "subgenre": "Alternative metal",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 1998,
+      "latestYear": 2005,
+      "studioAlbumCount": 5,
+      "monthlyListeners": 26248935,
+      "worldRank": 313,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://musicbrainz.org/artist/cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+        "https://www.allmusic.com/artist/system-of-a-down-p302874"
+      ],
+      "reviewNotes": "Exclude demo tapes and album bundle.",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "spotify:2ziB7fzrXBoh1HUPS6sVFn",
+      "spotifyId": "2ziB7fzrXBoh1HUPS6sVFn",
+      "name": "Audioslave",
+      "aliases": [],
+      "primaryGenre": "Rock",
+      "subgenre": "Hard rock",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 2002,
+      "latestYear": 2006,
+      "studioAlbumCount": 3,
+      "monthlyListeners": 16802016,
+      "worldRank": 636,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://musicbrainz.org/artist/020bfbb4-05c3-4c86-b372-17825c262094",
+        "https://www.allmusic.com/artist/audioslave-mn0000040743/discography"
+      ],
+      "reviewNotes": "Exclude live EP and unofficial compilations.",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "spotify:5NGO30tJxFlKixkPSgXcFE",
+      "spotifyId": "5NGO30tJxFlKixkPSgXcFE",
+      "name": "The Police",
+      "aliases": [
+        "Police"
+      ],
+      "primaryGenre": "Rock",
+      "subgenre": "New wave",
+      "pool": "rock-metal",
+      "country": "United Kingdom",
+      "debutYear": 1978,
+      "latestYear": 1983,
+      "studioAlbumCount": 5,
+      "monthlyListeners": 38588973,
+      "worldRank": 139,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://thepolice.com/every-move-you-make-the-studio-recordings-to-be-released-on-november-8-2019/",
+        "https://musicbrainz.org/artist/9e0e2b01-41db-4008-bd8b-988977d6019a"
+      ],
+      "reviewNotes": "Official band site explicitly lists all five studio albums.",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "spotify:0WwSkZ7LtFUFjGjMZBMt6T",
+      "spotifyId": "0WwSkZ7LtFUFjGjMZBMt6T",
+      "name": "Dire Straits",
+      "aliases": [],
+      "primaryGenre": "Rock",
+      "subgenre": "Roots rock",
+      "pool": "rock-metal",
+      "country": "United Kingdom",
+      "debutYear": 1978,
+      "latestYear": 1991,
+      "studioAlbumCount": 6,
+      "monthlyListeners": 27053226,
+      "worldRank": 297,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://www.direstraits.com/discography/",
+        "https://musicbrainz.org/artist/614e3804-7d34-41ba-857f-811bad7c2b7a"
+      ],
+      "reviewNotes": "Exclude live releases and box sets.",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "spotify:6XyY86QOPPrYVGvF9ch6wz",
+      "spotifyId": "6XyY86QOPPrYVGvF9ch6wz",
+      "name": "Linkin Park",
+      "aliases": [
+        "LP"
+      ],
+      "primaryGenre": "Rock",
+      "subgenre": "Alternative metal",
+      "pool": "rock-metal",
+      "country": "United States",
+      "debutYear": 2000,
+      "latestYear": 2024,
+      "studioAlbumCount": 8,
+      "monthlyListeners": 55030609,
+      "worldRank": 57,
+      "listenerSource": "https://spotify.tomgab.com/",
+      "listenerObservedDate": "2026-12-11",
+      "metadataSources": [
+        "https://www.linkinpark.com/music",
+        "https://musicbrainz.org/artist/f59c5520-5f46-4d2c-b2c4-822eabf53419"
+      ],
+      "reviewNotes": "Exclude anniversary editions, From Zero deluxe, Reanimation and Recharged.",
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
