@@ -1,0 +1,197 @@
+---
+import Base from '../layouts/Base.astro';
+import catalog from '../../data/jamle/game/catalog.json';
+---
+<Base title="Daily Jamle" description="Name the mystery artist in seven guesses. Play a new Jamle every day at midnight Central.">
+<section id="jamle" data-count={catalog.rotation.length} aria-labelledby="jt">
+  <div class="ticket"><time id="date">JAM LAB</time><span>✦</span><button id="rules" type="button">How to play</button></div>
+  <h1 id="jt">Daily Jamle</h1>
+  <p class="intro">One mystery artist. Seven guesses. Keep the guitarist on stage.</p>
+  <div id="stage" aria-hidden="true">
+    <div class="lights"></div>
+    <div class="deck"></div>
+    <div id="player"><div class="body"><img src="/walking-guitarist.svg" alt="" /><b>♫</b><b>♪</b></div></div>
+    <svg class="crowd" viewBox="0 0 240 92" preserveAspectRatio="none">
+      {Array.from({length:13},(_,i)=><g transform={'translate('+(i*19)+' '+(41+Math.sin(i*4)*9)+') rotate('+(i%2?8:-10)+')'}><circle r="9"/><path d="M-13 70L-11 20L-23 -6L-20 -11L-6 8H6L18 -19L22 -16L11 19L15 70Z"/></g>)}
+    </svg>
+  </div>
+  <div class="track" aria-hidden="true">{Array.from({length:7},(_,i)=><span>{i+1}</span>)}</div>
+  <div id="clues"></div>
+  <div id="outcome" role="status"></div>
+  <form id="guess"><label for="artist" id="prompt">Loading today’s puzzle…</label>
+    <div class="entry"><input id="artist" placeholder="Artist or band" maxlength="100" autocomplete="off" autocorrect="off" spellcheck="false" required disabled/><button disabled>Guess</button></div>
+  </form>
+  <button id="share" hidden>Share result</button>
+  <p id="notice" role="alert"></p><button id="retry" hidden>Try again</button>
+  <ol id="past" aria-label="Your guesses"></ol>
+  <div id="stats"></div>
+  <p class="reset">New puzzle at midnight Central</p>
+  <dialog id="help" aria-labelledby="helpTitle">
+    <h2 id="helpTitle">How to play</h2>
+    <p>Guess the artist or band from their debut studio album year and primary genre. Each miss moves the guitarist closer to the crowd and reveals another clue.</p>
+    <p>Look for the country, studio album count, estimated monthly Spotify listeners, latest studio album year, subgenre and first letter, in that order. The first letter includes “The.”</p>
+    <p>Small typos are allowed for longer names. You have seven guesses. Your progress and stats stay in this browser.</p>
+    <button id="closeHelp">Got it</button>
+  </dialog>
+  <noscript>Enable JavaScript to play Daily Jamle.</noscript>
+</section>
+<script is:inline>
+(()=>{
+const $=id=>document.getElementById(id), input=$('artist'),form=$('guess'),submit=form.querySelector('button');
+const key='jamle.v1',clock=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'});
+const today=()=>clock.format(new Date());
+let games={},date='',guesses=[],busy=false,offline=false,state;
+try{ games=JSON.parse(localStorage.getItem(key))||{} }catch{}
+const fields=['debutYear','primaryGenre','country','studioAlbumCount','monthlyListeners','latestYear','subgenre','firstLetter'];
+const labels=['Debut album','Primary genre','Country','Studio albums','Spotify listeners / mo.','Latest studio album','Subgenre','First letter'];
+function normalize(s) {
+  return typeof s==='string' ? s.normalize('NFKD').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'') : '';
+}
+function oneTypo(a,b) {
+  if (a.length<5 || Math.abs(a.length-b.length)>1) return false;
+  let i=0;
+  while(i<a.length && a[i]===b[i]) i++;
+  if(a.length!==b.length) return a.slice(i+Number(a.length>b.length))===b.slice(i+Number(b.length>a.length));
+  return a.slice(i+1)===b.slice(i+1) ||
+    (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
+}
+
+async function resolve(day,list){
+ if(!offline){
+  try{
+   const res=await fetch('/api/jamle',{method:list.length?'POST':'GET',headers:{'Content-Type':'application/json'},body:list.length?JSON.stringify({date:day,guesses:list}):undefined,cache:'no-store',signal:AbortSignal.timeout(4500)});
+   if(res.ok && res.headers.get('content-type')?.includes('application/json')){
+    const x=await res.json();
+    if(x.date&&x.primaryGenre&&x.result)return x;
+   }
+  }catch{}
+  offline=true;
+ }
+ const n=Number($('jamle').dataset.count);
+ const slot=((Math.round((Date.parse(day)-Date.UTC(2026,11,16))/86400000)%n)+n)%n;
+ const a=await (await fetch('/jamle-round/'+slot+'.json')).json();
+ const names=[a.name,...a.aliases].map(normalize);
+ const win=list.findIndex(g=>names.some(s=>s===normalize(g)||oneTypo(s,normalize(g))));
+ const used=win<0?list.length:win+1;
+ const result=win>=0?'won':used===7?'lost':'playing';
+ const x={date:day,result,used};
+ fields.slice(0,2+(win<0?used:win)).forEach(k=>x[k]=a[k]);
+ if(result!=='playing')x.answer=a.name;
+ if(x.monthlyListeners)x.listenersCollectedOn=a.listenersCollectedOn;
+ return x;
+}
+function render(x,animate){
+ const won=x.result==='won',done=x.result!=='playing',misses=x.used-Number(won);
+ $('date').textContent=new Date(date+'T12:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
+ $('clues').replaceChildren();
+ fields.forEach((k,i)=>{
+  if(x[k]==null)return;
+  const box=document.createElement('div'),label=document.createElement('small');
+  label.textContent=labels[i];
+  let v=x[k];
+  if(k==='monthlyListeners'){v='≈ '+new Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(v);label.textContent+=' · '+x.listenersCollectedOn.slice(0,7)}
+  box.append(label,String(v));$('clues').append(box);
+ });
+ document.querySelectorAll('#jamle .track span').forEach((s,i)=>s.className=i<misses?'miss':won&&i===misses?'hit':'');
+ $('player').style.left=(8+Math.min(6,misses)*9.5)+'%';
+ const stage=$('stage');stage.className=''; void stage.offsetWidth;
+ stage.className=done?x.result:(animate?'walk ':'')+(misses===6?'edge':'');
+ $('past').replaceChildren(...guesses.map((g,i)=>{let li=document.createElement('li');li.textContent=(i<misses?'× ':'✓ ')+g;return li}));
+ form.hidden=done;$('share').hidden=!done;
+ $('prompt').textContent='Guess '+(x.used+1)+' of 7';
+ $('outcome').textContent=won?'You got it in '+x.used+'/7! '+x.answer:done?'Into the crowd! It was '+x.answer+'.':'';
+ const results=Object.values(games).filter(g=>g?.result==='won'||g?.result==='lost');
+ let streak=0,t=Date.parse(date)-(done?0:86400000);
+ while(games[new Date(t).toISOString().slice(0,10)]?.result==='won'){streak++;t-=86400000}
+ $('stats').textContent=results.length+' played  ·  '+results.filter(g=>g.result==='won').length+' won  ·  '+streak+' day streak';
+}
+async function play(value){
+ if(busy)return;
+ busy=true;submit.disabled=true;input.readOnly=true;$('notice').textContent='';$('retry').hidden=true;
+ try{
+  let day=date||today(),list=value?[...guesses,value]:games[day]?.guesses||[];
+  let x=await resolve(day,list);
+  if(x.date!==day){
+   day=x.date;list=games[day]?.guesses||[];
+   x=await resolve(day,list);$('notice').textContent='A new puzzle has started.';
+  }
+  state=x;date=x.date;guesses=list.slice(0,x.used);
+  games[date]={guesses,result:x.result};
+  try{localStorage.setItem(key,JSON.stringify(games))}catch{$('notice').textContent='Progress cannot be saved in this browser.'}
+  render(x,!!value);input.disabled=false;input.value='';
+  if(value&&!form.hidden){input.focus({preventScroll:true});$('clues').scrollIntoView({block:'nearest'})}
+ }catch{
+  $('notice').textContent='Couldn’t load the puzzle. Your guesses are safe.';$('retry').hidden=false;offline=false;
+ }finally{busy=false;submit.disabled=input.disabled;input.readOnly=false}
+}
+form.onsubmit=e=>{
+ e.preventDefault();const value=input.value.trim();
+ if(!normalize(value)){$('notice').textContent='Enter an artist or band.';return}
+ if(guesses.some(g=>normalize(g)===normalize(value))){$('notice').textContent='Already guessed. Try another artist.';return}
+ play(value);
+};
+$('rules').onclick=()=>$('help').showModal();
+$('closeHelp').onclick=()=>$('help').close();
+$('retry').onclick=()=>play();
+$('share').onclick=async()=>{
+ const win=state.result==='won';
+ const text='Daily Jamle · '+date+' · '+(win?state.used:'X')+'/7\n'+'⬜'.repeat(state.used-Number(win))+(win?'🟩':'')+'\nhttps://jamlaboratory.com/jamle/';
+ try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);$('notice').textContent='Result copied!'}}catch(err){if(err.name!=='AbortError')$('notice').textContent=text}
+};
+function rollover(){if(!busy&&date&&date!==today()){date='';play()}}
+document.addEventListener('visibilitychange',rollover);
+window.addEventListener('storage',e=>{if(e.key===key&&e.newValue&&!busy){games=JSON.parse(e.newValue);play()}});
+setInterval(rollover,15000);
+play();
+})();
+</script>
+</Base>
+<style is:global>
+#jamle{max-width:660px;margin:auto;text-align:center;color:var(--green);line-height:1.35}
+#jamle [hidden]{display:none}
+#jamle button,#jamle input{font:inherit;color:inherit}
+#jamle button{background:var(--green);color:var(--cream);border:0;cursor:pointer;padding:12px 21px;border-radius:4px;font-weight:bold}
+#jamle button:disabled{opacity:.65;cursor:wait}
+#jamle .ticket{display:flex;align-items:center;justify-content:space-between;border-block:1px solid var(--gold);font:bold 13px Josefin,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+#jamle .ticket span{color:var(--gold)}
+#jamle #rules{color:inherit;background:none;font:inherit;text-transform:uppercase;letter-spacing:inherit;padding:11px 0;text-decoration:underline;text-underline-offset:3px}
+#jamle h1{margin:14px 0 4px;font-size:clamp(44px,8vw,70px)}
+#jamle .intro{font-size:18px;margin:0 0 15px}
+#stage{position:relative;height:clamp(110px,24vw,165px);overflow:hidden;background:radial-gradient(ellipse at 45% 100%,#fff8db,transparent 70%),#e5dec8;border-radius:80% 80% 0 0 / 28% 28% 0 0}
+#jamle .lights{position:absolute;inset:0;background:#fff9e886;clip-path:polygon(12% 0,17% 0,52% 100%,21% 100%,12% 0,84% 0,88% 0,80% 100%,48% 100%,84% 0)}
+#jamle .deck{position:absolute;inset:82% 27% 0 0;background:var(--green);border-top:4px solid var(--gold)}
+#player{position:absolute;bottom:18%;left:8%;height:72%;width:16%;transition:left 1.85s ease-in-out}
+#jamle .body,.body img{height:100%;width:100%;object-fit:contain;object-position:center bottom;transform-origin:bottom}
+#jamle .body b{position:absolute;top:25%;left:-12%;font-size:22px;animation:float 2.6s infinite}
+#jamle .body b+b{left:98%;animation-delay:-1.4s}
+#jamle .crowd{position:absolute;bottom:-4%;right:-1%;height:40%;width:28%;fill:var(--green)}
+#jamle .walk img{animation:step .37s 5}
+#jamle .edge .body{transform:rotate(14deg)}
+#jamle .won .body{transform:scaleX(-1)}
+#jamle .won img{animation:jam .55s alternate infinite}
+#stage.lost #player{left:79%!important;bottom:29%;transition:all 1.3s}
+#jamle .lost .body{transform-origin:center;animation:surf 1.4s forwards}
+@keyframes float{from{opacity:0}35%{opacity:1}to{transform:translate(8px,-32px);opacity:0}}
+@keyframes step{30%{transform:rotate(-5deg) translateY(-5px)}75%{transform:rotate(4deg)}}
+@keyframes jam{from{transform:rotate(-9deg)}to{transform:rotate(9deg) translateY(-6px)}}
+@keyframes surf{to{transform:translateY(32%) rotate(82deg)}}
+@media(prefers-reduced-motion:reduce){#jamle *{animation:none!important;transition:none!important}}
+#jamle .track{display:flex;gap:5px;margin:7px 0 13px}
+#jamle .track span{flex:1;background:#e6deca;font-size:14px;padding:3px 0}
+#jamle .track .miss{background:#934933;color:white}.track .hit{background:var(--green);color:white}
+#clues{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+#clues div{background:#fcf8ed;padding:10px 3px;font-weight:bold;display:grid;align-content:center;overflow-wrap:anywhere}
+#clues small,#prompt{display:block;font:bold 12px/1.4 Josefin,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#765921}
+#prompt{margin:16px 0 6px;text-align:left}
+#jamle .entry{display:flex;gap:7px}
+#artist{border:1px solid #93835c;padding:12px;min-width:0;flex:1;background:#fffcf3;border-radius:4px}
+#notice{font-size:16px;margin:8px 0;color:#8c4229;overflow-wrap:anywhere}
+#past{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0;font-size:16px}
+#past li{overflow-wrap:anywhere;background:#eae4d4;padding:3px 8px}
+#outcome:not(:empty){margin:17px 0;font:bold 24px Georgia,serif}
+#stats{font-size:16px;border-top:1px solid var(--gold);padding-top:12px}
+#jamle .reset{font-size:15px;font-style:italic;margin:6px}
+#help{max-width:min(92vw,480px);color:var(--green);background:var(--cream);border:2px solid var(--gold);padding:26px;text-align:left}
+#help::backdrop{background:#122e26aa}
+@media(max-width:500px){.intro{font-size:16px}#jamle .ticket{font-size:11px}#clues small{font-size:10px}#jamle h1{margin-top:8px}}
+</style>
