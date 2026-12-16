@@ -10,15 +10,40 @@ import catalog from '../../data/jamle/game/catalog.json';
   <div id="stage" aria-hidden="true">
     <div class="lights"></div>
     <div class="deck"></div>
-    <div id="player"><div class="body"><img src="/walking-guitarist.svg" alt="" /><b>♫</b><b>♪</b></div></div>
+    <div id="player"><div class="body"><svg class="rocker" viewBox="0 0 1120 1340" preserveAspectRatio="xMidYMax meet" fill="currentColor" aria-hidden="true">
+ <g class="stride rear"><path d="M535 707L657 702 694 958 785 1242 774 1294 582 1294Q561 1267 596 1252L657 1229 543 980 483 795Z"/><path d="M579 1293H778" stroke="#f5f0e3" stroke-width="14"/></g>
+ <g class="stride front"><path d="M477 689L626 739 535 979 433 1225 450 1298H216Q209 1265 245 1252L309 1228 372 963 409 749Z" stroke="#f5f0e3" stroke-width="10"/><path d="M228 1284H441M315 1233L340 1248" stroke="#f5f0e3" stroke-width="12"/></g>
+ <g class="groove">
+ <path d="M402 788L427 531 370 448 434 301Q519 235 611 263Q706 272 731 394L675 589 698 795Z"/>
+ <g class="nod"><path transform="translate(938 0) scale(-1 1)" fill-rule="evenodd" d="M414,2 L345,57 L334,86 L341,129 L292,175 L303,194 L337,191 L344,212 L381,232 L386,264 L482,275 L509,213 L555,196 L551,143 L561,126 L538,99 L529,54 L513,31 L450,4Z M415,15 L426,16 L397,56 L400,116 L387,139 L400,173 L437,179 L460,153 L454,123 L424,107 L420,84 L427,47 L448,23 L489,34 L511,54 L458,73 L435,90 L436,100 L519,72 L528,106 L548,128 L540,138 L543,189 L499,198 L481,256 L443,186 L467,267 L400,234 L400,216 L369,214 L374,198 L351,192 L368,175 L374,145 L342,174 L307,180 L381,124 L354,123 L350,81Z"/></g>
+ <path d="M480 310L722 754" stroke="#f5f0e3" stroke-width="28"/>
+ <path d="M434 394L350 657 202 531" stroke="currentColor" stroke-width="85" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <g class="instrument">
+ <path d="M562 653Q496 663 468 575Q520 616 586 580C672 540 652 673 761 662C987 617 907 1020 728 944Q680 915 628 858Q585 826 531 840Q472 840 458 777Q531 816 571 745Z" stroke="#f5f0e3" stroke-width="17"/>
+ <path d="M735 792L149 491 115 444 13 425 78 532 132 538 708 836Z" stroke="#f5f0e3" stroke-width="14"/>
+ <path d="M627 704L580 788M700 742L651 830M764 786L721 863" stroke="#f5f0e3" stroke-width="22"/>
+ <circle cx="794" cy="883" r="16" fill="#b69a55"/>
+ <path d="M188 541L192 490 213 481 259 513 239 581 206 586Z" stroke="#f5f0e3" stroke-width="9"/>
+ </g>
+ <path d="M623 308Q717 289 739 411L819 549 725 601 614 432" stroke="#f5f0e3" stroke-width="13"/>
+ <g class="pick"><path d="M807 531Q846 568 795 619L651 770 631 819 582 837 558 799 592 738 724 542Z" stroke="#f5f0e3" stroke-width="15" stroke-linejoin="round"/><path d="M663 735L612 706" stroke="#b69a55" stroke-width="22"/></g>
+ </g>
+</svg><b>♫</b><b>♪</b></div></div>
     <svg class="crowd" viewBox="0 0 240 92" preserveAspectRatio="none">
       {Array.from({length:13},(_,i)=><g transform={'translate('+(i*19)+' '+(41+Math.sin(i*4)*9)+') rotate('+(i%2?8:-10)+')'}><circle r="9"/><path d="M-13 70L-11 20L-23 -6L-20 -11L-6 8H6L18 -19L22 -16L11 19L15 70Z"/></g>)}
     </svg>
   </div>
   <div class="track" aria-hidden="true">{Array.from({length:7},(_,i)=><span>{i+1}</span>)}</div>
-  <div id="clues"></div>
+  <div id="meter" hidden>
+    <div><small id="timeLabel">Per guess</small><strong id="timeLeft">30s</strong></div>
+    <div><small id="pointLabel">Available points</small><strong id="points">1000</strong></div>
+    <span id="remaining"></span>
+  </div>
+  <div id="clues" hidden></div>
+  <p id="pause" role="status" hidden></p>
+  <button type="button" id="reveal" hidden>Start Jamle</button>
   <div id="outcome" role="status"></div>
-  <form id="guess"><label for="artist" id="prompt">Loading today’s puzzle…</label>
+  <form id="guess" hidden><label for="artist" id="prompt">Loading today’s puzzle…</label>
     <div class="entry"><input id="artist" placeholder="Artist or band" maxlength="100" autocomplete="off" autocorrect="off" spellcheck="false" required disabled/><button disabled>Guess</button></div>
   </form>
   <button id="share" hidden>Share result</button>
@@ -28,7 +53,10 @@ import catalog from '../../data/jamle/game/catalog.json';
   <p class="reset">New puzzle at midnight Central</p>
   <dialog id="help" aria-labelledby="helpTitle">
     <h2 id="helpTitle">How to play</h2>
-    <p>Guess the artist or band from their debut studio album year and primary genre. Each miss moves the guitarist closer to the crowd and reveals another clue.</p>
+    <p>Guess the artist or band from their debut studio album year and primary genre. Each miss moves the guitarist closer to the crowd and pauses the clock. Tap “Reveal next clue” when you’re ready for another 30 seconds.</p>
+    <p>Each guess starts at 1,000, 850, 700, 550, 400, 250 or 100 points. Your score drops by 3 points per second on that guess. Solve it to bank the displayed points.</p>
+    <p>Running out of time costs one guess. The clock keeps running if you switch tabs or open these rules. Seven misses score zero.</p>
+    <p>Take as long as you need between clues.</p>
     <p>Look for the country, studio album count, estimated monthly Spotify listeners, latest studio album year, subgenre and first letter, in that order. The first letter includes “The.”</p>
     <p>Small typos are allowed for longer names. You have seven guesses. Your progress and stats stay in this browser.</p>
     <button id="closeHelp">Got it</button>
@@ -56,20 +84,6 @@ function oneTypo(a,b) {
     (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
 }
 
-async function resolve(day,list){
- const n=Number($('jamle').dataset.count);
- const slot=((Math.round((Date.parse(day)-Date.UTC(2026,11,16))/86400000)%n)+n)%n;
- const a=await (await fetch('/jamle-round/'+slot+'.json')).json();
- const names=[a.name,...a.aliases].map(normalize);
- const win=list.findIndex(g=>names.some(s=>s===normalize(g)||oneTypo(s,normalize(g))));
- const used=win<0?list.length:win+1;
- const result=win>=0?'won':used===7?'lost':'playing';
- const x={date:day,result,used};
- fields.slice(0,2+(win<0?used:win)).forEach(k=>x[k]=a[k]);
- if(result!=='playing')x.answer=a.name;
- if(x.monthlyListeners)x.listenersCollectedOn=a.listenersCollectedOn;
- return x;
-}
 function render(x,animate){
  const won=x.result==='won',done=x.result!=='playing',misses=x.used-Number(won);
  $('date').textContent=new Date(date+'T12:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
@@ -84,54 +98,131 @@ function render(x,animate){
  });
  document.querySelectorAll('#jamle .track span').forEach((s,i)=>s.className=i<misses?'miss':won&&i===misses?'hit':'');
  $('player').style.left=(8+Math.min(6,misses)*9.5)+'%';
- const stage=$('stage');stage.className=''; void stage.offsetWidth;
- stage.className=done?x.result:(animate?'walk ':'')+(misses===6?'edge':'');
- $('past').replaceChildren(...guesses.map((g,i)=>{let li=document.createElement('li');li.textContent=(i<misses?'× ':'✓ ')+g;return li}));
+ const stage=$('stage');if(animate||misses===0){stage.className=''; void stage.offsetWidth;}
+ if(done||animate||!stage.className||stage.className==='lost'||stage.className==='won')stage.className=done?x.result:(animate?'walk ':'')+(misses===6?'edge':'');
+ $('past').replaceChildren(...guesses.map((g,i)=>{let li=document.createElement('li');li.textContent=(i<misses?'× ':'✓ ')+(g??'Time expired');return li}));
  form.hidden=done;$('share').hidden=!done;
  $('prompt').textContent='Guess '+(x.used+1)+' of 7';
  $('outcome').textContent=won?'You got it in '+x.used+'/7! '+x.answer:done?'Into the crowd! It was '+x.answer+'.':'';
  const results=Object.values(games).filter(g=>g?.result==='won'||g?.result==='lost');
  let streak=0,t=Date.parse(date)-(done?0:86400000);
  while(games[new Date(t).toISOString().slice(0,10)]?.result==='won'){streak++;t-=86400000}
- $('stats').textContent=results.length+' played  ·  '+results.filter(g=>g.result==='won').length+' won  ·  '+streak+' day streak';
+ $('stats').textContent=results.length+' played  ·  '+results.filter(g=>g.result==='won').length+' won  ·  '+streak+' day streak · '+results.reduce((sum,g)=>sum+(g.score||0),0).toLocaleString('en-US')+' total points';
 }
-async function play(value){
+const tiers=[1000,850,700,550,400,250,100];
+let artist,deadline=0,score=null;
+function save(){
+ games[date]={guesses,result:state.result,deadline,score};
+ try{localStorage.setItem(key,JSON.stringify(games))}catch{$('notice').textContent='Progress cannot be saved in this browser.'}
+}
+function meter(now){
+ const seconds=deadline?Math.max(0,Math.min(30,Math.ceil((deadline-now)/1000))):30;
+ const done=state.result!=='playing';
+ $('timeLeft').textContent=done?'—':seconds+'s';
+ $('remaining').style.width=(done?0:seconds*100/30)+'%';
+ $('meter').classList.toggle('urgent',!done&&seconds<=5);
+ $('points').textContent=done?(score===null?'—':score):tiers[guesses.length]-3*(30-seconds);
+ $('pointLabel').textContent=done?'Final score':'Available points';
+ $('timeLabel').textContent=done?'Finished':deadline?'Time left':guesses.length?'Paused':'Per guess';
+}
+function paint(animate=false){
+ const done=state.result!=='playing',ready=!deadline&&!done;
+ const visible=done?8:deadline?2+guesses.length:guesses.length?1+guesses.length:0;
+ const view={...state};
+ fields.slice(0,visible).forEach(k=>view[k]=artist[k]);
+ view.listenersCollectedOn=artist.listenersCollectedOn;
+ render(view,animate);
+ $('meter').hidden=false;
+ $('clues').hidden=!visible;
+ form.hidden=!deadline;
+ $('reveal').hidden=!ready;
+ $('reveal').textContent=guesses.length?'Reveal next clue':'Start Jamle';
+ $('pause').hidden=!ready;
+ $('pause').textContent=guesses.length?
+   (guesses.at(-1)===null?'Time’s up. ':'Not quite. ')+'Take a break or start guess '+(guesses.length+1)+' of 7.':
+   'The first two clues appear when you start.';
+ input.disabled=submit.disabled=!deadline;
+ meter(Date.now());
+}
+function attempt(value,now){
+ if(!deadline||busy)return;
+ if(date!==today())return play();
+ if(now>=deadline)value=null;
+ const won=value!==null&&[artist.name,...artist.aliases].map(normalize).some(s=>s===normalize(value)||oneTypo(s,normalize(value)));
+ const used=guesses.length+1;
+ const result=won?'won':used===7?'lost':'playing';
+ score=won?tiers[used-1]-3*Math.max(0,Math.floor((now-deadline+30000)/1000)):result==='lost'?0:null;
+ guesses.push(value);
+ deadline=0;
+ state={date,result,used,answer:artist.name};
+ input.value='';$('notice').textContent='';
+ save();paint(true);
+ if(result==='playing')$('reveal').focus({preventScroll:true});
+}
+function tick(){
+ if(busy||!state)return;
+ if(date!==today())return play();
+ if(!deadline)return;
+ const now=Date.now();
+ if(now>=deadline)attempt(null,now);else meter(now);
+}
+async function play(){
  if(busy)return;
- busy=true;submit.disabled=true;input.readOnly=true;$('notice').textContent='';$('retry').hidden=true;
+ busy=true;
+ $('retry').hidden=true;$('notice').textContent='';
  try{
-  let day=date||today(),list=value?[...guesses,value]:games[day]?.guesses||[];
-  let x=await resolve(day,list);
-  if(x.date!==day){
-   day=x.date;list=games[day]?.guesses||[];
-   x=await resolve(day,list);$('notice').textContent='A new puzzle has started.';
+  const day=today();
+  if(!artist||date!==day){
+   const n=Number($('jamle').dataset.count);
+   const slot=((Math.round((Date.parse(day)-Date.UTC(2026,11,16))/86400000)%n)+n)%n;
+   const response=await fetch('/jamle-round/'+slot+'.json');
+   if(!response.ok)throw Error();
+   artist=await response.json();
   }
-  state=x;date=x.date;guesses=list.slice(0,x.used);
-  games[date]={guesses,result:x.result};
-  try{localStorage.setItem(key,JSON.stringify(games))}catch{$('notice').textContent='Progress cannot be saved in this browser.'}
-  render(x,!!value);input.disabled=false;input.value='';
-  if(value&&!form.hidden){input.focus({preventScroll:true});$('clues').scrollIntoView({block:'nearest'})}
+  date=day;
+  const saved=games[date]||{};
+  guesses=[...(saved.guesses||[])];
+  state={date,result:saved.result||'playing',used:guesses.length,answer:artist.name};
+  deadline=state.result==='playing'?saved.deadline||0:0;
+  score=saved.score??null;
+  input.value='';
+  paint();
  }catch{
+  state=null;form.hidden=true;$('reveal').hidden=true;
   $('notice').textContent='Couldn’t load the puzzle. Your guesses are safe.';$('retry').hidden=false;
- }finally{busy=false;submit.disabled=input.disabled;input.readOnly=false}
+ }finally{busy=false}
+ tick();
 }
+$('reveal').onclick=()=>{
+ if(busy||deadline||state?.result!=='playing')return;
+ if(date!==today())return play();
+ $('notice').textContent='';
+ deadline=Date.now()+30000;
+ save();paint();
+ input.focus({preventScroll:true});
+ form.scrollIntoView({block:'nearest'});
+};
 form.onsubmit=e=>{
- e.preventDefault();const value=input.value.trim();
+ e.preventDefault();
+ const now=Date.now();
+ if(!deadline||now>=deadline)return tick();
+ const value=input.value.trim();
  if(!normalize(value)){$('notice').textContent='Enter an artist or band.';return}
  if(guesses.some(g=>normalize(g)===normalize(value))){$('notice').textContent='Already guessed. Try another artist.';return}
- play(value);
+ attempt(value,now);
 };
 $('rules').onclick=()=>$('help').showModal();
 $('closeHelp').onclick=()=>$('help').close();
 $('retry').onclick=()=>play();
 $('share').onclick=async()=>{
  const win=state.result==='won';
- const text='Daily Jamle · '+date+' · '+(win?state.used:'X')+'/7\n'+'⬜'.repeat(state.used-Number(win))+(win?'🟩':'')+'\nhttps://jamlaboratory.com/jamle/';
+ const text='Daily Jamle · '+date+' · '+(win?state.used:'X')+'/7'+(score===null?'':' · '+score+' pts')+'\n'+'⬜'.repeat(state.used-Number(win))+(win?'🟩':'')+'\nhttps://jamlaboratory.com/jamle/';
  try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);$('notice').textContent='Result copied!'}}catch(err){if(err.name!=='AbortError')$('notice').textContent=text}
 };
-function rollover(){if(!busy&&date&&date!==today()){date='';play()}}
-document.addEventListener('visibilitychange',rollover);
+document.addEventListener('visibilitychange',tick);
+window.addEventListener('pageshow',tick);
 window.addEventListener('storage',e=>{if(e.key===key&&e.newValue&&!busy){games=JSON.parse(e.newValue);play()}});
-setInterval(rollover,15000);
+setInterval(tick,200);
 play();
 })();
 </script>
@@ -151,14 +242,12 @@ play();
 #jamle .lights{position:absolute;inset:0;background:#fff9e886;clip-path:polygon(12% 0,17% 0,52% 100%,21% 100%,12% 0,84% 0,88% 0,80% 100%,48% 100%,84% 0)}
 #jamle .deck{position:absolute;inset:82% 27% 0 0;background:var(--green);border-top:4px solid var(--gold)}
 #player{position:absolute;bottom:18%;left:8%;height:72%;width:16%;transition:left 1.85s ease-in-out}
-#jamle .body,.body img{height:100%;width:100%;object-fit:contain;object-position:center bottom;transform-origin:bottom}
+#jamle .body{height:100%;width:100%;object-fit:contain;object-position:center bottom;transform-origin:bottom}
 #jamle .body b{position:absolute;top:25%;left:-12%;font-size:22px;animation:float 2.6s infinite}
 #jamle .body b+b{left:98%;animation-delay:-1.4s}
 #jamle .crowd{position:absolute;bottom:-4%;right:-1%;height:40%;width:28%;fill:var(--green)}
-#jamle .walk img{animation:step .37s 5}
 #jamle .edge .body{transform:rotate(14deg)}
 #jamle .won .body{transform:scaleX(-1)}
-#jamle .won img{animation:jam .55s alternate infinite}
 #stage.lost #player{left:79%!important;bottom:29%;transition:all 1.3s}
 #jamle .lost .body{transform-origin:center;animation:surf 1.4s forwards}
 @keyframes float{from{opacity:0}35%{opacity:1}to{transform:translate(8px,-32px);opacity:0}}
@@ -184,4 +273,31 @@ play();
 #help{max-width:min(92vw,480px);color:var(--green);background:var(--cream);border:2px solid var(--gold);padding:26px;text-align:left}
 #help::backdrop{background:#122e26aa}
 @media(max-width:500px){.intro{font-size:16px}#jamle .ticket{font-size:11px}#clues small{font-size:10px}#jamle h1{margin-top:8px}}
+main:has(#jamle){position:relative;isolation:isolate}
+main:has(#jamle)::before,#stage::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.075;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='265' height='210' viewBox='0 0 265 210'%3E%3Cg fill='%23214b3b' font-family='serif'%3E%3Ctext transform='translate(22 45) rotate(-18)' font-size='34'%3E%E2%99%AB%3C/text%3E%3Ctext transform='translate(125 86) rotate(14)' font-size='43'%3E%E2%99%AA%3C/text%3E%3Ctext x='211' y='32' font-size='26'%3E%E2%99%AA%3C/text%3E%3Ctext transform='translate(200 166) rotate(18)' font-size='38'%3E%E2%99%AC%3C/text%3E%3Ctext transform='translate(59 176) rotate(-12)' font-size='32'%3E%E2%99%AA%3C/text%3E%3C/g%3E%3C/svg%3E") repeat}
+#stage::before{z-index:0;opacity:.09;background-position:0 -10px}
+#jamle .rocker{display:block;width:100%;height:100%;transform-origin:50% 100%}
+#jamle .pick{transform-origin:765px 565px;animation:strum .19s ease-in-out infinite alternate}
+#jamle .nod{transform-origin:500px 265px;animation:nod .38s ease-in-out infinite alternate}
+#jamle .groove{transform-origin:540px 740px;animation:sway .76s ease-in-out infinite alternate}
+#jamle .walk .rocker{animation:step .37s 5}
+#jamle .walk .stride{transform-origin:545px 743px;animation:stride .74s 2.5}
+#jamle .walk .rear{animation-direction:reverse}
+#jamle .won .rocker{animation:jam .4s alternate infinite}
+#jamle .won .pick{animation-duration:.11s}
+#jamle .lost .pick,#jamle .lost .nod,#jamle .lost .groove{animation-play-state:paused}
+@keyframes strum{from{transform:rotate(-16deg)}to{transform:rotate(15deg)}}
+@keyframes nod{to{transform:rotate(-12deg)}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes stride{0%,50%,100%{transform:rotate(0)}25%{transform:translateY(-72px) rotate(20deg)}75%{transform:rotate(-20deg)}}
+#meter{display:flex;position:relative;justify-content:space-around;gap:14px;padding:10px 0 13px;border-top:1px solid var(--gold);margin:10px 0;font-variant-numeric:tabular-nums}
+#meter div{flex:1;display:flex;align-items:center;justify-content:center;gap:9px}
+#meter div+div{border-left:1px solid var(--gold)}
+#meter small{font:700 12px Josefin,sans-serif;letter-spacing:1px;text-transform:uppercase}
+#meter strong{font:bold 25px Georgia,serif}
+#remaining{position:absolute;bottom:0;left:0;height:3px;background:currentColor;transition:width .18s linear}
+#meter.urgent{color:#934933}
+#pause{margin:10px 0;font-size:17px}
+#jamle #reveal{min-width:190px}
+@media(max-width:500px){#meter div{flex-direction:column;gap:2px}#meter small{font-size:10px}#player{width:21%;margin-left:-2.5%}}
 </style>
