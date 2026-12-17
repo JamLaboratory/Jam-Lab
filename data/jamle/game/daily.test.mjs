@@ -1,6 +1,14 @@
 import assert from 'node:assert/strict';
 import data from './catalog.json' with { type: 'json' };
 import {dailyPuzzle} from './daily.mjs';
+import {firstLetter} from './first-letter.mjs';
+
+assert.equal(firstLetter('The Beatles'),'B');
+assert.equal(firstLetter('THE  Rolling Stones'),'R');
+assert.equal(firstLetter('The Temptations'),'T');
+assert.equal(firstLetter('The 1975'),'1');
+assert.equal(firstLetter('Theater'),'T');
+
 const ids=new Map(data.artists.map(a=>[a.id,a]));
 assert.equal(ids.size,data.artists.length);
 assert.equal(ids.size,954);
@@ -45,7 +53,7 @@ for(const [i,id] of data.rotation.entries()){
   for(let j=0;j<7;j++) assert.equal(p.reveal(j).answer,undefined);
   assert.equal(p.reveal(7).answer,a.name);
   assert.equal(p.reveal(3).monthlyListeners,a.monthlyListeners);
-  assert.equal(p.reveal(6).firstLetter,Array.from(a.name)[0]);
+  assert.equal(p.reveal(6).firstLetter,Array.from(a.name.startsWith('The ') ? a.name.slice(4) : a.name)[0]);
   if(a.name==='Metallica') assert.ok(p.accepts('Metallcia')&&!p.accepts('Megadeth'));
 }
 for(const [month,hour] of [[0,6],[6,5]]) {

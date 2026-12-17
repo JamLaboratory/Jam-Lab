@@ -1,3 +1,4 @@
+import {firstLetter} from './first-letter.mjs';
 // Server/build use only. Do not serialize the full catalog into an Astro page.
 import snapshot from './catalog.json' with { type: 'json' };
 
@@ -15,7 +16,7 @@ export function dailyPuzzle(now = new Date()) {
   const n = snapshot.rotation.length;
   const artist = byId.get(snapshot.rotation[((day%n)+n)%n]);
   const {name,primaryGenre,country,studioAlbumCount,monthlyListeners,latestYear,subgenre,debutYear} = artist;
-  const clues = [country,studioAlbumCount,monthlyListeners,latestYear,subgenre,Array.from(name)[0]];
+  const clues = [country,studioAlbumCount,monthlyListeners,latestYear,subgenre,firstLetter(name)];
   const labels = ['country','studioAlbumCount','monthlyListeners','latestYear','subgenre','firstLetter'];
   return {
     date,
