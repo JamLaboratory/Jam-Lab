@@ -3,6 +3,41 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "elder-through-zero",
+  "artist": "Elder",
+  "album": "Through Zero",
+  "year": 2026,
+  "genre": "Progressive Rock / Progressive Metal / Psychedelic Rock / Stoner Rock / Stoner Metal / Space Rock / Doom Metal",
+  "genres": [
+    "Progressive Rock",
+    "Progressive Metal",
+    "Psychedelic Rock",
+    "Stoner Rock",
+    "Stoner Metal",
+    "Space Rock",
+    "Doom Metal"
+  ],
+  "published": "2026-12-18",
+  "cover": "https://artwork.jamlaboratory.com/uploads/2e5eb0a0-fc96-4f4f-9b5d-d3fedd411f15.jpg",
+  "scores": {
+    "composition": 10,
+    "writing": 9,
+    "performance": 9.5,
+    "production": 8.5,
+    "intangibles": 10
+  },
+  "body": [
+    "Elder’s 2026 effort, *Through Zero*, solidifies something that has brewed in my mind for a while—this is far and away one of the most underrated bands on the globe right now.",
+    "The record masters the art of slowly evolving layers and spacious landscapes, juxtaposing soft and heavy riffing over various time signatures.",
+    "With only six tracks, it’s hard to identify any filler; each song grows beautifully within itself until you are deeply immersed in the wave of sound that engulfs you.",
+    "The title track is probably the highlight here. In particular, the latter half of “Through Zero” builds into a massive climax with colorful riffs and tight drumming that helps accent note choices perfectly. “Capture/Release” also showcases this skill set really well.",
+    "This record feels like the work of a band that has come into its own—each song has a unique identity, though the album feels consistent and thematic.",
+    "Most tracks last from eight to eleven minutes, but not a second feels wasted. At around 53 minutes, the album feels ideal in length for a prog/space effort of its caliber. This is something of a Plini-meets-Tool-meets-Mastodon sound, with jangly guitar tones layered over deep, heavy ones throughout.",
+    "My only critiques here are that the bass work could be integrated a little more strongly and the vocals at times get in the way of the atmosphere the band is trying to create, albeit this is often a brief element of the music.",
+    "*Through Zero* is an absolute hit. Any fan of progressive rock or metal ought to give this a listen, particularly rock fans who want to find something that errs on the heavy side but avoids screams and other death metal tendencies."
+  ]
+},{
+
   "slug": "blackfield-blackfield",
   "artist": "Blackfield",
   "album": "Blackfield",
