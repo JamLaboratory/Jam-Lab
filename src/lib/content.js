@@ -3,6 +3,38 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "elder-innate-passage",
+  "artist": "Elder",
+  "album": "Innate Passage",
+  "year": 2022,
+  "genre": "Progressive Rock / Progressive Metal / Psychedelic Rock / Stoner Rock / Stoner Metal / Space Rock / Doom Metal",
+  "genres": [
+    "Progressive Rock",
+    "Progressive Metal",
+    "Psychedelic Rock",
+    "Stoner Rock",
+    "Stoner Metal",
+    "Space Rock",
+    "Doom Metal"
+  ],
+  "published": "2026-12-21",
+  "cover": "https://artwork.jamlaboratory.com/uploads/bd538450-3034-4e4d-a6fb-6ad704802418.jpg",
+  "scores": {
+    "composition": 9,
+    "writing": 9,
+    "performance": 9.5,
+    "production": 8.5,
+    "intangibles": 10
+  },
+  "body": [
+    "Elder are one of the more unique progressive metal groups out there. The Massachusetts group released *Innate Passage* in 2022, which continues their evolution toward more progressive tendencies while still maintaining some of their doom and stoner rock roots.",
+    "The record is a mere five tracks, with each track representing a complex melodic and rhythmic adventure. Here, the band shifts even further into their progressive elements, with longer sections containing unique guitar tones and melodies. You can feel the maturity in the guitar work and how the band has evolved and embraced these components of their music.",
+    "“Catastasis” is the highlight here, with some of the more unique passages and development. “Merged in Dreams – Ne Plus Ultra” is another standout track and represents about a fourth of the entire listen. There are moments of longing stoner and desert rock that evolve into heavier doom elements. The album does a really great job of balancing guitar tones with bass and drum movements that create a really reliable and engaging pace.",
+    "One of the strengths of progressive bands in general is the ability to create something unique but still grounded in impressive chops, clear chemistry, and direction. Elder masterfully navigate through their songs while spinning you back and forth between movements that create intrigue and leave a lasting impression.",
+    "Though not quite as impressive as their 2026 release, this album is still a phenomenal listen from front to back and represents further evidence that the group remains one of the more underrated bands in the rock and metal scene."
+  ]
+},{
+
   "slug": "elder-the-gold-and-silver-sessions",
   "artist": "Elder",
   "album": "The Gold & Silver Sessions",
