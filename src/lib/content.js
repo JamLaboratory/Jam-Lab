@@ -3,6 +3,36 @@
 // Article: {slug,title,published,description,hero,body:[paragraphs]}
 // Ranking: {slug,title,published,updated,description,featured,hero,body:[paragraphs]}
 export const reviews = [{
+  "slug": "elder-the-gold-and-silver-sessions",
+  "artist": "Elder",
+  "album": "The Gold & Silver Sessions",
+  "year": 2019,
+  "genre": "Progressive Rock / Psychedelic Rock / Space Rock / Stoner Rock / Jam Rock / Fusion",
+  "genres": [
+    "Progressive Rock",
+    "Psychedelic Rock",
+    "Space Rock",
+    "Stoner Rock",
+    "Jam Rock",
+    "Fusion"
+  ],
+  "published": "2026-12-20",
+  "cover": "https://artwork.jamlaboratory.com/uploads/8b5b2abd-ad56-4722-b46f-087241a97316.jpg",
+  "scores": {
+    "composition": 8.5,
+    "writing": null,
+    "performance": 10,
+    "production": 7.5,
+    "intangibles": 9
+  },
+  "body": [
+    "This is an intriguing effort by progressive rock band Elder, a band out of Massachusetts that errs on the side of building atmospheric and progressive soundscapes with repetitive elements that grow substantially throughout the duration of each track.",
+    "*The Gold & Silver Sessions* is interesting in that it features only three songs, the latter of which is approximately 18 minutes long, taking up the majority of the album. The first track, “Illusory Motion,” is the highlight here, with phenomenal, adventurous textures and modes that are engaging and intriguing for any metal enjoyer. Ultimately, the theme of this band throughout this album and extending into their discography is a strong ability to build repetitive structures upon themselves into complex and occasionally confounding measures.",
+    "The deficit here is the depth to which the songs progress and the ultimate lack of content within the album. The sessions are short, and the album as a whole is somewhat inhibited by its brevity.",
+    "There’s not a lot to truly critique here, but fundamentally, Elder is best served in a context in which their music can progress more deeply and fully. This is still a really enjoyable listen for any progressive rock or metal lover, and further albums will scratch this itch."
+  ]
+},{
+
   "slug": "elder-through-zero",
   "artist": "Elder",
   "album": "Through Zero",
