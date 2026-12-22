@@ -7,6 +7,10 @@ const playlists = [
     title: 'Nick’s FM Radio',
     description: 'It is a combination of new discovered and classic songs pulled from the archives. In other words, it’s the stuff I’m listening to right now.',
   },
+  {
+    id: '2HiR5kQp4fmV7uQEa6SOhe',
+    title: 'Best of Rock/Metal 2026',
+  },
 ];
 ---
 <Base title="Playlists" description="Listen to Spotify playlists curated by Nick Walsh for Jam Lab.">
@@ -16,7 +20,7 @@ const playlists = [
       <article>
         <div>
           <h2>{title}</h2>
-          <p>{description}</p>
+          {description && <p>{description}</p>}
           <a href={`https://open.spotify.com/playlist/${id}`}>Open in Spotify ↗</a>
         </div>
         <iframe title={`${title} on Spotify`}
@@ -35,6 +39,7 @@ const playlists = [
   article { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: center; border-top: 4px double var(--gold); padding-block: 2rem; }
   h2 { font: bold 2rem Georgia,serif; margin: 0; }
   p { font: 1.15rem/1.55 Georgia,serif; }
+  h2 + a { margin-top: 1.15rem; }
   a { display: inline-block; background: var(--green); color: var(--cream); padding: .85rem 1rem; text-decoration: none; }
   a:hover, a:focus-visible { text-decoration: underline; }
   iframe { border: 0; border-radius: 12px; min-width: 0; }
