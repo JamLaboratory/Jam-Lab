@@ -15,9 +15,11 @@ const byYear = [
     description: 'favorite rock and metal pick from the year, updated as new releases drop',
   },
 ];
+const byGenre: typeof featured = [];
 const sections = [
   { tag: 'div', label: '', playlists: featured },
   { tag: 'details', label: 'By Year', playlists: byYear },
+  { tag: 'details', label: 'By Genre', playlists: byGenre },
 ] as const;
 ---
 <Base title="Playlists" description="Listen to Spotify playlists curated by Nick Walsh for Jam Lab.">
@@ -27,14 +29,28 @@ const sections = [
       <Group>
         {label && (
           <summary>
-            <span class="calendar" aria-hidden="true">
-              <span>JAM LAB</span>
-              <img src="/classic-listener.svg" alt="" width="42" height="41" />
-            </span>
+            {label === 'By Genre' ? (
+              <svg class="genre-folder" viewBox="0 0 76 72" aria-hidden="true">
+                <path fill="var(--gold)" d="M2 61V12Q2 7 7 7H28L36 15H68Q74 15 74 21V61Q74 67 68 67H8Q2 67 2 61Z"/>
+                <rect x="1" y="19" width="72" height="45" rx="5" fill="var(--green)"/>
+                <g transform="translate(38 42) rotate(45)" fill="var(--cream)">
+                  <path d="M-2 -17H2V3H-2Z M-2 -16L-3 -23L3 -25V-17Z"/>
+                  <path d="M0 -3C-5 -6 -10 -2 -8 3C-6 8 -12 7 -12 15C-12 27 12 27 12 15C12 7 6 8 8 3C10 -2 5 -6 0 -3Z"/>
+                  <circle cy="7" r="3.6" fill="var(--green)"/>
+                  <path d="M-5 15H5" stroke="var(--green)" stroke-width="2"/>
+                </g>
+              </svg>
+            ) : (
+              <span class="calendar" aria-hidden="true">
+                <span>JAM LAB</span>
+                <img src="/classic-listener.svg" alt="" width="42" height="41" />
+              </span>
+            )}
             {label}
             <span class="arrow" aria-hidden="true"></span>
           </summary>
         )}
+        {playlists.length === 0 && <p class="empty">No playlists in this folder yet.</p>}
         {playlists.map(({id, title, description}) => (
           <article>
             <div>
@@ -65,6 +81,9 @@ const sections = [
   .calendar::before, .calendar::after { content: ""; position: absolute; top: -7px; left: 12px; width: 5px; height: 11px; border-radius: 3px; background: var(--gold); }
   .calendar::after { left: auto; right: 12px; }
   .calendar span { display: block; padding: 6px 0 3px; background: var(--green); color: var(--cream); text-align: center; font: bold 10px Georgia,serif; letter-spacing: 1px; }
+  details + details { border-top: 0; }
+  .genre-folder { width: 76px; height: 72px; flex: none; }
+  .empty { margin: 0 .6rem 1.25rem; }
   .calendar img { display: block; margin: 4px auto; }
   .arrow { margin: 0 .75rem 0 auto; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
   details[open] .arrow { transform: rotate(45deg); }
