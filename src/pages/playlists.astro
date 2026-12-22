@@ -1,35 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
 
-const playlists = [
+const featured = [
   {
     id: '0CvwYERcAIcfUXnrByez2z',
     title: 'Nick’s FM Radio',
     description: 'It is a combination of new discovered and classic songs pulled from the archives. In other words, it’s the stuff I’m listening to right now.',
   },
+];
+const byYear = [
   {
     id: '2HiR5kQp4fmV7uQEa6SOhe',
     title: 'Best of Rock/Metal 2026',
     description: 'favorite rock and metal pick from the year, updated as new releases drop',
   },
 ];
+const sections = [
+  { tag: 'div', label: '', playlists: featured },
+  { tag: 'details', label: 'By Year', playlists: byYear },
+] as const;
 ---
 <Base title="Playlists" description="Listen to Spotify playlists curated by Nick Walsh for Jam Lab.">
   <section>
     <h1>Playlists</h1>
-    {playlists.map(({id, title, description}) => (
-      <article>
-        <div>
-          <h2>{title}</h2>
-          {description && <p>{description}</p>}
-          <a href={`https://open.spotify.com/playlist/${id}`}>Open in Spotify ↗</a>
-        </div>
-        <iframe title={`${title} on Spotify`}
-          src={`https://open.spotify.com/embed/playlist/${id}`}
-          width="100%" height="352" loading="lazy"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-        </iframe>
-      </article>
+    {sections.map(({tag: Group, label, playlists}) => (
+      <Group>
+        {label && (
+          <summary>
+            <span class="calendar" aria-hidden="true">
+              <span>JAM LAB</span>
+              <img src="/classic-listener.svg" alt="" width="42" height="41" />
+            </span>
+            {label}
+            <span class="arrow" aria-hidden="true"></span>
+          </summary>
+        )}
+        {playlists.map(({id, title, description}) => (
+          <article>
+            <div>
+              <h2>{title}</h2>
+              {description && <p>{description}</p>}
+              <a href={`https://open.spotify.com/playlist/${id}`}>Open in Spotify ↗</a>
+            </div>
+            <iframe title={`${title} on Spotify`}
+              src={`https://open.spotify.com/embed/playlist/${id}`}
+              width="100%" height="352" loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            </iframe>
+          </article>
+        ))}
+      </Group>
     ))}
   </section>
 </Base>
@@ -37,6 +57,17 @@ const playlists = [
 <style>
   section { max-width: 1060px; margin: 2rem auto; padding-inline: 1rem; color: var(--green); }
   h1 { font: clamp(2.4rem,6vw,4rem) AnchorJack,Georgia,serif; margin: 0 0 1rem; }
+  details { border-block: 1px solid var(--gold); }
+  summary { display: flex; align-items: center; gap: 1.25rem; padding: 1.1rem .6rem; cursor: pointer; list-style: none; font: bold 1.65rem Georgia,serif; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover, summary:focus-visible { background: #b69a551a; }
+  .calendar { position: relative; width: 72px; border: 2px solid var(--green); border-radius: 6px; background: var(--cream); box-shadow: 2px 3px var(--gold); }
+  .calendar::before, .calendar::after { content: ""; position: absolute; top: -7px; left: 12px; width: 5px; height: 11px; border-radius: 3px; background: var(--gold); }
+  .calendar::after { left: auto; right: 12px; }
+  .calendar span { display: block; padding: 6px 0 3px; background: var(--green); color: var(--cream); text-align: center; font: bold 10px Georgia,serif; letter-spacing: 1px; }
+  .calendar img { display: block; margin: 4px auto; }
+  .arrow { margin: 0 .75rem 0 auto; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+  details[open] .arrow { transform: rotate(45deg); }
   article { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: center; border-top: 4px double var(--gold); padding-block: 2rem; }
   h2 { font: bold 2rem Georgia,serif; margin: 0; }
   p { font: 1.15rem/1.55 Georgia,serif; }
